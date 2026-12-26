@@ -1,6 +1,6 @@
 {
-"imza": "803622139787ed6f",
-"zaman": "2026-12-26T19:13",
+"imza": "45f61de542039cd8",
+"zaman": "2026-12-26T19:24",
 "sonuc": [
 [
 "kriz-ukrayna",
@@ -52,9 +52,33 @@
 ],
 [
 "kriz-ukrayna",
-"https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
 "VAR",
-"1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure"
+"ein Mensch getötet und 13 Personen verletzt"
+],
+[
+"kriz-ukrayna",
+"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+"VAR",
+"ballistische Raketen und 73 Drohnen ein"
+],
+[
+"kriz-ukrayna",
+"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+"VAR",
+"56 Drohnen seien abgeschossen worden"
+],
+[
+"kriz-ukrayna",
+"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+"VAR",
+"23:01 Uhr Kiewer Zeit (22:01 Uhr MEZ)"
+],
+[
+"kriz-ukrayna",
+"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+"VAR",
+"Schwarze Meer ist nach Angaben von Kremlsprecher Dmitri Peskow"
 ],
 [
 "kriz-kuba",
@@ -280,45 +304,51 @@
 ],
 [
 "hayat-de-altersvorsorge",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
 "VAR",
-"Ab dem 1. Januar 2027 können keine neuen Riester-Verträge mehr abgeschlossen werden"
+"startet am 1. Januar 2027 und ersetzt bisherige Vorsorgeprodukte"
 ],
 [
 "hayat-de-altersvorsorge",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
 "VAR",
-"Der Mindestbeitrag liegt bei 120 Euro pro Jahr"
+"50 Cent bis zu einem Sparbetrag von 360 Euro"
 ],
 [
 "hayat-de-altersvorsorge",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
 "VAR",
-"Auf 120 bis 360 Euro gibt es 50 Prozent Förderung"
+"25 Cent von 360,01 Euro bis 1.800 Euro"
 ],
 [
 "hayat-de-altersvorsorge",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
 "VAR",
-"weitere Eigenbeiträge bis 1.800 Euro pro Jahr 25 Prozent"
+"bis zu 540 Euro Grundzulage pro Jahr"
 ],
 [
 "hayat-de-altersvorsorge",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
 "VAR",
-"Die maximale Grundzulage liegt also bei 540 Euro pro Jahr"
+"300 Euro pro Kind und Jahr"
 ],
 [
 "hayat-de-altersvorsorge",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
 "VAR",
-"ab 1. Januar 2027 jeden Monat zehn Euro Förderung"
+"Auch Selbstständige werden künftig einbezogen"
 ],
 [
 "hayat-de-altersvorsorge",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
 "VAR",
-"Geburtsjahrgängen 2020 (rückwirkend) und 2021"
+"gedeckelten Kosten (maximal ein Prozent pro Jahr)"
+],
+[
+"hayat-de-altersvorsorge",
+"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
+"VAR",
+"Für laufende Riester-Verträge gilt ein Bestandsschutz"
 ],
 [
 "hayat-tr-sktt",
@@ -400,21 +430,33 @@
 ],
 [
 "hayat-eu-batarya",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
 "VAR",
-"Ab 12. Februar 2027 müssen Restaurants, Cafés, Imbisse, Bäckereien"
+"Vom 18. Februar 2027 an gelten neue Anforderungen der EU-Batterieverordnung"
 ],
 [
 "hayat-eu-batarya",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
 "VAR",
-"Ab 18. Februar 2027 müssen Gerätebatterien in neu auf den Markt gebrachten"
+"mit einem QR-Code gekennzeichnet sein"
 ],
 [
 "hayat-eu-batarya",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
 "VAR",
-"Ersatzakkus für mindestens fünf Jahre nach dem Verkaufsende"
+"Industriebatterien mit einer Kapazität von mehr als 2 Kilowattstunden"
+],
+[
+"hayat-eu-batarya",
+"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
+"VAR",
+"dass Endnutzerinnen und Endnutzer sie entfernen und ersetzen können"
+],
+[
+"hayat-eu-batarya",
+"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
+"VAR",
+"Entnehmbarkeit und Austauschbarkeit durch unabhängige Fachleute"
 ],
 [
 "de-muenchen-syrien",
@@ -472,39 +514,27 @@
 ],
 [
 "de-berlin-gefaehrder",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
 "VAR",
 "23-jährigen deutschen Staatsbürger in der Nacht zum 19. Dezember"
 ],
 [
 "de-berlin-gefaehrder",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
 "VAR",
 "weiter mit einer elektronischen Fußfessel überwacht"
 ],
 [
 "de-berlin-gefaehrder",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
 "VAR",
 "In Berlin ist das für maximal sieben Tage erlaubt"
 ],
 [
-"de-e-auto-preise",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"de-berlin-gefaehrder",
+"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
 "VAR",
-"mittlere Preisabstand zwischen beiden Typen sei im Dezember auf 3.327 Euro"
-],
-[
-"de-e-auto-preise",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"Im Dezember 2025 seien es nur 1.328 Euro gewesen"
-],
-[
-"de-e-auto-preise",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"binnen eines Jahres 6,5 Prozent teurer geworden"
+"Der Zeitraum endete am Freitag um Mitternacht"
 ],
 [
 "tr-s400-endonezya",
@@ -2139,76 +2169,34 @@
 "<urlopen error timed out>"
 ],
 [
-"ay-nvidia",
-"https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+"tak-sirbistan",
+"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
 "VAR",
-"voted unanimously to reinstate Mr. Huang"
-],
-[
-"ay-nvidia",
-"https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-"VAR",
-"poses no national security risk"
-],
-[
-"ay-nvidia",
-"https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-"VAR",
-"target of a foreign intelligence effort"
-],
-[
-"ay-nvidia",
-"https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-"VAR",
-"Chief Compliance Officer"
-],
-[
-"ay-cop31",
-"https://news.un.org/en/story/2026/11/1168855",
-"VAR",
-"COP31 ended on Sunday without a climate pact"
-],
-[
-"ay-cop31",
-"https://news.un.org/en/story/2026/11/1168855",
-"VAR",
-"two weeks of talks and two days of overtime"
-],
-[
-"ay-cop31",
-"https://news.un.org/en/story/2026/11/1168855",
-"VAR",
-"governments meeting in Antalya, Türkiye"
-],
-[
-"ay-cop31",
-"https://news.un.org/en/story/2026/11/1168855",
-"VAR",
-"COP32 in Addis Ababa, Ethiopia"
+"Am 27. Dezember wählt Serbien den Staatspräsidenten"
 ],
 [
 "tak-sirbistan",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
 "VAR",
-"6,448,062 people are registered to vote"
+"Radomir Saičić, nominiert von der Studentenliste, führt in den Umfragen"
 ],
 [
 "tak-sirbistan",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
 "VAR",
-"Voting will begin at 7am"
+"Der Chemieprofessor aus Belgrad"
 ],
 [
 "tak-sirbistan",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
 "VAR",
-"close at 8pm"
+"Am Montag nahm die Polizei Ex-Premier Miloš Vučević"
 ],
 [
 "tak-sirbistan",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
 "VAR",
-"likely be on January 10"
+"Wahlverlierer Vučić hat zum Boykott der Wahl am Sonntag aufgerufen"
 ],
 [
 "tak-40c3",
@@ -2223,22 +2211,34 @@
 "Hamburg Messe, Messeplatz 1, 20357 Hamburg"
 ],
 [
-"tak-2027-yururluk",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"tak-iss-spacewalk",
+"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
 "VAR",
-"Mindestlohn von 13,90 auf 14,60 Euro"
+"Sunday, Dec. 27"
 ],
 [
-"tak-2027-yururluk",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"tak-iss-spacewalk",
+"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
 "VAR",
-"Ab dem 1. Januar 2027 können keine neuen Riester-Verträge"
+"one of the loops shutdown unexpectedly on Dec. 21"
 ],
 [
-"tak-2027-yururluk",
-"",
-"SAYI",
-"36521"
+"tak-iss-spacewalk",
+"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+"VAR",
+"spacewalk 103 is scheduled to start at 7:30 a.m. EST"
+],
+[
+"tak-iss-spacewalk",
+"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+"VAR",
+"with coverage beginning at 6 a.m."
+],
+[
+"tak-iss-spacewalk",
+"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+"VAR",
+"NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk"
 ],
 [
 "tak-vierschanzen",
@@ -2289,18 +2289,6 @@
 "16:30 Uhr 1. Wertungsdurchgang"
 ],
 [
-"tak-tarim",
-"https://www.sozcu.com.tr/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-tamamlandi-tarim-sayimi-nedir-sonuclar-ne-zaman-p393847",
-"VAR",
-"4,2 milyon çiftçi ve üreticinin"
-],
-[
-"tak-tarim",
-"https://www.sozcu.com.tr/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-tamamlandi-tarim-sayimi-nedir-sonuclar-ne-zaman-p393847",
-"VAR",
-"sonuçlarının 29 Aralık Salı günü açıklanması planlanıyor"
-],
-[
 "tak-fhaachen",
 "https://www.fh-aachen.de/en/studies/studying/semester-dates-and-deadlines",
 "ACILAMADI",
@@ -2347,30 +2335,6 @@
 "https://www.medyascope.tv/2026/12/25/ibb-sorusturmasi-19-kisi-hakkinda-tutuklama-talebi/",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
-],
-[
-"kisa-de-dwd",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"Am Montag ziehen neue Regengebiete über Deutschland"
-],
-[
-"kisa-de-dwd",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"105 bis 115 Kilometern pro Stunde"
-],
-[
-"kisa-iss-onarim",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"Anil Menon und der Kanadier Joshua Kutryk"
-],
-[
-"kisa-iss-onarim",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"13:30 Uhr MEZ versuchen, das defekte Kühlsystem zu reparieren"
 ],
 [
 "kisa-ai-saglik",
@@ -2629,6 +2593,18 @@
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
+],
+[
+"manset:istanbula-yilbasinda-kar-yagacak-mi-akom",
+"https://www.dunya.com/gundem/istanbula-yilbasinda-kar-yagacak-mi-akomdan-2027ye-ilk-uyari-geldi-haberi-852294",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"manset:genc-is-insanlarindan-abye-made-with-eur",
+"https://www.dunya.com/ekonomi/genc-is-insanlarindan-abye-made-with-europe-cagrisi-turkiyeyi-dislamak-iki-tarafa-da-kaybettirir-haberi-852285",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ]
 ]
 }
