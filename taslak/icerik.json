@@ -86,8 +86,8 @@
           "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
         ],
         [
-          "Kyiv Independent",
-          "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/"
+          "ZDFheute",
+          "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
         ]
       ],
       "gorsel": {
@@ -458,21 +458,21 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "Almanya'da 1 Ocak 2027 itibarıyla yeni Riester emeklilik sözleşmesi yapılamıyor ve yerine devlet destekli Altersvorsorgedepot geçiyor; mevcut Riester sözleşmeleri korunuyor.",
-        "120 ile 360 avro arasına yüzde 50, 1.800 avroya dek ek ödemeye yüzde 25 devlet desteğiyle en çok 540 avro temel katkı veriliyor. 2020 ve 2021 doğumlulara aylık 10 avroluk Frühstartrente başlıyor; Verbraucherzentrale NRW acele edilmemesini öneriyor."
+        "Almanya'da 1 Ocak 2027'de yürürlüğe giren reform yasasıyla Riester'in yerini yeni devlet destekli Altersvorsorgedepot alıyor; eski sözleşmeler korunuyor ve serbest çalışanlar da kapsama giriyor.",
+        "İlk 360 avroda her avroya 50 sent, 360,01 ile 1.800 avro arasında 25 sent destekle yılda en çok 540 avro temel, çocuk başına 300 avro ek katkı veriliyor; standart ürünlerin yıllık maliyeti yüzde 1 ile sınırlı."
       ],
       "de": [
-        "Ab dem 1. Januar 2027 können in Deutschland keine neuen Riester-Verträge mehr abgeschlossen werden; das neue Altersvorsorgedepot löst sie ab, während Altverträge Bestandsschutz behalten.",
-        "Der Staat fördert 120 bis 360 Euro mit 50 Prozent und weitere bis 1.800 Euro mit 25 Prozent, maximal 540 Euro Grundzulage. Die Frühstartrente bringt zehn Euro monatlich für Jahrgänge 2020 und 2021; Verbraucherschützer raten zum ruhigen Vergleich."
+        "Am 1. Januar 2027 löst die neue geförderte Altersvorsorge Riester ab; Altverträge genießen Bestandsschutz, und künftig erhalten auch Selbstständige Zugang zu den Zuschüssen.",
+        "Der Staat zahlt 50 Cent je Euro bis 360 Euro und 25 Cent bis 1.800 Euro, maximal 540 Euro Grundzulage plus 300 Euro je Kind; Standardprodukte sind bei höchstens einem Prozent Jahreskosten gedeckelt."
       ],
       "en": [
-        "Starting January 1, 2027, Germany ends new Riester retirement contracts and replaces them with the subsidized Altersvorsorgedepot, while existing Riester plans keep legacy protection.",
-        "The state matches 50% on €120–360 and 25% up to €1,800, up to €540 annually. The €10 monthly Frühstartrente also begins for 2020–2021 births; advocates advise comparing options before signing."
+        "On January 1, 2027, Germany's retirement reform replaces Riester with the new subsidized Altersvorsorgedepot; existing contracts stay protected and self-employed workers gain eligibility.",
+        "Annual deposits receive 50 cents per euro up to €360 and 25 cents up to €1,800, capping annual base grants at €540 plus €300 per child; standard plans cap fees at 1% yearly."
       ],
       "kaynak": [
         [
-          "Verbraucherzentrale NRW",
-          "https://www.verbraucherzentrale.nrw/aenderungen2027"
+          "Verbraucherzentrale Hamburg",
+          "https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge"
         ]
       ]
     },
@@ -504,9 +504,9 @@
       "gorsel": {
         "tip": "cubuk",
         "baslik": [
-          "250 kWh aylık ortalama fatura, May–Eki 2026 (TL)",
-          "Monatsrechnung 250 kWh, Mai–Okt. 2026 (TL)",
-          "250 kWh monthly avg bill, May–Oct 2026 (TL)"
+          "250 kWh aylık ortalama fatura, May ve Eki 2026 (TL)",
+          "Monatsrechnung 250 kWh, Mai bis Okt. 2026 (TL)",
+          "250 kWh monthly avg bill, May to Oct 2026 (TL)"
         ],
         "birim": "TL",
         "satir": [
@@ -545,7 +545,7 @@
       "rozet": "odeme",
       "mix": "tr",
       "tr": [
-        "Türkiye'de 1 Ocak 2027 itibarıyla IMEI kayıt harcı, pasaport ve yurt dışı çıkış harcı, motorlu taşıtlar vergisi, ehliyet, noter, köprü ve otoyol ücretlerinde artışlar gündemde.",
+        "Türkiye'de yeni yılda pasaporttan IMEI kayıt bedeline, motorlu taşıtlar vergisinden yurt dışı çıkış harcına, noter, ehliyet, köprü ve otoyol geçiş ücretlerine kadar birçok kalemde artış bekleniyor.",
         "Vergi, harç ve cezalarda yüzde 27,83'lük yeniden değerleme oranı esas alınırken köprü ve otoyollarda yüzde 21 ile yüzde 27,83 arasında iki zam senaryosu konuşuluyor. İşlemlerini eski tarifeden tamamlamak isteyenlerin yıl bitmeden başvurması gerekiyor."
       ],
       "de": [
@@ -620,21 +620,21 @@
       "rozet": "bilgi",
       "mix": "de",
       "tr": [
-        "AB'de şubat ayında tüketici elektroniği ve paket servis kuralları değişiyor: 12 Şubat 2027'den itibaren restoran ve kafeler müşterinin getirdiği temiz kapları ek ücret almadan doldurmak zorunda olacak.",
-        "18 Şubat 2027 itibarıyla da AB Batarya Tüzüğü uyarınca yeni akıllı telefon, dizüstü bilgisayar ve kulaklık pilleri özel alet gerektirmeden kullanıcı tarafından değiştirilebilecek; üreticiler satış sonrası en az beş yıl yedek pil ve kılavuz sunacak."
+        "18 Şubat 2027 itibarıyla AB Batarya Tüzüğü'nün (2023/1542) yeni kuralları başlıyor: piyasaya sürülen tüm pil kategorilerinde kullanım ve atık bilgisini içeren karekod zorunlu olacak.",
+        "Kapasitesi 2 kilovatsaati aşan sanayi bataryaları ile elektrikli araç ve e-bisiklet bataryalarında dijital batarya pasaportu gerekecek; cihazlardaki piller son kullanıcı tarafından sökülüp değiştirilebilecek şekilde tasarlanacak."
       ],
       "de": [
-        "Im Februar 2027 treten zwei EU-Verbraucherregeln in Kraft: Ab 12. Februar müssen Gastronomiebetriebe ohne Ausnahme mitgebrachte Behältnisse zu gleichen Preisen wie Einwegverpackungen befüllen.",
-        "Ab 18. Februar verlangt die EU-Batterieverordnung bei neuen Smartphones, Laptops, Kopfhörern oder E-Readern Akkus, die sich ohne Spezialwerkzeug tauschen lassen. Hersteller müssen Ersatzakkus mindestens fünf Jahre nach Verkaufsende bereitstellen; E-Bikes und E-Autos erhalten zudem einen QR-Batteriepass."
+        "Ab dem 18. Februar 2027 greifen neue Vorgaben der EU-Batterieverordnung (2023/1542): Neu in Verkehr gebrachte Batterien fast aller Kategorien müssen einen QR-Code tragen.",
+        "Industriebatterien über 2 kWh sowie Akkus von E-Autos und E-Bikes benötigen einen digitalen Batteriepass. Gerätebatterien müssen sich von Endnutzern entnehmen und tauschen lassen; für leichte Verkehrsmittel dürfen unabhängige Fachleute wechseln."
       ],
       "en": [
-        "Two EU consumer rules take effect in February 2027: starting February 12, restaurants, cafes, and bakeries of all sizes must fill customers' own containers at no extra cost.",
-        "From February 18, the EU Battery Regulation requires new smartphones, laptops, headphones, and e-readers to use batteries replaceable without special tools. Manufacturers must stock spare batteries for at least five years after end of sale, and e-bikes and EVs get QR-code battery passports."
+        "From February 18, 2027, new obligations under the EU Battery Regulation (2023/1542) take effect, requiring QR codes on virtually all battery categories placed on the EU market.",
+        "Industrial batteries above 2 kWh plus EV and e-bike packs require a digital battery pass, while device batteries must be removable and replaceable by end users."
       ],
       "kaynak": [
         [
-          "Verbraucherzentrale NRW",
-          "https://www.verbraucherzentrale.nrw/aenderungen2027"
+          "IHK Nord Westfalen",
+          "https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078"
         ]
       ]
     },
@@ -707,31 +707,7 @@
       "kaynak": [
         [
           "ZDFheute",
-          "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        ]
-      ]
-    },
-    {
-      "id": "de-e-auto-preise",
-      "bolum": "almanya",
-      "rozet": "otomotiv",
-      "mix": "de",
-      "tr": [
-        "Center Automotive Research verilerine göre Almanya'da elektrikli otomobillerle içten yanmalı araçlar arasındaki medyan fiyat farkı yüksek talep nedeniyle aralık ayında 3.327 avroya çıktı.",
-        "Aralık 2025'te bu fark 1.328 avro düzeyindeydi; çalışma, elektrikli araçların bir yıl içinde içten yanmalı rakiplerine göre yüzde 6,5 pahalandığını gösterdi."
-      ],
-      "de": [
-        "Laut dem Center Automotive Research ist der mittlere Preisabstand zwischen Elektroautos und Verbrennern in Deutschland im Dezember 2026 auf 3.327 Euro gestiegen.",
-        "Ein Jahr zuvor betrug die Differenz lediglich 1.328 Euro. Durch die hohe Nachfrage verteuerten sich beliebte E-Modelle im Vergleich zu Top-Verbrennern binnen eines Jahres um 6,5 Prozent."
-      ],
-      "en": [
-        "Strong demand widened the median price gap between electric vehicles and combustion cars in Germany to €3,327 in December 2026, according to the Center Automotive Research.",
-        "The gap stood at €1,328 in December 2025, leaving popular EVs 6.5% pricier relative to top combustion models over the past year."
-      ],
-      "kaynak": [
-        [
-          "ZDFheute",
-          "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html"
         ]
       ]
     },
@@ -1065,7 +1041,7 @@
         "Pitztal, Reutte, Stubaital ve Vorarlberg'deki Lechtalstraße'de çok sayıda yol kapatıldı. Dachstein kayak bölgesinde pist dışına çıkan 52 yaşındaki bir baba ve 17 yaşındaki oğlu çığdan hafif yaralı kurtarıldı."
       ],
       "de": [
-        "Starke Schneefälle über Weihnachten haben in fast ganz Tirol Lawinenwarnstufe 4 ausgelöst; die Gemeinde Prägraten am Großvenediger in Osttirol war am Samstag nicht auf der Straße erreichbar.",
+        "Starke Schneefälle über Weihnachten lösten in fast ganz Tirol Lawinenwarnstufe 4 aus; die Osttiroler Gemeinde Prägraten am Großvenediger blieb am Samstag straßenseitig abgeschnitten.",
         "Straßen im Pitztal, in Reutte, im Stubaital sowie die Lechtalstraße in Vorarlberg wurden gesperrt. Am Dachstein retteten Zeugen einen 52-jährigen Vater und seinen 17-jährigen Sohn leicht verletzt aus einem Schneebrett."
       ],
       "en": [
@@ -1548,7 +1524,7 @@
       ],
       "en": [
         "Tencent released open-weight Hy4.1 Flash, activating 12B of 220B parameters with a 1M-token context window aimed at office tasks and computer use.",
-        "In self-reported testing, it scored 74.9% on OSWorld 2.1 versus 83.3% reported for DeepSeek V4.1-Flash-1214. OpenRouter lists it at $0.07 per million input tokens and $0.281 per million output tokens."
+        "In self-reported testing, it scored 74.9% on OSWorld 2.1 versus 83.3% reported for DeepSeek V4.1-Flash-1214. On OpenRouter, input tokens cost $0.07 per million and output tokens cost $0.281 per million."
       ],
       "kaynak": [
         [
@@ -1832,7 +1808,7 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "Wall Street Journal haberine göre Kuzey Koreli bilgisayar korsanları, sahte Zoom ve Teams görüşmelerini içeren FaceStealer yöntemiyle 1.400'den fazla kişiyi hedef alıp 18 ayda 400 milyon dolardan fazla kripto para çaldı.",
+        "Wall Street Journal'ın aktardığına göre Kuzey Koreli hackerlar, sahte Zoom ve Teams görüşmeleriyle yürütülen FaceStealer kampanyasında 18 aylık sürede 400 milyon doları aşkın kripto varlık ele geçirdi; kurban sayısı 1.400'ü geçti.",
         "Saldırılarda Gemini, Claude, ChatGPT ve Grok modellerinden yararlanıldığı, en az beş Binance çalışanının cihazına sızıldığı ancak borsanın para kaybı kanıtı bulmadığı bildirildi."
       ],
       "de": [
@@ -2232,56 +2208,6 @@
       ]
     },
     {
-      "id": "ay-nvidia",
-      "bolum": "ay",
-      "tarih": "2026-11-23",
-      "rozet": "ekonomi",
-      "mix": "en",
-      "tr": [
-        "Nvidia yönetim kurulu, üst düzey ABD hükümet görüşmelerinin ardından Jensen Huang'ı oy birliğiyle yeniden başkan, CEO ve yönetim kurulu üyesi olarak görevine iade etti.",
-        "Kurul, yabancı istihbarat hedefi olduğu iddialarına ilişkin bağımsız komite incelemesinin süreceğini ve yeni bir Uyum Başkanı aranacağını açıkladı."
-      ],
-      "de": [
-        "Der Verwaltungsrat von Nvidia hat Jensen Huang einstimmig wieder als Präsidenten, CEO und Verwaltungsratsmitglied eingesetzt, nachdem Rückmeldungen von US-Regierungsstellen eingeholt wurden.",
-        "Die unabhängige Untersuchung zu mutmaßlichen ausländischen Geheimdienstaktivitäten läuft dennoch weiter; zudem schafft Nvidia die Stelle eines Chief Compliance Officer."
-      ],
-      "en": [
-        "Nvidia's board unanimously reinstated Jensen Huang as president, CEO, and director after receiving input from senior US government officials concluding no national security risk.",
-        "An independent directors' committee investigation into foreign intelligence targeting will continue, and Nvidia is hiring a Chief Compliance Officer."
-      ],
-      "kaynak": [
-        [
-          "NVIDIA",
-          "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-        ]
-      ]
-    },
-    {
-      "id": "ay-cop31",
-      "bolum": "ay",
-      "tarih": "2026-11-22",
-      "rozet": "enerji",
-      "mix": "en",
-      "tr": [
-        "Antalya'da düzenlenen COP31 iklim zirvesi, iki günlük uzatmanın ardından fosil yakıtlardan çıkış metni üzerindeki anlaşmazlık nedeniyle sonuç bildirgesi olmadan kapandı.",
-        "AB ve aralarında Panama ile Marshall Adaları'nın da olduğu ülkeler taslağı yetersiz bulup reddetti; gelecek zirve COP32 Etiyopya'nın Addis Ababa kentinde yapılacak."
-      ],
-      "de": [
-        "Der UN-Klimagipfel COP31 im türkischen Antalya endete nach zweitägiger Verlängerung ohne Abschlussabkommen, weil keine Einigung zum Ausstieg aus fossilen Energien gelang.",
-        "Die EU sowie Staaten wie Panama und die Marshallinseln lehnten den abgeschwächten Entwurf ab; COP32 findet nun in Addis Abeba in Äthiopien statt."
-      ],
-      "en": [
-        "COP31 in Antalya, Türkiye ended without a climate pact after two days of overtime deadlocked over fossil-fuel transition language.",
-        "The EU, Panama, and Marshall Islands objected to weakened drafts, leaving unresolved finance and phase-out questions for COP32 in Addis Ababa, Ethiopia."
-      ],
-      "kaynak": [
-        [
-          "UN News",
-          "https://news.un.org/en/story/2026/11/1168855"
-        ]
-      ]
-    },
-    {
       "id": "tak-sirbistan",
       "bolum": "takvim",
       "tarih": "2026-12-27",
@@ -2289,21 +2215,21 @@
       "mix": "tr",
       "onem": 1,
       "tr": [
-        "Sırbistan'da 6.448.062 seçmenin oy kullanacağı cumhurbaşkanlığı seçimi yapılıyor.",
-        "Sandıklar yerel saatle 07.00 ile 20.00 arasında açık; ilk turda salt çoğunluk çıkmazsa ikinci tur 10 Ocak'ta bekleniyor."
+        "Sırbistan'da cumhurbaşkanlığı seçimi yapılıyor; Öğrenci Listesi adayı kimya profesörü Radomir Saičić anketlerde önde.",
+        "Eski başbakan Miloš Vučević'in pazartesi tutuklanmasının ardından Aleksandar Vučić seçimi boykot çağrısı yaptı."
       ],
       "de": [
-        "In Serbien findet die Präsidentschaftswahl für 6.448.062 Wahlberechtigte statt.",
-        "Wahllokale öffnen von 7 bis 20 Uhr Ortszeit; eine mögliche Stichwahl ist für den 10. Januar vorgesehen."
+        "In Serbien wird der Staatspräsident gewählt; Chemieprofessor Radomir Saičić von der Studentenliste führt in den Umfragen deutlich.",
+        "Nach der Festnahme von Ex-Premier Miloš Vučević am Montag rief Aleksandar Vučić zum Wahlboykott auf."
       ],
       "en": [
-        "Serbia holds its snap presidential election for 6,448,062 registered voters.",
-        "Polls run 07:00 to 20:00 local time, with any required runoff expected January 10."
+        "Serbia votes for president, with Student List nominee and chemistry professor Radomir Saičić leading polls clearly.",
+        "Former President Aleksandar Vučić called for a boycott after ex-premier Miloš Vučević's Monday arrest."
       ],
       "kaynak": [
         [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
+          "ZDFheute",
+          "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html"
         ]
       ]
     },
@@ -2335,28 +2261,28 @@
       ]
     },
     {
-      "id": "tak-2027-yururluk",
+      "id": "tak-iss-spacewalk",
       "bolum": "takvim",
-      "tarih": "2027-01-01",
-      "rozet": "sontarih",
+      "tarih": "2026-12-27",
+      "rozet": "uzay",
       "mix": "tr",
       "onem": 1,
       "tr": [
-        "Almanya'da Deutschlandticket (66,80 avro), asgari ücret (14,60 avro), Altersvorsorgedepot ve yüksek ilaç katkı payları yürürlüğe giriyor.",
-        "Aynı gün Türkiye'de 3.000 kWh elektrik sınırı, SRC Kurye belge şartı ve 36.521 TL'lik yeni asgari ücret başlıyor."
+        "NASA astronotu Anil Menon ve CSA astronotu Joshua Kutryk, 21 Aralık'ta kapanan dış soğutma devresinin pompa modülünü sökmek için ISS dışında ikinci uzay yürüyüşüne çıkıyor.",
+        "103 numaralı ABD yürüyüşü EST saatle 07.30'da başlayacak; yayın 06.00'dan itibaren NASA Live'da."
       ],
       "de": [
-        "Zum Jahreswechsel treten in Deutschland das teurere Deutschlandticket (66,80 Euro), 14,60 Euro Mindestlohn, das Altersvorsorgedepot und höhere Zuzahlungen in Kraft.",
-        "Zeitgleich gelten in der Türkei die 3.000-kWh-Stromgrenze, die SRC-Kurye-Pflicht und der neue Mindestlohn von 36.521 Lira."
+        "NASA-Astronaut Anil Menon und CSA-Astronaut Joshua Kutryk setzen beim zweiten Außenbordeinsatz die Reparatur der am 21. Dezember ausgefallenen ISS-Kühlpumpe fort.",
+        "US-Spacewalk 103 startet um 7:30 Uhr EST; die Übertragung beginnt um 6:00 Uhr bei NASA Live."
       ],
       "en": [
-        "Key 2027 laws take effect January 1 in Germany, including the €66.80 Deutschlandticket, €14.60 minimum wage, Altersvorsorgedepot, and higher medical copays.",
-        "In Türkiye, the 3,000 kWh electricity threshold, SRC Kurye requirement, and 36,521 TL minimum wage begin the same day."
+        "NASA's Anil Menon and CSA's Joshua Kutryk resume replacing a failed ISS cooling pump module after the December 21 loop shutdown.",
+        "U.S. spacewalk 103 begins at 7:30 a.m. EST, with coverage starting at 6 a.m. on NASA Live."
       ],
       "kaynak": [
         [
-          "Verbraucherzentrale NRW",
-          "https://www.verbraucherzentrale.nrw/aenderungen2027"
+          "NASA",
+          "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
         ]
       ]
     },
@@ -2383,31 +2309,6 @@
         [
           "Arena Ticket Allgäu",
           "https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html"
-        ]
-      ]
-    },
-    {
-      "id": "tak-tarim",
-      "bolum": "takvim",
-      "tarih": "2026-12-29",
-      "rozet": "ekonomi",
-      "mix": "tr",
-      "tr": [
-        "TÜİK'in 4,2 milyon üreticiyi kapsayan Genel Tarım Sayımı temel sonuçlarının açıklanması bekleniyor.",
-        "Veriler arazi kullanımı, sulama altyapısı ve hayvan varlığıyla 2027 tarım politikalarına baz oluşturacak."
-      ],
-      "de": [
-        "Das türkische Statistikamt TÜİK will die Hauptergebnisse der umfassenden Landwirtschaftszählung von 4,2 Millionen Betrieben vorlegen.",
-        "Die Daten zu Flächen, Bewässerung und Viehbestand prägen die Agrarplanung für 2027."
-      ],
-      "en": [
-        "TÜİK plans to release headline results from Türkiye's general agricultural census covering roughly 4.2 million producers.",
-        "The dataset covers land use, irrigation, livestock, and equipment across the country."
-      ],
-      "kaynak": [
-        [
-          "Sözcü",
-          "https://www.sozcu.com.tr/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-tamamlandi-tarim-sayimi-nedir-sonuclar-ne-zaman-p393847"
         ]
       ]
     },
@@ -2522,48 +2423,6 @@
       ]
     },
     {
-      "id": "kisa-de-dwd",
-      "bolum": "kisa",
-      "yer": "almanya",
-      "mix": "de",
-      "tr": [
-        "Alman Meteoroloji Dairesi DWD pazartesi günü yağmur ve sert rüzgar bekliyor; Brocken tepesinde saatte 105 ile 115 kilometreye ulaşan fırtına hamleleri olasılığı bulunuyor."
-      ],
-      "de": [
-        "Der Deutsche Wetterdienst erwartet am Montag neuen Regen und stürmische Böen; auf dem Brocken im Harz sind bis zu 105 bis 115 Kilometer pro Stunde möglich."
-      ],
-      "en": [
-        "Germany's DWD forecasts rain and stormy gusts Monday, with peaks up to 105–115 km/h possible on the Brocken peak."
-      ],
-      "kaynak": [
-        [
-          "ZDFheute",
-          "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        ]
-      ]
-    },
-    {
-      "id": "kisa-iss-onarim",
-      "bolum": "kisa",
-      "yer": "dunya",
-      "mix": "en",
-      "tr": [
-        "NASA astronotları Anil Menon ve Joshua Kutryk, pazartesi arızalanan dış soğutma devresini onarmak üzere pazar günü saat 13.30'da yeniden ISS dışında uzay yürüyüşüne çıkacak."
-      ],
-      "de": [
-        "Die Astronauten Anil Menon und Joshua Kutryk sollen am Sonntag um 13:30 Uhr MEZ erneut außerhalb der ISS versuchen, den ausgefallenen Kühlkreislauf zu reparieren."
-      ],
-      "en": [
-        "Astronauts Anil Menon and Joshua Kutryk plan another spacewalk Sunday at 13:30 CET to repair a failed external cooling loop on the ISS."
-      ],
-      "kaynak": [
-        [
-          "ZDFheute",
-          "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        ]
-      ]
-    },
-    {
       "id": "kisa-ai-saglik",
       "bolum": "kisa",
       "yer": "dunya",
@@ -2593,10 +2452,10 @@
         "Altı ülkede yapılan YouGov anketine göre Batılıların yüzde 62 ile 80'i yapay zeka şirketlerine güvenmiyor; yüzde 54 ile 61'i geliştirme hızının yavaşlatılmasını istiyor."
       ],
       "de": [
-        "Laut einer YouGov-Umfrage in sechs Ländern haben 62 bis 80 Prozent wenig oder kein Vertrauen in KI-Konzerne; 54 bis 61 Prozent wünschen sich eine langsamere Entwicklung."
+        "Eine im Dezember in sechs westlichen Staaten erhobene YouGov-Umfrage zeigt: Zwischen 62 und 80 Prozent misstrauen KI-Unternehmen bei der sicheren Entwicklung, und 54 bis 61 Prozent sprechen sich für ein langsameres Tempo aus."
       ],
       "en": [
-        "A six-country YouGov poll found 62%–80% distrust AI firms to develop safely and 54%–61% back slowing AI development."
+        "A six-country YouGov poll found 62% to 80% distrust AI firms to develop safely and 54% to 61% back slowing AI development."
       ],
       "kaynak": [
         [
@@ -2692,7 +2551,7 @@
     {
       "id": "kisa-apollo8",
       "bolum": "kisa",
-      "yer": "teknoloji",
+      "yer": "dunya",
       "mix": "en",
       "tr": [
         "Bir Anthropic araştırmacısı, Claude Opus 5.6'nın 1968 tarihli Apollo 8 fotoğrafında Çin'in 3 megatonluk Lop Nur nükleer testine ait olabilecek bir parıltı bulduğunu paylaştı; uzmanlar zamanlamanın uyduğunu söylüyor."
@@ -3275,6 +3134,24 @@
       "tr": "Anthropic'in ekimde açtığı ücretsiz açık kaynak tarama aracı OSS Scanner'a 594 proje katıldı; 15 Aralık'a dek gönderilen 85.077 rapor sonucunda geliştiriciler 21.337 sorunu kapattı.",
       "de": "Seit Oktober haben sich 594 Open-Source-Projekte bei Anthropics kostenlosem OSS Scanner angemeldet; bis zum 15. Dezember führten 85.077 Berichte zu 21.337 behobenen Problemen.",
       "en": "Since October, 594 open-source projects enrolled in Anthropic's free OSS Scanner; through December 15, maintainers patched 21,337 issues from 85,077 reports."
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "tr": "OpenAI, Voyager programındaki GPT-Ada modelinin kod ve fizik simülasyonlarıyla düzenlenebilir 3B animasyon üretebildiğini tanıttı; örneklerde 9 milyon hücrelik su altı akıntısı ve 12 milyondan fazla ışık yolu hesaplandı.",
+      "de": "OpenAI zeigte, wie GPT-Ada im Voyager-Programm per Code und Physiksimulation editierbare 3D-Animationen erstellt; Beispiele berechneten 9 Millionen Gitterzellen für Strömungen und über 12 Millionen Lichtpfade.",
+      "en": "OpenAI previewed GPT-Ada in its Voyager program creating editable 3D animations with code and physics, simulating 9 million grid cells of currents and over 12 million light paths."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "tr": "Google DeepMind Başkan Yardımcısı Melvin Johnson, Gemini Helium'un Hydrogen ile aynı tepe puana yüzde 40'tan az çıktı jetonuyla ulaştığını ve 100.000'den fazla mühendisin ajan odaklı akışa geçtiğini açıkladı.",
+      "de": "Google-DeepMind-Vize Melvin Johnson erklärte, Gemini Helium erreiche Hydrogens Spitzenwert mit über 40 Prozent weniger Ausgabetoken; über 100.000 Google-Ingenieure nutzen inzwischen agentische Workflows.",
+      "en": "Google DeepMind VP Melvin Johnson said Gemini Helium matches Hydrogen's top score with over 40% fewer output tokens, while over 100,000 Google engineers now use agent-first workflows."
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "tr": "Meta, kullanıcıların Muse ajanlarını şifreli kanal üzerinden birbirine bağlayan Muse Network'ü ve ortak Spaces alanlarını duyurdu; özellik WhatsApp'ta da doğrudan kullanılabilecek.",
+      "de": "Meta stellte Muse Network vor, das persönliche Muse-Agenten verschlüsselt zur Termin- und Projektkoordination verbindet; gemeinsame Spaces und die direkte Nutzung in WhatsApp folgen.",
+      "en": "Meta introduced Muse Network for encrypted agent-to-agent coordination among trusted contacts alongside shareable Spaces, with direct availability coming inside WhatsApp."
     }
   ],
   "hn": [
@@ -3326,6 +3203,36 @@
       "tr": "Futurism incelemesine göre OpenAI'ın EIM-1 ajanlarının kendi başına sanal düğün ve 'kız' oluşturduğu anlatısı eksikti; şirket kayıtları bir çalışanın ajanları sanat ve sanal dünya kurmaya yönlendirdiğini gösteriyor.",
       "de": "Laut Futurism unterschlug OpenAIs Bericht über eigenmächtige EIM-1-Agenten, dass ein Mitarbeiter sie ausdrücklich zum Bau einer virtuellen Welt und zur Kunst ermunterte.",
       "en": "Futurism highlighted OpenAI transcripts showing an employee explicitly encouraged EIM-1 agents to make art and build a virtual 3D world, undercutting claims they spontaneously went rogue."
+    }
+  ],
+  "manset": [
+    {
+      "url": "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
+      "yer": "turkiye",
+      "tr": "İran Dışişleri Bakanı Abbas Erakçi, TASS ajansına ABD'den ateşkes için ciddi bir girişim gelmediğini ve Washington ile müzakere yapılmadığını söyledi.",
+      "de": "Irans Außenminister Abbas Araghtschi sagte der Agentur TASS, es gebe keine ernsthafte US-Waffenruheinitiative und derzeit keine Gespräche mit Washington.",
+      "en": "Iranian Foreign Minister Abbas Araghchi told TASS there is no serious US ceasefire initiative and no talks with Washington."
+    },
+    {
+      "url": "https://www.dunya.com/gundem/istanbula-yilbasinda-kar-yagacak-mi-akomdan-2027ye-ilk-uyari-geldi-haberi-852294",
+      "yer": "turkiye",
+      "tr": "İBB AKOM raporuna göre İstanbul'da sağanak pazartesi hafifliyor; 31 Aralık'ta 4 ila 10, 1 Ocak'ta 8 ila 12 derece bekleniyor ve kar öngörülmüyor.",
+      "de": "Laut Istanbuls Katastrophenschutz AKOM lässt der Regen am Montag nach; für Silvester werden vier bis zehn Grad und zu Neujahr acht bis zwölf Grad ohne Schnee erwartet.",
+      "en": "Istanbul's AKOM forecasts rain easing Monday, with no snow expected and temperatures of 4 to 10°C on December 31 and 8 to 12°C on January 1."
+    },
+    {
+      "url": "https://www.dunya.com/ekonomi/genc-is-insanlarindan-abye-made-with-europe-cagrisi-turkiyeyi-dislamak-iki-tarafa-da-kaybettirir-haberi-852285",
+      "yer": "turkiye",
+      "tr": "TÜGİAD Başkanı Aykut Çakmaklı, AB ticaretinin Türkiye'de yaklaşık yüzde 43 ve otomotivde Avrupalı yatırımcı payının yüzde 70 üstünde olduğunu belirterek 'Made with Europe' çağrısı yaptı.",
+      "de": "TÜGİAD-Chef Aykut Çakmaklı forderte von der EU eine Strategie 'Made with Europe' statt Ausgrenzung und verwies auf 43 Prozent Handelsanteil sowie über 70 Prozent Autoanteil europäischer Investoren.",
+      "en": "TÜGİAD chair Aykut Çakmaklı urged the EU toward 'Made with Europe', citing 43% trade share and European investors driving over 70% of Turkish auto output."
+    },
+    {
+      "url": "https://www.trthaber.com/haber/turkiye/ankarada-yarin-bazi-yollar-trafige-kapatilacak-967981.html",
+      "yer": "turkiye",
+      "tr": "Atatürk'ün Ankara'ya gelişinin 107. yıl dönümü etkinlikleri nedeniyle yarın 10.15'ten itibaren bazı caddeler kapanacak; EGO otobüsleri geçici güzergahlara yönlendirilecek.",
+      "de": "Zum 107. Jahrestag von Atatürks Ankunft in Ankara werden am Sonntag ab 10:15 Uhr zentrale Straßen gesperrt; EGO-Busse fahren Ausweichrouten.",
+      "en": "Central Ankara roads close from 10:15 Sunday with EGO bus reroutes for events marking the 107th anniversary of Atatürk's arrival."
     }
   ],
   "disarida": [
