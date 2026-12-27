@@ -3002,7 +3002,7 @@
       ],
       "kaynak": [
         [
-          "EU-Schwerbehinderung / RND",
+          "EU-Schwerbehinderung",
           "https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/37186-krankenkassen-kritisieren-linnemanns-7-tage-garantie-fuer-facharzttermine"
         ]
       ]
@@ -3050,7 +3050,7 @@
       ],
       "kaynak": [
         [
-          "moneyGold / CAR",
+          "moneyGold",
           "https://www.moneygold.de/news/e-autos-3327-euro-teurer-als-verbrenner-preisvergleich-rabatte/"
         ]
       ]
@@ -3146,7 +3146,7 @@
       ],
       "kaynak": [
         [
-          "The Korea Times / AP",
+          "The Korea Times",
           "https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say"
         ]
       ]
@@ -3167,7 +3167,7 @@
       ],
       "kaynak": [
         [
-          "New Straits Times / AFP",
+          "New Straits Times",
           "https://www.nst.com.my/world/world/2026/12/1606819/military-helicopter-crash-s-sudan-kills-15"
         ]
       ]
@@ -3188,7 +3188,7 @@
       ],
       "kaynak": [
         [
-          "Al-Monitor / AFP",
+          "Al-Monitor",
           "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official"
         ]
       ]
@@ -3635,6 +3635,62 @@
     {
       "olay": "Erdoğan İzmir'de taksi esnafıyla görüştü",
       "neden": "Siyasi ziyaret/buluşma, yeni düzenleme veya bağlayıcı karar açıklanmadı."
+    },
+    {
+      "olay": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
+      "neden": "Diplomatik açıklama; yeni ateşkes metni veya bağlayıcı adım yok, İran gerilimi kriz-hurmuz-mayin maddesinde var."
+    },
+    {
+      "olay": "MİT'ten siber suçların finansal altyapısına operasyon",
+      "neden": "turkiye-mit-yasa-disi-odeme maddesinde ayrıntılı işlendi."
+    },
+    {
+      "olay": "Wintersport in Nordkorea: Kim Jong Un und seine Tochter eröffnen Skiresort",
+      "neden": "Töresel propaganda haberi, politika değişikliği içermiyor."
+    },
+    {
+      "olay": "Hochwasser bedroht Tausende Menschen in Paraguay",
+      "neden": "Doğrulanabilir güncel metin kaynağı bulunamadı (yalnız video bağlantısı var)."
+    },
+    {
+      "olay": "Agent hat es verbockt: Denkbar blöder Grund: Tennisprofi verpasst Australian Open",
+      "neden": "Sporcu kayıt hatası, genel etki taşımıyor."
+    },
+    {
+      "olay": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
+      "neden": "Yerel asayiş olayı, ülke çapında etki taşımıyor."
+    },
+    {
+      "olay": "»Harry-Potter«-Serie: Der neue Hagrid will bezaubernder und fesselnder sein als der alte",
+      "neden": "Kültür ve magazin röportajı."
+    },
+    {
+      "olay": "İstanbul Havalimanı'nda unutulan eşya görevlileri şaşkına çevirdi",
+      "neden": "Hafif yerel haber, kamu etkisi yok."
+    },
+    {
+      "olay": "Bakan Kacır'dan SOM seyir füzesi \"ŞAHİN\"in hedefini tam isabetle vurmasına ilişkin paylaşım",
+      "neden": "Savunma sanayi tanıtım paylaşımı, yeni tedarik veya takvim yok."
+    },
+    {
+      "olay": "KAAN'ın yeni görüntüleri ortaya çıktı",
+      "neden": "Sosyal medya görüntü paylaşımı, yeni teknik karar veya takvim yok."
+    },
+    {
+      "olay": "Gökyüzünün yeni gücü KAAN P1'in kokpitinde büyük sürpriz",
+      "neden": "Sosyal medya görüntü haberi, yeni teknik karar yok."
+    },
+    {
+      "olay": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
+      "neden": "Sektörel memnuniyet açıklaması, yeni tarife veya mevzuat değişikliği yok."
+    },
+    {
+      "olay": "Mevsimsel gribe karşı hijyen ve aşı çağrısı",
+      "neden": "Genel mevsimlik sağlık hatırlatması, yeni salgın veya zorunluluk yok."
+    },
+    {
+      "olay": "Mahkemelerdeki gider avansı ve tanıklık ücretleri belli oldu",
+      "neden": "Yıllık rutin yargı tarife güncellemesi."
     }
   ]
 }
