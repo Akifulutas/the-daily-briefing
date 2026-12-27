@@ -1,6 +1,6 @@
 {
-"imza": "f37e24d48601e6d3",
-"zaman": "2026-12-27T19:21",
+"imza": "cd577a6d7a6815b8",
+"zaman": "2026-12-27T19:29",
 "sonuc": [
 [
 "kriz-israil",
@@ -913,12 +913,6 @@
 "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
-],
-[
-"hn:51065904",
-"https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-"ACILAMADI",
-"<urlopen error timed out>"
 ]
 ]
 }
