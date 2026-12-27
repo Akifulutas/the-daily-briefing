@@ -1,6 +1,6 @@
 {
-"imza": "ff2361cde6bc45b8",
-"zaman": "2026-12-27T07:12",
+"imza": "49081de3c6eb0bfa",
+"zaman": "2026-12-27T07:23",
 "sonuc": [
 [
 "kriz-lubnan-saldiri",
@@ -75,6 +75,24 @@
 "Jan. 5-7 for Christmas as traditionally celebrated in Russia"
 ],
 [
+"kriz-ukrayna-yilbasi",
+"https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html",
+"VAR",
+"for New Year, from 11:01 p.m. on Dec. 30, 2026"
+],
+[
+"kriz-ukrayna-yilbasi",
+"https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html",
+"VAR",
+"water supplies were cut off on Kyiv's left bank"
+],
+[
+"kriz-ukrayna-yilbasi",
+"https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html",
+"VAR",
+"11 people are now known to have been injured"
+],
+[
 "kriz-yemen-suudi",
 "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
 "VAR",
@@ -147,6 +165,24 @@
 "killed four people on Monday"
 ],
 [
+"kriz-irak-kataib",
+"https://www.koreatimes.co.kr/world/20261227/iraq-puts-security-forces-on-highest-alert-after-militia-threat",
+"VAR",
+"collectively command about 50,000 fighters and arsenals"
+],
+[
+"kriz-irak-kataib",
+"https://www.koreatimes.co.kr/world/20261227/iraq-puts-security-forces-on-highest-alert-after-militia-threat",
+"VAR",
+"move at least 250 meters away"
+],
+[
+"kriz-irak-kataib",
+"https://www.koreatimes.co.kr/world/20261227/iraq-puts-security-forces-on-highest-alert-after-militia-threat",
+"VAR",
+"appealed for calm in Iraq"
+],
+[
 "kriz-hurmuz-mayin",
 "https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
 "VAR",
@@ -163,6 +199,24 @@
 "https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
 "VAR",
 "ABD'nin 8 Temmuz'da İran'a yönelik saldırılarına yeniden başlaması üzerine tekrar kapatılmıştı"
+],
+[
+"kriz-hurmuz-mayin",
+"https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day",
+"VAR",
+"five \"violating\" oil tankers exploded and caught fire"
+],
+[
+"kriz-hurmuz-mayin",
+"https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day",
+"VAR",
+"Two incidents were reported by the navy of Iran's"
+],
+[
+"kriz-hurmuz-mayin",
+"https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day",
+"VAR",
+"and three by the Iranian Army's navy"
 ],
 [
 "hayat-dticket-2027",
@@ -840,7 +894,7 @@
 "ai-sahte-atif",
 "https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
 "VAR",
-"2.47 million biomedical papers found that the rate of fabricated references has risen more than twelvefold"
+"rate of fabricated references has risen more than twelvefold"
 ],
 [
 "ai-amazon-ajan",
@@ -1068,12 +1122,6 @@
 "hafta-apple-guvenlik",
 "https://support.apple.com/en-us/150281",
 "VAR",
-"CVE-2026-145459"
-],
-[
-"hafta-apple-guvenlik",
-"https://support.apple.com/en-us/150281",
-"VAR",
 "may have been exploited in an extremely sophisticated attack"
 ],
 [
@@ -1081,6 +1129,12 @@
 "https://support.apple.com/en-us/150281",
 "VAR",
 "determine a user's IP address with Private Relay turned on"
+],
+[
+"hafta-apple-guvenlik",
+"https://support.apple.com/en-us/150281",
+"YOK",
+"WebKit CVE-2026-145459 may have been exploited"
 ],
 [
 "hafta-sachsen-anhalt",
@@ -1235,8 +1289,8 @@
 [
 "takvim-fomc",
 "https://www.federalreserve.gov/newsevents/2026-december.htm",
-"VAR",
-"2:00 p.m."
+"YOK",
+"Minutes of the Federal Open Market Committee"
 ],
 [
 "takvim-fomc",
@@ -1447,6 +1501,426 @@
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
+],
+[
+"almanya-duesseldorf-bagaj",
+"https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/",
+"VAR",
+"Passengers flew without their suitcases and some flights left more than three hours late"
+],
+[
+"almanya-duesseldorf-bagaj",
+"https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/",
+"VAR",
+"before the first departures at about 6am local time"
+],
+[
+"almanya-duesseldorf-bagaj",
+"https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/",
+"VAR",
+"At about 11am, the airport said the problem had been solved"
+],
+[
+"almanya-duesseldorf-bagaj",
+"https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/",
+"VAR",
+"expected about 157,000 passengers between Friday and Sunday"
+],
+[
+"almanya-duesseldorf-bagaj",
+"",
+"SAYI",
+"0600"
+],
+[
+"almanya-juelich-patlama",
+"https://www.bluewin.ch/en/news/explosion-on-christmas-eve-in-north-rhine-westphalia-missing-person-presumed-dead-li.3728310",
+"VAR",
+"Following the massive explosion on Christmas Eve at a single-family home in Jülich"
+],
+[
+"almanya-juelich-patlama",
+"https://www.bluewin.ch/en/news/explosion-on-christmas-eve-in-north-rhine-westphalia-missing-person-presumed-dead-li.3728310",
+"VAR",
+"Two search dogs trained to locate living people were sent"
+],
+[
+"almanya-juelich-patlama",
+"https://www.bluewin.ch/en/news/explosion-on-christmas-eve-in-north-rhine-westphalia-missing-person-presumed-dead-li.3728310",
+"VAR",
+"She has since been discharged from the hospital"
+],
+[
+"almanya-juelich-patlama",
+"",
+"SAYI",
+"24"
+],
+[
+"almanya-bdi-sanayi",
+"https://bdi.eu/de/publications/industriebericht-dezember-2026",
+"VAR",
+"Rückgang der Produktion im Verarbeitenden Gewerbe um 1,5 Prozent"
+],
+[
+"almanya-bdi-sanayi",
+"https://bdi.eu/de/publications/industriebericht-dezember-2026",
+"VAR",
+"Dies wäre der fünfte Rückgang in Folge"
+],
+[
+"almanya-bdi-sanayi",
+"https://bdi.eu/de/publications/industriebericht-dezember-2026",
+"VAR",
+"Rückgang der EU-Industrieproduktion um minus 0,5 Prozent"
+],
+[
+"almanya-bdi-sanayi",
+"https://bdi.eu/de/publications/industriebericht-dezember-2026",
+"YOK",
+"Anstieg des weltweiten Warenhandels um sechs Prozent"
+],
+[
+"almanya-gkv-7tage",
+"https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/37186-krankenkassen-kritisieren-linnemanns-7-tage-garantie-fuer-facharzttermine",
+"VAR",
+"angestrebte 7-Tage-Garantie für dringende Facharzttermine für unzureichend"
+],
+[
+"almanya-gkv-7tage",
+"https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/37186-krankenkassen-kritisieren-linnemanns-7-tage-garantie-fuer-facharzttermine",
+"VAR",
+"blieben rund 95 Prozent der Fälle auf der Strecke"
+],
+[
+"almanya-gkv-7tage",
+"https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/37186-krankenkassen-kritisieren-linnemanns-7-tage-garantie-fuer-facharzttermine",
+"VAR",
+"das System schon Anfang 2028 einzuführen"
+],
+[
+"almanya-db-baustellen",
+"https://www.wirtschaftsnetzwerk-deutschland.de/wirtschaft/bundesnetzagentur-kritisiert-baustellen-management-der-bahn-nur-17-prozent-rechtzeitig-angekuendigt-entschaedigungen-verpflichtet/",
+"VAR",
+"Im Fernverkehr hat sie zuletzt nur 17 Prozent der Baustellen rechtzeitig angekündigt"
+],
+[
+"almanya-db-baustellen",
+"https://www.wirtschaftsnetzwerk-deutschland.de/wirtschaft/bundesnetzagentur-kritisiert-baustellen-management-der-bahn-nur-17-prozent-rechtzeitig-angekuendigt-entschaedigungen-verpflichtet/",
+"VAR",
+"kämpft mit massiven IT-Problemen und schafft es kaum noch"
+],
+[
+"almanya-db-baustellen",
+"https://www.wirtschaftsnetzwerk-deutschland.de/wirtschaft/bundesnetzagentur-kritisiert-baustellen-management-der-bahn-nur-17-prozent-rechtzeitig-angekuendigt-entschaedigungen-verpflichtet/",
+"VAR",
+"zu Entschädigungszahlungen an die betroffenen Bahnunternehmen verpflichtet"
+],
+[
+"almanya-car-eauto",
+"https://www.moneygold.de/news/e-autos-3327-euro-teurer-als-verbrenner-preisvergleich-rabatte/",
+"VAR",
+"von 1.328 Euro im Dezember 2025 auf 3.327 Euro im Dezember 2026"
+],
+[
+"almanya-car-eauto",
+"https://www.moneygold.de/news/e-autos-3327-euro-teurer-als-verbrenner-preisvergleich-rabatte/",
+"VAR",
+"binnen eines Jahres 6,5 Prozent teurer geworden"
+],
+[
+"almanya-car-eauto",
+"https://www.moneygold.de/news/e-autos-3327-euro-teurer-als-verbrenner-preisvergleich-rabatte/",
+"VAR",
+"Im November kamen reine Elektroautos auf einen Marktanteil von 38 Prozent"
+],
+[
+"avrupa-polonya-iha",
+"https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+"VAR",
+"entered Poland's airspace during a widespread attack"
+],
+[
+"avrupa-polonya-iha",
+"https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+"VAR",
+"crash around 12 kilometers (7.5 miles) south"
+],
+[
+"avrupa-polonya-iha",
+"https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+"VAR",
+"intercepted a Russian reconnaissance plane flying over the Baltic Sea"
+],
+[
+"avrupa-kelag-hack",
+"https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&menueid=27565&l=deutsch",
+"VAR",
+"kann das bis zu 240.000 Kundendatensätze umfassen"
+],
+[
+"avrupa-kelag-hack",
+"https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&menueid=27565&l=deutsch",
+"VAR",
+"Von 121 Kundinnen und Kunden wurden beim Cyberangriff auch Bankdaten abgegriffen"
+],
+[
+"avrupa-kelag-hack",
+"https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&menueid=27565&l=deutsch",
+"VAR",
+"Am 23. Dezember erfolgte zusätzlich die gesetzlich vorgesehene Meldung"
+],
+[
+"dunya-nijerya-izdiham",
+"https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037",
+"VAR",
+"A crowd crush killed at least 20 people and injured several others"
+],
+[
+"dunya-nijerya-izdiham",
+"https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037",
+"VAR",
+"killed 19 people and injured 12 in the southern city of Calabar on Friday"
+],
+[
+"dunya-nijerya-izdiham",
+"https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037",
+"VAR",
+"adding that the event had been suspended"
+],
+[
+"dunya-nijerya-izdiham",
+"",
+"SAYI",
+"39"
+],
+[
+"kisa-brezilya-huzurevi",
+"https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say",
+"VAR",
+"Lirios do Campo, a home for the elderly in the city of Porto Belo"
+],
+[
+"kisa-brezilya-huzurevi",
+"https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say",
+"VAR",
+"killing 14 people, officials said Saturday"
+],
+[
+"kisa-brezilya-huzurevi",
+"https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say",
+"VAR",
+"seven survivors were taken to local hospitals"
+],
+[
+"kisa-brezilya-huzurevi",
+"",
+"SAYI",
+"25"
+],
+[
+"kisa-guney-sudan-helikopter",
+"https://www.nst.com.my/world/world/2026/12/1606819/military-helicopter-crash-s-sudan-kills-15",
+"YOK",
+"the crash, which occurred Friday in Warrap state, was an accident"
+],
+[
+"kisa-guney-sudan-helikopter",
+"https://www.nst.com.my/world/world/2026/12/1606819/military-helicopter-crash-s-sudan-kills-15",
+"YOK",
+"exploded mid-air, killing all fifteen people on board"
+],
+[
+"kisa-guney-sudan-helikopter",
+"",
+"SAYI",
+"25"
+],
+[
+"kisa-gaza-11-olu",
+"https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
+"VAR",
+"reported 11 were killed during the day in the territory, including a child"
+],
+[
+"kisa-gaza-11-olu",
+"https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
+"VAR",
+"identified the target as Shakeeb Owewi"
+],
+[
+"kisa-gaza-11-olu",
+"https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
+"VAR",
+"At least 1,793 Palestinians have been killed by Israeli forces during the ceasefire"
+],
+[
+"kisa-gaza-11-olu",
+"https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
+"VAR",
+"seven of its soldiers and one Israeli civilian have been killed"
+],
+[
+"hafta-finlandiya-kh101",
+"https://united24media.com/world/finland-shoots-down-russian-kh-101-cruise-missile-in-first-such-interception-since-1944-25562",
+"VAR",
+"Finland has shot down a Russian Kh-101 cruise missile over its territory"
+],
+[
+"hafta-finlandiya-kh101",
+"https://united24media.com/world/finland-shoots-down-russian-kh-101-cruise-missile-in-first-such-interception-since-1944-25562",
+"VAR",
+"first downing of an aircraft in Finnish airspace since the Lapland War in 1944"
+],
+[
+"hafta-finlandiya-kh101",
+"https://united24media.com/world/finland-shoots-down-russian-kh-101-cruise-missile-in-first-such-interception-since-1944-25562",
+"VAR",
+"remaining there for approximately 30 minutes before being intercepted"
+],
+[
+"hafta-gkore-gumruk-hack",
+"https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906",
+"VAR",
+"compromised the personal information of an estimated 860,000 travellers"
+],
+[
+"hafta-gkore-gumruk-hack",
+"https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906",
+"VAR",
+"first three characters of their passport numbers"
+],
+[
+"hafta-gkore-gumruk-hack",
+"https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906",
+"VAR",
+"said on December 25 that it had detected unusual access"
+],
+[
+"hafta-pakistan-cenaze",
+"https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html",
+"VAR",
+"At least 27 people were killed when a suicide bomber detonated"
+],
+[
+"hafta-pakistan-cenaze",
+"https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html",
+"VAR",
+"Twenty people suffered injuries in the bombing"
+],
+[
+"hafta-pakistan-cenaze",
+"https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html",
+"VAR",
+"perpetrators operated from Afghanistan, without offering any evidence"
+],
+[
+"ay-almanya-organspende",
+"https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+"YOK",
+"354 Abgeordnete stimmten am Mittwoch, 9. Dezember 2026, in dritter Beratung"
+],
+[
+"ay-almanya-organspende",
+"https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+"VAR",
+"212 Abgeordnete stimmten dagegen, 14 enthielten sich"
+],
+[
+"ay-openai-voyager",
+"https://openai.com/index/voyager",
+"VAR",
+"average estimated throughput of 5.0× that of the reference core"
+],
+[
+"ay-openai-voyager",
+"https://openai.com/index/voyager",
+"VAR",
+"GPT-Ada scores 37.1 in persistent mode"
+],
+[
+"ay-openai-voyager",
+"https://openai.com/index/voyager",
+"VAR",
+"twice Claude Fable 5.2's score of 15.6"
+],
+[
+"ay-openai-voyager",
+"https://openai.com/index/voyager",
+"VAR",
+"fleet of ~70 GPT-Ada agents at a time collaborated"
+],
+[
+"ay-openai-gpt62-cyber",
+"https://openai.com/index/introducing-gpt-6-2-cyber/",
+"VAR",
+"achieved arbitrary code execution in 82.7% of cases"
+],
+[
+"ay-openai-gpt62-cyber",
+"https://openai.com/index/introducing-gpt-6-2-cyber/",
+"VAR",
+"63.5% for Gemini Titanium and 36.5% for Mythos 5.2"
+],
+[
+"ay-anthropic-speedlimit",
+"https://www.anthropic.com/news/piloting-a-speed-limit",
+"VAR",
+"0.3% of the new model's usage went directly"
+],
+[
+"ay-anthropic-speedlimit",
+"https://www.anthropic.com/news/piloting-a-speed-limit",
+"VAR",
+"roughly 12% for our previous frontier model in the first 14 days"
+],
+[
+"ay-anthropic-speedlimit",
+"https://www.anthropic.com/news/piloting-a-speed-limit",
+"VAR",
+"On December 3, we finished training a new model"
+],
+[
+"radar-iss-uzay-yuruyusu",
+"https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+"VAR",
+"start at 7:30 a.m. EST Sunday, Dec. 27"
+],
+[
+"radar-iss-uzay-yuruyusu",
+"https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+"VAR",
+"One of the loops shutdown unexpectedly on Dec. 21"
+],
+[
+"radar-iss-uzay-yuruyusu",
+"",
+"SAYI",
+"1330"
+],
+[
+"radar-gkore-nukleer-denizalti",
+"https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue",
+"VAR",
+"aiming to start detailed design and begin the shipbuilding phase in 2027"
+],
+[
+"radar-gkore-nukleer-denizalti",
+"https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue",
+"VAR",
+"brought together representatives from 11 agencies"
+],
+[
+"radar-baek-boeller",
+"https://www.bundesaerztekammer.de/presse/aktuelles/detail/silvesterboeller-dauerhaft-verbieten",
+"VAR",
+"Jährlich erleiden bis zu 900 Menschen Augenverletzungen durch privates Feuerwerk"
+],
+[
+"radar-baek-boeller",
+"https://www.bundesaerztekammer.de/presse/aktuelles/detail/silvesterboeller-dauerhaft-verbieten",
+"VAR",
+"mehr als 2.000 Tonnen Feinstaub frei"
 ]
 ]
 }
