@@ -157,7 +157,7 @@ ai-tencent-hy41	https://www.the-decoder.com/tencent-claims-hy4-1-flash-nearly-ma
 ai-sahte-atif	https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/	more than 100,000 appeared in 2025 alone
 ai-sahte-atif	https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/	analyzed 5.5 million papers from arXiv, bioRxiv, SSRN, and PubMed Central
 ai-sahte-atif	https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/	about 46 percent of fabricated references made it into the published journal articles
-ai-sahte-atif	https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/	2.47 million biomedical papers found that the rate of fabricated references has risen more than twelvefold
+ai-sahte-atif	https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/	rate of fabricated references has risen more than twelvefold
 ai-amazon-ajan	https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft	Amazon is in talks with Meta and OpenAI about connecting their AI agents
 ai-amazon-ajan	https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft	2.6% of the links in ChatGPT's US shopping answers, down from 61.7%
 ai-amazon-ajan	https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft	Walmart had 24.8%
@@ -199,7 +199,6 @@ hafta-starship-16	https://spaceflightnow.com/2026/12/22/double-catch-historic-mi
 hafta-starship-16	https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/	has never reflown a Starship upper stage
 hafta-apple-guvenlik	https://support.apple.com/en-us/150281	iOS 27.3.1 and iPadOS 27.3.1
 hafta-apple-guvenlik	https://support.apple.com/en-us/150281	Released December 21, 2026
-hafta-apple-guvenlik	https://support.apple.com/en-us/150281	CVE-2026-145459
 hafta-apple-guvenlik	https://support.apple.com/en-us/150281	may have been exploited in an extremely sophisticated attack
 hafta-apple-guvenlik	https://support.apple.com/en-us/150281	determine a user's IP address with Private Relay turned on
 hafta-sachsen-anhalt	https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html	Kündigung der Medienstaatsverträge für den öffentlich-rechtlichen Rundfunk auf den Weg gebracht
@@ -232,7 +231,6 @@ takvim-feuerwerk-verkauf	https://einzelhandel.de/presse/aktuellemeldungen/15476-
 takvim-tarim-sayimi	https://www.dunya.com/sektorler/tarim/turkiyenin-tarim-haritasi-degisebilir-buyuk-sayimin-sonuclari-aciklaniyor-haberi-852275	sonuçlarının 29 Aralık Salı günü kamuoyuyla paylaşılması planlanıyor
 takvim-tarim-sayimi	https://www.dunya.com/sektorler/tarim/turkiyenin-tarim-haritasi-degisebilir-buyuk-sayimin-sonuclari-aciklaniyor-haberi-852275	yaklaşık 4,2 milyon üretici ve çiftçinin yüzde 96'sıyla anket
 takvim-fomc	https://www.federalreserve.gov/newsevents/2026-december.htm	FOMC Minutes Meeting of December 8-9
-takvim-fomc	https://www.federalreserve.gov/newsevents/2026-december.htm	2:00 p.m.
 takvim-aachen-boeller	https://www.aachen.de/in-aachen-leben/sicherheit-ordnung/ordnungs-und-sicherheitsdienst/	Feuerwerksverbot zum Schutz der historischen Altstadt
 takvim-aachen-boeller	https://www.aachen.de/in-aachen-leben/sicherheit-ordnung/ordnungs-und-sicherheitsdienst/	31. Dezember 2026, 0 Uhr, bis zum 1. Januar 2027, 24 Uhr
 takvim-quadrantids	https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/	predicting 3:30 UTC on January 4 for the peak
@@ -288,3 +286,80 @@ hn-51054983	https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-sta
 hn-51066798	https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b	small cluster of 56 neurons which carry a lot of buffer overflow detection
 hn-51052680	https://github.com/bazelbuild/bazel/issues/32824	targeting 50%+ peak process RSS savings and 25%+ CPU
 hn-51061295	https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives	CD sales (probably audio, as VCDs weren't big in the UK) were up 47%
+hafta-apple-guvenlik	https://support.apple.com/en-us/150281	WebKit CVE-2026-145459 may have been exploited
+takvim-fomc	https://www.federalreserve.gov/newsevents/2026-december.htm	Minutes of the Federal Open Market Committee
+kriz-ukrayna-yilbasi	https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html	for New Year, from 11:01 p.m. on Dec. 30, 2026
+kriz-ukrayna-yilbasi	https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html	water supplies were cut off on Kyiv's left bank
+kriz-ukrayna-yilbasi	https://english.nv.ua/nation/ukraine-russia-truce-ends-kyiv-hit-in-first-attack-after-ceasefire-50671036.html	11 people are now known to have been injured
+kriz-irak-kataib	https://www.koreatimes.co.kr/world/20261227/iraq-puts-security-forces-on-highest-alert-after-militia-threat	collectively command about 50,000 fighters and arsenals
+kriz-irak-kataib	https://www.koreatimes.co.kr/world/20261227/iraq-puts-security-forces-on-highest-alert-after-militia-threat	move at least 250 meters away
+kriz-irak-kataib	https://www.koreatimes.co.kr/world/20261227/iraq-puts-security-forces-on-highest-alert-after-militia-threat	appealed for calm in Iraq
+kriz-hurmuz-mayin	https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day	five "violating" oil tankers exploded and caught fire
+kriz-hurmuz-mayin	https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day	Two incidents were reported by the navy of Iran's
+kriz-hurmuz-mayin	https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day	and three by the Iranian Army's navy
+almanya-duesseldorf-bagaj	https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/	Passengers flew without their suitcases and some flights left more than three hours late
+almanya-duesseldorf-bagaj	https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/	before the first departures at about 6am local time
+almanya-duesseldorf-bagaj	https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/	At about 11am, the airport said the problem had been solved
+almanya-duesseldorf-bagaj	https://travellingforbusiness.co.uk/news/dusseldorf-airport-baggage-fault/	expected about 157,000 passengers between Friday and Sunday
+almanya-juelich-patlama	https://www.bluewin.ch/en/news/explosion-on-christmas-eve-in-north-rhine-westphalia-missing-person-presumed-dead-li.3728310	Following the massive explosion on Christmas Eve at a single-family home in Jülich
+almanya-juelich-patlama	https://www.bluewin.ch/en/news/explosion-on-christmas-eve-in-north-rhine-westphalia-missing-person-presumed-dead-li.3728310	Two search dogs trained to locate living people were sent
+almanya-juelich-patlama	https://www.bluewin.ch/en/news/explosion-on-christmas-eve-in-north-rhine-westphalia-missing-person-presumed-dead-li.3728310	She has since been discharged from the hospital
+almanya-bdi-sanayi	https://bdi.eu/de/publications/industriebericht-dezember-2026	Rückgang der Produktion im Verarbeitenden Gewerbe um 1,5 Prozent
+almanya-bdi-sanayi	https://bdi.eu/de/publications/industriebericht-dezember-2026	Dies wäre der fünfte Rückgang in Folge
+almanya-bdi-sanayi	https://bdi.eu/de/publications/industriebericht-dezember-2026	Rückgang der EU-Industrieproduktion um minus 0,5 Prozent
+almanya-bdi-sanayi	https://bdi.eu/de/publications/industriebericht-dezember-2026	Anstieg des weltweiten Warenhandels um sechs Prozent
+almanya-gkv-7tage	https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/37186-krankenkassen-kritisieren-linnemanns-7-tage-garantie-fuer-facharzttermine	angestrebte 7-Tage-Garantie für dringende Facharzttermine für unzureichend
+almanya-gkv-7tage	https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/37186-krankenkassen-kritisieren-linnemanns-7-tage-garantie-fuer-facharzttermine	blieben rund 95 Prozent der Fälle auf der Strecke
+almanya-gkv-7tage	https://www.eu-schwerbehinderung.eu/index.php/33-aktuelles/37186-krankenkassen-kritisieren-linnemanns-7-tage-garantie-fuer-facharzttermine	das System schon Anfang 2028 einzuführen
+almanya-db-baustellen	https://www.wirtschaftsnetzwerk-deutschland.de/wirtschaft/bundesnetzagentur-kritisiert-baustellen-management-der-bahn-nur-17-prozent-rechtzeitig-angekuendigt-entschaedigungen-verpflichtet/	Im Fernverkehr hat sie zuletzt nur 17 Prozent der Baustellen rechtzeitig angekündigt
+almanya-db-baustellen	https://www.wirtschaftsnetzwerk-deutschland.de/wirtschaft/bundesnetzagentur-kritisiert-baustellen-management-der-bahn-nur-17-prozent-rechtzeitig-angekuendigt-entschaedigungen-verpflichtet/	kämpft mit massiven IT-Problemen und schafft es kaum noch
+almanya-db-baustellen	https://www.wirtschaftsnetzwerk-deutschland.de/wirtschaft/bundesnetzagentur-kritisiert-baustellen-management-der-bahn-nur-17-prozent-rechtzeitig-angekuendigt-entschaedigungen-verpflichtet/	zu Entschädigungszahlungen an die betroffenen Bahnunternehmen verpflichtet
+almanya-car-eauto	https://www.moneygold.de/news/e-autos-3327-euro-teurer-als-verbrenner-preisvergleich-rabatte/	von 1.328 Euro im Dezember 2025 auf 3.327 Euro im Dezember 2026
+almanya-car-eauto	https://www.moneygold.de/news/e-autos-3327-euro-teurer-als-verbrenner-preisvergleich-rabatte/	binnen eines Jahres 6,5 Prozent teurer geworden
+almanya-car-eauto	https://www.moneygold.de/news/e-autos-3327-euro-teurer-als-verbrenner-preisvergleich-rabatte/	Im November kamen reine Elektroautos auf einen Marktanteil von 38 Prozent
+avrupa-polonya-iha	https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/	entered Poland's airspace during a widespread attack
+avrupa-polonya-iha	https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/	crash around 12 kilometers (7.5 miles) south
+avrupa-polonya-iha	https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/	intercepted a Russian reconnaissance plane flying over the Baltic Sea
+avrupa-kelag-hack	https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&menueid=27565&l=deutsch	kann das bis zu 240.000 Kundendatensätze umfassen
+avrupa-kelag-hack	https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&menueid=27565&l=deutsch	Von 121 Kundinnen und Kunden wurden beim Cyberangriff auch Bankdaten abgegriffen
+avrupa-kelag-hack	https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&menueid=27565&l=deutsch	Am 23. Dezember erfolgte zusätzlich die gesetzlich vorgesehene Meldung
+dunya-nijerya-izdiham	https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037	A crowd crush killed at least 20 people and injured several others
+dunya-nijerya-izdiham	https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037	killed 19 people and injured 12 in the southern city of Calabar on Friday
+dunya-nijerya-izdiham	https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037	adding that the event had been suspended
+kisa-brezilya-huzurevi	https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say	Lirios do Campo, a home for the elderly in the city of Porto Belo
+kisa-brezilya-huzurevi	https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say	killing 14 people, officials said Saturday
+kisa-brezilya-huzurevi	https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say	seven survivors were taken to local hospitals
+kisa-guney-sudan-helikopter	https://www.nst.com.my/world/world/2026/12/1606819/military-helicopter-crash-s-sudan-kills-15	the crash, which occurred Friday in Warrap state, was an accident
+kisa-guney-sudan-helikopter	https://www.nst.com.my/world/world/2026/12/1606819/military-helicopter-crash-s-sudan-kills-15	exploded mid-air, killing all fifteen people on board
+kisa-gaza-11-olu	https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official	reported 11 were killed during the day in the territory, including a child
+kisa-gaza-11-olu	https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official	identified the target as Shakeeb Owewi
+kisa-gaza-11-olu	https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official	At least 1,793 Palestinians have been killed by Israeli forces during the ceasefire
+kisa-gaza-11-olu	https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official	seven of its soldiers and one Israeli civilian have been killed
+hafta-finlandiya-kh101	https://united24media.com/world/finland-shoots-down-russian-kh-101-cruise-missile-in-first-such-interception-since-1944-25562	Finland has shot down a Russian Kh-101 cruise missile over its territory
+hafta-finlandiya-kh101	https://united24media.com/world/finland-shoots-down-russian-kh-101-cruise-missile-in-first-such-interception-since-1944-25562	first downing of an aircraft in Finnish airspace since the Lapland War in 1944
+hafta-finlandiya-kh101	https://united24media.com/world/finland-shoots-down-russian-kh-101-cruise-missile-in-first-such-interception-since-1944-25562	remaining there for approximately 30 minutes before being intercepted
+hafta-gkore-gumruk-hack	https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906	compromised the personal information of an estimated 860,000 travellers
+hafta-gkore-gumruk-hack	https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906	first three characters of their passport numbers
+hafta-gkore-gumruk-hack	https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906	said on December 25 that it had detected unusual access
+hafta-pakistan-cenaze	https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html	At least 27 people were killed when a suicide bomber detonated
+hafta-pakistan-cenaze	https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html	Twenty people suffered injuries in the bombing
+hafta-pakistan-cenaze	https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html	perpetrators operated from Afghanistan, without offering any evidence
+ay-almanya-organspende	https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512	354 Abgeordnete stimmten am Mittwoch, 9. Dezember 2026, in dritter Beratung
+ay-almanya-organspende	https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512	212 Abgeordnete stimmten dagegen, 14 enthielten sich
+ay-openai-voyager	https://openai.com/index/voyager	average estimated throughput of 5.0× that of the reference core
+ay-openai-voyager	https://openai.com/index/voyager	GPT-Ada scores 37.1 in persistent mode
+ay-openai-voyager	https://openai.com/index/voyager	twice Claude Fable 5.2's score of 15.6
+ay-openai-voyager	https://openai.com/index/voyager	fleet of ~70 GPT-Ada agents at a time collaborated
+ay-openai-gpt62-cyber	https://openai.com/index/introducing-gpt-6-2-cyber/	achieved arbitrary code execution in 82.7% of cases
+ay-openai-gpt62-cyber	https://openai.com/index/introducing-gpt-6-2-cyber/	63.5% for Gemini Titanium and 36.5% for Mythos 5.2
+ay-anthropic-speedlimit	https://www.anthropic.com/news/piloting-a-speed-limit	0.3% of the new model's usage went directly
+ay-anthropic-speedlimit	https://www.anthropic.com/news/piloting-a-speed-limit	roughly 12% for our previous frontier model in the first 14 days
+ay-anthropic-speedlimit	https://www.anthropic.com/news/piloting-a-speed-limit	On December 3, we finished training a new model
+radar-iss-uzay-yuruyusu	https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/	start at 7:30 a.m. EST Sunday, Dec. 27
+radar-iss-uzay-yuruyusu	https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/	One of the loops shutdown unexpectedly on Dec. 21
+radar-gkore-nukleer-denizalti	https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue	aiming to start detailed design and begin the shipbuilding phase in 2027
+radar-gkore-nukleer-denizalti	https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue	brought together representatives from 11 agencies
+radar-baek-boeller	https://www.bundesaerztekammer.de/presse/aktuelles/detail/silvesterboeller-dauerhaft-verbieten	Jährlich erleiden bis zu 900 Menschen Augenverletzungen durch privates Feuerwerk
+radar-baek-boeller	https://www.bundesaerztekammer.de/presse/aktuelles/detail/silvesterboeller-dauerhaft-verbieten	mehr als 2.000 Tonnen Feinstaub frei
+lab-kimi-k32	https://origami.sa/en/blog/kimi-k3-2-flash/	On December 22, 2026, Chinese company Moonshot launched Kimi K3.2 Flash
+lab-kimi-k32	https://origami.sa/en/blog/kimi-k3-2-flash/	$0.30 per million input tokens and $1.20 per million output tokens
