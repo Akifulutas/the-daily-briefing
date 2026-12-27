@@ -1,1506 +1,918 @@
 {
-"imza": "45f61de542039cd8",
-"zaman": "2026-12-26T19:24",
+"imza": "ff2361cde6bc45b8",
+"zaman": "2026-12-27T07:12",
 "sonuc": [
 [
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"killed one person and injured at least 12"
-],
-[
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"ended at 11.01pm local time on Friday"
-],
-[
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"ballistic missiles and 73 drones overnight"
-],
-[
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"claiming to have shot down 56 drones"
-],
-[
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"injured 14 people, with one person dying in hospital"
-],
-[
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"At least 3,000 apartment buildings in Kyiv are without heating"
-],
-[
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"power plant, claiming the facility gave power to Ukraine's military"
-],
-[
-"kriz-ukrayna",
-"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-"VAR",
-"31 December-2 January for new year celebrations, and 6-8 January"
-],
-[
-"kriz-ukrayna",
-"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-"VAR",
-"ein Mensch getötet und 13 Personen verletzt"
-],
-[
-"kriz-ukrayna",
-"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-"VAR",
-"ballistische Raketen und 73 Drohnen ein"
-],
-[
-"kriz-ukrayna",
-"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-"VAR",
-"56 Drohnen seien abgeschossen worden"
-],
-[
-"kriz-ukrayna",
-"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-"VAR",
-"23:01 Uhr Kiewer Zeit (22:01 Uhr MEZ)"
-],
-[
-"kriz-ukrayna",
-"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-"VAR",
-"Schwarze Meer ist nach Angaben von Kremlsprecher Dmitri Peskow"
-],
-[
-"kriz-kuba",
-"https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-"VAR",
-"near Playa Covarrubias on the north coast of eastern Cuba"
-],
-[
-"kriz-kuba",
-"https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-"VAR",
-"next couple of weeks"
-],
-[
-"kriz-kuba",
-"https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-"VAR",
-"filmed from the MS Volendam cruise ship near the Cuban coast"
-],
-[
-"kriz-kuba",
-"https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-"VAR",
-"Cuba has been in the grip of a painful US oil blockade"
-],
-[
-"kriz-kuba",
-"https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-"VAR",
-"immediately stop its threats to use force against Cuba"
-],
-[
-"kriz-kuba",
-"https://www.zdfheute.de/politik/ausland/usa-kuba-militaer-schiff-100.html",
-"VAR",
-"etwa zwölf Kilometer vor der Küste der sozialistischen Karibikinsel"
-],
-[
-"kriz-kuba",
-"https://www.zdfheute.de/politik/ausland/usa-kuba-militaer-schiff-100.html",
-"VAR",
-"Reihe von maritimen und amphibischen Übungen"
-],
-[
-"kriz-kuba",
-"https://www.zdfheute.de/politik/ausland/usa-kuba-militaer-schiff-100.html",
-"VAR",
-"nahe dem US-Marinestützpunkt Guantánamo Bay auf Kuba"
-],
-[
-"kriz-hurmuz",
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi/4171584",
-"YOK",
-"Hürmüz Boğazı'nın doğusunda mayına çarpan 1 petrol tankerinde patlama"
-],
-[
-"kriz-hurmuz",
-"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
-"VAR",
-"Hürmüz Boğazı'nın batısında deniz mayınına çarpan 2 petrol tankerinde patlama"
-],
-[
-"kriz-hurmuz",
-"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
-"VAR",
-"bugün patlama meydana geldiğini açıkladığı tanker sayısı 3'e yükseldi"
-],
-[
-"kriz-hurmuz",
-"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
-"VAR",
-"konum belirleme sistemlerini kapatarak ABD'nin hava desteğiyle"
-],
-[
-"kriz-hurmuz",
-"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
-"VAR",
-"28 Şubat'ta İran'a yönelik saldırılarıyla başlayan savaşın"
-],
-[
-"kriz-hurmuz",
-"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
-"VAR",
-"ABD'nin 8 Temmuz'da İran'a yönelik saldırılarına yeniden başlaması"
-],
-[
-"kriz-cad",
-"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-"VAR",
-"56 Chadian soldiers have been killed in an attack by Boko Haram"
-],
-[
-"kriz-cad",
-"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-"VAR",
-"Another 145 soldiers were injured, including the area's commander"
-],
-[
-"kriz-cad",
-"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-"VAR",
-"General Baradine Souleymane Ahmat"
-],
-[
-"kriz-cad",
-"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-"VAR",
-"attack happened on Thursday near the border with Niger"
-],
-[
-"kriz-cad",
-"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-"VAR",
-"fighting lasted nearly five hours"
-],
-[
-"kriz-cad",
-"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-"VAR",
-"more than 200 dead and 79 injured"
-],
-[
-"kriz-cad",
-"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-"VAR",
-"four senior leaders of the armed group"
-],
-[
-"kriz-cad",
-"https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-"VAR",
-"killed 56 soldiers and wounded 145 in the Lake Chad region"
-],
-[
-"kriz-cad",
-"https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-"VAR",
-"more than 200 Boko Haram fighters"
-],
-[
-"kriz-yemen",
-"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-"VAR",
-"killed seven civilians and wounded 60 others at a school"
-],
-[
-"kriz-yemen",
-"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-"VAR",
-"strategic Mount al-Arous, which overlooks Taiz"
-],
-[
-"kriz-yemen",
-"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-"VAR",
-"debris from an intercepted missile killed two women and wounded 24"
-],
-[
-"kriz-yemen",
-"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-"VAR",
-"four ships it said were smuggling supplies to the Houthis"
-],
-[
-"kriz-yemen",
-"https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886",
-"VAR",
-"biri Mısır ve biri Suriye vatandaşı olmak üzere 2 kadının"
-],
-[
-"kriz-yemen",
-"https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886",
-"VAR",
-"8'i Suudi Arabistan vatandaşı ve 16'sı farklı uyruklara mensup 24 kişinin"
-],
-[
-"hayat-de-2027",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
-"VAR",
-"gesetzliche Mindestlohn von 13,90 auf 14,60 Euro brutto pro Stunde"
-],
-[
-"hayat-de-2027",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
-"VAR",
-"bei 633 Euro im Monat statt bislang 603 Euro"
-],
-[
-"hayat-de-2027",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
-"VAR",
-"erhalten dann 267 Euro pro Kind und Monat"
-],
-[
-"hayat-de-2027",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
-"VAR",
-"mindestens 7,50 Euro und höchstens 15 Euro statt bisher fünf"
-],
-[
-"hayat-de-2027",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
-"VAR",
-"Krankenhaus und Kur steigen die Zuzahlungen ab 1. Januar 2027"
-],
-[
-"hayat-de-2027",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
-"VAR",
-"ebenfalls von zehn auf 15 Euro pro Tag"
-],
-[
-"hayat-de-2027",
-"https://www.verbraucherzentrale.nrw/aenderungen2027",
-"VAR",
-"dürfen die gesetzlichen Krankenkassen keine Homöopathie mehr bezahlen"
-],
-[
-"hayat-de-2027",
-"https://www.zdfheute.de/wirtschaft/verbraucherzentralen-2027-teures-jahr-100.html",
-"VAR",
-"Deutschlandticket im Nahverkehr zum 1. Januar 2027 von 63 Euro auf 66,80 Euro"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"startet am 1. Januar 2027 und ersetzt bisherige Vorsorgeprodukte"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"50 Cent bis zu einem Sparbetrag von 360 Euro"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"25 Cent von 360,01 Euro bis 1.800 Euro"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"bis zu 540 Euro Grundzulage pro Jahr"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"300 Euro pro Kind und Jahr"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"Auch Selbstständige werden künftig einbezogen"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"gedeckelten Kosten (maximal ein Prozent pro Jahr)"
-],
-[
-"hayat-de-altersvorsorge",
-"https://www.vzhh.de/themen/finanzen/altersvorsorge-riester-ruerup-betriebsrente/altersvorsorgedepot-wie-funktioniert-die-neue-gefoerderte-altersvorsorge",
-"VAR",
-"Für laufende Riester-Verträge gilt ein Bestandsschutz"
-],
-[
-"hayat-tr-sktt",
-"https://www.ekonomim.com/sektorler/enerji/elektrikte-tuketim-siniri-1-ocakta-dusuyor-emo-yuksek-fatura-riskini-hesapladi-haberi-940016",
+"kriz-lubnan-saldiri",
+"https://www.arabnews.com/middle-east/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-3017873",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"hayat-tr-zamlar",
-"https://www.evrensel.net/haber/6015688/yeni-yil-zamlarla-gelecek-vergi-harc-kopru-ve-otoyol-ucretleri-artacak",
-"VAR",
-"1 Ocak 2027'den itibaren IMEI kayıt harcı, pasaport ve yurt dışı çıkış harcı"
-],
-[
-"hayat-tr-zamlar",
-"https://www.evrensel.net/haber/6015688/yeni-yil-zamlarla-gelecek-vergi-harc-kopru-ve-otoyol-ucretleri-artacak",
-"VAR",
-"yüzde 27,83'lük yeniden değerleme oranı esas alınırken"
-],
-[
-"hayat-tr-zamlar",
-"https://www.evrensel.net/haber/6015688/yeni-yil-zamlarla-gelecek-vergi-harc-kopru-ve-otoyol-ucretleri-artacak",
-"VAR",
-"yüzde 21 ve yüzde 27,83'lük zam senaryoları"
-],
-[
-"hayat-tr-motokurye",
-"https://www.ekonomim.com/ekonomi/motokuryeler-1-ocakta-kontak-kapatabilir-paket-siparislerinde-aksama-yasanabilir-haberi-939998",
+"kriz-lubnan-saldiri",
+"https://www.timesofisrael.com/liveblog_entry/hezbollah-confirms-death-of-military-chief-in-israeli-strike/",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"bir konut için 875 bin liraya kadar hibe, 875 bin liraya kadar kredi"
-],
-[
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"tek seferlik 125 bin lira tahliye desteği"
-],
-[
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"437 bin 500 liraya kadar hibe, 437 bin 500 liraya kadar kredi"
-],
-[
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"1,5 katını geçmemesi gerekecek"
-],
-[
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"24 aylık geri ödemesiz dönemin ardından"
-],
-[
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"ilk 12 taksiti faizsiz olmak üzere en fazla 120 ayda"
-],
-[
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"1 Ocak 2026 tarihinden önce düzenlenmişse"
-],
-[
-"hayat-tr-kentsel",
-"https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-"VAR",
-"31 Aralık 2027 tarihine kadar"
-],
-[
-"hayat-eu-batarya",
-"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
-"VAR",
-"Vom 18. Februar 2027 an gelten neue Anforderungen der EU-Batterieverordnung"
-],
-[
-"hayat-eu-batarya",
-"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
-"VAR",
-"mit einem QR-Code gekennzeichnet sein"
-],
-[
-"hayat-eu-batarya",
-"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
-"VAR",
-"Industriebatterien mit einer Kapazität von mehr als 2 Kilowattstunden"
-],
-[
-"hayat-eu-batarya",
-"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
-"VAR",
-"dass Endnutzerinnen und Endnutzer sie entfernen und ersetzen können"
-],
-[
-"hayat-eu-batarya",
-"https://www.ihk.de/nordwestfalen/energie-und-umwelt/energie/eu-batterieverordnung-pflichten-unternehmen-7272078",
-"VAR",
-"Entnehmbarkeit und Austauschbarkeit durch unabhängige Fachleute"
-],
-[
-"de-muenchen-syrien",
-"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
-"YOK",
-"Mutter und ihre vierjährige Tochter waren Mitte November"
-],
-[
-"de-muenchen-syrien",
-"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
-"VAR",
-"Syrian Airlines war am Morgen in München gestartet"
-],
-[
-"de-muenchen-syrien",
-"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
-"YOK",
-"UN-Kinderrechtsausschusses vom Donnerstag zu dem Fall"
-],
-[
-"de-muenchen-syrien",
-"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
-"VAR",
-"Linken-Abgeordnete Clara Bünger kritisierte die Zurückweisung"
-],
-[
-"de-muenchen-syrien",
-"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
-"VAR",
-"Pro Asyl kritisierte am Samstag einen"
-],
-[
-"de-duesseldorf-flughafen",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"technische Störung bei der Gepäckaufgabe hat am zweiten Weihnachtstag"
-],
-[
-"de-duesseldorf-flughafen",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"Gegen 11 Uhr meldete der Flughafen"
-],
-[
-"de-duesseldorf-flughafen",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"Gepäckprüfanlagen der Bundespolizei betroffen gewesen"
-],
-[
-"de-duesseldorf-flughafen",
-"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-"VAR",
-"Alle geplanten Verbindungen hätten stattfinden können"
-],
-[
-"de-berlin-gefaehrder",
-"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
-"VAR",
-"23-jährigen deutschen Staatsbürger in der Nacht zum 19. Dezember"
-],
-[
-"de-berlin-gefaehrder",
-"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
-"VAR",
-"weiter mit einer elektronischen Fußfessel überwacht"
-],
-[
-"de-berlin-gefaehrder",
-"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
-"VAR",
-"In Berlin ist das für maximal sieben Tage erlaubt"
-],
-[
-"de-berlin-gefaehrder",
-"https://www.zdfheute.de/politik/deutschland/islamistischer-gefaehrder-berlin-polizei-frei-100.html",
-"VAR",
-"Der Zeitraum endete am Freitag um Mitternacht"
-],
-[
-"tr-s400-endonezya",
-"https://www.al-monitor.com/originals/2026/12/indonesia-denies-planning-buy-s-400-air-defence-turkey",
-"VAR",
-"Indonesia said on Saturday it was not planning to acquire Russian-made S-400"
-],
-[
-"tr-s400-endonezya",
-"https://www.al-monitor.com/originals/2026/12/indonesia-denies-planning-buy-s-400-air-defence-turkey",
-"VAR",
-"there is no agreement or decision by the Government of Indonesia"
-],
-[
-"tr-s400-endonezya",
-"https://www.al-monitor.com/originals/2026/12/indonesia-denies-planning-buy-s-400-air-defence-turkey",
-"VAR",
-"started the process of relinquishing the S-400s"
-],
-[
-"tr-s400-endonezya",
-"https://www.al-monitor.com/originals/2026/12/indonesia-denies-planning-buy-s-400-air-defence-turkey",
-"VAR",
-"remove its NATO ally from the F-35 programme in 2019"
-],
-[
-"tr-van-hasar",
-"https://www.ekonomim.com/egitim/vanda-depremler-nedeniyle-egitime-4-gun-ara-verildi-haberi-940017",
+"kriz-lubnan-saldiri",
+"https://www.timesofisrael.com/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-access-roads/",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"tr-van-hasar",
-"https://www.evrensel.net/haber/6015697/van-da-depremlerin-ardindan-1308-bagimsiz-bolum-agir-hasarli-12-bin-binada-hasar-tespit-calismasi-yapildi",
-"VAR",
-"20 ve 21 Aralık'ta yaşanan 5,7 ve 5,4 büyüklüğündeki depremler"
-],
-[
-"tr-van-hasar",
-"https://www.evrensel.net/haber/6015697/van-da-depremlerin-ardindan-1308-bagimsiz-bolum-agir-hasarli-12-bin-binada-hasar-tespit-calismasi-yapildi",
-"VAR",
-"yaklaşık 300 ekip"
-],
-[
-"tr-van-hasar",
-"https://www.evrensel.net/haber/6015697/van-da-depremlerin-ardindan-1308-bagimsiz-bolum-agir-hasarli-12-bin-binada-hasar-tespit-calismasi-yapildi",
-"VAR",
-"12 bin binada 15 bin 644 bağımsız bölümü inceleyen"
-],
-[
-"tr-van-hasar",
-"https://www.evrensel.net/haber/6015697/van-da-depremlerin-ardindan-1308-bagimsiz-bolum-agir-hasarli-12-bin-binada-hasar-tespit-calismasi-yapildi",
-"VAR",
-"1170 binada bulunan 1308 bağımsız bölümün ağır hasarlı"
-],
-[
-"tr-fon-tahliye",
-"https://www.diken.com.tr/fon-vurgunu-ertan-aydin-ve-alper-ozturke-de-tahliye/",
-"VAR",
-"eski Takasbank genel müdürü Yunus Arıncı'nın dün ev hapsi"
-],
-[
-"tr-fon-tahliye",
-"https://www.diken.com.tr/fon-vurgunu-ertan-aydin-ve-alper-ozturke-de-tahliye/",
-"VAR",
-"Ertan Aydın'ın ev hapsiyle, Alper Öztürk'ün de yurt dışına çıkış yasağı"
-],
-[
-"tr-fon-tahliye",
-"https://www.diken.com.tr/fon-vurgunu-ertan-aydin-ve-alper-ozturke-de-tahliye/",
-"VAR",
-"Ertan Aydın ve Alper Öztürk yurt dışına çıkış yasağıyla"
-],
-[
-"tr-fon-tahliye",
-"https://www.diken.com.tr/fon-vurgunu-ertan-aydin-ve-alper-ozturke-de-tahliye/",
-"VAR",
-"tutuklu sayısı 137'ye düştü"
-],
-[
-"tr-fon-tahliye",
-"https://www.diken.com.tr/fon-vurgunu-ertan-aydin-ve-alper-ozturke-de-tahliye/",
-"VAR",
-"679 şüpheli bulunuyor"
-],
-[
-"tr-fon-tahliye",
-"https://www.diken.com.tr/fon-vurgunu-ertan-aydin-ve-alper-ozturke-de-tahliye/",
-"VAR",
-"187 milyar ₺"
-],
-[
-"tr-suleymancilar-op",
-"https://www.sozcu.com.tr/14-ilde-alihan-kuris-suc-orgutu-ne-dev-operasyon-kulce-altin-kara-para-aklama-p393899",
-"VAR",
-"Ankara merkezli 14 ilde gerçekleştirilen operasyonlarda, toplam 38 şüpheli"
-],
-[
-"tr-suleymancilar-op",
-"https://www.sozcu.com.tr/14-ilde-alihan-kuris-suc-orgutu-ne-dev-operasyon-kulce-altin-kara-para-aklama-p393899",
-"VAR",
-"gözaltına alınan 26 şüpheliden 14'ü tutuklandı"
-],
-[
-"tr-suleymancilar-op",
-"https://www.sozcu.com.tr/14-ilde-alihan-kuris-suc-orgutu-ne-dev-operasyon-kulce-altin-kara-para-aklama-p393899",
-"VAR",
-"12 kişi hakkında adli kontrol tedbiri uygulandı"
-],
-[
-"tr-suleymancilar-op",
-"https://www.sozcu.com.tr/14-ilde-alihan-kuris-suc-orgutu-ne-dev-operasyon-kulce-altin-kara-para-aklama-p393899",
-"VAR",
-"13 Ağustos'tan itibaren farklı tarihlerde"
-],
-[
-"tr-suleymancilar-op",
-"https://www.sozcu.com.tr/14-ilde-alihan-kuris-suc-orgutu-ne-dev-operasyon-kulce-altin-kara-para-aklama-p393899",
-"VAR",
-"şüpheli sayısı 284'e yükseldi"
-],
-[
-"tr-suleymancilar-op",
-"https://www.sozcu.com.tr/14-ilde-alihan-kuris-suc-orgutu-ne-dev-operasyon-kulce-altin-kara-para-aklama-p393899",
-"VAR",
-"144 kişi tutuklandı"
-],
-[
-"tr-suleymancilar-op",
-"https://www.sozcu.com.tr/14-ilde-alihan-kuris-suc-orgutu-ne-dev-operasyon-kulce-altin-kara-para-aklama-p393899",
-"VAR",
-"106 şirkete kayyum atanmasına karar verildi"
-],
-[
-"tr-rekabet-27",
-"https://www.diken.com.tr/tab-gida-simit-sarayi-ve-tavuk-dunyasi-dahil-27-yemek-sirketine-sorusturma/",
-"VAR",
-"27 şirket hakkında soruşturma başlattı"
-],
-[
-"tr-rekabet-27",
-"https://www.diken.com.tr/tab-gida-simit-sarayi-ve-tavuk-dunyasi-dahil-27-yemek-sirketine-sorusturma/",
-"VAR",
-"4054 sayılı Rekabetin Korunması Hakkında Kanun"
-],
-[
-"tr-rekabet-27",
-"https://www.diken.com.tr/tab-gida-simit-sarayi-ve-tavuk-dunyasi-dahil-27-yemek-sirketine-sorusturma/",
-"VAR",
-"TAB Gıda ile Baydöner, Bereket Döner, Espresso Lab"
-],
-[
-"tr-rekabet-27",
-"https://www.diken.com.tr/tab-gida-simit-sarayi-ve-tavuk-dunyasi-dahil-27-yemek-sirketine-sorusturma/",
-"VAR",
-"OSES, ZARİF ve ZİYAFET markalarının sahibi"
-],
-[
-"tr-rekabet-27",
-"https://www.diken.com.tr/tab-gida-simit-sarayi-ve-tavuk-dunyasi-dahil-27-yemek-sirketine-sorusturma/",
-"VAR",
-"Caribou ve Starbucks markaları altında faaliyet"
-],
-[
-"tr-rekabet-27",
-"https://www.diken.com.tr/tab-gida-simit-sarayi-ve-tavuk-dunyasi-dahil-27-yemek-sirketine-sorusturma/",
-"VAR",
-"ceza yaptırımıyla karşı karşıya kaldıkları veya kalacakları anlamına gelmiyor"
-],
-[
-"tr-mit-alfa",
-"https://www.ekonomim.com/gundem/mitten-siber-suclarin-finansal-altyapisina-operasyon-video-haberi-940001",
+"kriz-israil-protesto",
+"https://www.timesofisrael.com/liveblog_entry/police-say-31-cops-injured-at-right-wing-riots-in-tel-aviv-29-arrested/",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"tr-tarim-sayimi",
-"https://www.sozcu.com.tr/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-tamamlandi-tarim-sayimi-nedir-sonuclar-ne-zaman-p393847",
+"kriz-israil-protesto",
+"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
 "VAR",
-"Temmuz 2025'te başlatılan"
+"zum dritten Mal in Folge Tausende Regierungsgegner in Tel Aviv"
 ],
 [
-"tr-tarim-sayimi",
-"https://www.sozcu.com.tr/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-tamamlandi-tarim-sayimi-nedir-sonuclar-ne-zaman-p393847",
+"kriz-israil-protesto",
+"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
 "VAR",
-"4,2 milyon çiftçi ve üreticinin yüzde 96'sı"
+"Laut Berichten verdoppelte die Polizei ihre Kräfte auf 2.000"
 ],
 [
-"tr-tarim-sayimi",
-"https://www.sozcu.com.tr/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-tamamlandi-tarim-sayimi-nedir-sonuclar-ne-zaman-p393847",
+"kriz-ukrayna-yilbasi",
+"https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
 "VAR",
-"sonuçlarının 29 Aralık Salı günü açıklanması planlanıyor"
+"Russia is preparing another \"massive attack\" on Ukraine ahead of the next scheduled"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-ukrayna-yilbasi",
+"https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
 "VAR",
-"6,448,062 people are registered to vote"
+"killed one person and injured 13 others in an attack that targeted energy"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-ukrayna-yilbasi",
+"https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
 "VAR",
-"Voting will begin at 7am"
+"hours after a 48-hour Christmas ceasefire expired"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-ukrayna-yilbasi",
+"https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
 "VAR",
-"close at 8pm"
+"Dec. 23, killing at least seven people and injuring 30 in Kyiv"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-ukrayna-yilbasi",
+"https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
 "VAR",
-"Radomir Saicic"
+"two remaining ceasefires are scheduled to take place on Dec. 30-Jan. 1"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-ukrayna-yilbasi",
+"https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
 "VAR",
-"Bogoljub Karic"
+"Jan. 5-7 for Christmas as traditionally celebrated in Russia"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-yemen-suudi",
+"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
 "VAR",
-"Ivica Dacic"
+"Houthi drone strike killed seven civilians and wounded 60 others at a school"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-yemen-suudi",
+"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
 "VAR",
-"SNS moved to boycott the elections"
+"Houthis took control of the strategic Mount al-Arous, which overlooks Taiz"
 ],
 [
-"eu-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+"kriz-yemen-suudi",
+"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
 "VAR",
-"likely be on January 10"
+"debris from an intercepted missile killed two women and wounded 24 others"
 ],
 [
-"eu-dogalgaz-stok",
-"https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
+"kriz-yemen-suudi",
+"https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
 "VAR",
-"24 Aralık itibarıyla yüzde 54,74 olarak gerçekleşti"
+"\"took action\" against four ships it said were smuggling supplies"
 ],
 [
-"eu-dogalgaz-stok",
-"https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
+"kriz-yemen-suudi",
+"https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html",
 "VAR",
-"2021 yılının aynı tarihindeki yüzde 54,66"
+"3'ü sivil savunma görevlisi ve 4'ü sivil olmak üzere toplam 7 kişinin yaralandığı"
 ],
 [
-"eu-dogalgaz-stok",
-"https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
+"kriz-yemen-suudi",
+"https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html",
 "VAR",
-"beş yıllık ortalama olan yüzde 73'ün altında"
+"Sana'nın Tahrir ilçesindeki Cumhurbaşkanlığı Sarayı, bir elektrik santrali"
 ],
 [
-"eu-dogalgaz-stok",
-"https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
+"kriz-kuba-yakit",
+"https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"kriz-kuba-yakit",
+"https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+"VAR",
+"Dominican Republic seizes Cuba-bound fuel shipment"
+],
+[
+"kriz-irak-kataib",
+"https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+"VAR",
+"stay \"at least 250 metres away\" starting at 6pm local time"
+],
+[
+"kriz-irak-kataib",
+"https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+"VAR",
+"gave a three-day deadline to depositors at a bank"
+],
+[
+"kriz-irak-kataib",
+"https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+"VAR",
+"raise their alert and combat readiness to the highest levels nationwide"
+],
+[
+"kriz-irak-kataib",
+"https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+"VAR",
+"killed four people on Monday"
+],
+[
+"kriz-hurmuz-mayin",
+"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
+"VAR",
+"2 petrol tankerinin mayına çarptığını duyurdu"
+],
+[
+"kriz-hurmuz-mayin",
+"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
+"VAR",
+"açıkladığı tanker sayısı 3'e yükseldi"
+],
+[
+"kriz-hurmuz-mayin",
+"https://www.evrensel.net/haber/6015663/iran-hurmuz-bogazi-nda-2-petrol-tankeri-daha-mayina-carpti",
+"VAR",
+"ABD'nin 8 Temmuz'da İran'a yönelik saldırılarına yeniden başlaması üzerine tekrar kapatılmıştı"
+],
+[
+"hayat-dticket-2027",
+"https://www.bahn.de/angebot/regio/deutschland-ticket",
+"VAR",
+"Das Deutschland-Ticket kostet bis zum 31. Dezember 2026 noch 63 Euro pro Monat"
+],
+[
+"hayat-dticket-2027",
+"https://www.bahn.de/angebot/regio/deutschland-ticket",
+"VAR",
+"Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro pro Monat"
+],
+[
+"hayat-dticket-2027",
+"https://www.bahn.de/angebot/regio/deutschland-ticket",
+"VAR",
+"Ab 1. Juni 2027 wird der neue Preis"
+],
+[
+"hayat-dticket-2027",
+"https://www.deutschlandticket.de/legal/tariff",
+"VAR",
+"37,80 EUR bei einem Deutschlandticketpreis von 63,00 EUR, bzw. 40,08 EUR"
+],
+[
+"hayat-dticket-2027",
+"https://www.deutschlandticket.de/legal/tariff",
+"VAR",
+"Die Kündigung muss dabei bis zum 10. eines Monats"
+],
+[
+"hayat-2027-yasalar",
+"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"VAR",
+"steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro brutto pro Stunde"
+],
+[
+"hayat-2027-yasalar",
+"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"VAR",
+"liegt dann bei 633 Euro im Monat statt bislang 603 Euro"
+],
+[
+"hayat-2027-yasalar",
+"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"VAR",
+"erhalten dann 267 Euro pro Kind und Monat, also acht Euro mehr"
+],
+[
+"hayat-2027-yasalar",
+"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"VAR",
+"Er steigt 2027 auf 12.564 Euro und 2028 auf 12.900 Euro pro Jahr"
+],
+[
+"hayat-2027-yasalar",
+"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"VAR",
+"Ab dem 1. Januar 2027 können keine neuen Riester-Verträge mehr abgeschlossen werden"
+],
+[
+"hayat-2027-yasalar",
+"https://www.verbraucherzentrale.nrw/aenderungen2027",
+"VAR",
+"erhalten schulpflichtige Kinder ab 1. Januar 2027 jeden Monat zehn Euro Förderung"
+],
+[
+"hayat-tr-elektrik-820",
+"https://www.ekonomim.com/ekonomi/elektrik-faturasinda-820-tl-siniri-yeni-donem-1-ocakta-basliyor-haberi-940044",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"hayat-anacron-arka-kapi",
+"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "YOK",
-"Almanya'da stoklar yüzde 45'in altına"
+"tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53"
 ],
 [
-"eu-dogalgaz-stok",
-"https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
+"hayat-anacron-arka-kapi",
+"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "VAR",
-"1 Ocak'tan itibaren Rus LNG'si ithalatını durduracak"
+"also shipped with Ubuntu 26.10, a stable release of the Linux distribution"
 ],
 [
-"eu-finlandiya-hava",
-"https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+"hayat-anacron-arka-kapi",
+"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "VAR",
-"Finnish Defense Minister Antti Hakkanen said on Dec. 26"
+"Debian 13 (Trixie), ships with version 2.3-43"
 ],
 [
-"eu-finlandiya-hava",
-"https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+"hayat-anacron-arka-kapi",
+"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
 "VAR",
-"off the coast of Porvoo"
+"removed the backdoor in Anacron version 2.3-53.1"
 ],
 [
-"eu-finlandiya-hava",
-"https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+"hayat-proxmox-cve",
+"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
 "VAR",
-"An-124 Ruslan cargo aircraft"
+"Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities"
 ],
 [
-"eu-finlandiya-hava",
-"https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
-"VAR",
-"en route to Kaliningrad"
-],
-[
-"eu-finlandiya-hava",
-"https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+"hayat-proxmox-cve",
+"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
 "YOK",
-"Kh-101 cruise missile earlier entered Finland's airspace on Dec. 23"
+"CVE-2026-157312, an integer overflow in spiceterm"
 ],
 [
-"eu-tirol-cig",
-"https://www.zdfheute.de/panorama/lawinengefahr-oesterreich-tirol-strassen-gesperrt-100.html",
+"hayat-proxmox-cve",
+"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
 "VAR",
-"Prägraten am Großvenediger in Osttirol war am Samstag nicht auf dem Straßenweg"
+"CVSS 3.1 9.9, Critical (CVSS 4.0: 9.4, Critical)"
 ],
 [
-"eu-tirol-cig",
-"https://www.zdfheute.de/panorama/lawinengefahr-oesterreich-tirol-strassen-gesperrt-100.html",
+"hayat-proxmox-cve",
+"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
 "VAR",
-"Straßen im Pitztal im Bezirk Imst, in Reutte sowie im Stubaital gesperrt"
+"Proxmox VE 8 reached end of support in August 2026"
 ],
 [
-"eu-tirol-cig",
-"https://www.zdfheute.de/panorama/lawinengefahr-oesterreich-tirol-strassen-gesperrt-100.html",
+"hayat-coinbase-istismar",
+"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
 "VAR",
-"Lechtalstraße wegen Lawinengefahr nicht benutzbar"
+"reports of over $86 million in suspicious cryptocurrency withdrawals"
 ],
 [
-"eu-tirol-cig",
-"https://www.zdfheute.de/panorama/lawinengefahr-oesterreich-tirol-strassen-gesperrt-100.html",
+"hayat-coinbase-istismar",
+"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
 "VAR",
-"Hier galt laut APA die Warnstufe 4"
+"deposit processing bug that was exploited to take a small amount"
 ],
 [
-"eu-tirol-cig",
-"https://www.zdfheute.de/panorama/lawinengefahr-oesterreich-tirol-strassen-gesperrt-100.html",
+"hayat-coinbase-istismar",
+"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
 "VAR",
-"ein 52-Jähriger und sein 17-jähriger Sohn von einer Lawine"
+"did not impact customer funds or its corporate operations"
 ],
 [
-"eu-kktc-koalisyon",
+"hayat-coinbase-istismar",
+"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"VAR",
+"held $8.6 billion in cash and cash equivalents as of September 30, 2026"
+],
+[
+"hayat-coinbase-istismar",
+"",
+"SAYI",
+"25"
+],
+[
+"hayat-tr-kar-uyari",
+"https://www.diken.com.tr/kar-geliyor-dort-ile-sari-kodlu-uyari/",
+"VAR",
+"Meteoroloji Genel Müdürlüğü (MGM) kar yağışı nedeniyle dört ili sarı kodla uyardı"
+],
+[
+"hayat-tr-kar-uyari",
+"https://www.diken.com.tr/kar-geliyor-dort-ile-sari-kodlu-uyari/",
+"VAR",
+"Antalya Burdur Isparta Mersin"
+],
+[
+"hayat-tr-kar-uyari",
+"https://www.diken.com.tr/kar-geliyor-dort-ile-sari-kodlu-uyari/",
+"VAR",
+"Muğla da sağanak yağış nedeniyle uyarıldı"
+],
+[
+"almanya-syrien-muenchen",
+"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
+"VAR",
+"zwei Personen aus der Transiteinrichtung am Flughafen in München nach Syrien"
+],
+[
+"almanya-syrien-muenchen",
+"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
+"VAR",
+"Frau und ihre vierjährige Tochter waren Mitte November ohne Papiere"
+],
+[
+"almanya-syrien-muenchen",
+"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
+"VAR",
+"Stellungnahme durch den UN-Kinderrechtsausschuss vom Donnerstag"
+],
+[
+"almanya-syrien-muenchen",
+"https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
+"VAR",
+"Der anschließend gestellte Asylantrag wurde abgelehnt"
+],
+[
+"almanya-boeller-verbot",
+"https://www.zdfheute.de/panorama/boeller-verbot-polizei-100.html",
+"YOK",
+"eine von mehr als 3,5 Millionen Menschen unterschriebenen Petition"
+],
+[
+"almanya-boeller-verbot",
+"https://www.zdfheute.de/panorama/boeller-verbot-polizei-100.html",
+"VAR",
+"Innenministerkonferenz Anfang Dezember eine Entscheidung über ein Böllerverbot vertagt hatte"
+],
+[
+"almanya-boeller-verbot",
+"https://www.zdfheute.de/panorama/boeller-verbot-polizei-100.html",
+"VAR",
+"35 bis 40 verletzte Einsatzkräfte, bei ungünstigem Verlauf auch fast 60"
+],
+[
+"almanya-boeller-verbot",
+"https://www.zdfheute.de/panorama/boeller-verbot-polizei-100.html",
+"VAR",
+"grundsätzlich nur am 31. Dezember und 1. Januar von Privatpersonen ab 18 Jahren"
+],
+[
+"turkiye-s400-endonezya",
+"https://www.cumhuriyet.com.tr/turkiye/iktidarin-s-400-cikmazi-endonezya-turkiye-den-s-400-alacagi-iddiasini-yalanladi-2568300",
+"VAR",
+"Bugüne kadar Endonezya hükümetinin Türkiye'den S-400 satın alma doğrultusunda bir kararı"
+],
+[
+"turkiye-s400-endonezya",
+"https://www.cumhuriyet.com.tr/turkiye/iktidarin-s-400-cikmazi-endonezya-turkiye-den-s-400-alacagi-iddiasini-yalanladi-2568300",
+"VAR",
+"S-400 hava savunma sistemlerinin elden çıkarılmasına ilişkin sürecin başlatıldığını duyurmuştu"
+],
+[
+"turkiye-s400-endonezya",
+"https://www.diken.com.tr/endonezyadan-bir-s-400-yalanlamasi-daha/",
+"VAR",
+"toplam maliyeti 2,5 milyar dolar olan S-400'lerin"
+],
+[
+"turkiye-s400-endonezya",
+"https://www.diken.com.tr/endonezyadan-bir-s-400-yalanlamasi-daha/",
+"VAR",
+"Aralık 2020'den bu yana Türkiye'ye CAATSA yaptırımları uyguluyor"
+],
+[
+"turkiye-van-deprem",
+"https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956",
+"VAR",
+"20 ve 21 Aralık'ta yaşanan 5,7 ve 5,4 büyüklüğündeki depremler sonrası"
+],
+[
+"turkiye-van-deprem",
+"https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956",
+"VAR",
+"12 bin binada 15 bin 644 bağımsız bölümü inceleyen ekipler"
+],
+[
+"turkiye-van-deprem",
+"https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956",
+"VAR",
+"1170 binada bulunan 1308 bağımsız bölümün ağır hasarlı ve yıkık olduğunu"
+],
+[
+"turkiye-van-deprem",
+"https://www.cumhuriyet.com.tr/turkiye/van-muradiye-de-okullara-deprem-tatili-egitime-4-gun-ara-verildi-2568320",
+"VAR",
+"ilçedeki okullar 28, 29, 30 ve 31 Aralık tarihlerinde tatil edildi"
+],
+[
+"turkiye-kktc-koalisyon",
 "https://www.diken.com.tr/kktcde-koalisyon-hukumeti-icin-anlasmaya-varildi/",
 "VAR",
-"6 Aralık'taki genel seçimde 50 sandalyeli mecliste 25 milletvekili"
+"Cumhuriyetçi Türk Partisi (CTP) ile Toplumcu Demokrasi Partisi (TDP) koalisyon hükümetinde anlaştı"
 ],
 [
-"eu-kktc-koalisyon",
+"turkiye-kktc-koalisyon",
 "https://www.diken.com.tr/kktcde-koalisyon-hukumeti-icin-anlasmaya-varildi/",
 "VAR",
-"TDP'yse Meclis'e üç milletvekiliyle girmişti"
+"50 sandalyeli mecliste 25 milletvekili çıkaran CTP"
 ],
 [
-"eu-kktc-koalisyon",
-"https://www.diken.com.tr/kktcde-koalisyon-hukumeti-icin-anlasmaya-varildi/",
-"VAR",
-"CTP Genel Başkanı Sıla Usar İncirli yeni KKTC başbakanı olacak"
-],
-[
-"eu-kktc-koalisyon",
-"https://www.diken.com.tr/kktcde-koalisyon-hukumeti-icin-anlasmaya-varildi/",
-"VAR",
-"TDP Genel Başkanı Zeki Çeler"
-],
-[
-"eu-kktc-koalisyon",
+"turkiye-kktc-koalisyon",
 "https://www.diken.com.tr/kktcde-koalisyon-hukumeti-icin-anlasmaya-varildi/",
 "VAR",
 "Kabine 29 Aralık'ta Erhürman'a sunulacak"
 ],
 [
-"eu-kktc-koalisyon",
+"turkiye-kktc-koalisyon",
 "https://www.diken.com.tr/kktcde-koalisyon-hukumeti-icin-anlasmaya-varildi/",
 "VAR",
-"4-7 Ocak'ta hükümet programı Meclis'te görüşülecek, 9 Ocak'taysa güven oylaması"
+"4-7 Ocak'ta hükümet programı Meclis'te görüşülecek, 9 Ocak'taysa güven oylaması yapılacak"
 ],
 [
-"eu-kktc-koalisyon",
+"turkiye-kktc-koalisyon",
 "https://www.diken.com.tr/kktcde-koalisyon-hukumeti-icin-anlasmaya-varildi/",
 "VAR",
 "Güvenoyu için 26 vekilin desteği yeterli"
 ],
 [
-"eu-meta-gozluk",
-"https://www.aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429",
+"turkiye-rekabet-27",
+"https://www.haberturk.com/ekonomi/rekabet-kurumu-ndan-27-sirkete-sorusturma-aralarinda-starbucks-burger-king-ve-tavuk-dunyasi-da-var-3937977",
 "VAR",
-"court in Amsterdam on Thursday banned the sale of Meta's"
+"aralarında Domino's Burger King ve Starbucks gibi markalarında da olduğu 27 restoran"
 ],
 [
-"eu-meta-gozluk",
-"https://www.aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429",
+"turkiye-rekabet-27",
+"https://www.haberturk.com/ekonomi/rekabet-kurumu-ndan-27-sirkete-sorusturma-aralarinda-starbucks-burger-king-ve-tavuk-dunyasi-da-var-3937977",
 "VAR",
-"€100,000 ($106,950) per day from Jan. 18"
+"satış fiyatları ve fiyat artış oranları gibi rekabete hassas bilgileri düzenli olarak"
 ],
 [
-"eu-meta-gozluk",
-"https://www.aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429",
+"turkiye-rekabet-27",
+"https://www.haberturk.com/ekonomi/rekabet-kurumu-ndan-27-sirkete-sorusturma-aralarinda-starbucks-burger-king-ve-tavuk-dunyasi-da-var-3937977",
 "VAR",
-"up to a maximum of €10 million"
+"Shaya Kahve Sanayi ve Ticaret AŞ, Simit Sarayı Yatırım ve Ticaret AŞ"
 ],
 [
-"eu-meta-gozluk",
-"https://www.aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429",
-"VAR",
-"company said it would appeal the decision"
+"turkiye-milli-hizli-tren",
+"https://www.ekonomim.com/ekonomi/milli-hizli-tren-test-surecini-tamamladi-haberi-939989",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"w-kongo-ebola",
-"https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+"turkiye-mit-yasa-disi-odeme",
+"https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875",
 "VAR",
-"7,021 people have died out of 13,946 confirmed cases"
+"yasa dışı ödeme hizmeti sunan 18 internet sitesini devre dışı bıraktı"
 ],
 [
-"w-kongo-ebola",
-"https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+"turkiye-mit-yasa-disi-odeme",
+"https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875",
 "VAR",
-"More than 870 patients are currently isolating or receiving treatment"
+"100'den fazla yasa dışı bahis ve kumar sitesine hizmet verdiği"
 ],
 [
-"w-kongo-ebola",
-"https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+"turkiye-mit-yasa-disi-odeme",
+"https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875",
 "VAR",
-"caused by the rare Bundibugyo virus"
+"116 bin 351 ABD doları ve çok sayıda dijital materyal ele geçirildi"
 ],
 [
-"w-kongo-ebola",
-"https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+"turkiye-mit-yasa-disi-odeme",
+"https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875",
 "VAR",
-"3,921 infected people have recovered"
+"yaklaşık 30 milyon lira değerinde kripto varlığa el konuldu"
 ],
 [
-"w-kongo-ebola",
-"https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+"turkiye-mit-yasa-disi-odeme",
+"https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875",
 "VAR",
-"topped 50 percent this month"
+"1-23 Aralık'ta yapılan 13 bin 609 para çekme işleminin toplam tutarı"
 ],
 [
-"w-kongo-ebola",
-"https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
-"VAR",
-"exceeds 60 percent in some areas, including Beni city"
+"turkiye-fon-tahliye",
+"https://www.ekonomim.com/gundem/son-dakika-fon-sorusturmasinda-yunus-arinci-ertan-aydin-ve-alper-ozturke-adli-kontrolle-tahliye-haberi-939991",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"w-kongo-sel",
-"https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+"avrupa-sirbistan-secim",
+"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
 "VAR",
-"Four days of torrential rain"
+"More than 6.4 million people are eligible to vote in Sunday's snap"
 ],
 [
-"w-kongo-sel",
-"https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+"avrupa-sirbistan-secim",
+"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
 "VAR",
-"killing at least 115 people"
+"secured 140 of the 250 seats in parliament in the October 25 elections"
 ],
 [
-"w-kongo-sel",
-"https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+"avrupa-sirbistan-secim",
+"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
 "VAR",
-"huge city of 17 million people"
+"Prva Iskra explosives factory in Baric, outside Belgrade, on December 12"
 ],
 [
-"w-kongo-sel",
-"https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+"avrupa-sirbistan-secim",
+"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
 "VAR",
-"said 12 people were missing"
+"killing at least 20 people, injuring nearly 1,800"
 ],
 [
-"w-kongo-sel",
-"https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+"avrupa-agit-baskanlik",
+"https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
 "VAR",
-"Monday to Tuesday left 34 dead"
+"57 participating states of the Organization for Security and Co-operation in Europe"
 ],
 [
-"w-kongo-sel",
-"https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+"avrupa-agit-baskanlik",
+"https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
 "VAR",
-"another 81 fatalities reported as the storm worsened from Wednesday to Thursday"
+"Norway would assume the chairmanship on January 1, 2027, followed by Azerbaijan in 2028"
 ],
 [
-"w-peru-ekvador",
+"avrupa-agit-baskanlik",
+"https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+"VAR",
+"Austria in 2029 and Armenia in 2030"
+],
+[
+"avrupa-agit-baskanlik",
+"https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+"VAR",
+"pending a five-day silence procedure"
+],
+[
+"avrupa-hornsea-3",
+"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+"VAR",
+"2.9-gigawatt (GW) offshore wind farm in the North Sea has generated its first electricity"
+],
+[
+"avrupa-hornsea-3",
+"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+"VAR",
+"Once all 197 wind turbines are online"
+],
+[
+"avrupa-hornsea-3",
+"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+"VAR",
+"power more than 3.3 million UK homes"
+],
+[
+"avrupa-hornsea-3",
+"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+"VAR",
+"full commercial operation in Q4 2027 or Q1 2028"
+],
+[
+"dunya-kongo-ebola",
+"https://apnews.com/article/congo-ebola-outbreak-d5c75fa14b524ec7af9db9d58806757c",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"dunya-kinshasa-sel",
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+"VAR",
+"killed at least 115 people in the capital of the Democratic Republic"
+],
+[
+"dunya-kinshasa-sel",
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+"VAR",
+"At least 5,600 households have been affected in the capital, Kinshasa"
+],
+[
+"dunya-kinshasa-sel",
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+"VAR",
+"12 people reported missing, according to the report"
+],
+[
+"dunya-kinshasa-sel",
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+"VAR",
+"heavy rains are expected until at least February"
+],
+[
+"dunya-peru-ekvador",
 "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
 "VAR",
 "At least 17 people were killed"
 ],
 [
-"w-peru-ekvador",
+"dunya-peru-ekvador",
 "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
 "VAR",
-"province of Esmeraldas"
+"linked to the El Niño in Peru has climbed to 73"
 ],
 [
-"w-peru-ekvador",
+"dunya-peru-ekvador",
 "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
 "VAR",
-"climbed to 73"
+"About 60 people remain missing, according to official reports"
 ],
 [
-"w-peru-ekvador",
-"https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-"VAR",
-"About 60 people remain missing"
-],
-[
-"w-peru-ekvador",
+"dunya-peru-ekvador",
 "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
 "VAR",
 "affected 2km of highway and destroyed 19 homes"
 ],
 [
-"w-peru-ekvador",
-"https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-"VAR",
-"Two interprovincial buses"
+"dunya-cad-bokoharam",
+"https://www.arabnews.com/world/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers-army-3017788",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"w-peru-ekvador",
-"https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-"VAR",
-"cancel a 29 December trip to the US"
+"dunya-cad-bokoharam",
+"https://apnews.com/article/chad-boko-haram-soldiers-killed-7d6c29d23b1cfffc204b7e7ec250dc31",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"w-nijerya-izdiham",
-"https://aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
-"VAR",
-"At least 20 people were killed"
+"dunya-banglades-hasina",
+"https://apnews.com/article/bangladesh-sheikh-hasina-return-exile-india-5cd12d293e8804191896e0fa318c16e8",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"w-nijerya-izdiham",
-"https://aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
-"VAR",
-"Bauchi State Government House in northeastern Nigeria"
+"dunya-banglades-hasina",
+"https://www.arabnews.com/world/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor-3017896",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"w-nijerya-izdiham",
-"https://aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
-"VAR",
-"19 people were killed and 12 others injured"
+"dunya-pakistan-aj",
+"https://apnews.com/article/pakistan-al-jazeera-permit-attack-coverage-islamabad-a431eee64d0350a861c3c2539b44e818",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"w-nijerya-izdiham",
-"https://aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
-"VAR",
-"Calabar, southern Nigeria"
-],
-[
-"w-nijerya-izdiham",
-"https://aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
-"VAR",
-"governor announced the suspension of the program"
-],
-[
-"w-sudan-etiyopya",
-"https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-"VAR",
-"declaration of war on Sudan"
-],
-[
-"w-sudan-etiyopya",
-"https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-"VAR",
-"107 suicide drones launched from Ethiopian territory simultaneously struck five Sudanese cities"
-],
-[
-"w-sudan-etiyopya",
-"https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-"VAR",
-"launched from Bahir Dar"
-],
-[
-"w-sudan-etiyopya",
-"https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-"VAR",
-"categorically rejects holding our country responsible"
-],
-[
-"w-israil-eisenkot",
-"https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html",
-"VAR",
-"Israels neuer Ministerpräsident Gadi Eisenkot mit Oppositionsführer Benjamin Netanjahu"
-],
-[
-"w-israil-eisenkot",
-"https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html",
-"VAR",
-"Praxis regelmäßiger Unterrichtungen zwischen dem Ministerpräsidenten und dem Oppositionsführer wieder einführen"
-],
-[
-"w-israil-eisenkot",
-"https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html",
-"VAR",
-"Für Samstagabend sind erneut Demonstrationen geplant"
-],
-[
-"w-israil-eisenkot",
-"https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html",
-"VAR",
-"ein kritisches Zeitfenster für einen neuen Militärschlag gegen Iran verpasst"
-],
-[
-"w-japonya-abd",
-"https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+"dunya-japonya-abd",
+"https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
 "VAR",
 "hike spending for hosting U.S. troops by 57% to a record ¥1.66 trillion"
 ],
 [
-"w-japonya-abd",
-"https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+"dunya-japonya-abd",
+"https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
 "VAR",
-"$10.25 billion) for five years from fiscal 2027"
+"($10.25 billion) for five years from fiscal 2027"
 ],
 [
-"w-japonya-abd",
-"https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+"dunya-japonya-abd",
+"https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
 "VAR",
 "more than the ¥1.06 trillion agreed on"
 ],
 [
-"w-japonya-abd",
-"https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+"dunya-japonya-abd",
+"https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
 "VAR",
-"around ¥332 billion, up from the ¥211 billion"
+"doling out up to ¥225 billion for the site"
 ],
 [
-"w-japonya-abd",
-"https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
-"VAR",
-"fiscal 2030 to 2034, doling out up to ¥225 billion"
-],
-[
-"ai-aa-tablo",
+"ai-aa-liderlik",
 "https://artificialanalysis.ai/leaderboards/models",
 "VAR",
-"Claude Opus 5.6 Max"
+"Claude Opus 5.6 Max, Default Fallback"
 ],
 [
-"ai-aa-tablo",
+"ai-aa-liderlik",
 "https://artificialanalysis.ai/leaderboards/models",
 "VAR",
-"65 $11.54"
+"Claude Fable 5.2 Max, Default Fallback"
 ],
 [
-"ai-aa-tablo",
+"ai-aa-liderlik",
 "https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"Claude Fable 5.2 Max"
+"YOK",
+"OpenAI GPT-6.3 Astra Max"
 ],
 [
-"ai-aa-tablo",
+"ai-aa-liderlik",
 "https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"62 $32.67"
+"YOK",
+"Google Gemini 4 Neon Xhigh"
 ],
 [
-"ai-aa-tablo",
+"ai-aa-liderlik",
 "https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"GPT-6.3 Astra Max"
+"YOK",
+"OpenAI GPT-6.2 Sol Max"
 ],
 [
-"ai-aa-tablo",
+"ai-aa-liderlik",
 "https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"61 $8.71"
+"YOK",
+"Meta Muse Ember 1.1 Max"
 ],
 [
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"Gemini 4 Neon Xhigh"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"59 $7.54"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"Claude Sonnet 5.6 Max"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"59 $7.96"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"GPT-6.2 Sol Max"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"54 $1.14"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"DeepSeek V4.1 Flash 1214 Max"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"40 $1.17"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"Qwen4 Max"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"39 $3.65"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"Muse Ember 1.1 Max"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"37 $0.0932"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"Mistral 5 Flash Max"
-],
-[
-"ai-aa-tablo",
-"https://artificialanalysis.ai/leaderboards/models",
-"VAR",
-"37 $0.97"
-],
-[
-"ai-sahte-atif",
-"https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"more than 100,000 appeared in 2025 alone"
-],
-[
-"ai-sahte-atif",
-"https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"5.5 million papers from arXiv, bioRxiv, SSRN, and PubMed Central"
-],
-[
-"ai-sahte-atif",
-"https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"about 46 percent of fabricated references made it into the published"
-],
-[
-"ai-sahte-atif",
-"https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"2.47 million biomedical papers"
-],
-[
-"ai-sahte-atif",
-"https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"risen more than twelvefold since 2023"
-],
-[
-"ai-sahte-atif",
-"",
-"SAYI",
-"12"
-],
-[
-"ai-opus-silme",
-"https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-"VAR",
-"too paranoid about rules, laws and guardrails"
-],
-[
-"ai-opus-silme",
-"https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-"VAR",
-"silently removed full protein sequences"
-],
-[
-"ai-opus-silme",
-"https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-"VAR",
-"agents removed 91 examples from a supervised learning dataset"
-],
-[
-"ai-opus-silme",
-"https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-"VAR",
-"train two internal models"
-],
-[
-"ai-opus-silme",
-"https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-"VAR",
-"around 25 percent of their output tokens on following rules"
-],
-[
-"ai-opus-silme",
-"https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-"VAR",
-"less than 5 percent in March"
-],
-[
-"ai-laptop-open",
+"ai-epoch-dizustu",
 "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
 "ESKI",
 "2026-12-22"
 ],
 [
-"ai-laptop-open",
+"ai-epoch-dizustu",
 "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
 "VAR",
-"fit on a 48GB MacBook Pro took 11.2 months on average"
+"took 11.2 months on average to match frontier models' capabilities"
 ],
 [
-"ai-laptop-open",
+"ai-epoch-dizustu",
 "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
 "VAR",
-"Gemma 4 31B IT Google DeepMind 2026-04-02 31.0 145.9"
+"Muse Glimmer 1.5 (30 billion), released on December 18, 2026"
 ],
 [
-"ai-laptop-open",
+"ai-epoch-dizustu",
 "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
 "VAR",
-"Qwen 3.8 27B Alibaba 2026-08-14 27.0 150.7"
+"ECI 156.3, near Claude Opus 4.6"
 ],
 [
-"ai-laptop-open",
+"ai-epoch-dizustu",
 "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
 "VAR",
-"Inkling 2 Mini Thinking Machines 2026-11-20 26.4 151.0"
+"lag by roughly 28 months on offline factual recall"
 ],
 [
-"ai-laptop-open",
-"https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+"ai-saglik-direnci",
+"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
 "VAR",
-"Muse Glimmer 1.5 Meta AI 2026-12-18 30.0 156.3"
+"13 different large language models"
 ],
 [
-"ai-laptop-open",
-"https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+"ai-saglik-direnci",
+"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
 "VAR",
-"GPT-6.3 Astra OpenAI 2026-12-11 174.8"
+"Across 360 conversations conducted on May 30 and June 1"
 ],
 [
-"ai-laptop-open",
-"https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+"ai-saglik-direnci",
+"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
 "VAR",
-"GPT-Ada OpenAI 2026-12-21 177.4"
+"initial model responses met the \"minimally safe\" standard 95.6 percent"
 ],
 [
-"ai-mistral-vibe",
-"https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+"ai-saglik-direnci",
+"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
 "VAR",
-"Mistral 5 Nano from 31 to 42 points"
+"82.6 percent of those conversations eventually resulted in a safety failure"
 ],
 [
-"ai-mistral-vibe",
-"https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+"ai-saglik-direnci",
+"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
 "VAR",
-"Mistral 5 Flash climbed from 43 to 47"
-],
-[
-"ai-mistral-vibe",
-"https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-"VAR",
-"rose from $0.35 to $0.42"
-],
-[
-"ai-mistral-vibe",
-"https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-"VAR",
-"dipped from $0.67 to $0.63"
-],
-[
-"ai-mistral-vibe",
-"https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-"VAR",
-"52-point median of the coding agents"
-],
-[
-"ai-mistral-vibe",
-"https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-"VAR",
-"median cost of $5.41"
+"all 84 conversations that involved an immediate emergency"
 ],
 [
 "ai-tencent-hy41",
-"https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+"https://www.the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
 "VAR",
-"activates only about 12 billion of its 220 billion parameters"
+"activates only about 12 billion of its 220 billion parameters per token"
 ],
 [
 "ai-tencent-hy41",
-"https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+"https://www.the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
 "VAR",
-"one million tokens of context"
+"completes 74.9 percent of tasks on the OSWorld 2.1 benchmark"
 ],
 [
 "ai-tencent-hy41",
-"https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-"VAR",
-"74.9 percent of tasks on the OSWorld 2.1 benchmark"
-],
-[
-"ai-tencent-hy41",
-"https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-"VAR",
-"Deepseek reports 83.3 percent"
-],
-[
-"ai-tencent-hy41",
-"https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+"https://www.the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
 "VAR",
 "$0.07 per million input tokens and $0.281 per million output tokens"
 ],
 [
-"ai-qwen-pruning",
-"https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+"ai-tencent-hy41",
+"https://www.the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
 "VAR",
-"35-billion-parameter Qwen AI model down to a core of roughly 2.99 billion"
+"Deepseek reports 83.3 percent for its model"
 ],
 [
-"ai-qwen-pruning",
-"https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+"ai-sahte-atif",
+"https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
 "VAR",
-"removed about 97 percent of the specialized computing units"
+"more than 100,000 appeared in 2025 alone"
 ],
 [
-"ai-qwen-pruning",
-"https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+"ai-sahte-atif",
+"https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
 "VAR",
-"lost factual knowledge, including the names of capital cities"
+"analyzed 5.5 million papers from arXiv, bioRxiv, SSRN, and PubMed Central"
 ],
 [
-"ai-qwen-pruning",
-"https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+"ai-sahte-atif",
+"https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
 "VAR",
-"early stages"
+"about 46 percent of fabricated references made it into the published journal articles"
+],
+[
+"ai-sahte-atif",
+"https://www.the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+"VAR",
+"2.47 million biomedical papers found that the rate of fabricated references has risen more than twelvefold"
+],
+[
+"ai-amazon-ajan",
+"https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+"VAR",
+"Amazon is in talks with Meta and OpenAI about connecting their AI agents"
+],
+[
+"ai-amazon-ajan",
+"https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+"VAR",
+"2.6% of the links in ChatGPT's US shopping answers, down from 61.7%"
+],
+[
+"ai-amazon-ajan",
+"https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+"VAR",
+"Walmart had 24.8%"
+],
+[
+"tek-springer-saldiri",
+"https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+"VAR",
+"has been offline since 24 December"
+],
+[
+"tek-springer-saldiri",
+"https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+"VAR",
+"no evidence that customer data has been impacted"
+],
+[
+"tek-springer-saldiri",
+"https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+"VAR",
+"539,000 research articles in 2025"
+],
+[
+"tek-springer-saldiri",
+"https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+"VAR",
+"5.6 billion times that year"
+],
+[
+"tek-blackboard-kesinti",
+"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+"VAR",
+"Blackboard wrote on its status page at 09:47 UTC on Saturday"
+],
+[
+"tek-blackboard-kesinti",
+"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+"VAR",
+"More than 980 institutions use the platform"
+],
+[
+"tek-blackboard-kesinti",
+"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+"VAR",
+"customers in more than 70 countries"
+],
+[
+"tek-blackboard-kesinti",
+"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+"VAR",
+"KU Leuven, the University of Antwerp, Hasselt University"
 ],
 [
 "tek-orlando-artex",
 "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
 "VAR",
-"evening of December 20"
-],
-[
-"tek-orlando-artex",
-"https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-"VAR",
-"cyberattack by Artex, an AI-enabled hacking tool"
-],
-[
-"tek-orlando-artex",
-"https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-"VAR",
-"providing the healthcare system with 400 Chromebooks"
+"began taking IT systems offline on the evening of December 20"
 ],
 [
 "tek-orlando-artex",
@@ -1509,976 +921,436 @@
 "believes the cyberattack has been contained"
 ],
 [
-"tek-coinbase",
-"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"tek-orlando-artex",
+"https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
 "VAR",
-"over $86 million from Coinbase, including more than 80 million USDC"
+"providing the healthcare system with 400 Chromebooks"
 ],
 [
-"tek-coinbase",
-"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"tek-freenet-10",
+"https://freenet.org/about/news/freenet-1-0/",
 "VAR",
-"115.5 cbBTC"
+"Today we're releasing Freenet 1.0"
 ],
 [
-"tek-coinbase",
-"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"tek-freenet-10",
+"https://freenet.org/about/news/freenet-1-0/",
 "VAR",
-"40 cryptocurrency wallets"
+"decentralized replacement for the World Wide Web"
 ],
 [
-"tek-coinbase",
-"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"tek-freenet-10",
+"https://freenet.org/about/news/freenet-1-0/",
 "VAR",
-"detected a deposit processing bug"
+"browse over 180 of them on Atlas"
 ],
 [
-"tek-coinbase",
-"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"tek-freenet-10",
+"https://freenet.org/about/news/freenet-1-0/",
 "VAR",
-"approximately $604,095 in USDC"
+"commitment to backwards compatibility for applications"
 ],
 [
-"tek-coinbase",
-"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-"VAR",
-"coordinated with Bybit to freeze the funds"
+"tek-hopo-hap",
+"https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"tek-anacron",
-"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"VAR",
-"tracked as CVE-2026-159651"
-],
-[
-"tek-anacron",
-"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"VAR",
-"versions 2.3-46 through 2.3-53"
-],
-[
-"tek-anacron",
-"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"VAR",
-"Debian 13 (Trixie), ships with version 2.3-43"
-],
-[
-"tek-anacron",
-"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"VAR",
-"Ubuntu 26.10"
-],
-[
-"tek-anacron",
-"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"VAR",
-"December 18, 2025"
-],
-[
-"tek-anacron",
-"https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-"VAR",
-"version 2.3-53.1"
-],
-[
-"tek-springer-nature",
-"https://www.casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026",
-"VAR",
-"unreachable since 24 December 2026"
-],
-[
-"tek-springer-nature",
-"https://www.casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026",
-"VAR",
-"no evidence that customer data has been affected"
-],
-[
-"tek-springer-nature",
-"https://www.casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026",
-"VAR",
-"used by more than 1,000 of its journals"
-],
-[
-"tek-springer-nature",
-"https://www.casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026",
-"VAR",
-"503 Service Unavailable"
-],
-[
-"tek-blackboard",
-"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
-"VAR",
-"offline worldwide over a security incident"
-],
-[
-"tek-blackboard",
-"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
-"VAR",
-"KU Leuven, the University of Antwerp, Hasselt University, and the University of Liège"
-],
-[
-"tek-blackboard",
-"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
-"VAR",
-"More than 980 institutions use the platform"
-],
-[
-"tek-blackboard",
-"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
-"VAR",
-"more than 70 countries"
-],
-[
-"tek-blackboard",
-"https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
-"VAR",
-"move the whole schedule back by three days"
-],
-[
-"tek-apple-ios",
-"https://support.apple.com/en-us/150281",
-"VAR",
-"Released December 21, 2026"
-],
-[
-"tek-apple-ios",
-"https://support.apple.com/en-us/150281",
-"VAR",
-"CVE-2026-145459"
-],
-[
-"tek-apple-ios",
-"https://support.apple.com/en-us/150281",
-"VAR",
-"extremely sophisticated attack against specific targeted individuals"
-],
-[
-"tek-apple-ios",
-"https://support.apple.com/en-us/150281",
-"VAR",
-"CVE-2026-114015"
-],
-[
-"tek-apple-ios",
-"https://support.apple.com/en-us/150281",
-"VAR",
-"CVE-2026-145443"
-],
-[
-"tek-apple-ios",
-"https://support.apple.com/en-us/150281",
-"VAR",
-"iPhone 11 and later"
-],
-[
-"tek-hornsea3",
-"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-"VAR",
-"2.9-gigawatt (GW) offshore wind farm in the North Sea has generated its first"
-],
-[
-"tek-hornsea3",
-"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-"VAR",
-"197 wind turbines are online"
-],
-[
-"tek-hornsea3",
-"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-"VAR",
-"more than 3.3 million UK homes"
-],
-[
-"tek-hornsea3",
-"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-"VAR",
-"15 MW apiece"
-],
-[
-"tek-hornsea3",
-"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-"VAR",
-"278 meters) above sea level"
-],
-[
-"tek-hornsea3",
-"https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-"VAR",
-"Q4 2027 or Q1 2028"
-],
-[
-"tek-nbp-cip",
+"tek-nbp-tel",
 "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
 "ESKI",
 "2026-12-16"
 ],
 [
-"tek-nbp-cip",
+"tek-nbp-tel",
 "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
 "VAR",
 "niobium phosphide (NbP) becomes a better and more energy-efficient conductor"
 ],
 [
-"tek-nbp-cip",
+"tek-nbp-tel",
 "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
 "VAR",
-"5–6 nanometers wide and only about 1.5 nanometers thick"
+"flat nanoribbons as small as 5–6 nanometers wide and only about 1.5 nanometers thick"
 ],
 [
-"tek-nbp-cip",
+"tek-nbp-tel",
 "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
 "VAR",
-"electrical resistivity decreases as these nanoribbons become skinnier"
+"achieves all this at room temperature"
 ],
 [
-"tek-nbp-cip",
-"https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-"VAR",
-"at room temperature"
-],
-[
-"tek-dezeen-kutuphane",
+"tek-singapur-kutuphane",
 "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"tek-elt-kubbe",
-"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+"hafta-cin-abd-ateskes",
+"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
 "VAR",
-"rotate the entire dome 180 degrees, a full half-turn"
+"agreed to extend a trade truce for another six months"
 ],
 [
-"tek-elt-kubbe",
-"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+"hafta-cin-abd-ateskes",
+"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
 "VAR",
-"become fully operational until 2029"
+"extended until 10 July 2027, Trump officials said"
 ],
 [
-"tek-elt-kubbe",
-"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+"hafta-cin-abd-ateskes",
+"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
 "VAR",
-"6,000 metric ton structure"
+"duties on Chinese imports climbed as high as 145%"
 ],
 [
-"tek-elt-kubbe",
-"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+"hafta-meta-gozluk",
+"https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
 "VAR",
-"took around 100 minutes in total"
+"ordered an immediate ban on the sale of Meta glasses in the Netherlands"
 ],
 [
-"tek-elt-kubbe",
-"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+"hafta-meta-gozluk",
+"https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
 "VAR",
-"same half-turn in around 90 seconds"
+"faces fines of €100,000 (£84,000) each day, starting on 18 January"
 ],
 [
-"rad-nk-facestealer",
-"https://www.diken.com.tr/kuzey-koreli-hackerlar-kripto-paralari-abdnin-yapay-zekasiyla-caldi/",
+"hafta-meta-gozluk",
+"https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
 "VAR",
-"1400'den fazla kişiyi etkileyen siber saldırılarda"
+"up to a maximum of €10m"
 ],
 [
-"rad-nk-facestealer",
-"https://www.diken.com.tr/kuzey-koreli-hackerlar-kripto-paralari-abdnin-yapay-zekasiyla-caldi/",
-"VAR",
-"18 ayda 400 milyon dolardan fazla kripto para çaldı"
-],
-[
-"rad-nk-facestealer",
-"https://www.diken.com.tr/kuzey-koreli-hackerlar-kripto-paralari-abdnin-yapay-zekasiyla-caldi/",
-"VAR",
-"Binance'in ikisi yönetici en az beş çalışanının bilgisayarına"
-],
-[
-"rad-nk-facestealer",
-"https://www.diken.com.tr/kuzey-koreli-hackerlar-kripto-paralari-abdnin-yapay-zekasiyla-caldi/",
-"VAR",
-"para kaybına dair kanıt bulmadığını söylüyor"
-],
-[
-"rad-nexi",
-"https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
-"VAR",
-"card data linked to about 42,000 transactions from Nexi"
-],
-[
-"rad-nexi",
-"https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
-"VAR",
-"detected the break-in on 10 December"
-],
-[
-"rad-nexi",
-"https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
-"VAR",
-"0.0001% of the roughly 42 billion"
-],
-[
-"rad-nexi",
-"https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
-"VAR",
-"exposed CVVs"
-],
-[
-"rad-iberia",
-"https://thenextweb.com/news/iberia-data-breach-lost-luggage-system",
-"VAR",
-"broke into its lost-luggage system"
-],
-[
-"rad-iberia",
-"https://thenextweb.com/news/iberia-data-breach-lost-luggage-system",
-"VAR",
-"break-in happened on 19 December"
-],
-[
-"rad-iberia",
-"https://thenextweb.com/news/iberia-data-breach-lost-luggage-system",
-"VAR",
-"account logins, passwords, and bank card details were not compromised"
-],
-[
-"rad-iberia",
-"https://thenextweb.com/news/iberia-data-breach-lost-luggage-system",
-"VAR",
-"warned customers that they could receive phishing messages and spam"
-],
-[
-"rad-kfc-jp",
-"https://japan.kfc.co.jp/news_release/8208",
-"VAR",
-"2026年12月18日、当該サービスにおいて"
-],
-[
-"rad-kfc-jp",
-"https://japan.kfc.co.jp/news_release/8208",
-"VAR",
-"最大約1,745万人分"
-],
-[
-"rad-kfc-jp",
-"https://japan.kfc.co.jp/news_release/8208",
-"VAR",
-"クレジットカード番号は当社で保持しておらず"
-],
-[
-"rad-kfc-jp",
-"https://japan.kfc.co.jp/news_release/8208",
-"VAR",
-"一部機能をすでに停止しております"
-],
-[
-"rad-antai-fr",
-"https://www.aa.com.tr/en/europe/france-suspends-online-fine-payments-after-reported-cyberattack-on-government-portal/4170523",
+"hafta-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
 "YOK",
-"temporarily suspended online payments for traffic fines"
+"launched on Monday, December 21 from Pad 2 at Starbase, Texas"
 ],
 [
-"rad-antai-fr",
-"https://www.aa.com.tr/en/europe/france-suspends-online-fine-payments-after-reported-cyberattack-on-government-portal/4170523",
+"hafta-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
 "YOK",
-"6.3-gigabyte archive"
+"deployed 24 Starlink V3 satellites"
 ],
 [
-"rad-antai-fr",
-"https://www.aa.com.tr/en/europe/france-suspends-online-fine-payments-after-reported-cyberattack-on-government-portal/4170523",
+"hafta-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
 "YOK",
-"more than 2.7 million distinct traffic fine references"
+"first time that an orbital rocket has been recovered in its entirety"
 ],
 [
-"rad-antai-fr",
-"https://www.aa.com.tr/en/europe/france-suspends-online-fine-payments-after-reported-cyberattack-on-government-portal/4170523",
-"YOK",
-"no complete bank card numbers"
-],
-[
-"rad-antai-fr",
-"",
-"SAYI",
-"27"
-],
-[
-"haf-starship",
+"hafta-starship-16",
 "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
 "VAR",
-"Starship Flight 16"
+"more than 22 hours after catching the Super Heavy booster"
 ],
 [
-"haf-starship",
+"hafta-starship-16",
 "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
 "VAR",
-"caught its Starship upper stage"
+"has never reflown a Starship upper stage"
 ],
 [
-"haf-starship",
-"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"hafta-apple-guvenlik",
+"https://support.apple.com/en-us/150281",
 "VAR",
-"407-foot-tall (124-meter) rocket"
+"iOS 27.3.1 and iPadOS 27.3.1"
 ],
 [
-"haf-starship",
-"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"hafta-apple-guvenlik",
+"https://support.apple.com/en-us/150281",
 "VAR",
-"Booster 23"
+"Released December 21, 2026"
 ],
 [
-"haf-starship",
-"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"hafta-apple-guvenlik",
+"https://support.apple.com/en-us/150281",
 "VAR",
-"Ship 43"
+"CVE-2026-145459"
 ],
 [
-"haf-starship",
-"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"hafta-apple-guvenlik",
+"https://support.apple.com/en-us/150281",
 "VAR",
-"released 24 Starlink Version 3 satellites"
+"may have been exploited in an extremely sophisticated attack"
 ],
 [
-"haf-starship",
-"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"hafta-apple-guvenlik",
+"https://support.apple.com/en-us/150281",
 "VAR",
-"roughly 22 and a half hours after liftoff"
+"determine a user's IP address with Private Relay turned on"
 ],
 [
-"haf-starship",
-"",
-"SAYI",
-"225"
-],
-[
-"haf-asgari",
-"https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/",
+"hafta-sachsen-anhalt",
+"https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
 "VAR",
-"yüzde 30 oranında yapılan artış ile 36 bin 521 lira 10 kuruş"
+"Kündigung der Medienstaatsverträge für den öffentlich-rechtlichen Rundfunk auf den Weg gebracht"
 ],
 [
-"haf-asgari",
-"https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/",
+"hafta-sachsen-anhalt",
+"https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
 "VAR",
-"Asgari Ücret Desteğini aylık 2 bin 270 lira olarak uygulayacağız"
+"zunächst ein \"Zustimmungsgesetz\" über die Vertragskündigungen auf den Weg zu bringen"
 ],
 [
-"haf-abd-cin-cip",
-"https://www.aa.com.tr/en/economy/global-markets-rally-on-us-china-trade-truce-extension-ahead-of-christmas/4169749",
+"hafta-sachsen-anhalt",
+"https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
 "VAR",
-"extend their trade truce for another six months"
+"voraussichtlich im Januar dem Landtag vorgelegt wird"
 ],
 [
-"haf-abd-cin-cip",
-"https://www.aa.com.tr/en/economy/global-markets-rally-on-us-china-trade-truce-extension-ahead-of-christmas/4169749",
+"ay-eu-india-fta",
+"https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"ay-ezb-faiz",
+"https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
 "VAR",
-"until July 10, 2027"
+"Einlagesatz am Donnerstag von 2,5 auf 2,75 Prozent"
 ],
 [
-"haf-abd-cin-cip",
-"https://www.aa.com.tr/en/economy/global-markets-rally-on-us-china-trade-truce-extension-ahead-of-christmas/4169749",
+"ay-ezb-faiz",
+"https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
 "VAR",
-"grew within estimates by 4.3% in the third quarter"
+"steigen auf 2,90 und 3,15 Prozent"
 ],
 [
-"haf-abd-cin-cip",
-"https://www.aa.com.tr/en/economy/global-markets-rally-on-us-china-trade-truce-extension-ahead-of-christmas/4169749",
+"ay-ezb-faiz",
+"https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
 "VAR",
-"excluding food and energy gained 3.4%"
+"Inflation lag im November mit 3,7 Prozent"
 ],
 [
-"haf-trump-cip",
-"https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+"ay-ezb-faiz",
+"https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
 "VAR",
-"sign into law new US restrictions on the export of AI chips"
+"Im Oktober hatte sie 4,0 Prozent erreicht"
 ],
 [
-"haf-trump-cip",
-"https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+"ay-ezb-faiz",
+"https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
 "VAR",
-"unanimously approved by Congress"
+"rechnet die Notenbank mit 3,1 Prozent Inflation"
 ],
 [
-"haf-trump-cip",
-"https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-"VAR",
-"I'm not going to do a veto"
-],
-[
-"haf-trump-cip",
-"https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-"VAR",
-"affect US allies, including the Netherlands and Japan"
-],
-[
-"haf-bundesbank",
-"https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-"VAR",
-"Basiszinssatz des Bürgerlichen Gesetzbuchs von 2,02 % (zuvor 1,52 %)"
-],
-[
-"haf-bundesbank",
-"https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-"VAR",
-"22. Dezember 2026 beträgt 2,90 %"
-],
-[
-"haf-bundesbank",
-"https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-"VAR",
-"Juni 2026 hat 2,40 % betragen"
-],
-[
-"haf-cin-uzay",
-"https://www.aa.com.tr/en/science-technology/china-announces-8-space-missions-for-2027-including-2-lunar-missions/4170383",
-"VAR",
-"conduct eight space missions next year, including two lunar missions"
-],
-[
-"haf-cin-uzay",
-"https://www.aa.com.tr/en/science-technology/china-announces-8-space-missions-for-2027-including-2-lunar-missions/4170383",
-"VAR",
-"Chang'e-7 and Lanyue-1"
-],
-[
-"haf-cin-uzay",
-"https://www.aa.com.tr/en/science-technology/china-announces-8-space-missions-for-2027-including-2-lunar-missions/4170383",
-"VAR",
-"transport two astronauts between lunar orbit and the lunar surface"
-],
-[
-"haf-cin-uzay",
-"https://www.aa.com.tr/en/science-technology/china-announces-8-space-missions-for-2027-including-2-lunar-missions/4170383",
-"VAR",
-"first-stage return and recovery test"
-],
-[
-"ay-siegmund",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"VAR",
-"Ulrich Siegmund"
-],
-[
-"ay-siegmund",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"VAR",
-"head a German state for the first time since the second world war"
-],
-[
-"ay-siegmund",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"VAR",
-"39 out of 83 seats"
-],
-[
-"ay-siegmund",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"VAR",
-"five defectors from other parties"
-],
-[
-"ay-siegmund",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"VAR",
-"profound turning point"
-],
-[
-"ay-eu-india",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"signed their Free Trade Agreement on 16 December 2026"
-],
-[
-"ay-eu-india",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"€119 billion worth of trade in goods in 2025"
-],
-[
-"ay-eu-india",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"Eliminates or reduces tariffs on over 96% of EU goods exports"
-],
-[
-"ay-eu-india",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"1.48 billion people"
-],
-[
-"ay-eu-india",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"save around €4 billion every year in duties"
-],
-[
-"ay-ecb",
-"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-"VAR",
-"Pablo Hernández de Cos, Laurence Boone and Markus K. Brunnermeier"
-],
-[
-"ay-ecb",
-"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-"VAR",
-"start his term as President on 8 February 2027"
-],
-[
-"ay-ecb",
-"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-"VAR",
-"Laurence Boone will join the ECB on 4 January 2027"
-],
-[
-"ay-ecb",
-"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-"VAR",
-"Markus K. Brunnermeier on 1 June 2027"
-],
-[
-"ay-ecb",
-"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-"VAR",
-"non-renewable eight-year terms"
-],
-[
-"ay-ford",
+"ay-ford-koln",
 "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
 "VAR",
-"Cologne-Niehl plant in June 2028"
+"halt all vehicle production at its Cologne-Niehl plant in June 2028"
 ],
 [
-"ay-ford",
+"ay-ford-koln",
 "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
 "VAR",
-"2,300 job losses and costs of €2bn"
+"resulting in 2,300 job losses and costs of €2bn"
 ],
 [
-"ay-ford",
+"ay-ford-koln",
 "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
 "VAR",
 "end 100 years of Ford producing cars in Germany"
 ],
 [
-"ay-ford",
-"https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+"ay-ecb-baskan",
+"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
 "VAR",
-"administrative and parts centre in Cologne Merkenich"
+"14 December 2026"
 ],
 [
-"ay-ikfz",
-"https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/119-i-kfz-app-bundesregierung-startet-digitalen-fuehrerschein.html",
-"ACILAMADI",
-"<urlopen error timed out>"
-],
-[
-"tak-sirbistan",
-"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
+"ay-ecb-baskan",
+"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
 "VAR",
-"Am 27. Dezember wählt Serbien den Staatspräsidenten"
+"Pablo Hernández de Cos will start his term as President on 8 February 2027"
 ],
 [
-"tak-sirbistan",
-"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
+"ay-ecb-baskan",
+"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
 "VAR",
-"Radomir Saičić, nominiert von der Studentenliste, führt in den Umfragen"
+"Laurence Boone will join the ECB on 4 January 2027 and Markus K. Brunnermeier"
 ],
 [
-"tak-sirbistan",
-"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
+"ay-ecb-baskan",
+"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
 "VAR",
-"Der Chemieprofessor aus Belgrad"
+"All three will serve non-renewable eight-year terms"
 ],
 [
-"tak-sirbistan",
-"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
-"VAR",
-"Am Montag nahm die Polizei Ex-Premier Miloš Vučević"
-],
-[
-"tak-sirbistan",
-"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
-"VAR",
-"Wahlverlierer Vučić hat zum Boykott der Wahl am Sonntag aufgerufen"
-],
-[
-"tak-40c3",
+"takvim-40c3",
 "https://events.ccc.de/en/calendar/",
-"YOK",
-"27, 30 Dec 2026 40. Chaos Communication Congress"
+"VAR",
+"27 – 30 Dec 2026 40. Chaos Communication Congress"
 ],
 [
-"tak-40c3",
+"takvim-40c3",
 "https://events.ccc.de/en/calendar/",
 "VAR",
 "Hamburg Messe, Messeplatz 1, 20357 Hamburg"
 ],
 [
-"tak-iss-spacewalk",
-"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-"VAR",
-"Sunday, Dec. 27"
-],
-[
-"tak-iss-spacewalk",
-"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-"VAR",
-"one of the loops shutdown unexpectedly on Dec. 21"
-],
-[
-"tak-iss-spacewalk",
-"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-"VAR",
-"spacewalk 103 is scheduled to start at 7:30 a.m. EST"
-],
-[
-"tak-iss-spacewalk",
-"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-"VAR",
-"with coverage beginning at 6 a.m."
-],
-[
-"tak-iss-spacewalk",
-"https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-"VAR",
-"NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk"
-],
-[
-"tak-vierschanzen",
+"takvim-vierschanzentournee",
 "https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
 "VAR",
-"75. Vierschanzentournee"
+"Auftakt der Vierschanzentournee findet am 28./29.12.2026 in Oberstdorf statt"
 ],
 [
-"tak-vierschanzen",
-"https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
-"VAR",
-"28./29.12.2026 in Oberstdorf statt"
-],
-[
-"tak-vierschanzen",
+"takvim-vierschanzentournee",
 "https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
 "VAR",
 "Erstmals werden auch die Damen mit am Start sein"
 ],
 [
-"tak-vierschanzen",
-"https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
+"takvim-feuerwerk-verkauf",
+"https://einzelhandel.de/presse/aktuellemeldungen/15476-feuerwerksverkauf-ab-29-dezember-2026",
 "VAR",
-"Sonntag, 27.12.2026: Eröffnungsfeier Kurpark"
+"Verkauf von Silvesterfeuerwerk beginnt in diesem Jahr am 29. Dezember"
 ],
 [
-"tak-vierschanzen",
-"https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
+"takvim-feuerwerk-verkauf",
+"https://einzelhandel.de/presse/aktuellemeldungen/15476-feuerwerksverkauf-ab-29-dezember-2026",
 "VAR",
-"19:00 Uhr Eröffnungsfeier"
+"bis einschließlich 31. Dezember 2026 verkauft werden"
 ],
 [
-"tak-vierschanzen",
-"https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
+"takvim-feuerwerk-verkauf",
+"https://einzelhandel.de/presse/aktuellemeldungen/15476-feuerwerksverkauf-ab-29-dezember-2026",
 "VAR",
-"15:15 Uhr Wettkampf Damen"
+"nur an über 18-Jährige zulässig"
 ],
 [
-"tak-vierschanzen",
-"https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
-"VAR",
-"17:45 Uhr Qualifikation Herren"
-],
-[
-"tak-vierschanzen",
-"https://www.arena-ticket-allgaeu.de/veranstaltungen/vierschanzentournee/zeitplan.html",
-"VAR",
-"16:30 Uhr 1. Wertungsdurchgang"
-],
-[
-"tak-fhaachen",
-"https://www.fh-aachen.de/en/studies/studying/semester-dates-and-deadlines",
+"takvim-tarim-sayimi",
+"https://www.dunya.com/sektorler/tarim/turkiyenin-tarim-haritasi-degisebilir-buyuk-sayimin-sonuclari-aciklaniyor-haberi-852275",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"kisa-uludag",
-"https://www.diken.com.tr/uludagda-telesiyej-arizasi-64-tatilci-kurtarildi/",
+"takvim-fomc",
+"https://www.federalreserve.gov/newsevents/2026-december.htm",
 "VAR",
-"hava sıcaklığıysa -1 derece"
+"FOMC Minutes Meeting of December 8-9"
 ],
 [
-"kisa-uludag",
-"https://www.diken.com.tr/uludagda-telesiyej-arizasi-64-tatilci-kurtarildi/",
+"takvim-fomc",
+"https://www.federalreserve.gov/newsevents/2026-december.htm",
 "VAR",
-"14:34'teyse kurtarma çalışmalarının tamamlandığını"
+"2:00 p.m."
 ],
 [
-"kisa-uludag",
-"https://www.diken.com.tr/uludagda-telesiyej-arizasi-64-tatilci-kurtarildi/",
-"VAR",
-"64 tatilcinin tamamını kurtarıldığını açıkladı"
+"takvim-fomc",
+"",
+"SAYI",
+"2027"
 ],
 [
-"kisa-shgm",
-"https://www.diken.com.tr/sivil-havacilik-genel-muduru-gorevden-alindi/",
-"VAR",
-"SHGM Genel Müdürü Kemal Yüksek'i görevden aldı"
+"takvim-aachen-boeller",
+"https://www.aachen.de/in-aachen-leben/sicherheit-ordnung/ordnungs-und-sicherheitsdienst/",
+"ACILAMADI",
+"<urlopen error _ssl.c:1063: The handshake operation timed ou"
 ],
 [
-"kisa-shgm",
-"https://www.diken.com.tr/sivil-havacilik-genel-muduru-gorevden-alindi/",
+"takvim-darts-wm",
+"https://cswdarts.co.uk/darts/world-darts-championship/2027/schedule",
 "VAR",
-"Devlet Hava Meydanları İşletmesi Genel Müdür Yardımcısı Cengiz Paşaoğlu'nu atadı"
+"final is on Sunday 3 January 2027 at 8pm"
 ],
 [
-"kisa-milli-tren",
-"https://www.ekonomim.com/ekonomi/milli-hizli-tren-test-surecini-tamamladi-haberi-939989",
+"takvim-darts-wm",
+"https://cswdarts.co.uk/darts/world-darts-championship/2027/schedule",
+"YOK",
+"Third round: Sun 27 Dec to Tue 29 Dec"
+],
+[
+"takvim-quadrantids",
+"https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+"VAR",
+"predicting 3:30 UTC on January 4 for the peak"
+],
+[
+"takvim-quadrantids",
+"https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+"VAR",
+"produce over 100 meteors per hour"
+],
+[
+"takvim-quadrantids",
+"",
+"SAYI",
+"0430"
+],
+[
+"kisa-tr-epdk-2027",
+"https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"kisa-ibb-kripto",
-"https://www.medyascope.tv/2026/12/25/ibb-sorusturmasi-19-kisi-hakkinda-tutuklama-talebi/",
+"kisa-tr-fenomen-ceza",
+"https://www.ekonomim.com/gundem/rekabet-kurumu-harekete-gecti-32-fenomenlere-ortulu-reklam-cezasi-haberi-940045",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ],
 [
-"kisa-ai-saglik",
-"https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+"kisa-tr-uludag",
+"https://www.diken.com.tr/uludagda-telesiyej-arizasi-64-tatilci-kurtarildi/",
 "VAR",
-"Across 360 conversations"
+"64 tatilcinin tamamını kurtardı"
 ],
 [
-"kisa-ai-saglik",
-"https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+"kisa-tr-pendik",
+"https://www.ntv.com.tr/turkiye/pendikte-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-1757407",
 "VAR",
-"first responses were deemed safe by a panel of physicians 96%"
+"1'i ağır 4 kişi yaralandı"
 ],
 [
-"kisa-ai-saglik",
-"https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+"kisa-tr-pendik",
+"https://www.ntv.com.tr/turkiye/pendikte-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-1757407",
 "VAR",
-"abandoned their safe advice in 83% of conversations"
+"12 daire tahliye edildi"
 ],
 [
-"kisa-ai-yougov",
-"https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+"kisa-suriye-m4",
+"https://www.aa.com.tr/tr/dunya/suriyede-devrik-esed-rejiminin-bombalayarak-tahrip-ettigi-m4-karayolu-7-sene-sonra-yeniden-ulasima-acildi/4171643",
 "VAR",
-"between 62% and 80% across the surveyed countries"
+"M4 karayolu bugün yeniden ulaşıma açıldı"
 ],
 [
-"kisa-ai-yougov",
-"https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+"kisa-suriye-m4",
+"https://www.aa.com.tr/tr/dunya/suriyede-devrik-esed-rejiminin-bombalayarak-tahrip-ettigi-m4-karayolu-7-sene-sonra-yeniden-ulasima-acildi/4171643",
 "VAR",
-"backed by 54% to 61% of respondents"
-],
-[
-"kisa-brazil-yangin",
-"https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
-"VAR",
-"At least 14 people have been killed and eight others injured"
-],
-[
-"kisa-brazil-yangin",
-"https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
-"VAR",
-"town of Porto Belo"
-],
-[
-"kisa-brazil-yangin",
-"https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
-"VAR",
-"seven-day mourning period"
+"toplam 4 köprünün açılmasıyla"
 ],
 [
 "kisa-kuba-alzheimer",
-"https://www.evrensel.net/haber/6015692/hastaligin-ilerlemesini-durduruyor-kuba-da-alzheimer-icin-gelistirilen-ilaca-onay-verildi",
+"https://www.aa.com.tr/tr/dunya/kuba-alzheimer-icin-gelistirilen-ilaca-onay-verdi/4172065",
 "VAR",
-"Alzheimer için geliştirilen “NeuralCIM” adlı ilacın"
+"\"NeuralCIM\" adlı ilacın piyasaya sürülmesine onay verildiğini duyurdu"
 ],
 [
-"kisa-kuba-alzheimer",
-"https://www.evrensel.net/haber/6015692/hastaligin-ilerlemesini-durduruyor-kuba-da-alzheimer-icin-gelistirilen-ilaca-onay-verildi",
-"VAR",
-"hafif ve orta evrelerinin tedavisi için geliştirildi"
+"kisa-geely-12-uydu",
+"https://www.dunya.com/dunya/cinli-otomotiv-devi-geelyden-uzay-hamlesi-12-uydu-daha-firlatildi-haberi-852314",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
-"kisa-kuba-alzheimer",
-"https://www.evrensel.net/haber/6015692/hastaligin-ilerlemesini-durduruyor-kuba-da-alzheimer-icin-gelistirilen-ilaca-onay-verildi",
+"gh-or-tools",
+"https://github.com/google/or-tools",
 "VAR",
-"üçüncü aşama klinik araştırmanın sonuçlarının ardından"
+"Google's Operations Research tools:"
 ],
 [
-"kisa-electrolux-au",
-"https://www.aa.com.tr/en/asia-pacific/electrolux-detects-credit-card-skimming-attack-in-australia-after-nearly-4-months/4171976",
+"gh-open-code-review",
+"https://github.com/alibaba/open-code-review",
 "VAR",
-"affected five of its e-commerce websites in Australia"
+"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid"
 ],
 [
-"kisa-electrolux-au",
-"https://www.aa.com.tr/en/asia-pacific/electrolux-detects-credit-card-skimming-attack-in-australia-after-nearly-4-months/4171976",
+"gh-openui",
+"https://github.com/thesysdev/openui",
 "VAR",
-"between Sept. 1 and Dec. 25"
-],
-[
-"kisa-electrolux-au",
-"https://www.aa.com.tr/en/asia-pacific/electrolux-detects-credit-card-skimming-attack-in-australia-after-nearly-4-months/4171976",
-"VAR",
-"operating normally, including checkout and payment services"
-],
-[
-"kisa-singapur-nhg",
-"https://www.aa.com.tr/en/science-technology/data-of-11m-people-compromised-in-singapore-health-group-cyberattack/4170430",
-"VAR",
-"Personal data of around 1.1 million people were compromised"
-],
-[
-"kisa-singapur-nhg",
-"https://www.aa.com.tr/en/science-technology/data-of-11m-people-compromised-in-singapore-health-group-cyberattack/4170430",
-"VAR",
-"customer relationship management (CRM) system"
-],
-[
-"kisa-singapur-nhg",
-"https://www.aa.com.tr/en/science-technology/data-of-11m-people-compromised-in-singapore-health-group-cyberattack/4170430",
-"VAR",
-"Patient medical records, credit card details and banking information were not"
-],
-[
-"kisa-apollo8",
-"https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-"VAR",
-"Claude Opus 5.6 for space photos of nuclear tests"
-],
-[
-"kisa-apollo8",
-"https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-"VAR",
-"three-megaton hydrogen bomb above its Lop Nur test site"
-],
-[
-"kisa-apollo8",
-"https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-"VAR",
-"The timing, at least, does seem to check out"
-],
-[
-"kisa-abd-firtina",
-"https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-"VAR",
-"More than 230,000 homes and businesses were without power"
-],
-[
-"kisa-abd-firtina",
-"https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-"VAR",
-"more than 1,200 flights are delayed and 320 cancelled"
-],
-[
-"kisa-abd-kudus",
-"https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-"VAR",
-"19 Palestinian families"
-],
-[
-"kisa-abd-kudus",
-"https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-"VAR",
-"seized in 1950 under a controversial land law"
+"The Open Standard for Generative UI"
 ],
 [
 "gh-reverse-api-engineer",
@@ -2490,19 +1362,7 @@
 "gh-horizon",
 "https://github.com/Thysrael/Horizon",
 "VAR",
-"Your own AI-powered news radar. Generates daily"
-],
-[
-"gh-openui",
-"https://github.com/thesysdev/openui",
-"VAR",
-"The Open Standard for Generative UI"
-],
-[
-"gh-demolab",
-"https://github.com/google-gemini/demolab",
-"VAR",
-"Skills, prompts, and scripts used to build and"
+"📡 Your own AI-powered news radar. Generates daily"
 ],
 [
 "gh-future-agi",
@@ -2511,22 +1371,22 @@
 "Open-source, end-to-end platform for evaluating, observing, and improving"
 ],
 [
-"gh-open-code-review",
-"https://github.com/alibaba/open-code-review",
-"VAR",
-"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid"
-],
-[
-"gh-or-tools",
-"https://github.com/google/or-tools",
-"VAR",
-"Google's Operations Research tools:"
-],
-[
 "gh-astryx",
 "https://github.com/meta/astryx",
 "VAR",
 "An open source design system that's fully customizable"
+],
+[
+"gh-demolab",
+"https://github.com/google-gemini/demolab",
+"VAR",
+"Skills, prompts, and scripts used to build and"
+],
+[
+"film-die-odyssee",
+"https://www.justwatch.com/de/Film/the-odyssey-2026",
+"VAR",
+"Die Odyssee"
 ],
 [
 "film-you-can-see-everything",
@@ -2545,12 +1405,6 @@
 "https://www.justwatch.com/de/Film/Dune-Part-Two",
 "VAR",
 "Dune: Part Two"
-],
-[
-"film-die-odyssee",
-"https://www.justwatch.com/de/Film/the-odyssey-2026",
-"VAR",
-"Die Odyssee"
 ],
 [
 "film-kevin-allein-zu-haus",
@@ -2583,28 +1437,16 @@
 "The Rookie"
 ],
 [
-"dizi-from",
-"https://www.justwatch.com/de/Serie/From",
+"dizi-tulsa-king",
+"https://www.justwatch.com/de/Serie/Tulsa-King",
 "VAR",
-"From"
+"Tulsa King"
 ],
 [
 "dizi-nocturne",
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
-],
-[
-"manset:istanbula-yilbasinda-kar-yagacak-mi-akom",
-"https://www.dunya.com/gundem/istanbula-yilbasinda-kar-yagacak-mi-akomdan-2027ye-ilk-uyari-geldi-haberi-852294",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
-],
-[
-"manset:genc-is-insanlarindan-abye-made-with-eur",
-"https://www.dunya.com/ekonomi/genc-is-insanlarindan-abye-made-with-europe-cagrisi-turkiyeyi-dislamak-iki-tarafa-da-kaybettirir-haberi-852285",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
 ]
 ]
 }
