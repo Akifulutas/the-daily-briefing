@@ -449,20 +449,30 @@ def ekran_oku():
     try:
         with open("ekran.json",encoding="utf8") as f:return json.load(f)
     except (OSError,ValueError):return {}
-# mydealz: sitenin herkese acik "hot" akisi. Yalniz akis okunur, ilan sayfalari acilmaz (site AI botlarina kapali). Liste ekran.json icinde
-# durur: taslak dalindaki eski topla.yml yalniz bildigi dosyalari 'veri' dalina yazar.
-AYLIK=re.compile(r"\bÜF\b|Leasing|WLTP|Kredit|Girokonto|Tagesgeld|Depot|Prämie|Tarif|Vertrag|\bGB (?:LTE|5G)|mtl|(?:/|pro|im) ?Monat|Fehler|FSK ?18|Casino|Tipico|Wett|Sexspiel|Vibrator|Zigar|Tabak|Vape|Whisk|Vodka|\bGin\b|\bRum\b",re.I)      # fiyati tek basina yaniltan veya sayfaya uymayan ilan
+# mydealz: sitenin herkese acik akislari (genel "hot" ve konu akislari). Yalniz akis okunur, ilan sayfalari acilmaz (site AI botlarina kapali).
+# Liste ekran.json icinde durur: taslak dalindaki eski topla.yml yalniz bildigi dosyalari 'veri' dalina yazar.
+MYD=("hot","gruppe/elektronik-hot","gruppe/reisen-hot","gruppe/telefon-internet-hot","gruppe/gaming-hot")
+UYMAZ=re.compile(r"\bÜF\b|Leasing|WLTP|Kredit|Girokonto|Tagesgeld|Depot|Prämie|Fehler|FSK ?18|Casino|Tipico|Wett|Glücksrad|Sexspiel|Vibrator|Zigar|Tabak|Vape|Whisk|Vodka|\bGin\b|\bRum\b|\bLokal\b",re.I)      # sayfaya uymayan ilan
+AYLIK=re.compile(r"Tarif|Vertrag|\bGB (?:LTE|5G)|mtl|(?:/|pro|im) ?Monat|€/M\b",re.I)      # aylik odeme: yalniz SIM kart ve internet ilaninda kalir
+CIHAZLI=re.compile(r"iPhone|iPad|Galaxy|Pixel|Xiaomi|Switch|PlayStation|\bPS5|Xbox|Watch|MacBook|GigaKombi",re.I)      # cihazli sozlesmede fiyat toplam tutardir, yaniltir
 def mydealz():
-    try:b=get("https://www.mydealz.de/rss/hot",20)
-    except Exception as e:print("mydealz alinamadi, onceki liste kalir:",str(e)[:60]);return
-    E=ekran_oku();L={x["url"]:x for x in (E.get("firsat") or {}).get("liste",[]) if when(x["tarih"]) and when(x["tarih"])>NOW-H(hours=30)};n=0
-    for x in re.findall(r"(?s)<item>.*?</item>",b):
-        m=re.search(r'<pepper:merchant([^>]*)',x);a=lambda k:html.unescape((re.search(k+r'="([^"]*)"',m[1]) or ["",""])[1]).strip();t=re.match(r"(-?\d+)° - (.+)",html.unescape(re.sub(r"<!\[CDATA\[|\]\]>","",tag(x,"title"))).strip());d=when(tag(x,"pubDate"))
-        if not(m and t and d and a("price") and a("name")):continue
-        n+=1;ad=" ".join(t[2].split());u=temiz(tag(x,"link"));L.pop(u,None)
-        if d>NOW-H(hours=30) and not AYLIK.search(ad):L[u]=dict(ad=ad[:160],fiyat=a("price"),yer=a("name"),derece=int(t[1]),tarih=d.isoformat(),url=u)
-    if not n:print("mydealz bicimi degismis olabilir, onceki liste kalir");return
-    E["firsat"]=dict(alindi=D.now(B).isoformat()[:16],liste=sorted(L.values(),key=lambda x:-x["derece"])[:40])
+    E=ekran_oku();L={x["url"]:x for x in (E.get("firsat") or {}).get("liste",[])};n=0
+    for ak in MYD:
+        try:b=get("https://www.mydealz.de/rss/"+ak,12)
+        except Exception as e:print("mydealz",ak,"alinamadi:",str(e)[:60]);continue
+        for sira,x in enumerate(re.findall(r"(?s)<item>.*?</item>",b)):
+            m=re.search(r'<pepper:merchant([^>]*)',x);a=lambda k:html.unescape((re.search(k+r'="([^"]*)"',m[1] if m else "") or ["",""])[1]).strip();d=when(tag(x,"pubDate"));k=tag(x,"category");u=temiz(tag(x,"link"))
+            t=re.match(r"(?:(-?\d+)° - )?(.+)",tag(x,"title"))
+            if not(t and d and u):continue
+            n+=1;ad=t[2];sim=k.startswith("Telefon");eski=L.pop(u,{});yer=a("name")
+            tur="sim" if sim else "tatil" if "Reisen" in k else "teknoloji" if k=="Elektronik" else "amazon" if yer.startswith("Amazon") else "diger"
+            if d<NOW-H(days=7) or UYMAZ.search(ad) or (CIHAZLI if sim else AYLIK).search(ad) or not(a("price") or sim and "€" in ad):continue
+            der=int(t[1]) if t[1] else eski.get("derece")
+            L[u]=dict(ad=ad[:200],fiyat="" if sim and "€" in ad else a("price"),yer=yer,tur=tur,derece=der,puan=max(der or 0,250-6*sira if ak!="hot" else 0),tarih=d.isoformat(),goruldu=NOW.isoformat(),url=u)
+    if not n:print("mydealz okunamadi, onceki liste kalir");return
+    # Bir gundur hicbir akista gorunmeyen ilan bitmis sayilir; haftanin ilanlari akista kaldikca durur.
+    L=[x for x in L.values() if x.get("goruldu") and when(x["goruldu"])>NOW-H(hours=24)]
+    E["firsat"]=dict(alindi=D.now(B).isoformat()[:16],liste=sorted(L,key=lambda x:-x["puan"])[:120])
     json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"MYDEALZ {n} ilan okundu, {len(L)} uygun")
 def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin

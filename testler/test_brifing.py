@@ -2,7 +2,7 @@
 Uzak depo gecici bir ciplak depodur; canli dallara hicbir sey yazilmaz."""
 import contextlib, io, json, os, subprocess, sys, tempfile, unittest
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta
 from unittest import mock
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -185,21 +185,29 @@ class YeniBolumler(unittest.TestCase):
         s.assertNotIn("b-eylem", S.uret(dict(tarih=GUN, ozet=[], haberler=[haber(0)]), {}, "20:00"))       # bos bolum gorunmez
 
     def test_mydealz_akisi(s):
-        o = lambda t, f, y, u, d="Mon, 28 Dec 2026 17:00:00 +0100": f'<item><pepper:merchant name="{y}" price="{f}"/><title><![CDATA[{t}]]></title><link>https://www.mydealz.de/deals/{u}?utm_source=rss</link><pubDate>{d}</pubDate></item>'
-        akis = o("150° - Chips & Dip", "0,89€", "ALDI SÜD", "a") + o("900° - Kopfhörer A & B", "49€", "Shop", "b") + o("500° - BMW 540d | 1.499€ ÜF", "299€", "BMW", "c") + o("300° - Alt", "1€", "S", "d", "Fri, 25 Dec 2026 10:00:00 +0100") + o("200° - Preislos", "", "S", "e") + o("60° - Lauwarmware", "2€", "S", "f")
-        dz = os.getcwd()
+        def o(t, f, y, u, k="Kultur & Freizeit", g=28): return f'<item><category><![CDATA[{k}]]></category><pepper:merchant name="{y}" price="{f}"/><title><![CDATA[{t}]]></title><link>https://www.mydealz.de/deals/{u}?utm_source=rss</link><pubDate>{g} Dec 2026 17:00:00 +0100</pubDate></item>'
+        A = {"hot": o("150° - Chips & Dip", "0,89€", "ALDI", "chips") + o("900° - Kopfhörer A & B", "49€", "Shop", "kopf", "Elektronik") + o("500° - BMW | 1.499€ ÜF", "299€", "BMW", "bmw") + o("200° - Preislos", "", "S", "preislos") + o("300° - Strom Tarif", "9€", "S", "strom") + o("60° - Lauwarmware", "2€", "S", "lau"),
+             "gruppe/reisen-hot": o("Prag 2 Nächte", "198€", "Hotel", "prag", "Urlaub & Reisen", 23) + o("Alte Reise", "1€", "S", "alt", "Urlaub & Reisen", 20),
+             "gruppe/telefon-internet-hot": o("20 GB 5G Tarif für 5,99€ mtl.", "143€", "O2", "sim", "Telefon- & Internet-Verträge") + o("iPhone 18 mit Vertrag", "1.333€", "V", "iph", "Telefon- & Internet-Verträge")}
+        def al(u, *a):
+            if u.split("/rss/")[1] not in A: raise OSError("404")
+            return A[u.split("/rss/")[1]]
+        dz = os.getcwd(); an = datetime.fromisoformat(GUN + "T18:00+00:00"); kim = lambda E: {x["url"].split("/")[-1] for x in E["firsat"]["liste"]}
         with tempfile.TemporaryDirectory() as g:
             os.chdir(g)
             try:
-                with open("ekran.json", "w") as f: json.dump(dict(film=[1]), f)
-                an = datetime.fromisoformat(GUN + "T18:00+00:00")
-                with mock.patch.object(T, "get", lambda *a: akis), mock.patch.object(T, "NOW", an): sessiz(T.mydealz)
-                E = T.ekran_oku(); s.assertEqual(E["film"], [1]); s.assertEqual([x["url"][-1] for x in E["firsat"]["liste"]], ["b", "a", "f"])
+                with open("ekran.json", "w") as f: json.dump(dict(film=[1], firsat=dict(alindi="x", liste=[dict(ad="eski kayit", url="u", derece=5, tarih=GUN)])), f)
+                with mock.patch.object(T, "get", al), mock.patch.object(T, "NOW", an): sessiz(T.mydealz)
+                E = T.ekran_oku(); s.assertEqual(E["film"], [1]); s.assertEqual(kim(E), {"chips", "kopf", "lau", "prag", "sim"})
                 with mock.patch.object(T, "get", lambda *a: "<html>"): sessiz(T.mydealz)
                 s.assertEqual(T.ekran_oku(), E)
+                del A["hot"]
+                with mock.patch.object(T, "get", al), mock.patch.object(T, "NOW", an + timedelta(hours=25)): sessiz(T.mydealz)
+                s.assertEqual(kim(T.ekran_oku()), {"prag", "sim"})        # akista kalan durur, kaybolan duser
             finally: os.chdir(dz)
         P = dict(firsat=dict(E["firsat"], alindi=GUN + "T18:00")); I = dict(tarih=GUN, ozet=[], haberler=[haber(0)]); t = S.uret(I, P, "20:00")
-        s.assertIn("Kopfhörer A &amp; B", t); s.assertIn("mydealz 900°", t); s.assertNotIn("Lauwarmware", t); s.assertIn("mydealz-Community", t)
+        y = [t.index(x) for x in ("Kopfhörer A &amp; B", "Prag 2", "20 GB 5G", "Chips &amp; Dip")]; s.assertEqual(y, sorted(y))
+        s.assertIn("mydealz 900°", t); s.assertNotIn("Lauwarmware", t); s.assertNotIn("143€", t); s.assertIn("mydealz-Community", t)
         s.assertNotIn("b-firsat", S.uret(I, dict(firsat=dict(E["firsat"], alindi="2026-12-20T18:00")), "20:00"))
 
     def test_eylem_tarihi_denetlenir(s):

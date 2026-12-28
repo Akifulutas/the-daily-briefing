@@ -13,12 +13,8 @@ jobs:
       - uses: actions/checkout@v5
       - run: |
           python3 - <<'PY'
-          import sys,re,time; sys.path.insert(0,"araclar"); import topla as T
-          B="https://www.mydealz.de/rss/"
-          for u in ("hot","hot?page=2","gruppe/elektronik","gruppe/elektronik-hot","gruppe/reisen","gruppe/urlaub-reisen","gruppe/handyvertraege","gruppe/telefon-internet","gruppe/lebensmittel-haushalt","gruppe/amazon","highlights","top"):
-              time.sleep(1)
-              try: b=T.get(B+u,15)
-              except Exception as e: print("##",u,"HATA",str(e)[:60]); continue
-              I=re.findall(r"(?s)<item>.*?</item>",b); print("##",u,len(I),"madde")
-              for x in I[:30 if u=="hot" else 6]: print("  ",T.tag(x,"pubDate")[5:22],"|",T.tag(x,"category"),"|",(re.search(r'price="([^"]*)',x) or [0,"-"])[1],"|",T.tag(x,"title")[:95])
+          import sys; sys.path.insert(0,"araclar"); import topla as T, uret as S
+          T.mydealz(); E=T.ekran_oku(); L=E["firsat"]["liste"]
+          for x in S.firsatlar(dict(tarih=T.D.now(T.B).date().isoformat()),E): print("SEC",x["tur"],x["tarih"][5:10],x["derece"],x["puan"],x["fiyat"],"|",x["yer"],"|",x["ad"][:130])
+          import collections; print(collections.Counter((x["tur"],x["tarih"][:10]) for x in L))
           PY

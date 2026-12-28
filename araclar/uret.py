@@ -638,18 +638,27 @@ def tamamla(I, P):
     Y = yayin_say(L, P); return dict(I, haberler=[dict(h, _onem=onem(h, Y[h["id"]], I)) for h in L])
 
 
+FIRSAT = 15      # mydealz listesinde en cok ilan
+
+
 def firsatlar(I, P):
-    """mydealz akisindaki en cok oy alan ilanlar; ajan yazmaz. Bir gunden eski liste gosterilmez."""
+    """mydealz akislarindan gunun ve haftanin one cikanlari; ajan yazmaz. Turler donusumlu gelir. Bir gunden eski liste gosterilmez."""
     F = P.get("firsat") or {}
     try: taze = 0 <= (gunler(I["tarih"]) - gunler(F["alindi"][:10])).days <= 1
     except (KeyError, ValueError): return []
-    return [x for x in F.get("liste", []) if x["derece"] >= 100][:10] if taze else []
+    if not taze: return []
+    K = {t: [] for t in ("teknoloji", "tatil", "sim", "amazon", "diger")}
+    for x in F.get("liste", []):
+        if x.get("puan", x.get("derece") or 0) >= 100: K[x.get("tur", "diger")].append(x)
+    return [K[t][i] for i in range(FIRSAT) for t in K if i < len(K[t])][:FIRSAT]
 
 
 def firsat_html(L, F, M):
     if not L: return ""
-    s = F["alindi"][11:]; o = [M.ic("fr-not", (f"mydealz topluluğunun en çok oyladığı ilanlar. Fiyatlar {s} itibarıyladır, bitmiş veya değişmiş olabilir.", f"Von der mydealz-Community am höchsten bewertete Angebote. Preise Stand {s} Uhr, können abgelaufen oder geändert sein.", f"Deals rated highest by the mydealz community. Prices as of {s}; they may have ended or changed."), "p", "firsat-not")]
-    for i, x in enumerate(L): o.append(f'<div class="haber kucuk{"" if i < BASIC else " pro"}"><div class="tek"><p lang="de"><strong>{esc(x["fiyat"])}</strong> · {esc(x["ad"])} · {esc(x["yer"])} <a href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">mydealz {x["derece"]}°</a></p></div></div>')
+    s = F["alindi"][11:]; o = [M.ic("fr-not", (f"mydealz topluluğunun öne çıkardığı ilanlar. Fiyatlar {s} itibarıyladır, bitmiş veya değişmiş olabilir.", f"Angebote, die bei der mydealz-Community gut ankommen. Preise Stand {s} Uhr, können abgelaufen oder geändert sein.", f"Deals popular with the mydealz community. Prices as of {s}; they may have ended or changed."), "p", "firsat-not")]
+    for i, x in enumerate(L):
+        f = f'<strong>{esc(x["fiyat"])}</strong> · ' if x["fiyat"] else ""; y = f' · {esc(x["yer"])}' if x["yer"] else ""; d = f' {x["derece"]}°' if x.get("derece") else ""
+        o.append(f'<div class="haber kucuk{"" if i < BASIC else " pro"}"><div class="tek"><p lang="de">{f}{esc(x["ad"])}{y} <a href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">mydealz{d}</a></p></div></div>')
     return "".join(o) + "\n"
 
 
