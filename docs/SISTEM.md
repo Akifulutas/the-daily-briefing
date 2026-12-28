@@ -1,10 +1,10 @@
-# Sistem Mimarisi ve Sıfırdan Yeniden Kurulum Rehberi (v6.8)
+# Sistem Mimarisi ve Sıfırdan Yeniden Kurulum Rehberi (v6.9)
 
 Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, dosya ve dal haritasını, veri şemalarını, algoritmalarını, GitHub dışındaki zamanlanmış görev ayarlarını ve sıfırdan yeniden kurulum adımlarını tek yerde toplar. Amaç: **yalnız bu GitHub reposu verilen bir yapay zekâ veya geliştirici**, hiçbir gizli varsayıma gerek kalmadan tüm sistemi eksiksiz anlayıp yeniden kurabilsin.
 
 > **Önemli ayrım:** Günlük haber üretiminde ajan bu dosyayı okumaz; yalnız `AGENTS.md` → `python3 araclar/brifing.py basla A|B` → gerekirse `The-Daily-Briefing.md` sırasını izler. Bu belge insan ve sistem mühendisliği/yeniden kurulum içindir.
 >
-> **Son doğrulama:** 28 Aralık 2026 (`main` commit `aab9090`, sürüm **6.8**).
+> **Son doğrulama:** 28 Aralık 2026 (sürüm **6.9**; ölçümler `main` commit `aab9090` anındandır).
 
 ---
 
@@ -83,7 +83,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 .
 ├── AGENTS.md                     # Bu repoyu açan her ajan için kısa giriş kuralı
 ├── README.md                     # Genel tanıtım, diyagram, saat tablosu
-├── The-Daily-Briefing.md         # v6.8 günlük yayın ve editöryel üretim talimatı
+├── The-Daily-Briefing.md         # v6.9 günlük yayın ve editöryel üretim talimatı
 ├── .gitignore                    # calisma/, __pycache__/, *.pyc
 ├── .github/workflows/
 │   ├── topla.yml                 # Saatte bir (17 * * * *) + main/taslak tetikli toplayıcı
@@ -98,6 +98,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 │   ├── sablon.html               # 593 satır — CSS tasarım sistemi + çevrimdışı JS
 │   ├── ornekler.json             # 22 örnek (20 görsel türü; harita için 3 çeşitleme)
 │   └── dunya.json                # 756.420 bayt — Natural Earth 1:50m TopoJSON (241 ülke/bölge)
+├── testler/test_brifing.py       # Ağsız uçtan uca hat ve denetim testleri
 └── docs/
     ├── SISTEM.md                 # Bu belge: tam teknik mimari ve sıfırdan kurulum
     ├── OPERASYON.md              # Kurulum, zamanlama, komutlar, sorun giderme özeti
@@ -237,7 +238,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 - `haberler` + `ek_haber(I)` (`lab`, `hn`, `manset`) içindeki tüm benzersiz URL'leri `ThreadPoolExecutor(10)` ile 25 sn zaman aşımıyla açar.
 - Açılamayan URL için `calisma/sayfalar/<sha1[:12]>.txt` yedeğine bakar.
 - Ürettiği durum kodları: `OLU` (HTTP 404/410), `ACILAMADI`, `ILGISIZ`, `ESKI` (`ay`/`ekran`/`github`/`takvim`/`radar` hariç: `hafta` >9 gün, diğerleri >4 gün), `VAR` (kanıt alıntısı sayfada bulundu), `YOK` (bulunamadı), `SAYI` (≥2 haneli sayı kaynak metninde + `turkce_sayi()` dönüşümünde yok).
-- `imza(I, K)`: `sha1` ilk 16 hex karakteri (`id`, `tr`, `kaynak`, `gorseller`, `kanit.tsv`).
+- `imza(I, K)`: `sha1` ilk 16 hex karakteri (`id`, `tr`, `kaynak`, `gorseller`, `kanit.tsv`). Kanıtı olmayan kimlikler ve `#` satırları sayılmaz; `dogrula` komutu imzayı doğrulamadan önce hesaplar.
 
 **Bölüm 2 — `denetle(I, P, K, D, olaylar)` (ağsız; `HATA` yayını durdurur):**
 
@@ -495,6 +496,19 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 | 2026-12-24 | `e92d080` | **6.6:** her şey açık (katlama yok), kısa haberler ülkelerin sonunda, takvim en değerli olayları arar |
 | 2026-12-24 | `5f31daf` | **6.7:** **Basic/Pro** görünümü, dünya simgesi dil penceresi, önem puanı sıralaması |
 | 2026-12-25 | `aab9090` | **6.8:** kaynak her haberde bir kez, görselin içinde kaynak yazmaz |
+| 2026-12-28 | | **6.9:** kaynak doğrulaması sonucu ajana gerçekten ulaşır; testler; ayrıntı Bölüm 9.3 |
+
+### 9.3 Sürüm 6.9'da düzeltilen hatalar
+
+1. **Doğrulama sonucu hiç kullanılmıyordu.** `dogrula()` kanıtı olmayan kimlikleri okurken `defaultdict`'e boş anahtar ekliyor, imza ondan sonra hesaplanıyordu. 24–28 Aralık arasındaki 29 doğrulamanın 28'inde Actions ile ajanın imzası farklıydı: ajan her denetimde 8 dakika bekledi, sonucu alamadı, `YOK`/`SAYI` hataları görülmeden yayın yapıldı.
+2. **Doğrulama işi tetiklenmeyebiliyordu.** Bekçi aynı içeriği `[skip ci]` ile az önce yazdıysa `denetim` kaydı yalnız `durum.json`'u değiştiriyordu. Artık `denetim` kaydı uzaktaki `kanit.tsv`'ye `# denetim ...` satırı ekler.
+3. **Sıradaki tam sayının yerine kısa sayı çıkabiliyordu.** Ajan `yayinla` sonrası düzeltmeye dönüp yarıda kalırsa artık `hazir.html` yayımlanır.
+4. **Kısa sayı** `hesap` alanındaki sayıları hata sayıp maddeyi atıyordu.
+5. **`kriz` iki kaynak kuralı** alan adına bakıyordu; artık yayın grubuna bakar (`sahip()`: tagesschau ile WDR, `aa.com.tr` ile `www.aa.com.tr` tek kaynaktır).
+6. **Süzgeçler:** `NFL` “Inflation”, `Promi` “prominent” içinde eşleşiyordu; “son dakika” ve “Liveblog” büyük olayları gizliyordu; `deal` geçen her teknoloji haberi alışveriş sanılıp atılıyordu.
+7. **Çökmeler:** eksik alan, sıfıra bölme (`degisim`, `ilerleme`) ve düz `cizgi` serisi artık çökme yerine madde adıyla `HATA` verir veya çizilir.
+8. **Kısmi ağ:** `ag()` dört adresten en az üçü açılmadıkça ağı kapalı sayar; tek açık site yüzünden hazır veri ezilmez.
+9. **Açık sayfa,** aynı saatli tam sayı kısa sayının yerine geçince kendini yeniler.
 
 ---
 
@@ -504,5 +518,5 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 2. **`docs/SISTEM.md`** (bu dosya) — mimari, dallar, şemalar, ortam kısıtları, harici trigger'lar ve pürüzler.
 3. `docs/OPERASYON.md` — görev metinleri, komut özeti, sorun giderme.
 4. `docs/TASARIM.md` — görsel ilkeler ve eski v4.6 sanat yönetimi arşivi.
-5. `The-Daily-Briefing.md` — v6.8 editöryel ve doğrulama kuralları.
+5. `The-Daily-Briefing.md` — v6.9 editöryel ve doğrulama kuralları.
 6. Kod: `araclar/brifing.py` → `araclar/topla.py` → `araclar/denetim.py` → `araclar/uret.py` → `sablon/sablon.html` → `.github/workflows/*.yml`.

@@ -198,7 +198,7 @@ def g_pay(g, M, a):
 def _guzel(lo, hi):
     ham = (hi - lo) / 3 or abs(hi) / 3 or 1; u = 10 ** math.floor(math.log10(ham)); ad = next(k * u for k in (1, 2, 2.5, 5, 10) if k * u >= ham)
     b = math.floor(lo / ad) * ad; o = [b]
-    while o[-1] < hi - ad * 1e-9: o.append(round(o[-1] + ad, 10))
+    while o[-1] < hi - ad * 1e-9 or len(o) < 2: o.append(round(o[-1] + ad, 10))       # duz seride de en az iki cizgi
     return o
 
 
@@ -584,7 +584,8 @@ def hn_satirlari(I, P):
     return sorted((r for r in R if not dolu & {r[0]["url"], *r[0]["benzer"]}), key=lambda r: -r[0]["puan"])
 
 
-ATLA = re.compile(r"yaralı|yaralan|cinayet|öldürdü|ölü bulun|kaza(sı|da)?\b|göçük|cenaze|tutuklan|gözaltı|burç|Horoskop|horoscope|altın fiyat|Goldpreis|gram altın|TOTO|Lotto|çekiliş|Unfall|Messer|tödlich verletzt|transfer|Trabzonspor|Galatasaray|Fenerbahçe|Beşiktaş|Bundesliga|Premier League|NFL|NBA|boşanma|magazin|Promi|Royals|Borsa İstanbul güne|güne (yükseliş|düşüş)|hava durumu|Wetter:|stocks (open|close)|Dax (startet|schließt)|benzine zam|kaç TL|kaç lira|ne kadar oldu|son dakika|canlı|Darts|Aktuelles zum|çöktü mü|cansız beden|göçmen operasyon|yakalandı|Leiche|aus dem? \w+ Stock|LIVE|Newsblog|Liveblog", re.I)
+# Yalniz konu eler; "canli", "liveblog", "son dakika" gibi bicim etiketleri buyuk olaylarda da bulunur, elenmez. Kisa sozcukler \b ister: "Inflation" icinde NFL vardir.
+ATLA = re.compile(r"yaralı|yaralan|cinayet|öldürdü|ölü bulun|\bkaza(sı|da)?\b|göçük|cenaze|tutuklan|gözaltı|\bburç(lar)?\b|Horoskop|horoscope|altın fiyat|Goldpreis|gram altın|\bTOTO\b|\bLotto\b|çekiliş|\bUnfall\b|\bMesser|tödlich verletzt|\btransferi\b|\bTransfermarkt|Trabzonspor|Galatasaray|Fenerbahçe|Beşiktaş|Bundesliga|Premier League|\bNFL\b|\bNBA\b|boşanma|\bmagazin\b|\bPromis?\b|\bRoyals\b|Borsa İstanbul güne|güne (yükseliş|düşüş)|hava durumu|Wetter:|stocks (open|close)|\bDax (startet|schließt)|benzine zam|kaç TL|kaç lira|ne kadar oldu|\bDarts\b|Aktuelles zum|çöktü mü|cansız beden|göçmen operasyon|yakalandı|\bLeiche|aus dem? \w+ Stock", re.I)
 MASA = {"DUNYA": 0, "EKO": 0, "DE": 1, "NRW": 1, "TR": 2, "AI": 3, "TEK": 3, "TEKNO": 3, "BILIM": 3, "MUH": 3, "HAK": 1}
 def mansetler(I, P):
     """En az uc yayinin verdigi ama sayida islenmeyen olaylar: yalniz denetim ve iskelet icin. Ajan sayfayi acip cumlesini yazmadikca hicbiri sayfaya girmez."""

@@ -1,0 +1,141 @@
+"""Hatti ag ve GitHub olmadan sinar: python3 -m unittest discover -s testler
+Uzak depo gecici bir ciplak depodur; canli dallara hicbir sey yazilmaz."""
+import contextlib, io, json, os, subprocess, sys, tempfile, unittest
+from collections import defaultdict
+from datetime import datetime
+from unittest import mock
+
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GECICI = tempfile.TemporaryDirectory()
+os.environ.update(BRIFING_CALISMA=os.path.join(GECICI.name, "calisma"), BRIFING_REPO="file://" + os.path.join(GECICI.name, "uzak.git"),
+                  GIT_CONFIG_GLOBAL="/dev/null", GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@example.invalid", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@example.invalid")
+sys.path.insert(0, os.path.join(KOK, "araclar"))
+import brifing as B, denetim as N, topla as T, uret as S
+
+GUN = "2026-12-28"
+def saat(s): return lambda: datetime.fromisoformat(f"{GUN}T{s}").replace(tzinfo=T.B)
+def sessiz(f, *a, **k):
+    c = io.StringIO()
+    with contextlib.redirect_stdout(c): r = f(*a, **k)
+    return r, c.getvalue()
+
+
+def haber(i, bolum="kriz", **ek):
+    u = [f"https://a{i}.example/haber", f"https://b{i}.example/haber"]
+    return dict(id=f"h{i}", bolum=bolum, yer="dunya", tr=[f"Kurul bugün {100 + i} yeni istasyon için ortak karar aldı.", "Bu karar ile bölgedeki hat uzuyor ve yolcular daha kısa sürede şehre ulaşıyor; çalışmalar bu yıl başlıyor, ilk bölüm için tarih daha sonra duyurulacak."],
+                de=[f"Der Rat hat heute {100 + i} neue Stationen beschlossen.", "Die Strecke wird länger und die Fahrt in die Stadt ist kürzer; der Bau beginnt noch in diesem Jahr."],
+                en=[f"The council approved {100 + i} new stations today.", "The line is longer and the trip to the city is shorter; work starts this year."], kaynak=[["Bir", u[0]], ["Iki", u[1]]], **ek)
+
+
+def sayi(n=12):
+    L = [haber(i, "kriz" if i < 4 else "dunya") for i in range(n)]
+    K = "".join(f"{h['id']}\t{u}\tcouncil approved {100 + i} new stations\n" for i, h in enumerate(L) for _, u in h["kaynak"])
+    return dict(tarih=GUN, ozet=[dict(haber=f"h{i}", etiket=["Konu", "Thema", "Topic"], metin=["Kısa metin", "Kurzer Text", "Short text"]) for i in (1, 2)], haberler=L), K
+
+
+def sayfa(u, *a, **k):      # kaynak sitelerin yerine gecer
+    if "example/haber" not in u: raise OSError("ag kapali")
+    i = int(u.split("//")[1].split(".")[0][1:]); return f"<title>New stations council line</title><p>The council approved {100 + i} new stations for the city line.</p>"
+
+
+class Hat(unittest.TestCase):
+    """basla -> denetle -> yayinla -> saatinde, gercek git ile"""
+    def setUp(s):
+        g = GECICI.name; subprocess.run(f"rm -rf {g}/uzak.git {g}/calisma {g}/ilk", shell=True, check=True)
+        subprocess.run(f"""set -e; git init -q --bare -b main {g}/uzak.git; git init -q -b main {g}/ilk; cd {g}/ilk; echo x > oku; git add -A; git commit -qm ilk
+            git push -q {g}/uzak.git HEAD:main HEAD:gh-pages; git checkout -q --orphan veri; echo '{{"alindi":"{GUN}T18:59","satir":{{"EURUSD":{{"tarih":"{GUN}","saat":"28.12 18:59","deger":1.07,"birim":"USD","gun":0.1,"hafta":0.2,"ay":0.3,"seri":[1,2,3,4,5]}}}}}}' > piyasa.json; echo {GUN}T17:59:00+00:00 > zaman.txt; echo ok > topla_out.txt; git add -A; git commit -qm veri; git push -q {g}/uzak.git veri""", shell=True, check=True)
+        s.dizin = os.getcwd(); os.makedirs(B.CAL); os.chdir(B.CAL)
+        s.yama = [mock.patch.object(T, "ag", lambda: False), mock.patch.object(T, "get", sayfa), mock.patch.object(B, "_bekci_ac", lambda: None), mock.patch.object(B, "_veri_bekle", lambda: None), mock.patch.object(B, "simdi", saat("19:00"))]
+        for y in s.yama: y.start()
+
+    def tearDown(s):
+        for y in reversed(s.yama): y.stop()
+        os.chdir(s.dizin)
+
+    def yaz(s, I, K):
+        with open("icerik.json", "w", encoding="utf8") as f: json.dump(I, f)
+        with open("kanit.tsv", "w", encoding="utf8") as f: f.write(K)
+
+    def uzak(s, *a): return subprocess.run(["git", "-C", os.path.join(GECICI.name, "uzak.git"), *a], capture_output=True, text=True).stdout
+
+    def test_dogrulama_isi_ayni_icerikte_de_tetiklenir(s):
+        sessiz(B.basla, "A"); I, K = sayi(); s.yaz(I, K); d = N.oku("durum.json"); B.yaz_durum(d["hesap"], "yazim")
+        B.gonder("Taslak: kendiliginden [skip ci]"); sessiz(B.kaydet, "denetim")      # bekci ayni icerigi az once yazdi
+        dosya = s.uzak("show", "--name-only", "--format=", "taslak").split(); s.assertIn("taslak/kanit.tsv", dosya)
+        with open("uzak.tsv", "w", encoding="utf8") as f: f.write(s.uzak("show", "taslak:taslak/kanit.tsv"))
+        s.assertEqual(N.imza(I, N.kanitlar("uzak.tsv")), N.imza(I, N.kanitlar()))       # isaret satiri kanit sayilmaz
+
+    def sirala(s):
+        sessiz(B.basla, "A"); I, K = sayi(); s.yaz(I, K)
+        with mock.patch.object(B, "_sonuc", lambda I, K: N.dogrula(I, K)): _, c = sessiz(B.yayinla)
+        s.assertIn("HAZIR", c); s.assertIn("0 hata", c)
+
+    def yayin(s):
+        with mock.patch.object(B, "simdi", saat("19:59:20")), mock.patch.object(B.time, "sleep", lambda n: None): return sessiz(B.saatinde)[1]
+
+    def test_tam_sayi(s):
+        s.sirala(); s.assertIn("tam sayi", s.yayin())
+        s.assertIn(f"archive/Briefing-{GUN}-2000.html", s.uzak("ls-tree", "-r", "--name-only", "gh-pages")); s.assertIn(f'name="sayi" content="{GUN}T20:00"', s.uzak("show", "gh-pages:index.html"))
+        with s.assertRaises(SystemExit) as x: sessiz(B.basla, "B")
+        s.assertEqual(x.exception.code, 10)
+
+    def test_duzeltme_yarida_kalirsa_siradaki_tam_sayi_cikar(s):
+        s.sirala(); sessiz(B.kaydet, "denetim"); c = s.yayin(); s.assertIn("tam sayi", c); s.assertNotIn("(ara)", s.uzak("log", "-1", "--format=%s", "gh-pages"))
+
+    def test_yarim_taslaktan_kisa_sayi(s):
+        sessiz(B.basla, "A"); I, K = sayi(); I["haberler"][5]["tr"][0] = "Kurul bugün 987 yeni istasyon için ortak karar aldı."      # sayfada olmayan sayi
+        I["haberler"][6]["tr"][0] = "Kurul bugün 654 yeni istasyon için ortak karar aldı."; I["haberler"][6]["hesap"] = ["654"]; s.yaz(I, K); sessiz(B.kaydet, "yazim")
+        c = s.yayin(); s.assertIn("11/12 madde dogrulandi", c); h = s.uzak("show", "gh-pages:index.html"); s.assertIn("data-kisa", h); s.assertNotIn("987", h); s.assertIn("654", h)
+        s.assertNotIn("archive/", s.uzak("ls-tree", "-r", "--name-only", "gh-pages"))
+
+    def test_ikinci_hesap_bekler(s):
+        sessiz(B.basla, "A")
+        with s.assertRaises(SystemExit) as x: sessiz(B.basla, "B")
+        s.assertEqual(x.exception.code, 11)
+
+
+class Denetim(unittest.TestCase):
+    def denet(s, *L):
+        with mock.patch.object(N, "datetime", mock.Mock(wraps=datetime, now=lambda z=None: datetime.fromisoformat(GUN + "T19:00").replace(tzinfo=z))):
+            return "\n".join(N.denetle(dict(tarih=GUN, ozet=[], haberler=list(L)), {}, defaultdict(list), [])[0])
+
+    def test_imza_dogrulamadan_etkilenmez(s):
+        I, _ = sayi(3); I["hn"] = [dict(id="1", url="https://a1.example/haber", tr="x", de="x", en="x")]; K = defaultdict(list, {"h0": [("https://a0.example/haber", "council approved")]}); ilk = N.imza(I, K)
+        with mock.patch.object(T, "get", sayfa): N.dogrula(I, K)
+        s.assertGreater(len(K), 1); s.assertEqual(ilk, N.imza(I, K))
+
+    def test_ayni_grup_tek_kaynak(s):
+        for a, b, tek in (("https://www.tagesschau.de/a", "https://www1.wdr.de/b", 1), ("https://www.aa.com.tr/a", "https://aa.com.tr/b", 1), ("https://www.bbc.com/a", "https://feeds.bbci.co.uk/b", 1), ("https://www.spiegel.de/a", "https://taz.de/b", 0)):
+            h = haber(0); h["kaynak"] = [["A", a], ["B", b]]; s.assertEqual("tek kaynakli" in s.denet(h), bool(tek), a)
+
+    def test_eksik_alan_komutu_cokertmez(s):
+        for bolum in ("takvim", "hafta", "ay"): s.assertIn("HATA h0: alan eksik", s.denet(haber(0, bolum)))
+
+    def test_cizilemeyen_gorsel(s):
+        U = ["a", "b", "c"]
+        for g in (dict(tip="degisim", baslik=U, satir=[dict(ad=U, once=0, simdi=3)]), dict(tip="ilerleme", baslik=U, satir=[dict(ad=U, deger=1, hedef=0)])): s.assertIn("cizilemiyor", s.denet(haber(0, gorsel=g)))
+        S.gorsel(dict(tip="cizgi", baslik=U, x=list("12345"), seri=[dict(ad=U, deger=[3] * 5)]), 1, S.Metin(), GUN)       # duz seri
+
+
+class Suzgec(unittest.TestCase):
+    def test_atla(s):
+        for t in ("Inflation in Deutschland sinkt", "Prominent lawyer resigns", "US-Angriff auf Kuba im Liveblog", "Son dakika... AFAD duyurdu: Van'da deprem", "ABD'den Somali'ye para transferleri yasaklanacak"): s.assertIsNone(S.ATLA.search(t), t)
+        for t in ("NFL: Chiefs win", "Dax startet fester", "Premier League: United", "Lotto am Samstag"): s.assertIsNotNone(S.ATLA.search(t), t)
+
+    def test_alisveris(s):
+        for t in ("Nvidia signs $20bn deal with Groq", "AI chip deal collapses", "EU and India seal trade deal"): s.assertIsNone(T.COP.search(t), t)
+        for t in ("The best early Black Friday deals", "Deals: AirPods Pro", "Save $200 on a MacBook", "Today's Wordle hints"): s.assertIsNotNone(T.COP.search(t), t)
+
+    def test_kismi_ag(s):
+        def yarim(u, *a):
+            if "tagesschau" in u or "bbci" in u: return "ok"
+            raise OSError
+        with mock.patch.object(T, "get", yarim): s.assertFalse(T.ag())
+        with mock.patch.object(T, "get", lambda *a: "ok"): s.assertTrue(T.ag())
+
+    def test_butun_gorsel_ornekleri(s):
+        with open(os.path.join(KOK, "sablon", "ornekler.json"), encoding="utf8") as f:
+            for o in json.load(f): s.assertIn("<figure", S.gorsel(o["gorsel"], 1, S.Metin(), GUN), o["tip"])
+
+
+if __name__ == "__main__": unittest.main()

@@ -97,6 +97,8 @@ def gonder(ileti):
         for f in TASLAK:
             if os.path.exists(f): shutil.copy(f, f"{ag}/taslak/{f}")
             elif os.path.exists(f"{ag}/taslak/{f}"): os.remove(f"{ag}/taslak/{f}")
+        if ben["asama"] == "denetim":        # dogrula.yml yalniz bu dosyalar degisince calisir; bekci ayni icerigi [skip ci] ile az once yazmis olabilir
+            with open(f"{ag}/taslak/kanit.tsv", "a", encoding="utf8") as f: f.write(f"# denetim {simdi().isoformat()[:19]} {ben['oturum']}\n")
         if ben["asama"] in ("hazir", "bitti"):       # film ve dizi listesi: sonraki sayi yarida kalirsa bu liste gosterilir
             I = N.oku("icerik.json", {}); E = [h for h in I.get("haberler", []) if h.get("bolum") == "ekran"]
             if min(sum(h.get("rozet") == r for h in E) for r in ("film", "dizi")) >= 3: json.dump(dict(tarih=I["tarih"], haberler=E), open(f"{ag}/taslak/ekran_son.json", "w", encoding="utf8"), ensure_ascii=False)
@@ -156,7 +158,9 @@ def basla(hesap="A", erken=""):
 def _veri_bekle(yas=40, en_cok=5):
     """'basla' kaydi GitHub'da yeni bir toplama baslatir (zamanlanmis is gecikebilir). Veri eskiyse onu bekle."""
     y = lambda: (datetime.now(T.Z.utc) - T.when(goster("veri", "zaman.txt").decode().strip())).total_seconds() / 60
-    if y() <= yas: return
+    try: ilk = y()
+    except (TypeError, AttributeError, ValueError): return
+    if ilk <= yas: return
     print(f"Veri {y():.0f} dk eski; GitHub yenisini topluyor, en cok {en_cok} dk bekleniyor...", flush=True)
     for _ in range(en_cok * 4):
         time.sleep(15); git("fetch", "-q", "--depth", "30", "origin", "+refs/heads/*:refs/remotes/origin/*")
@@ -250,9 +254,12 @@ def _sonuc(I, K, bekle=8):
 def denetle(sessiz=False):
     depo(); tazele(); I, P, K = N.oku("icerik.json"), _otomatik(N.oku("piyasa.json", {})), N.kanitlar()
     if not I: raise SystemExit("icerik.json yok")
-    try: json_ok = [h["id"] and h["bolum"] and h["tr"] and h["de"] and h["en"] and h["kaynak"] is not None for h in I["haberler"]]
-    except KeyError as e: raise SystemExit(f"HATA icerik.json alani eksik: {e}")
+    try: [h["id"] and h["bolum"] and h["tr"] and h["de"] and h["en"] and h["kaynak"] is not None for h in I["haberler"]]
+    except (KeyError, TypeError) as e: raise SystemExit(f"HATA icerik.json alani eksik veya bicimi yanlis: {e}")
     E, oz = N.denetle(I, P, K, _sonuc(I, K), N.oku("olaylar.json"))
+    if not any(x.startswith("HATA") for x in E):       # yayin aninda degil simdi patlasin
+        try: S.uret(I, P, "00:00")
+        except Exception as x: E.append(f"HATA sayfa kurulamiyor: {type(x).__name__} {x}")
     sira = {"HATA": 0, "UYARI": 1, "BILGI": 2}; E.sort(key=lambda x: sira[x.split()[0]]); h = sum(x.startswith("HATA") for x in E)
     print("\n".join(E) or "TEMIZ"); print(f"\n{oz}\n{h} hata, {sum(x.startswith('UYARI') for x in E)} uyari | {_sure()}"); return h
 
@@ -340,7 +347,8 @@ def _kisa_sayi(I, K, P):
             if not any(x.startswith(f"HATA {h['id']}:") for x in E): S.uret(t, P, "00:00"); aday.append(h)
         except Exception as e: print("atlandi:", h.get("id") if isinstance(h, dict) else h, str(e)[:80])
     ek = {a: [x for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x) and len(x["tr"].split()) >= N.EN_AZ] for a in ("lab", "hn", "manset")}
-    D = N.dogrula(dict(haberler=aday, **ek), K); kotu = {n for n, _, x, _ in D if x in ("YOK", "OLU", "SAYI", "ILGISIZ")}; var = {n for n, _, x, _ in D if x == "VAR"}
+    D = N.dogrula(dict(haberler=aday, **ek), K); hes = {h["id"]: N.sayilar(" ".join(map(str, h.get("hesap", [])))) for h in aday + N.ek_haber(ek)}
+    kotu = {n for n, _, x, a in D if x in ("YOK", "OLU", "ILGISIZ") or x == "SAYI" and a not in hes.get(n, ())}; var = {n for n, _, x, _ in D if x == "VAR"}
     iyi = [h for h in aday if h["id"] in var - kotu]
     kim = {h["id"] for h in iyi}; print(f"kisa sayi: {len(iyi)}/{len(I['haberler'])} madde dogrulandi")
     if len(kim) < ARA_EN_AZ or not any(h["bolum"] == "kriz" for h in iyi): return None
@@ -354,6 +362,11 @@ def _kisa_sayi(I, K, P):
         try: S.uret(dict(J, **{a: v}), P, "00:00"); J[a] = v
         except Exception: pass
     return J
+
+
+def _yedek(d):
+    """Ajan sayiyi siraya koyduktan sonra duzeltmeye donup yarida kaldiysa: bu dilimin siraya konmus tam sayisi, kisa sayidan iyidir"""
+    h = goster("taslak", "taslak/hazir.html").decode("utf8", "replace"); return h if d.get("dilim") == dilim() and f'name="sayi" content="{dilim()[:10]}T{hedef():%H:%M}"' in h else None
 
 
 def saatinde():
@@ -370,12 +383,14 @@ def saatinde():
         depo(); d = durum(); tam = d.get("asama") == "hazir"; im = (tam, dal("taslak"))
         if im != onceki and (onceki is None or tam or kalan() > 150):
             onceki = im; P = P or _otomatik(_son_piyasa(), True); I = json.loads(goster("taslak", "taslak/icerik.json") or b"null"); html = None; saat = f"{hedef():%H:%M}" if kalan() > -300 else f"{simdi():%H:%M}"
+            yedek = None if tam else _yedek(d)
+            if yedek: html, I, tam = yedek, None, True; print("Duzeltme bitmedi; siraya konmus son tam sayi kullaniliyor.")
             if not tam and I:
                 open("kanit.tsv", "wb").write(goster("taslak", "taslak/kanit.tsv")); I = _kisa_sayi(I, N.kanitlar(), P)
             if I:
                 try: html = S.uret(I, P, saat, ara=not tam)
                 except Exception as e: print("yeniden kurulamadi:", e)
-            if tam and not html: html = goster("taslak", "taslak/hazir.html").decode()
+            if tam and not html and not yedek: html = goster("taslak", "taslak/hazir.html").decode()
         if kalan() <= PAY + 5: break
         time.sleep(min(20, max(1, kalan() - PAY)))          # ajan son dakikada bitirirse tam sayi secilir
     if not html: print("Hazir sayi yok, kisa sayi icin de yeterli dogrulanmis madde yok. Onceki sayi yerinde kaliyor."); return
@@ -388,7 +403,7 @@ def dogrula():
     """Actions: taslak dalindaki kanitlari kaynaklarda ara"""
     I, K = N.oku("icerik.json"), N.kanitlar()
     if not I: print("icerik.json yok, dogrulanacak bir sey yok"); return
-    s = N.dogrula(I, K); json.dump(dict(imza=N.imza(I, K), zaman=simdi().isoformat()[:16], sonuc=s), open("dogrulama.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    im = N.imza(I, K); s = N.dogrula(I, K); json.dump(dict(imza=im, zaman=simdi().isoformat()[:16], sonuc=s), open("dogrulama.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
     say = {}
     for *_, d, _a in s: say[d] = say.get(d, 0) + 1
     print("DOGRULAMA", say)

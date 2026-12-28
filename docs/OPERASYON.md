@@ -110,6 +110,13 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | Zamanlanmış işler durdu | GitHub, 60 gün commit görmeyen herkese açık repolarda cron'u kapatabilir. Actions sekmesinden yeniden aç. |
 | `ERKEN` | Yayına 2 saatten çok var. Gündüz denemesi akşam sayısının yerini kapmasın diye durur. |
 | Sayfa 08:00'de değişmedi | Actions'ta `Saatinde yayinla` işinin günlüğüne bak. “kısa sayı için de yeterli madde yok” yazıyorsa iki hesap da çalışmamıştır. |
+| Düzeltmeye dönülmüş sayı yarıda kaldı | Sıraya konmuş son tam sayı yayımlanır; günlükte “siraya konmus son tam sayi” yazar. |
 | Üstte “kısa sayı” yazıyor | Ajan yetişmemiş. `sureler.tsv` sürelerine bak, A'yı 15 dakika öne al. |
 
 Repoya yazmadan denemek için yalnız `topla` ve `uret` komutlarını kullan; `basla`, `kaydet`, `denetle` ve `yayinla` dallara yazabilir.
+
+Bütün hattı canlı dallara dokunmadan sınamak için (`araclar/` veya `sablon/` değişince çalıştır, birkaç saniye sürer):
+
+```bash
+python3 -m unittest discover -s testler
+```

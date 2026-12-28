@@ -578,9 +578,14 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
     if (document.hidden || sa < 8) return;
     if (ben >= s.slice(0, 11) + (sa >= 20 ? '20:00' : '08:00') && !document.querySelector('[data-kisa]')) return;
     try {
-      const m = /name="sayi" content="([^"]+)"/.exec(await (await fetch(location.pathname + '?s=' + Date.now(), { cache: 'no-store' })).text());
-      if (!m || m[1] <= ben || sessionStorage.getItem('sayi') === m[1]) return;
-      sessionStorage.setItem('sayi', m[1]);
+      const t = await (await fetch(location.pathname + '?s=' + Date.now(), { cache: 'no-store' })).text();
+      const m = /name="sayi" content="([^"]+)"/.exec(t);
+      // ayni saatli tam sayi da kisa sayinin yerine gecer
+      const kisa = !!document.querySelector('.sayfa[data-kisa]'), tamam = !/<div class="sayfa" data-kis[a]/.test(t);      // [a]: bu satirin kendisi eslesmesin
+      if (!m || m[1] < ben || (m[1] === ben && !(kisa && tamam))) return;
+      const iz = m[1] + (tamam ? '' : ' kisa');
+      if (sessionStorage.getItem('sayi') === iz) return;
+      sessionStorage.setItem('sayi', iz);
       await fetch(location.href, { cache: 'reload' });
       location.reload();
     } catch (e) {}

@@ -43,7 +43,20 @@ def ek_haber(I):
             for a in ("lab", "hn", "manset") for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x)]
 
 
-def imza(I, K): return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"] + ek_haber(I)] + sorted((k, v) for k, v in K.items()), ensure_ascii=False).encode()).hexdigest()[:16]
+def imza(I, K):
+    """Taslagin parmak izi. Kaniti olmayan kimlikler sayilmaz: K bir defaultdict'tir, yalniz okumak bile bos anahtar ekler."""
+    return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"] + ek_haber(I)] + sorted((k, v) for k, v in K.items() if v), ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+SAHIP_EK = {"bbc.com": "BBC", "bbc.co.uk": "BBC", "theguardian.com": "Guardian", "bloomberg.com": "Bloomberg", "sportschau.de": "ARD", "ndr.de": "ARD", "br.de": "ARD", "swr.de": "ARD", "mdr.de": "ARD", "hessenschau.de": "ARD",
+            "rbb24.de": "ARD", "zeit.de": "Zeit", "sueddeutsche.de": "SZ", "ksta.de": "KSTA", "npr.org": "NPR", "nytimes.com": "NYT", "dw.com": "DW", "trtworld.com": "TRT", "euronews.com": "Euronews"}
+GENEL = {"github.com", "huggingface.co", "news.google.com", "trends.google.com", "hnrss.org"}      # barindirici: her sayfanin sahibi baskadir
+def _alan(u): return urlsplit(u).netloc.lower().split(":")[0].removeprefix("www.")
+SAHIP = {_alan(p[-1]): p[3] for p in map(str.split, T.F.splitlines()) if _alan(p[-1]) not in GENEL} | SAHIP_EK
+def sahip(u):
+    """Adresin yayin grubu: www.aa.com.tr ile aa.com.tr, tagesschau ile WDR tek kaynaktir"""
+    p = _alan(u).split(".")
+    return next((SAHIP[a] for a in (".".join(p[i:]) for i in range(len(p) - 1)) if a in SAHIP), ".".join(p))
 
 
 def sayilar(x):
@@ -135,11 +148,11 @@ def denetle(I, P, K, D=None, olaylar=None):
     if CIZGI.search(dt.replace(" | ", "\n")): e(f"HATA ozet, ai, lab veya hn metninde cumle cizgisi: {CIZGI.search(dt)[0].strip()}")
     if len(I["ozet"]) != 2: e("HATA ozet tam iki satir olmali")
     adres = defaultdict(set); alan = defaultdict(set); K = defaultdict(list, K)
-    for h in L:
+    def madde(h):
         n = h["id"]; b = h["bolum"]; src = h["kaynak"]; hepsi = " ".join(sum((h.get(d, []) for d in S.DILLER), []))
-        if b not in BL: e(f"HATA {n}: bolum taninmiyor: {b}"); continue
+        if b not in BL: e(f"HATA {n}: bolum taninmiyor: {b}"); return
         if h.get("rozet") and h["rozet"] not in S.ROZET: e(f"HATA {n}: rozet taninmiyor: {h['rozet']}")
-        if len({len(h.get(d, [])) for d in S.DILLER}) > 1 or not all(h.get(d) and all(h[d]) for d in S.DILLER): e(f"HATA {n}: uc dilden biri eksik"); continue
+        if len({len(h.get(d, [])) for d in S.DILLER}) > 1 or not all(h.get(d) and all(h[d]) for d in S.DILLER): e(f"HATA {n}: uc dilden biri eksik"); return
         if h.get("mix", "tr") not in S.DILLER: e(f"HATA {n}: mix dili gecersiz")
         for d in S.DILLER:
             g = dil_bul(" ".join(h[d]))
@@ -153,14 +166,14 @@ def denetle(I, P, K, D=None, olaylar=None):
         if CIZGI.search(hepsi) or CIZGI.search(gm): e(f"HATA {n}: cumle cizgisi kullanilmis ({(CIZGI.search(hepsi) or CIZGI.search(gm))[0].strip()}); nokta, virgul veya iki noktayla yaz")
         if re.search(ORTAM, hepsi, re.I): e(f"HATA {n}: calisma ortami notu okura yazilmis")
         # kaynak
-        if not src: e(f"HATA {n}: kaynaksiz"); continue
+        if not src: e(f"HATA {n}: kaynaksiz"); return
         for ad, u in src:
             q = urlsplit(u); adres[u].add(n); alan[q.netloc.removeprefix("www.")].add(n)
             if q.scheme not in ("http", "https"): e(f"HATA {n}: adres gecersiz: {u}")
             elif re.search(LISTE, q.path) and not q.query: e(f"HATA {n}: liste veya ana sayfa kaynak olamaz: {u}")
             elif "wikipedia.org" in q.netloc or "news.google." in q.netloc: e(f"HATA {n}: kesif sayfasi kaynak olamaz, birincil kaynagi ac: {u}")
             if re.search(r"\S\s*[/+]\s*\S", ad): e(f"HATA {n}: tek baglantida birden cok kaynak adi: {ad}")
-        if b == "kriz" and len({urlsplit(u).netloc for _, u in src}) < 2: e(f"HATA {n}: belirleyici gelisme tek kaynakli")
+        if b == "kriz" and len({sahip(u) for _, u in src}) < 2: e(f"HATA {n}: belirleyici gelisme tek kaynakli (ayni yayin grubu tek kaynak sayilir): {', '.join(sorted({sahip(u) for _, u in src}))}")
         # kanit
         ku = {u for u, _ in K[n]}
         if not ku: e(f"HATA {n}: kanit satiri yok")
@@ -193,6 +206,11 @@ def denetle(I, P, K, D=None, olaylar=None):
             if not say[1] <= m <= say[2]: e(f"HATA {n}: {g['tip']} icin {say[1]}-{say[2]} deger gerekir, {m} var")
             if g["tip"] == "sutun" and any(r["deger"] < 0 for r in g["satir"]): e(f"HATA {n}: eksi deger icin 'cubuk' kullan")
             if g["tip"] == "cizgi" and (len(g["seri"]) > 3 or any(len(x["deger"]) != m for x in g["seri"])): e(f"HATA {n}: cizgi en cok 3 seri ve esit uzunlukta olmali")
+            try: S.gorsel(g, 1, S.Metin(), I["tarih"])
+            except Exception as x: e(f"HATA {n}: {g['tip']} cizilemiyor ({type(x).__name__}: {x}); 'ornek {g['tip']}' bicimine ve sifir degerlere bak")
+    for h in L:          # eksik alan komutu cokertmesin: ajan hangi maddeyi duzeltecegini gorsun
+        try: madde(h)
+        except (KeyError, TypeError, ValueError, AttributeError, IndexError) as x: e(f"HATA {h.get('id')}: alan eksik veya bicimi yanlis: {type(x).__name__} {x}")
     ys = [h["id"] for h in L if h["bolum"] in ("kriz", "hayat", "radar", "kisa") and h.get("yer") not in (*S.SIRA_ULKE, *(("ai", "teknoloji") if h["bolum"] != "kisa" else ()))]
     if ys: e(f"UYARI 'yer' yazilmamis veya taninmiyor (turkiye, almanya, avrupa, dunya), dilden tahmin edildi: {', '.join(ys[:12])}")
     kotu = [h["id"] for h in L if h.get("onem") not in (None, 1)]

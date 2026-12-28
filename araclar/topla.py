@@ -218,7 +218,7 @@ def rss(b):
         if not isinstance(k,str):k=k[1] or k[2]
         t=tag(x,"title");s=tag(x,"description","summary");v=tag(x,"ht:approx_traffic")
         yield when(tag(x,"pubDate","published","updated","dc:date")),t+(f" [{v} arama]" if v else ""),k,"" if s==t else s
-COP=re.compile(r"Wordle|NYT (?:Mini|Connections|Strands|Pips)|\bdeals?\b|promo code|coupon|discount code|Save (?:up to )?\$?\d+|\d+% off|lowest price|Gutschein|Tagesangebot|Best .{0,40}(?:Gifts|Phone Plans|Mattress)",re.I)   # alisveris ve bulmaca
+COP=re.compile(r"Wordle|NYT (?:Mini|Connections|Strands|Pips)|\b(?:best|early|top|today.s|daily|weekend|holiday|christmas|cyber monday|black friday|prime day|new year.s)\b.{0,40}\bdeals?\b|\bdeals\b.{0,25}(?:under \$|\$\d)|^deals?\b|promo code|coupon|discount code|Save (?:up to )?\$?\d+|\d+% off|lowest price|Gutschein|Tagesangebot|Best .{0,40}(?:Gifts|Phone Plans|Mattress)",re.I)   # alisveris ve bulmaca
 def feed(l):
     p=l.split();desk,h,tur,sahip,n=p[:5];f=globals()[p[5][1:]] if p[5][0]=="@" else rss;u=p[-1]
     err="AKIS BOS";it=[]
@@ -623,7 +623,8 @@ def ag():
     def d(u):
         try:get(u,8);return 1
         except Exception:return 0
-    with T(4) as e:return sum(e.map(d,("https://www.tagesschau.de/index~rss2.xml","https://feeds.bbci.co.uk/news/world/rss.xml","https://www.ecb.europa.eu/rss/press.html","https://feeds.arstechnica.com/arstechnica/index")))
+    # Kismi erisim ag sayilmaz: tek site acik diye yerelde toplanirsa 150 akis bos gelir ve hazir veriyi ezer
+    with T(4) as e:return sum(e.map(d,("https://www.tagesschau.de/index~rss2.xml","https://feeds.bbci.co.uk/news/world/rss.xml","https://www.ecb.europa.eu/rss/press.html","https://feeds.arstechnica.com/arstechnica/index")))>=3
 DOSYA=("olaylar.txt","olaylar.json","basliklar.txt","hafta_ay.txt","adaylar.tsv","arsiv.tsv","olay_gunlugu.tsv","piyasa.json","ai_lablar.json","ai_lablar.txt","hn.json","hn.txt","github.json","ekran.json","topla_out.txt","zaman.txt")
 def calistir():
     """Ag olan yerde (GitHub Actions veya kendi bilgisayarin) topla ve piyasayi hesapla."""
