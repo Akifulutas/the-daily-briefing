@@ -129,6 +129,15 @@ AI 72 K Anthropic ClaudeCode-Surum https://github.com/anthropics/claude-code/rel
 AI 72 K OpenAI Codex-Surum https://github.com/openai/codex/releases.atom
 AI 72 K Google GeminiCLI-Surum https://github.com/google-gemini/gemini-cli/releases.atom
 AI 48 U Decoder TheDecoder https://the-decoder.com/feed/
+AI 168 K vLLM vLLM https://blog.vllm.ai/feed.xml
+AI 96 U SemiAnalysis SemiAnalysis https://newsletter.semianalysis.com/feed
+TEK 96 U LWN LWN https://lwn.net/headlines/rss
+TEK 168 U Goedecke SeanGoedecke https://www.seangoedecke.com/rss.xml
+TEK 336 U Gregg BrendanGregg https://www.brendangregg.com/blog/rss.xml
+BILIM 96 U Quanta Quanta https://www.quantamagazine.org/feed/
+GUV 96 U Krebs KrebsOnSecurity https://krebsonsecurity.com/feed/
+GUV 96 U Schneier Schneier https://www.schneier.com/feed/atom/
+EKO 24 U CNBC CNBC-Finance https://www.cnbc.com/id/10000664/device/rss/rss.html
 AI 72 U Willison SimonWillison https://simonwillison.net/atom/everything/
 AI 96 U HFpapers HF-Makaleler @hfpaper https://huggingface.co/api/daily_papers
 MUH 48 U Hackaday Hackaday https://hackaday.com/blog/feed/
@@ -188,7 +197,9 @@ def when(s):
         try:
             d=f(s);return d if d.tzinfo else d.replace(tzinfo=B)
         except Exception:pass
-def temiz(k):return re.sub(r"[?&](utm_|at_|wt_|xtor|maca|cmp|traffic_source|ref=)[^#]*","",html.unescape(k).split("#")[0]).strip()
+IZ=re.compile(r"(?:utm_|at_|wt_|mc_|xtor|maca|cmp|traffic_source|fbclid|gclid|igshid|ref$)",re.I)      # izleme parametresi; haberin kimligini tasiyan id gibi parametreler kalir
+def temiz(k):
+    u,_,q=html.unescape(k).split("#")[0].strip().partition("?");q="&".join(p for p in q.split("&") if p and not IZ.match(p.split("=")[0]));return u+("?"+q if q else "")
 # RSS olmayan kaynaklar -> (tarih, baslik, url, ozet)
 def rg(b):
     d=D.now(B).replace(hour=0,minute=0,second=0,microsecond=0);m=re.search(r"(\d{1,2}) (\w+) (\d{4}) Tarihli ve (\d+) Sayılı",duz(b))
@@ -477,6 +488,18 @@ def mydealz():
 # YouTube'da AI kullanan ve yorumlayan kanallar: herkese acik kanal akisindan baslik ve aciklama. Altyazi alinmaz (YouTube otomatik erisime kapali).
 # Kanal adi sayfada yazilmaz; ajan yalniz ortak gorusu 'Kullanici yorumlari' maddesinde ozetler: iskelet yorum
 YT="UC55jMR5jmEvvkTZNBbvYdvg UCbRP3c757lWg9M-U7TyEkXA UCsBjURrPoezykLs9EqgamOA UCawZsQWqfGSbCI5yjkdVkTA UCNJ1Ymd5yFuUPtn21xtRbbw UCbfYPyITQ-7l4upoX8nvctg UCqcbQf6yw5KzRoDDcZ_wBSw UCUyeluBRhGPCW4rPe_UvBZQ UCMwVTLZIRRUyyVrkjDpn4pA UCLKPca3kwwd-B59HNr-_lvA UCXl4i9dYBrFOabk0xGmbkRA UC1t9VFj-O6YUDPQxaVg-NkQ".split()
+AIKONU=re.compile(r"\b(?:AI|LLMs?|GPT|Claude|Anthropic|OpenAI|Codex|Gemini|Opus|Sonnet|DeepSeek|Mistral|Qwen|Llama|agents?|agentic|Cursor|Copilot|vibe)\b",re.I)
+def hn_yorum():
+    """AI basliklarinin en ustteki Hacker News yorumlari: gercek kullanici gorusu. hn.json hazir olmalidir."""
+    try:
+        with open("hn.json",encoding="utf8") as f:R=[r for r in json.load(f) if AIKONU.search(r["baslik"]) and r["yorum"]>=20][:8]
+    except (OSError,ValueError):return []
+    def bir(r):
+        try:C=json.loads(get("https://hn.algolia.com/api/v1/items/"+str(r["id"]),15)).get("children",[])
+        except Exception:return None
+        Y=[duz(c.get("text") or "")[:420] for c in C if c.get("text") and not c.get("deleted")];Y=[x for x in Y if len(x)>=80][:6]
+        return dict(kanal="Hacker News",baslik=r["baslik"],metin=" | ".join(Y),izlenme=r["puan"],tarih=r["tarih"].replace(" ","T")+":00+01:00",url="https://news.ycombinator.com/item?id="+str(r["id"]),tur="hn") if len(Y)>=2 else None
+    with T(4) as e:return [x for x in e.map(bir,R) if x]
 def youtube():
     def bir(k):
         try:b=get("https://www.youtube.com/feeds/videos.xml?channel_id="+k,12)
@@ -486,13 +509,14 @@ def youtube():
             d=when(tag(x,"published"));v=re.search(r"<yt:videoId>([\w-]{11})<",x);m=re.search(r"(?s)<media:description>(.*?)</media:description>",x)
             if not(d and v and d>NOW-H(days=7)):continue
             # baglanti, reklam ve etiket satirlari gorus tasimaz
-            s=" ".join(" ".join(z for z in html.unescape(m[1] if m else "").split("\n") if not re.search(r"https?://|www\.|#\w|sponsor|discount|coupon|indirim|newsletter|patreon|instagram|@\w|\d+% off",z,re.I)).split())
+            s=" ".join(" ".join(z for z in html.unescape(m[1] if m else "").split("\n") if not re.search(r"https?://|www\.|#\w|sponsor|discount|coupon|indirim|newsletter|patreon|instagram|@\w|\d+% off",z,re.I)).split());s=" ".join(re.sub(r"~{3,}|\b\d{1,2}(?::\d\d){1,2}\b"," ",s).split())
             R.append(dict(kanal=tag(x,"name"),baslik=tag(x,"title"),metin=s[:1200],izlenme=int((re.search(r'views="(\d+)',x) or [0,0])[1]),tarih=d.isoformat(),url="https://www.youtube.com/watch?v="+v[1]))
         return R[:5]
     with T(6) as e:S=list(e.map(bir,YT))
     L=[x for r in S if isinstance(r,list) for x in r];print("YOUTUBE",len(L),"video,",sum(isinstance(r,list) for r in S),"kanal acildi",*[r for r in S if isinstance(r,str)],sep=" ")
-    if not L:return
-    E=ekran_oku();E["yorum"]=sorted(L,key=lambda x:-x["izlenme"]);json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
+    H_=hn_yorum();print("HN YORUM",len(H_),"tartisma")
+    if not L and not H_:return
+    E=ekran_oku();E["yorum"]=H_+sorted(L,key=lambda x:-x["izlenme"]);json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
 def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin
 def gunluk(G):

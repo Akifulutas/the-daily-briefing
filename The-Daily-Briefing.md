@@ -1,4 +1,4 @@
-# The Daily Briefing · 7.0
+# The Daily Briefing · 7.1
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -29,7 +29,7 @@ Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldek
 | 8–25 | `kriz`, `eylem`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`. Sayfaları 6–10'lu gruplar hâlinde aç. |
 | 25 | **İlk `denetle`.** Yarım sayıda da çalışır; hatayı erken görürsen yalnız o maddeyi düzeltirsin. |
 | 25–36 | `ai`, `iskelet yorum`, `lab`, `teknoloji`, `hn`, `radar`, `hafta`, `ay`, `takvim`. |
-| 36–40 | `iskelet degisen`, `degisen`, `aachen`, `kariyer`, `firsat`. Vakit yoksa her birine 1–2 madde. |
+| 36–40 | `iskelet degisen`, `iskelet aachen`, `iskelet kariyer`; sonra `degisen`, `aachen`, `kariyer`, `firsat`. Vakit yoksa her birine 1–2 madde. |
 | 40–45 | `iskelet github`, `iskelet ekran`, `iskelet kisa`: kalıp dolu gelir, yalnız cümleleri yaz. |
 | 45–50 | `denetle`, düzelt, `yayinla`. |
 
@@ -141,7 +141,7 @@ Yayın sayısı yanıltabilir: ücret, son tarih veya güvenlik açığı az yay
 
 **Yeni bölümler nasıl ayrılır:** Bir olay yine tek yerde durur. Okurun yapacağı bir iş ve son günü varsa `eylem`, yoksa `hayat`. Yerel haber `aachen`, öğrenciyi ilgilendiren `kariyer`; başvuru son günü bu ay içindeyse `eylem`. Bugünün belirleyici olayı dün de verilmişse `kriz` olarak kalır, `degisen` yalnız geri kalanlar içindir. `takvim` izlenecek veya bilinecek olay, `eylem` yapılacak iştir. `firsat` reklam değildir: fiyatı satıcının veya bağımsız bir yayının sayfasında gör, ortaklık (affiliate) listesini kaynak alma, “en düşük fiyat” iddiasını yalnız kaynağın adıyla yaz. mydealz'in en çok oylanan ilanları bu bölüme kendiliğinden girer: mydealz sayfası açma ve oradan madde yazma, sen yalnız başka kaynaktaki önemli fiyat haberlerini yaz. Bu bölümler boş kalabilir; doldurmak için madde uydurma. GitHub'ın daha önce açabildiği başlangıç adresleri: rwth-aachen.de, top-aachen.de, bahn.de, verbraucherzentrale.nrw, produktwarnung.eu, test.de. fh-aachen.de ve aachen.de açılmıyor; bu haberleri Aachener Zeitung veya WDR sayfasından bağla.
 
-**Kullanıcı yorumları:** `iskelet yorum`, YouTube'da AI kullanan ve yorumlayan kanalların son videolarını listeler. Bundan `ai` bölümüne tek madde yaz (`rozet: "yorum"`, `onem: 1`): bu günlerde genel olarak ne düşünüyorlar, neyi beğeniyor, neyi eleştiriyorlar, nerede ayrışıyorlar. Haber gibi kısa, 3–4 cümle. Kişi, kanal veya “YouTuber” adı yazma; “Kullanıcı yorumlarında…” de. Görüşü olgu gibi yazma, videoda söyleneni başlıktan tahmin etme. İki kanalda ortak görüş çıkmıyorsa maddeyi yazma.
+**Kullanıcı yorumları:** `iskelet yorum`, Hacker News'teki AI tartışmalarının kullanıcı yorumlarını ve YouTube'da AI kullanıp yorumlayan kanalların son videolarını listeler. Her görüş en az iki ayrı kişide geçsin; tek kişinin sözünü genel görüş diye yazma. En az üç bağlantı ve iki ayrı kaynak gerekir. Bundan `ai` bölümüne tek madde yaz (`rozet: "yorum"`, `onem: 1`): bu günlerde genel olarak ne düşünüyorlar, neyi beğeniyor, neyi eleştiriyorlar, nerede ayrışıyorlar. Haber gibi kısa, 3–4 cümle. Kişi, kanal veya “YouTuber” adı yazma; “Kullanıcı yorumlarında…” de. Görüşü olgu gibi yazma, videoda söyleneni başlıktan tahmin etme. İki kanalda ortak görüş çıkmıyorsa maddeyi yazma.
 
 **`takvim` nasıl seçilir:** Soru “önümüzdeki 7 günde bilmeye, izlemeye veya hazırlanmaya değer ne var?” Haberlerden bekleme, ayrıca ara. En az dört farklı türden seç: son tarih ve yürürlük günü, tatil ve market saatleri, büyük spor olayı, konser, yayın veya vizyon, teknoloji etkinliği ve ürün çıkışı (Apple, CES, 40C3), uzay ve gökyüzü olayı, seçim, zirve ve merkez bankası kararı, büyük veri açıklaması, yerel etkinlik (NRW, Aachen). Birinci cümle ne olduğunu, ikincisi neden değerli olduğunu, saatini veya nerede izleneceğini söyler. Tarihi düzenleyenin sayfasından veya güncel bir haberden bu yıl için doğrula; geçen yılın tarihini alma.
 
@@ -270,7 +270,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 - `yer`: `kriz`, `hayat`, `radar`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
 - `onem`: isteğe bağlı, yalnız `1`; madde bölümünün ilk üçüne girer ve Basic'te görünür.
 - `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
-- `eylem`: ek olarak `"tarih"` (son gün); `degisen`, `aachen`, `kariyer`, `firsat` ek alan istemez, `yer` yazılmaz.
+- `eylem`: ek olarak `"tarih"` (son gün). `degisen`: ek olarak `"onceki"` (`iskelet degisen` listesindeki kimlik; konu listede yoksa haber ülke bölümüne gider). `aachen`, `kariyer`, `firsat` ek alan istemez, `yer` yazılmaz.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.
 - `github`: ek olarak `"repo"`, `"dil"`, `"yildiz"`, `"bugun"`; ilk cümle ne yaptığını, ikincisi okurun işine nasıl yarayacağını söyler.
 - `ekran`: ek olarak `"ad"`, `"yil"`, `"yer"` (Almanya'da nerede), `"tur"`, `"puan"`; metin tek öğelidir ve sürprizi bozmaz. `rozet` `film` veya `dizi` olur: filmler solda, diziler sağda durur, bu yüzden sayıları eşit olsun.

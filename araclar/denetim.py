@@ -89,6 +89,18 @@ ACILMAZ = set("ekonomim.com dunya.com consilium.europa.eu medyascope.tv dezeen.c
 def acilmaz(u): return _alan(u) in ACILMAZ
 
 
+def baska_kaynak(h, n=4):
+    """Aday listesinden ayni olayi yazan baska alanlardaki sayfalar"""
+    if not os.path.exists("adaylar.tsv"): return []
+    k = T.kok(" ".join(sum((h.get(d, []) for d in S.DILLER), []))); var = {_alan(u) for _, u in h["kaynak"]}; R = []
+    for l in open("adaylar.tsv", encoding="utf8"):
+        p = l.rstrip("\n").split("\t")
+        if len(p) < 8 or "news.google." in p[7] or _alan(p[7]) in var or acilmaz(p[7]): continue
+        o = len(T.kok(p[6]) & k)
+        if o >= 3: R.append((-o, _alan(p[7]), p[7]))
+    return list({a: u for _, a, u in sorted(R, reverse=True)}.values())[::-1][:n]
+
+
 def dogrula(I, K, yerel=False, video=None):
     """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti). yerel: agsiz, yalniz 'sayfa' ile kaydedilmis metinler"""
     H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
@@ -221,6 +233,14 @@ def denetle(I, P, K, D=None, olaylar=None):
     for h in L:          # eksik alan komutu cokertmesin: ajan hangi maddeyi duzeltecegini gorsun
         try: madde(h)
         except (KeyError, TypeError, ValueError, AttributeError, IndexError) as x: e(f"HATA {h.get('id')}: alan eksik veya bicimi yanlis: {type(x).__name__} {x}")
+    # 'degisen' yalniz onceki sayida gecen konunun yeni gelismesidir
+    es = oku("onceki.json", {}); ek_ = {x["id"] for x in es.get("haberler", [])}
+    for h in L:
+        if h["bolum"] == "degisen" and ek_ and h.get("onceki") not in ek_: e(f"HATA {h['id']}: 'degisen' maddesinde \"onceki\" alanina onceki sayidaki haberin kimligi yazilir ('iskelet degisen' listesi); konu orada yoksa haberi ulke bolumune tasi")
+    # 'yorum' en az uc video ve iki ayri kanal ister
+    V = {v["url"]: v["kanal"] for v in oku("ekran.json", {}).get("yorum") or []}
+    for h in L:
+        if h.get("rozet") == "yorum" and V and (len(h.get("kaynak", [])) < 3 or len({V.get(u) for _, u in h["kaynak"]} - {None}) < 2): e(f"HATA {h['id']}: ortak gorus icin en az uc video ve iki ayri kanal gerekir; yoksa maddeyi cikar")
     ys = [h["id"] for h in L if h["bolum"] in ("kriz", "hayat", "radar", "kisa") and h.get("yer") not in (*S.SIRA_ULKE, *(("ai", "teknoloji") if h["bolum"] != "kisa" else ()))]
     if ys: e(f"UYARI 'yer' yazilmamis veya taninmiyor (turkiye, almanya, avrupa, dunya), dilden tahmin edildi: {', '.join(ys[:12])}")
     kotu = [h["id"] for h in L if h.get("onem") not in (None, 1)]
@@ -306,6 +326,10 @@ def denetle(I, P, K, D=None, olaylar=None):
             elif d == "OLU": e(f"HATA {n}: olu baglanti: {u}")
             elif d == "SAYI": e(f"HATA {n}: sayi hicbir kaynakta yok: {a} (yuvarlama veya saat cevirisiyse 'hesap' alanina yaz)" if a not in sayilar(" ".join(map(str, next((h.get("hesap", []) for h in L + ek_haber(I) if h["id"] == n), [])))) else f"BILGI {n}: hesaplanan sayi: {a}")
             elif d == "ILGISIZ": e(f"HATA {n}: sayfa haberle ilgisiz gorunuyor: {a} | {u}")
-            elif d == "ESKI": e(f"UYARI {n}: kaynak {a} tarihli, guncel mi? {u}")
+            elif d == "ESKI": e(f"HATA {n}: 'degisen' yeni gelisme ister, kaynak {a} tarihli: {u}" if any(h["id"] == n and h["bolum"] == "degisen" for h in L) else f"UYARI {n}: kaynak {a} tarihli, guncel mi? {u}")
             elif d == "ACILAMADI": e(f"BILGI {n}: otomatik acilamadi ({a}); sayfayi kendin ac ve ifadeyi gor: {u}")
+        # hicbir kaynagi GitHub'da acilmayan haber dogrulanmamis demektir: ayni olayi yazan baska sayfa oner
+        for h in L:
+            R = [x for x in D if x[0] == h["id"]]
+            if R and h["bolum"] not in ("ekran", "github") and all(x[2] == "ACILAMADI" for x in R): e(f"UYARI {h['id']}: DOGRULANMADI, hicbir kaynagi acilmiyor. Acilan bir kaynak ekle veya haberi cikar:" + "".join(f"\n    {x}" for x in baska_kaynak(h)))
     return E, f"{len(L)} madde, {len(adres)} adres, {len(alan)} kaynak alani, {len(gs)} gorsel, {sum(len(v) for v in K.values())} kanit satiri"

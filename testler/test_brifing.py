@@ -233,6 +233,31 @@ class YeniBolumler(unittest.TestCase):
             finally: os.chdir(dz)
         s.assertIn("Kullanıcı yorumları", S.uret(dict(tarih=GUN, ozet=[], haberler=[h]), {}, "20:00"))
 
+    def test_adres_temizligi(s):
+        s.assertEqual(T.temiz("https://e.com/haber?utm_source=rss&amp;id=777#x"), "https://e.com/haber?id=777"); s.assertEqual(T.temiz("https://e.com/s?id=42&fbclid=1&mc_cid=2"), "https://e.com/s?id=42")
+        s.assertEqual(T.temiz("https://e.com/s?utm_source=a"), "https://e.com/s"); s.assertEqual(T.temiz("https://e.com/s?category=4&reference=5"), "https://e.com/s?category=4&reference=5")
+
+    def test_degisen_ve_yorum_kurallari(s):
+        dz = os.getcwd()
+        with tempfile.TemporaryDirectory() as g:
+            os.chdir(g)
+            try:
+                json.dump(dict(tarih=GUN, haberler=[dict(id="dunku", metin="m")]), open("onceki.json", "w")); json.dump(dict(yorum=[dict(url="https://a0.example/haber/0", kanal="K")]), open("ekran.json", "w"))
+                d = Denetim().denet
+                s.assertIn("'degisen' maddesinde", d(haber(0, "degisen"))); s.assertNotIn("'degisen' maddesinde", d(haber(0, "degisen", onceki="dunku")))
+                s.assertIn("ortak gorus", d(haber(0, "ai", rozet="yorum")))
+            finally: os.chdir(dz)
+
+    def test_hn_yorumlari(s):
+        dz = os.getcwd()
+        with tempfile.TemporaryDirectory() as g:
+            os.chdir(g)
+            try:
+                json.dump([dict(id="1", baslik="Claude Opus is out", yorum=50, puan=300, tarih="2026-12-28 10:00"), dict(id="2", baslik="Sourdough bread", yorum=90, puan=400, tarih="2026-12-28 10:00")], open("hn.json", "w"))
+                with mock.patch.object(T, "get", lambda u, *a: json.dumps(dict(children=[dict(text="<p>" + "cok iyi " * 12), dict(text="kisa"), dict(text="pahali " * 14)]))): R = T.hn_yorum()
+                s.assertEqual([(x["url"][-4:], x["metin"].count("|")) for x in R], [("id=1", 1)])
+            finally: os.chdir(dz)
+
     def test_eylem_tarihi_denetlenir(s):
         d = Denetim().denet; s.assertIn("alan eksik", d(haber(0, "eylem"))); s.assertIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-27"))); s.assertNotIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-31")))
 
