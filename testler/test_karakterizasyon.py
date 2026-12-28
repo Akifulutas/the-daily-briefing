@@ -105,18 +105,24 @@ class TestKarakterizasyon(unittest.TestCase):
         tipler = {o["tip"] for o in ornekler}
         self.assertEqual(tipler, set(S.GORSEL))
         self.assertEqual(len(S.GORSEL), 20)
-        galeri = open(os.path.join(Y.KOK, "docs", "galeri.html"), encoding="utf8").read()
+        with open(os.path.join(Y.KOK, "docs", "galeri.html"), encoding="utf8") as f:
+            galeri = f.read()
         for t in S.GORSEL:
             self.assertIn(f"{t}g", galeri, f"Galeride eksik tur: {t}")
 
     def test_ornekler_sayisal_kaynak_kullanilmiyor(self):
-        """uret.py yalniz liste bicimindeki g['kaynak'] alanini isler; sayisal kaynak eski kalintidir."""
-        uret_src = open(os.path.join(Y.KOK, "araclar", "uret.py"), encoding="utf8").read()
+        """uret.py yalniz liste bicimindeki g['kaynak'] alanini isler; sayisal kaynak kalmamali."""
+        with open(os.path.join(Y.KOK, "araclar", "uret.py"), encoding="utf8") as f:
+            uret_src = f.read()
         self.assertIn('isinstance(g.get("kaynak"), list)', uret_src)
         with open(os.path.join(Y.KOK, "sablon", "ornekler.json"), encoding="utf8") as f:
             ornekler = json.load(f)
-        # Temizlik sonrasi hic sayisal 'kaynak' kalmamis olmali (ilk kosuda raporlanip ayri committe temizlenecek)
         self.assertEqual(len(ornekler), 22)
+        for o in ornekler:
+            g = o.get("gorsel", {})
+            self.assertFalse(isinstance(g.get("kaynak"), int), f"Sayisal kaynak kaldi: {o['tip']}")
+            for t in g.get("taraf", []):
+                self.assertFalse(isinstance(t.get("kaynak"), int), f"Taraf sayisal kaynak kaldi: {o['tip']}")
 
 
 if __name__ == "__main__":
