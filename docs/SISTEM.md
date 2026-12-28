@@ -1,4 +1,4 @@
-# Sistem Mimarisi ve Sıfırdan Yeniden Kurulum Rehberi (v7.0)
+# Sistem Mimarisi ve Sıfırdan Yeniden Kurulum Rehberi (v7.1)
 
 Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, dosya ve dal haritasını, veri şemalarını, algoritmalarını, GitHub dışındaki zamanlanmış görev ayarlarını ve sıfırdan yeniden kurulum adımlarını tek yerde toplar. Amaç: **yalnız bu GitHub reposu verilen bir yapay zekâ veya geliştirici**, hiçbir gizli varsayıma gerek kalmadan tüm sistemi eksiksiz anlayıp yeniden kurabilsin.
 
@@ -489,7 +489,7 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 | 2026-12-23 | `919e68d` – `6af255d` | v4.4–v4.5: `The-Daily-Briefing.md` adı, minimal üst şerit, README yedek rehberi |
 | 2026-12-24 | `a7077b4` | v4.6: masthead, Apple nude rozetler, sade tablo adları |
 | 2026-12-24 | `fc2c9b9` – `2307bc3` | Şablon tabanlı boru hattına geçiş, GitHub Actions toplayıcı/doğrulayıcı, bilgi modalı, Berlin geri sayımı |
-| 2026-12-24 | `4e0cef9` | **6.0:** tam saatinde yayın, otomatik devralma, 22 görsel türü, AI lab ve HN takibi |
+| 2026-12-24 | `4e0cef9` | **6.0:** tam saatinde yayın, otomatik devralma, 20 görsel türü, AI lab ve HN takibi |
 | 2026-12-24 | `e10c52f` – `e4f9011` | **6.1–6.2:** yalnız başlık yok (her satır 1–2 cümle); `manset` cümleleri |
 | 2026-12-24 | `4f25c37` – `58322b9` | **6.3:** hazır GitHub/JustWatch verisi, `iskelet`, dakika planı, yorum rehberi, iç başlıkların kalkması, eksik bölüm yayını durdurmaz |
 | 2026-12-24 | `a94e753` – `0b4665f` | **6.4:** gündem ve günlük hayat ülke bölümlerine yerleşir, kısa haberler ülke sırasıyla akar |
@@ -497,6 +497,7 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 | 2026-12-24 | `e92d080` | **6.6:** her şey açık (katlama yok), kısa haberler ülkelerin sonunda, takvim en değerli olayları arar |
 | 2026-12-24 | `5f31daf` | **6.7:** **Basic/Pro** görünümü, dünya simgesi dil penceresi, önem puanı sıralaması |
 | 2026-12-25 | `aab9090` | **6.8:** kaynak her haberde bir kez, görselin içinde kaynak yazmaz |
+| 2026-12-28 | | **7.0–7.1:** yeni bölümler, mydealz, Kullanıcı yorumları; Ar-Ge fikirleri, Bölüm 9.4 ve 9.5 |
 | 2026-12-28 | | **6.9:** kaynak doğrulaması sonucu ajana gerçekten ulaşır; testler; ayrıntı Bölüm 9.3 |
 
 ### 9.3 Sürüm 6.9'da düzeltilen hatalar
@@ -522,6 +523,19 @@ Yeni komutlar: `oku` (sayfayı açar, metni ekrana yazar), `kanit` (kanıtı kay
 “Kullanıcı yorumları” `ai` bölümünde tek maddedir. `topla.youtube` seçili kanalların herkese açık akışından son 7 günün başlık ve açıklamalarını `ekran.json` içindeki `yorum` alanına alır (altyazı otomatik erişime kapalıdır), `iskelet yorum` ajana listeler. Doğrulama video sayfası yerine bu kayda bakar. Kişi ve kanal adı yayımlanmaz.
 
 ---
+
+### 9.5 Sürüm 7.1: Ar-Ge raporlarından alınanlar
+
+Kaynak: Horizon, MinerU ve Agent-Reach incelemeleri (28 Aralık 2026) ve 28 Aralık akşam sayısının gözden geçirilmesi. Kod kopyalanmadı, fikirler standart kitaplıkla yazıldı.
+
+- **Toplama (`topla.py`):** `temiz()` yalnız izleme parametresini siler. Yeni akışlar; Mastodon ve Bluesky için `gonderi`, hava uyarısı için `dwd`, konferanslar için `ccc` ayrıştırıcısı. `hn_yorum()` AI başlıklarının üst yorumlarını `ekran.json["yorum"]` listesine koyar. `esler()` başka dildeki aynı olayı `~` satırıyla işaretler, birleştirmez. 160'tan sonraki olaylar `basliklar.txt` sonunda durur. Spor ve burç başlıkları yalnız bu okuma listesinden düşer.
+- **Ağ:** yanıt sınırı 25 MiB, site başına üç eşzamanlı istek, kısa `Retry-After` beklemesi, kopan bağlantıda sertifika denetimli tek `curl` denemesi. `ekran.json["bozuk"]` art arda kaç toplamada açılmadığını tutar. Bu bilgiler `ekran.json` içindedir, çünkü `taslak` dalındaki eski `topla.yml` yalnız bildiği dosyaları yazar.
+- **Denetim:** `degisen` için `onceki` zorunlu; ortak görüş için üç bağlantı ve iki kaynak; hiçbir kaynağı açılmayan haber, tek yayına dayanan `hayat` maddesi ve diller arası sayı farkı UYARI. `duvar()` giriş ve robot kabuğunu ACILAMADI sayar. PDF `pdftotext` ile okunur, `#page=N` varsa yalnız o sayfa. `imza` bilerek yalnız Türkçeye bakar: DE ve EN'deki sayı yerelde her çalıştırmada denetlendiği için bir yazım düzeltmesi doğrulamayı yeniden başlatmaz.
+- **Sayfa:** `once` ve `tablo` görselleri, `sayilar` bölümü, `etki` (her görünüm), `arkaplan` ve `kanit_notu` (yalnız Pro), `feed.xml`.
+- **Daha az ajan kullanımı:** `adresler`, `iskelet aachen|kariyer|gorsel`, denetimde yinelenen uyarıların tek satıra inmesi.
+- **Komutlar:** `akislar` (salt okunur kaynak denemesi; `test.yml` elle başlatılınca GitHub'da çalışır), `gecmis` (son 35 günün başlıkları, kanıt değildir).
+
+**Alınmayanlar:** hızlı dizin ve filtre çipleri (`TASARIM.md` bölüm menüsünü yasaklar), MinerU ve OCR (ağır bağımlılık; dijital PDF için `pdftotext` yeter), video altyazısı (YouTube GitHub sunucularını engelliyor), GDELT ve Reddit (engelli), hesap veya anahtar isteyen kanallar, dış bildirim (hedef ve anahtar gerekir), sayfa metnini önceden indirip `veri` dalına koymak (dal herkese açık, telif). **Zaman isteyen:** 14 sayılık gölge karşılaştırma ve 200 çiftlik olay eşleştirme ölçümü.
 
 ## 10. Yeni Bir Yapay Zekâya Bu Repoyu Verirken Okuma Sırası
 

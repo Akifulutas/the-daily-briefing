@@ -25,22 +25,32 @@
 | --- | --- |
 | **Günün haberi** | En önemli gelişme ve iki kısa yönlendirme |
 | **Piyasalar ve ekonomi** | Altın, döviz, endeksler, CDS, ifo, enflasyon |
-| **Teknoloji ve AI** | En iyi üç model, AI haberleri ve lab duyuruları, sonra Apple, Hacker News, mühendislik, mimarlık, bilim |
+| **Günün sayıları** | Günün en çarpıcı üç dört sayısı; her biri haberine götürür |
+| **Teknoloji ve AI** | En iyi üç model, AI haberleri ve lab duyuruları, **Kullanıcı yorumları**, sonra Apple, Hacker News, mühendislik, mimarlık, bilim |
 | **GitHub'da yükselenler** | Günün öne çıkan projeleri |
 | **Almanya, Türkiye, Avrupa, Dünya** | Belirleyici gelişmeler, günlük hayatı etkileyen kararlar, gözden kaçanlar ve sonda kısa haberler, ait olduğu ülkede |
+| **Son tarihler** | Önümüzdeki 31 gün içinde yapman gereken işler, son günüyle |
+| **Ne değişti?** | Önceki sayıdaki büyük haberlerin yeni gelişmesi |
+| **Aachen ve çevresi** | Karar, ulaşım, fiyat ve etkinlik haberleri |
+| **Kariyer ve üniversite** | Burs, BAföG, staj, RWTH ve FH tarihleri, iş piyasası |
+| **Fırsatlar** | mydealz'de günün ve haftanın en sıcak ilanları: teknoloji, tatil, SIM kart, Amazon; fiyatı, derecesi ve ilan bağlantısıyla |
 | **Bu hafta, Bu ay** | Son 7 ve 30 günün en önemli haberleri |
 | **Önümüzdeki 7 gün** | En değerli olaylar: son tarihler, tatiller, spor, konser, teknoloji etkinlikleri |
 | **Ne izlesem?** | Beş film, beş dizi, IMDb puanı ve nerede izlendiği |
 
 Sayfa **Basic** görünümle açılır: her bölümün en önemli üç maddesi. **Pro** bütün akışı gösterir. Dil (Mix, Türkçe, Deutsch, English) dünya simgesinden seçilir.
 
-Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, karşılaştırma tablosu veya harita eklenir.
+Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, önce ve şimdi kartı, renkli tablo veya harita eklenir (22 tür). Haber okurun parasını veya hakkını doğrudan etkiliyorsa altında tek cümlelik “Sana etkisi” satırı bulunur; Pro görünümde gerektiğinde bağlam ve kanıtın sınırı da yazılır.
+
+**Kullanıcı yorumları**, Hacker News tartışmalarındaki ve AI kanallarının video açıklamalarındaki ortak görüşü isim vermeden özetler. Videoların kendisi izlenmez, yalnız başlık ve açıklamaları okunur.
+
+RSS okuyucusu için: [`feed.xml`](https://akifulutas.github.io/the-daily-briefing/feed.xml).
 
 ## Doğruluk nasıl korunuyor?
 
-1. **Geniş tarama.** Saatte bir **152 akış satırı** (151 benzersiz akış, 127 bağımsız yayın grubu), 18 yapay zekâ lab'i (29 uç nokta) ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar tek olayda birleşir.
+1. **Geniş tarama.** Saatte bir **170 akış satırı** (169 benzersiz akış, 142 yayın veya kurum), 18 yapay zekâ lab'i (29 uç nokta) ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar işaretlenir. Art arda açılmayan kaynak raporlanır.
 2. **Önce kanıt.** Haberden önce kaynak sayfa açılır ve dayanak ifade kaydedilir.
-3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar.
+3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar. PDF kaynakta ilgili sayfaya bakar, giriş duvarına takılan sayfayı doğrulanmış saymaz. Üç dildeki sayılar birbiriyle karşılaştırılır.
 4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa denetim uyarır.
 5. **İki kaynak kuralı.** Kriz, savaş, siyasi iddia ve hak haberlerinde birbirinden bağımsız iki kaynak gerekir.
 6. **Başlık haber değildir.** AI lab duyuruları ve Hacker News konuları dahil her satır, bağlantıya tıklamadan anlaşılan en az bir iki cümledir. Yalnız başlığı bilinen olay ya araştırılıp yazılır ya da sayfaya girmez. Alman ve Türk basınının öne çıkardığı olaylar da tek cümleyle ilgili ülkenin sonunda yer alır.
@@ -67,7 +77,7 @@ Ajan yalnız araştırır ve yazar. Tasarım, dört dil, grafikler ve mobil gör
 
 | Saat (Berlin) | Ne olur | Kim yapar |
 | --- | --- | --- |
-| Saatte bir | Akışlar, lab duyuruları, Hacker News ve piyasa toplanır | GitHub Actions |
+| Saatte bir | Akışlar, lab duyuruları, Hacker News ve yorumları, mydealz ilanları ve piyasa toplanır | GitHub Actions |
 | 07:00 ve 19:00 | Yeni sayı araştırılır ve yazılır | Hesap A |
 | 07:10, 07:40, 08:10, 08:40 ve akşam aynısı | Kontrol; A başlamadıysa veya yarıda kaldıysa işi sürdürür | Hesap B |
 | 07:55 ve 19:55 | Piyasa verisi son kez yenilenir | GitHub Actions |

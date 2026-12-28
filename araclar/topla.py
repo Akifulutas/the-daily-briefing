@@ -132,7 +132,6 @@ AI 72 K Google GeminiCLI-Surum https://github.com/google-gemini/gemini-cli/relea
 AI 48 U Decoder TheDecoder https://the-decoder.com/feed/
 GUV 72 K BSI BSI-Mastodon @gonderi https://social.bund.de/@bsi.rss
 DE 24 K Bundesregierung Bundesregierung-Mastodon @gonderi https://social.bund.de/@bundesregierung.rss
-GUV 72 U Netzpolitik Netzpolitik-Bluesky @gonderi https://bsky.app/profile/netzpolitik.org/rss
 GUV 72 U CCC CCC-Konusmalar @ccc https://api.media.ccc.de/public/events/recent
 TEK 168 U CSS-Tricks CSS-Tricks https://css-tricks.com/feed/
 NRW 24 K DWD DWD-Uyari @dwd https://www.dwd.de/DWD/warnungen/warnapp/json/warnings.json
@@ -141,7 +140,6 @@ TEK 168 K Rust Rust-Surum https://github.com/rust-lang/rust/releases.atom
 TEK 168 K Zig Zig-Surum https://github.com/ziglang/zig/releases.atom
 TEK 168 K Neovim Neovim-Surum https://github.com/neovim/neovim/releases.atom
 TEK 168 K KiCad KiCad-Surum https://github.com/KiCad/kicad-source-mirror/releases.atom
-AI 168 K vLLM vLLM https://blog.vllm.ai/feed.xml
 AI 96 U SemiAnalysis SemiAnalysis https://newsletter.semianalysis.com/feed
 TEK 96 U LWN LWN https://lwn.net/headlines/rss
 TEK 168 U Goedecke SeanGoedecke https://www.seangoedecke.com/rss.xml
@@ -271,8 +269,8 @@ def rss(b):
         t=tag(x,"title");s=tag(x,"description","summary");v=tag(x,"ht:approx_traffic")
         yield when(tag(x,"pubDate","published","updated","dc:date")),t+(f" [{v} arama]" if v else ""),k,"" if s==t else s
 def ccc(b):
-    """media.ccc.de: Chaos Computer Club konusmalari"""
-    for x in json.loads(b)["events"]:yield when(x.get("release_date") or x.get("date") or ""),x["title"],x["frontend_link"],duz(x.get("description") or "")
+    """media.ccc.de: Chaos Computer Club konusmalari, en cok izlenen 12"""
+    for x in sorted(json.loads(b)["events"],key=lambda x:-(x.get("view_count") or 0))[:12]:yield when(x.get("release_date") or x.get("date") or ""),x["title"],x["frontend_link"],duz(x.get("description") or "")
 def gonderi(b):
     """Mastodon ve Bluesky akisi: baslik alani yoktur, gonderinin ilk cumlesi basliktir. Yalniz kurumun kendi hesabi."""
     for x in re.findall(r"<item[ >].*?</item>",b,re.S):
@@ -289,7 +287,7 @@ COP=re.compile(r"Wordle|NYT (?:Mini|Connections|Strands|Pips)|\b(?:best|early|to
 SERVIS=re.compile(r"filminin (?:konusu|oyuncular)|(?:Say[ıi]sal Loto|On Numara|S[üu]per Loto|[ŞS]ans Topu|Milli Piyango).{0,60}(?:sonu[çc]|[çc]ekili[şs])|yeni b[öo]l[üu]m ne zaman|\b\d+ bur[çc]\b|bur[çc] yorum|Horoskop|Lottozahlen",re.I)   # TV rehberi, cekilis, burc: haber degil, her masada elenir
 def feed(l):
     p=l.split();desk,h,tur,sahip,n=p[:5];f=globals()[p[5][1:]] if p[5][0]=="@" else rss;u=p[-1]
-    err="AKIS BOS";it=[]
+    err="" if p[5]=="@dwd" else "AKIS BOS";it=[]      # uyari yoksa liste bostur, bozuk degil
     for i in (1,2):
         try:it=list(f(get(u)))
         except Exception as e:
@@ -298,6 +296,7 @@ def feed(l):
             if "HTTP Error 4" in str(e) and not(getattr(e,"code",0)==429 and 0<bek<=20):break      # 429: site kisa sure istediyse bekle, uzunsa sonraki saate birak
             time.sleep(max(1,bek))
         if it:break
+    if n.endswith("-Surum"):it=[(d,f"{n[:-6]} {t}",k,s) for d,t,k,s in it if not re.search(r"nightly|alpha|beta|[-.\d]rc\d*|\bdev\b|preview|stable$",t,re.I)]      # yalniz kararli surum, adiyla
     o=[(d,desk,n,sahip,tur,t,temiz(k),s[:OZ]) for d,t,k,s in it if d and t and NOW-H(hours=int(h))<=d<=NOW+H(hours=1) and not SERVIS.search(t) and not(tur=="U" and COP.search(t))]
     ds=[d for d,*_ in it if d]
     uzun=[(d,desk,n,sahip,tur,t,temiz(k),"") for d,t,k,s in it if d and t and tur=="K" and desk in("EKO","DE") and NOW-H(days=35)<=d<NOW-H(hours=int(h))]

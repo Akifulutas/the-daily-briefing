@@ -25,4 +25,4 @@ jobs:
           PYTHONPATH="$GITHUB_WORKSPACE/araclar" python3 -c "
           import topla as T
           T.hn(); R=T.hn_yorum(); print('HN YORUM', len(R)); [print(r['baslik'],'|',r['metin'][:200]) for r in R]
-          m,n=T.pdf_metni('https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-6.pdf#page=1'); print('PDF', n, (m or '')[:300])"
+          m,n=T.pdf_metni('https://raw.githubusercontent.com/mozilla/pdf.js/master/test/pdfs/tracemonkey.pdf#page=2'); print('PDF', n, (m or '')[:300])"
