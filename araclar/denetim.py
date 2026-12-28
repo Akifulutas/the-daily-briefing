@@ -43,7 +43,79 @@ def ek_haber(I):
             for a in ("lab", "hn", "manset") for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x)]
 
 
-def imza(I, K): return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"] + ek_haber(I)] + sorted((k, v) for k, v in K.items()), ensure_ascii=False).encode()).hexdigest()[:16]
+KURAL_SURUMU = "v7.0"
+YENI_ALANLAR = ("etki", "arkaplan", "kanit_notu", "topluluk", "degisim")
+
+
+def _kanonik_kanit(K):
+    return sorted((str(k), sorted((str(u), str(i)) for u, i in v)) for k, v in (K or {}).items())
+
+
+def girdi_ozeti(I, K, meta=None, P=None):
+    """Surumlu deterministik girdi ozeti: tum diller, ozet, otomatik secimler, kanit ve kural surumu.
+    Rutin piyasa fiyat yenilemesi ayri sozlesmedir ve bu ozeti bozmaz."""
+    secili_oto = {
+        "ai": I.get("ai") or [],
+        "lab": I.get("lab") or [],
+        "hn": I.get("hn") or [],
+        "manset": I.get("manset") or [],
+        "dosya": I.get("dosya") or [],
+        "disarida": I.get("disarida") or [],
+        "ekran_son": (P or {}).get("ekran_son") if P and any(h.get("bolum") == "ekran" for h in I.get("haberler", [])) is False else None,
+    }
+    haber_yuk = []
+    for h in I.get("haberler", []) + ek_haber(I):
+        satir = {
+            "id": h.get("id"),
+            "bolum": h.get("bolum"),
+            "yer": h.get("yer"),
+            "mix": h.get("mix"),
+            "rozet": h.get("rozet"),
+            "risk": h.get("risk"),
+            "tarih": h.get("tarih"),
+            "bitis": h.get("bitis"),
+            "onem": h.get("onem"),
+            "kaynak": h.get("kaynak"),
+            "hesap": h.get("hesap", []),
+            "gorsel": S.gorseller(h),
+        }
+        for d in S.DILLER:
+            satir[d] = h.get(d, [])
+        for a in YENI_ALANLAR:
+            if a in h:
+                satir[a] = h[a]
+        haber_yuk.append(satir)
+    yuk = {
+        "kural": KURAL_SURUMU,
+        "tarih": I.get("tarih"),
+        "ozet": I.get("ozet", []),
+        "haberler": haber_yuk,
+        "oto": secili_oto,
+        "kanit": _kanonik_kanit(K),
+        "kanit_meta": meta or None,
+    }
+    return hashlib.sha256(json.dumps(yuk, ensure_ascii=False, sort_keys=True).encode("utf8")).hexdigest()[:24]
+
+
+def imza(I, K, meta=None, P=None):
+    """Geriye uyumlu ad: surumlu girdi_ozeti dondurur."""
+    return girdi_ozeti(I, K, meta=meta, P=P)
+
+
+def hazir_html_gecerli(html_metin, beklenen_ozet=None):
+    """Hazir HTML butunluk ve girdi ozeti eslesmesi kontrolu."""
+    if not isinstance(html_metin, str) or len(html_metin) < 500 or "</html>" not in html_metin.lower():
+        return False
+    if beklenen_ozet:
+        m = re.search(r'<meta\s+name="girdi-ozeti"\s+content="([^"]+)"', html_metin)
+        if not m or m[1] != beklenen_ozet:
+            return False
+    return True
+
+
+def piyasa_sozlesme_gecerli(P):
+    """Rutin piyasa yenilemesinin ayri sozlesme kontrolu."""
+    return bool(P and isinstance(P.get("satir"), dict) and P["satir"])
 
 
 def sayilar(x):
@@ -73,17 +145,22 @@ def gorsel_metin(g):
 # ------------------------------------------------------------ dogrula (ag gerekir)
 def dogrula(I, K):
     """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti)"""
+    import ag as AG
     H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
     def ac(u):
         try: b = T.get(u, 25)
-        except Exception as e: return u, None, str(e)[:60], None
+        except Exception as e: return u, None, AG.scrub_url_credentials(e)[:80], None
         d = re.search(r'"datePublished"\s*:\s*"([^"]+)', b); m = re.search(r'"dateModified"\s*:\s*"([^"]+)', b); t = re.search(r"(?s)<title[^>]*>(.*?)</title>", b)
-        return u, T.duz(b), T.duz(t[1]) if t else "", T.when((m or d)[1]) if (m or d) else None
+        met = T.duz(b); bas = T.duz(t[1]) if t else ""
+        if AG.duvar_mi(bas, met): return u, None, "DUVAR: giris veya dogrulama kabugu", None
+        return u, met, bas, T.when((m or d)[1]) if (m or d) else None
     with ThreadPoolExecutor(10) as e: P = {u: x for u, *x in e.map(ac, sorted(adres))}
     # ajanin veya senin 'sayfa' komutuyla kaydettigi metin, site otomatik acilmiyorsa yedektir
     for u in adres:
         if P[u][0] is None and os.path.exists(T.sf(u)):
-            s = open(T.sf(u), encoding="utf8").read().split("\n", 3); P[u] = [s[3], s[1], None]
+            with open(T.sf(u), encoding="utf8") as f:
+                s = f.read().split("\n", 3)
+            if len(s) >= 4: P[u] = [s[3], s[1], None]
     O = []
     for h in H_:
         n = h["id"]; tum = ""; eksik = False
@@ -102,6 +179,49 @@ def dogrula(I, K):
             for x in sorted(sayilar(hep)):
                 if len(x) > 1 and x not in ks and x.lstrip("0") not in ks and x.rstrip("0") not in ks: O.append((n, "", "SAYI", x))
     return O
+
+
+def karar_ver(I, P, K, D, olaylar=None, *, meta=None, hedef_ozet=None, rapor_ozet=None, mod="tam"):
+    """Hazir, kisa, tam ve guncellenen sayi icin tek karar fonksiyonu."""
+    oz = hedef_ozet or girdi_ozeti(I, K, meta=meta, P=P)
+    if mod in ("tam", "guncelle"):
+        if D is None:
+            return {"onay": False, "sebep": "dogrulama raporu yok", "ozet": oz, "hatalar": ["HATA dogrulama raporu yok"], "uyarilar": [], "denetim_ozet": ""}
+        if rapor_ozet is not None and rapor_ozet != oz:
+            return {"onay": False, "sebep": "dogrulama ozeti guncel girdi ozetiyle eslesmiyor", "ozet": oz, "hatalar": ["HATA rapor ozeti eski veya farkli girdiye ait"], "uyarilar": [], "denetim_ozet": ""}
+    E, denetim_ozet = denetle(I, P, K, D, olaylar)
+    # Kriz haberlerinde ikinci kaynak acilamadi / olu ise tam yayina izin verilmez
+    if D:
+        kriz_ids = {h["id"] for h in I.get("haberler", []) if h.get("bolum") == "kriz"}
+        acilamayan = defaultdict(set)
+        for n, u, d, _a in D:
+            if n in kriz_ids and d in ("ACILAMADI", "OLU"):
+                acilamayan[n].add(u)
+        for h in I.get("haberler", []):
+            if h["id"] in kriz_ids:
+                saglam = {urlsplit(u).netloc for _, u in h.get("kaynak", []) if u not in acilamayan[h["id"]]}
+                if len(saglam) < 2:
+                    E.append(f"HATA {h['id']}: kriz haberinde en az iki acilabilir bagimsiz kaynak gerekli")
+    # Yeni kanit golge denetimi (02->03 yaptirim: ceviri sayisi uyusmazligi ve acik ret/yetersiz bagimsizlik)
+    if meta:
+        import kanit as KN
+        for sat in KN.golge_rapor(I, K, meta=meta):
+            if sat["tur"] == "bagimsizlik" and sat["durum"] == "yetersiz" and sat["risk"] in KN.RISKLI_SINIFLAR:
+                E.append(f"HATA {sat['haber_id']}: riskli iddia ({sat['iddia_id']}) bagimsizlik yetersiz: {sat['gerekce']}")
+            elif sat["tur"] == "ceviri_sayisi":
+                E.append(f"UYARI {sat['haber_id']}: {sat['dil']} dilinde eksik sayi {sat['eksik_sayilar']}")
+    hatalar = [x for x in E if x.startswith("HATA")]
+    uyarilar = [x for x in E if x.startswith("UYARI")]
+    onay = not hatalar
+    return {
+        "onay": onay,
+        "sebep": "onaylandi" if onay else hatalar[0],
+        "ozet": oz,
+        "hatalar": hatalar,
+        "uyarilar": uyarilar,
+        "iletiler": E,
+        "denetim_ozet": denetim_ozet,
+    }
 
 
 # ------------------------------------------------------------ denetle (agsiz)

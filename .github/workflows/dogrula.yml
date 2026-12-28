@@ -5,7 +5,7 @@ name: Kaynaklari dogrula
 on:
   push:
     branches: [taslak]
-    paths: ["taslak/icerik.json", "taslak/kanit.tsv"]
+    paths: ["taslak/icerik.json", "taslak/kanit.tsv", "taslak/kanit_meta.json"]
   workflow_dispatch:
 
 permissions:
@@ -33,9 +33,16 @@ jobs:
           set -euo pipefail
           cd taslak-agaci
           test -f taslak/dogrulama.json || exit 0
+          ESKI_SHA=$(git rev-parse HEAD)
+          git fetch -q origin taslak
+          YENI_SHA=$(git rev-parse FETCH_HEAD)
+          if [ "$ESKI_SHA" != "$YENI_SHA" ]; then
+            echo "Uzak taslak degisti; eski dogrulama sonucu yeni taslaga yazilmiyor."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add taslak/dogrulama.json
           git commit -q -m "Dogrulama sonucu" || exit 0
-          for i in 1 2 3; do git push -q origin HEAD:taslak && exit 0; git pull -q --rebase origin taslak; done
+          for i in 1 2 3; do git push -q origin HEAD:taslak && exit 0; git fetch -q origin taslak; test "$(git rev-parse FETCH_HEAD)" = "$ESKI_SHA" || { echo "Yaris tespit edildi; sonuc yazilmadi."; exit 0; }; done
           exit 1

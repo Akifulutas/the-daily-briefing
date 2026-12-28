@@ -635,7 +635,7 @@ def tamamla(I, P):
 def alanlar(L): return {urlsplit(u).netloc.removeprefix("www.") for h in L for _, u in h["kaynak"]}
 
 
-def uret(I, P, saat=None, sablon=None, ara=False):
+def uret(I, P, saat=None, sablon=None, ara=False, girdi_ozeti=None):
     I = tamamla(I, P); no, L = sirala(I); TEMEL = basic(I, L); M = Metin(); M.mix = {str(no[h["id"]]): h.get("mix", "tr") for h in L}; gun = I["tarih"]; saat = saat or I["saat"]; h_ = []; w = h_.append
     X, Y = len(alanlar(L)), len(L) + sum(1 for k, *_ in PIYASA if k in P.get("satir", {})) + len(I.get("piyasa_ek", [])) + len(I.get("ai", []))
     M.ekle("baslik", [f"The Daily Briefing · {tarih(gun, d, yil=True)}" for d in DILLER])
@@ -746,9 +746,11 @@ def uret(I, P, saat=None, sablon=None, ara=False):
       '</footer>\n</div>\n<dialog class="hakkinda" id="hakkinda" aria-labelledby="hakkinda-baslik"><div class="hk-ust"><h2 id="hakkinda-baslik" data-t="hk-baslik">' +
       esc(M.t["tr"]["hk-baslik"]) + '</h2><button type="button" class="hk-kapat" id="bilgi-kapat" aria-label="Kapat">×</button></div>' +
       '<p data-t="hk-1">' + esc(M.t["tr"]["hk-1"]) + '</p><p data-t="hk-2">' + esc(M.t["tr"]["hk-2"]) + '</p><p class="hk-not" data-t="hk-3">' + esc(M.t["tr"]["hk-3"]) + '</p></dialog>')
-    s = open(sablon or os.path.join(KOK, "sablon", "sablon.html"), encoding="utf8").read()
+    with open(sablon or os.path.join(KOK, "sablon", "sablon.html"), encoding="utf8") as f:
+        s = f.read()
     veri = json.dumps(dict(t=M.t, mix=M.mix), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    s = s.replace("<title>", f'<meta name="sayi" content="{gun}T{saat}">\n<title>', 1)
+    meta_ozet = f'<meta name="girdi-ozeti" content="{nit(girdi_ozeti)}">\n' if girdi_ozeti else ""
+    s = s.replace("<title>", f'<meta name="sayi" content="{gun}T{saat}">\n{meta_ozet}<title>', 1)
     for a, c in (("{{BASLIK}}", esc(M.t["tr"]["baslik"])), ("{{ICERIK}}", "".join(h_)), ("{{VERI}}", veri)): s = s.replace(a, c)
     return s
 
