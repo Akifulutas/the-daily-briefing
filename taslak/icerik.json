@@ -222,6 +222,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html"
+        ],
+        [
+          "DIE ZEIT",
+          "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/leverkusen-hauseinsturz-mehrfamilienhaus-explosion-alkenrath-gxe"
         ]
       ]
     },
@@ -232,21 +236,25 @@
       "rozet": "siyaset",
       "mix": "en",
       "tr": [
-        "Sırbistan'da yapılan cumhurbaşkanlığı seçimini öğrenci hareketinin adayı, kimya profesörü Radomir Saicic kazandı; seçimle birlikte Sırp İlerleme Partisi'nin (SNS) 14 yıllık iktidarı sona erdi.",
-        "Bağımsız gözlemci CRTA Saicic'in oy oranını yüzde 83,7 olarak öngörürken kampanyası yaklaşık 1,8 milyon oyla yüzde 86,6 üzerinden zafer ilan etti. SNS'nin boykotu nedeniyle katılım yüzde 30 ile 32 civarında düşük kaldı. Saicic beş yıllık görevine resmen başlamaya hazırlanıyor."
+        "Sırbistan'da öğrenci hareketinin adayı kimya profesörü Radomir Saicic cumhurbaşkanlığı seçimini kazanarak SNS'nin 14 yıllık dönemini noktaladı.",
+        "Gözlemci CRTA oy oranını yüzde 83,7 öngörürken kampanya yaklaşık 1,8 milyon oyla yüzde 86,6 üzerinden zafer duyurdu. SNS boykotu nedeniyle katılım yüzde 30 ile 32 civarında (AA'ya göre yüzde 33,2 tahmin) kaldı."
       ],
       "de": [
-        "In Serbien hat der von der Studentenbewegung aufgestellte Chemieprofessor Radomir Saicic die Präsidentenwahl gewonnen und damit die 14 Jahre dauernde Herrschaft der Serbischen Fortschrittspartei (SNS) beendet.",
-        "Beobachter von CRTA prognostizierten 83,7 Prozent der Stimmen, sein Lager erklärte bei rund 1,8 Millionen Stimmen mit 86,6 Prozent den Sieg. Wegen des Boykotts der SNS lag die Wahlbeteiligung bei nur etwa 30 bis 32 Prozent. Saicic tritt damit eine fünfjährige Amtszeit an."
+        "In Serbien gewann der von der Studentenbewegung aufgestellte Chemieprofessor Radomir Saicic die Präsidentenwahl und beendete die 14 Jahre dauernde Vorherrschaft der SNS.",
+        "CRTA prognostizierte 83,7 Prozent, sein Team meldete bei rund 1,8 Millionen Stimmen 86,6 Prozent. Wegen des SNS-Boykotts lag die Beteiligung bei etwa 30 bis 32 Prozent (AA nennt 33,2 Prozent)."
       ],
       "en": [
-        "University chemistry professor Radomir Saicic, backed by Serbia's Student List movement, won the presidential election, ending 14 years of rule by the Serbian Progressive Party (SNS).",
-        "Observer group CRTA projected 83.7 percent for Saicic, while his camp claimed victory with 86.6 percent on roughly 1.8 million votes. Turnout fell to around 30 to 32 percent following an SNS boycott ahead of his five-year term."
+        "Chemistry professor Radomir Saicic, nominated by Serbia's Student List movement, won Sunday's presidential vote, closing 14 years of dominance by the Serbian Progressive Party (SNS).",
+        "Watchdog CRTA estimated 83.7 percent support, whereas his team declared victory at 86.6 percent with roughly 1.8 million ballots. Following an SNS boycott, turnout hovered around 30 to 32 percent (AA cites a 33.2 percent estimate) ahead of a five-year term."
       ],
       "kaynak": [
         [
           "Al Jazeera",
           "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president"
+        ],
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/en/europe/serbia-s-student-backed-candidate-radomir-saicic-declares-victory-in-presidential-election/4172783"
         ]
       ]
     },
@@ -272,6 +280,10 @@
         [
           "Africanews",
           "https://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/"
+        ],
+        [
+          "The National",
+          "https://www.thenationalnews.com/news/mena/2026/12/28/sudans-military-backed-government-claims-major-rsf-offensive-thwarted/"
         ]
       ]
     },
@@ -424,7 +436,7 @@
       ],
       "kaynak": [
         [
-          "comdirect / dpa-AFX",
+          "comdirect",
           "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=17680b4329355835"
         ]
       ]
@@ -449,7 +461,7 @@
       ],
       "kaynak": [
         [
-          "comdirect / dpa-AFX",
+          "comdirect",
           "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=65047a3e3640a6d2"
         ]
       ]
@@ -528,7 +540,7 @@
           "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html"
         ],
         [
-          "comdirect / dpa-AFX",
+          "comdirect",
           "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=699ef7eb949af7a9"
         ]
       ],
@@ -632,29 +644,25 @@
       "onem": 1,
       "mix": "tr",
       "tr": [
-        "Akkuyu Nükleer Güç Santrali'nin her biri 1.200 MW gücündeki dört ünitesinden ilki inşaat aşamasından fiziksel başlatma aşamasına geçti.",
-        "İlk elektriğin Mart 2027 sonu veya Nisan 2027 başında şebekeye verilmesi planlanıyor. Tam kapasitede Türkiye'nin elektrik ihtiyacının yaklaşık yüzde 10'unu karşılaması beklenen santralde, alım garantisi ilk iki ünitenin yüzde 70'i ve son ikisinin yüzde 30'u için 15 yıl boyunca kilovatsaat başına 12,35 ABD senti olarak belirlenmişti."
+        "Mersin'deki Akkuyu Nükleer Güç Santrali'nin ilk reaktör ünitesi fiziksel başlatma sürecine girerken yakıtla ilgili teknik işlemler başladı.",
+        "Rosatom yöneticisi Aleksey Likhachev şebekeye ilk elektriğin mart sonu ile nisan başında verilmesini umduklarını söyledi. Tam kapasitede Türkiye tüketiminin yaklaşık onda birini sağlaması öngörülen projede, 15 yıllık alım garantisi kilovatsaat başına 12,35 ABD senti olarak belirlenmişti."
       ],
       "de": [
-        "Der erste von vier 1.200-MW-Blöcken des türkischen Atomkraftwerks Akkuyu hat die Bauphase verlassen und ist in die physische Inbetriebnahme übergegangen.",
-        "Der erste Strom soll Ende März oder Anfang April 2027 ins Netz eingespeist werden. Bei voller Leistung soll Akkuyu rund zehn Prozent des türkischen Strombedarfs decken; die Abnahmegarantie liegt über 15 Jahre bei 12,35 US-Cent je Kilowattstunde."
+        "Der erste Reaktorblock des türkischen Atomkraftwerks Akkuyu in Mersin hat die physische Inbetriebnahme erreicht; erste Arbeiten mit Kernbrennstoff laufen.",
+        "Rosatom-Chef Alexej Lichatschow erwartet den ersten Strom im Netz Ende März oder Anfang April 2027. Voll ausgebaut soll das Werk rund zehn Prozent des türkischen Bedarfs liefern; die 15-jährige Abnahmegarantie liegt bei 12,35 US-Cent je Kilowattstunde."
       ],
       "en": [
-        "The first of four 1,200 MW units at Turkey's Akkuyu Nuclear Power Plant transitioned from construction to physical start-up.",
-        "First electricity is scheduled to reach the grid in late March or early April 2027. At full output, the plant is expected to supply roughly 10 percent of Turkey's electricity, backed by a 15-year purchase guarantee of 12.35 U.S. cents per kWh."
+        "Unit 1 of Turkey's Akkuyu Nuclear Power Plant in Mersin has entered physical start-up, with operations involving nuclear fuel now underway.",
+        "Rosatom chief Alexey Likhachev said first grid electricity is expected in late March or early April 2027. At full output it is projected to meet about 10 percent of national demand under a 15-year purchase guarantee of 12.35 U.S. cents per kWh."
       ],
       "kaynak": [
         [
-          "Akkuyu Nuclear",
-          "https://akkuyu.com/tr/news/rosatom-begins-physical-start-up-of-akkuyu-npp-unit-1"
+          "Bloomberg HT",
+          "https://www.bloomberght.com/akkuyu-ngs-de-ilk-elektrik-mart-ta-3799051"
         ],
         [
           "Sözcü",
           "https://www.sozcu.com.tr/akkuyu-da-ilk-elektrik-icin-tarih-verildi-elektrik-ucuzlayacak-mi-faturalara-nasil-yansiyacak-p394378"
-        ],
-        [
-          "Anadolu Ajansı",
-          "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241"
         ]
       ]
     },
@@ -664,21 +672,21 @@
       "rozet": "ekonomi",
       "mix": "tr",
       "tr": [
-        "TÜİK verilerine göre Türkiye'de ekonomik güven endeksi aralık ayında bir önceki aya kıyasla yüzde 2,6 düşerek 98,4'ten 95,9'a geriledi.",
-        "Tüketici güveni yüzde 1,4 düşüşle 85,6, reel kesim yüzde 3,8 düşüşle 97,5 ve perakende ticaret yüzde 4,8 düşüşle 108,2 oldu; hizmet (110,5) ve inşaat (80,6) ise yüzde 0,5 arttı. Bir sonraki bülten 28 Ocak 2027'de yayımlanacak."
+        "TÜİK verilerine göre Türkiye'de ekonomik güven endeksi aralıkta yüzde 2,6 düşüşle 98,4'ten 95,9'a inerek yaklaşık son 2,5 yılın en düşük düzeyini gördü.",
+        "Tüketici güveni 85,6'ya (yüzde 1,4 düşüş), reel kesim 97,5'e (yüzde 3,8 düşüş) ve perakende 108,2'ye (yüzde 4,8 düşüş) gerilerken hizmet 110,5 ve inşaat 80,6 değerleriyle yüzde 0,5 arttı."
       ],
       "de": [
-        "Der türkische Index für wirtschaftliches Vertrauen ist laut Statistikamt TÜİK im Dezember um 2,6 Prozent von 98,4 auf 95,9 Punkte gefallen.",
-        "Das Verbrauchervertrauen sank um 1,4 Prozent auf 85,6, das Verarbeitende Gewerbe um 3,8 Prozent auf 97,5 und der Einzelhandel um 4,8 Prozent auf 108,2; Dienstleistungen (110,5) und Bau (80,6) legten je 0,5 Prozent zu. Die nächsten Zahlen folgen am 28. Januar 2027."
+        "Der türkische Index für wirtschaftliches Vertrauen fiel laut TÜİK im Dezember um 2,6 Prozent von 98,4 auf 95,9 Punkte, den tiefsten Wert seit rund zweieinhalb Jahren.",
+        "Verbraucher (85,6; minus 1,4 Prozent), Industrie (97,5; minus 3,8) und Einzelhandel (108,2; minus 4,8) sanken, während Dienstleistungen (110,5) und Bau (80,6) um je 0,5 Prozent stiegen."
       ],
       "en": [
-        "Turkey's economic confidence index dropped 2.6 percent in December from 98.4 to 95.9, according to statistical agency TÜİK.",
-        "Consumer confidence eased 1.4 percent to 85.6, manufacturing fell 3.8 percent to 97.5 and retail declined 4.8 percent to 108.2, while services (110.5) and construction (80.6) rose 0.5 percent each. The next release is due Jan. 28, 2027."
+        "Turkey's economic confidence index dropped 2.6 percent in December from 98.4 to 95.9, its lowest level in roughly two and a half years, TÜİK data showed.",
+        "Consumer (85.6, down 1.4 percent), manufacturing (97.5, down 3.8) and retail (108.2, down 4.8) fell, while services (110.5) and construction (80.6) rose 0.5 percent each."
       ],
       "kaynak": [
         [
-          "TÜİK",
-          "https://veriportali.tuik.gov.tr/tr/press/58127"
+          "Evrensel",
+          "https://www.evrensel.net/haber/6015846/ekonomik-guven-endeksi-aralikta-yuzde-2-6-geriledi-95-9-a-dustu"
         ]
       ],
       "gorsel": {
@@ -739,7 +747,11 @@
             "deger": 80.6
           }
         ]
-      }
+      },
+      "hesap": [
+        "2,5",
+        "2.5"
+      ]
     },
     {
       "id": "tr-avm-friday-circular",
@@ -747,21 +759,21 @@
       "rozet": "siyaset",
       "mix": "tr",
       "tr": [
-        "Ticaret Bakanlığı, alışveriş merkezlerindeki işletmelerin cuma namazı saatinde işyerlerini geçici olarak kapatmalarının engellenmemesi için genelge yayımladı.",
-        "Bakanlık kurallara uymayan AVM yönetimlerine idari para cezası uygulanacağını bildirdi ancak kaç merkez hakkında şikâyet geldiğini, kapanma süresini ve ceza tutarını açıklamadı."
+        "Ticaret Bakanlığı, alışveriş merkezlerindeki işletmelerin cuma namazı saatinde kısa süreli kapanmasını engelleyen yönetimlere 6585 sayılı Kanun kapsamında idari para cezası uygulanacağını bildirdi.",
+        "Şikâyetler üzerine gönderilen genelge din ve vicdan özgürlüğüne atıf yapıyor ancak kaç merkeze şikâyet geldiğini ve ceza miktarını belirtmiyor."
       ],
       "de": [
-        "Das türkische Handelsministerium hat in einem Rundschreiben untersagt, Geschäfte in Einkaufszentren an der vorübergehenden Schließung während des Freitagsgebets zu hindern.",
-        "Bei Verstößen drohen den Betreibern Bußgelder; Angaben zur Zahl der Beschwerden, zur Dauer der Schließung oder zur Strafhöhe machte das Ministerium nicht."
+        "Das türkische Handelsministerium kündigte für Einkaufszentren, die Geschäfte an kurzen Schließungen während des Freitagsgebets hindern, Bußgelder nach Gesetz Nr. 6585 an.",
+        "Das Rundschreiben verweist auf die Religionsfreiheit, nennt jedoch weder die Zahl der Beschwerden noch die Höhe möglicher Strafen."
       ],
       "en": [
-        "Turkey's Trade Ministry issued a circular barring shopping mall operators from preventing shops from temporarily closing during Friday prayers.",
-        "Violators face administrative fines, though the ministry did not disclose complaint counts, closure durations or penalty amounts."
+        "Turkey's Trade Ministry issued a circular warning mall operators of administrative fines under Law No. 6585 if they block shops from briefly closing for Friday prayers.",
+        "The directive cites freedom of religion after complaints, though it omits complaint counts and penalty amounts."
       ],
       "kaynak": [
         [
-          "bianet",
-          "https://bianet.org/haber/ticaret-bakanligindan-avmlere-cuma-namazi-genelgesi-326695"
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/ekonomi/ticaret-bakanligi-ndan-avm-lere-cuma-namazi-genelgesi-para-cezasi-uygulanacak-2568578"
         ]
       ]
     },
@@ -811,6 +823,12 @@
           "Cumhuriyet",
           "https://www.cumhuriyet.com.tr/turkiye/kpss-yerlestirme-sonuclari-aciklandi-1-milyon-519-bin-adaydan-yalnizca-3-bin-778-i-yerlesebildi-2568733"
         ]
+      ],
+      "hesap": [
+        "1.519.251",
+        "1.515.473",
+        "1,519,251",
+        "1,515,473"
       ]
     },
     {
@@ -819,21 +837,21 @@
       "rozet": "hukuk",
       "mix": "tr",
       "tr": [
-        "1 Kasım 2017'den bu yana tutuklu bulunan Osman Kavala, Gezi davasında AİHM'nin iki ve AYM'nin dört ihlal kararının uygulanmamasına ilişkin yazılı açıklama yaptı.",
-        "Kavala, İstanbul 13. Ağır Ceza Mahkemesi'nin Tayfun Kahraman için de yeniden yargılanmayı reddetmesini eleştirerek yüksek mahkeme kararlarının yerine getirilmesinin toplumsal adalet inancı açısından sorumluluk olduğunu vurguladı."
+        "Dokuz yılı aşkın süredir cezaevinde bulunan Osman Kavala, Gezi davasında AİHM'nin iki ve AYM'nin dört ihlal kararının uygulanmamasına ilişkin yazılı açıklama yaptı.",
+        "Kavala, İstanbul 13. Ağır Ceza Mahkemesi'nin Tayfun Kahraman için yeniden yargılama talebini reddetmesini eleştirerek yüksek mahkeme kararlarına uyulmasının adalete güven açısından sorumluluk olduğunu belirtti."
       ],
       "de": [
-        "Der seit dem 1. November 2017 inhaftierte Menschenrechtler Osman Kavala hat die Nichtumsetzung von zwei Urteilen des EGMR und vier Entscheidungen des türkischen Verfassungsgerichts im Gezi-Verfahren kritisiert.",
-        "Kavala bemängelte, dass das 13. Schwurgericht in Istanbul auch eine Wiederaufnahme im Fall Tayfun Kahraman ablehnte, und betonte die Pflicht zur Befolgung höchstrichterlicher Urteile."
+        "Der seit über neun Jahren inhaftierte Osman Kavala kritisierte in einer Erklärung, dass zwei EGMR- und vier Verfassungsgerichtsurteile im Gezi-Prozess weiter nicht umgesetzt werden.",
+        "Er bemängelte, dass das 13. Schwurgericht in Istanbul auch eine Wiederaufnahme für Tayfun Kahraman ablehnte, und mahnte Respekt vor höchstrichterlichen Urteilen an."
       ],
       "en": [
-        "Jailed since Nov. 1, 2017, human rights defender Osman Kavala issued a statement condemning the non-implementation of two ECHR and four Constitutional Court violation rulings in the Gezi trial.",
-        "He criticized Istanbul's 13th High Criminal Court for also rejecting a retrial for Tayfun Kahraman, calling compliance with top court rulings a responsibility toward public trust in justice."
+        "Jailed for over nine years, Osman Kavala issued a statement condemning the non-implementation of two ECHR and four Constitutional Court violation rulings in the Gezi trial.",
+        "He criticized Istanbul's 13th High Criminal Court for also rejecting a retrial for Tayfun Kahraman, calling compliance essential for public trust in justice."
       ],
       "kaynak": [
         [
-          "bianet",
-          "https://bianet.org/haber/osman-kavala-insan-hayatiyla-oynamak-bu-kadar-kolay-olmamali-326699"
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/siyaset/osman-kavala-dan-yeni-aciklama-insan-hayatiyla-oynamak-bu-kadar-kolay-olmamali-2568596"
         ]
       ]
     },
@@ -872,8 +890,8 @@
         "Es handelte sich um das am 23. Dezember von finnischen Kampfjets abgefangene Objekt, das als Marschflugkörper vom Typ Ch-101 eingestuft wird. Es war erst das zweite Telefonat beider Staatschefs seit Kriegsbeginn."
       ],
       "en": [
-        "Russian President Vladimir Putin told Finnish President Alexander Stubb in a phone call that a Russian missile entered Finnish airspace due to a technical malfunction.",
-        "Finnish jets intercepted the object on Dec. 23, later assessed to be a Russian Kh-101 cruise missile. The call marked only the second conversation between the leaders since the full-scale invasion began."
+        "Russian President Vladimir Putin told Finnish counterpart Alexander Stubb by phone that a technical fault sent a Russian missile across Finland's airspace.",
+        "Finnish fighter jets downed the object on Dec. 23, later identified as a Kh-101 cruise missile; it was only their second phone call since Russia invaded Ukraine."
       ],
       "kaynak": [
         [
@@ -913,21 +931,25 @@
       "onem": 1,
       "mix": "en",
       "tr": [
-        "ABD Başkanı Donald Trump, üç gün önceki imzalama sözünden dönerek Çin'in gelişmiş yapay zekâ çiplerine erişimini kısıtlayan yasa tasarısını imzalamadan yürürlüğe bırakacağını açıkladı.",
-        "Kongre'den muhalefetsiz geçen tasarı şirketlere çip takibi zorunluluğu getiriyor; Trump'ın pazar günleri hariç 10 gün içinde imza veya veto kullanmaması hâlinde metin yasalaşıyor. Çin Dışişleri Bakanlığı pazartesi günü 'kararlı karşı tedbirler' uyarısını yineledi."
+        "ABD Başkanı Donald Trump, üç gün önceki imzalama sözünden dönerek Çin'e yönelik çip ihracat kısıtlamalarını sıkılaştıran yasa tasarısını imzalamayacağını ancak yasalaşmasına izin vereceğini açıkladı.",
+        "Senato'dan oybirliğiyle ve Temsilciler Meclisi'nden 331 oyla geçen 2026 İhracat Kontrollerinin Modernizasyonu tasarısı, 10 gün içinde imza veya veto gelmezse yürürlüğe giriyor."
       ],
       "de": [
-        "US-Präsident Donald Trump will ein Gesetz zur Verschärfung der Exportkontrollen für KI-Chips nach China ohne eigene Unterschrift in Kraft treten lassen und weicht damit von seiner Zusage vor drei Tagen ab.",
-        "Der vom Kongress einstimmig verabschiedete Entwurf verpflichtet Firmen zur Nachverfolgung von Chips; ohne Unterschrift oder Veto binnen zehn Tagen (ohne Sonntage) wird er Gesetz. Chinas Außenministerium kündigte am Montag erneut entschlossene Gegenmaßnahmen an."
+        "US-Präsident Donald Trump will ein Gesetz zur Verschärfung der Chip-Exportkontrollen gegen China nicht unterschreiben, es aber anders als vor drei Tagen angekündigt ohne Veto durchlassen.",
+        "Der vom Senat einstimmig und vom Repräsentantenhaus mit 331 Stimmen angenommene Entwurf tritt ohne Unterschrift oder Veto binnen zehn Tagen in Kraft."
       ],
       "en": [
-        "Donald Trump plans to let a bill curbing China's AI chip access become law without his signature, reversing his pledge three days earlier to sign it.",
-        "Passed unanimously by Congress, it mandates chip tracking and takes effect after 10 days excluding Sundays without a veto. Beijing reiterated warnings of resolute countermeasures."
+        "Donald Trump announced he will let a bill tightening AI chip export controls on China take effect without signing it, reversing his pledge three days earlier.",
+        "Cleared unanimously by the Senate and 331 to 0 by the House, the measure becomes law automatically if neither signed nor vetoed within 10 days."
       ],
       "kaynak": [
         [
           "The Japan Times",
           "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
+        ],
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/trump-cip-ihracatini-kisitlayan-tasariyi-imzalamayacak-3799000"
         ]
       ]
     },
@@ -955,8 +977,8 @@
           "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
         ],
         [
-          "The Japan Times",
-          "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
+          "Al Jazeera",
+          "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
         ]
       ]
     },
@@ -990,25 +1012,21 @@
       "rozet": "hukuk",
       "mix": "en",
       "tr": [
-        "Japonya, 2016'da bir engelli bakım evinde 19 kişiyi öldüren Satoshi Uematsu ile 1992'de bir cinayetten hükümlü 73 yaşındaki Shozo Nishiyama'yı idam etti.",
-        "Adalet Bakanı Takashi Yamashita'nın duyurduğu infazlar dört ay sonraki ilk asma kararı oldu. Japonya'da idam sırasında 97 mahkûm daha bulunuyor; bunların 47'si yeniden yargılanma talep ediyor."
+        "Japonya, 2016'da bir engelli bakım evinde 19 kişiyi öldüren Satoshi Uematsu ile soygun sırasında yaşlı bir kadını öldürmekten hükümlü Shozo Nishiyama'yı idam etti.",
+        "Adalet Bakanı Takashi Yamashita'nın duyurduğu infazlar dört ay sonraki ilk asma kararı oldu. Ülkede idam sırasında 97 mahkûm daha bulunuyor; 47'si yeniden yargılanma talep ediyor."
       ],
       "de": [
-        "Japan hat zwei Todestraktinsassen hingerichtet: Satoshi Uematsu, der 2016 in einem Pflegeheim 19 Menschen ermordete, sowie den 73-jährigen Shozo Nishiyama wegen eines Raubmords von 1992.",
-        "Laut Justizminister Takashi Yamashita waren es die ersten Hinrichtungen seit vier Monaten. Insgesamt warten in Japan noch 97 Menschen auf ihre Hinrichtung, davon beantragen 47 ein Wiederaufnahmeverfahren."
+        "Japan hat Satoshi Uematsu, der 2016 in einem Pflegeheim 19 Menschen ermordete, sowie Shozo Nishiyama wegen Mordes an einer älteren Frau hingerichtet.",
+        "Laut Justizminister Takashi Yamashita warten in Japan noch 97 Menschen im Todestrakt, davon beantragen 47 ein Wiederaufnahmeverfahren."
       ],
       "en": [
-        "Japan executed Satoshi Uematsu, convicted of killing 19 people in a 2016 care-home stabbing rampage, alongside 73-year-old Shozo Nishiyama for a 1992 robbery murder.",
-        "Justice Minister Takashi Yamashita announced the first hangings in four months. Ninety-seven inmates remain on Japan's death row, including 47 seeking retrials."
+        "Japan executed Satoshi Uematsu, convicted of killing 19 people in a 2016 care-home stabbing rampage, alongside Shozo Nishiyama, convicted of murdering an elderly woman during a robbery.",
+        "Justice Minister Takashi Yamashita announced the hangings, leaving 97 inmates on Japan's death row, including 47 seeking retrials."
       ],
       "kaynak": [
         [
           "Al Jazeera",
           "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report"
-        ],
-        [
-          "The Japan Times",
-          "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/"
         ]
       ]
     },
@@ -1557,22 +1575,26 @@
       "onem": 1,
       "mix": "en",
       "tr": [
-        "SpaceX, Starship Uçuş 16 görevinde 21 Aralık'ta fırlattığı üst kademeyi 22 Aralık'ta geri indirerek ilk kez tüm bir yörünge fırlatma sistemini kurtardı.",
-        "Yaklaşık 22 saat uzayda kalan görev sırasında 24 Starlink V3 uydusu yörüngeye konuşlandırıldı."
+        "SpaceX, 21 ve 22 Aralık tarihlerindeki 16. Starship test uçuşunda Super Heavy iticiyi ve yaklaşık 22 saat sonra üst kademeyi kule kollarıyla yakalayarak ilk kez tam yörünge roketi kurtardı.",
+        "Görev sırasında 24 adet Starlink V3 uydusu yörüngeye bırakıldı; iki aşamanın yeniden uçuş takvimi henüz açıklanmadı."
       ],
       "de": [
-        "SpaceX hat bei Starship-Flug 16 am 21. und 22. Dezember erstmals ein vollständiges Orbitalstartsystem samt Oberstufe wieder eingefangen.",
-        "Während des rund 22-stündigen Raumflugs wurden 24 Starlink-V3-Satelliten ausgesetzt."
+        "SpaceX hat beim 16. Starship-Testflug am 21. und 22. Dezember den Booster sowie über 22 Stunden später die Oberstufe eingefangen und erstmals eine komplette Orbitalrakete geborgen.",
+        "Dabei wurden 24 Starlink-V3-Satelliten ausgesetzt; ein Termin für den Wiederflug steht noch aus."
       ],
       "en": [
-        "On Starship Flight 16 from Dec. 21 to 22, SpaceX recovered an entire orbital launch system for the first time.",
-        "The vehicle spent approximately 22 hours in space and deployed 24 Starlink V3 satellites."
+        "On Starship's 16th test flight from Dec. 21 to 22, SpaceX caught the Super Heavy booster and, more than 22 hours later, the upper stage, achieving the first full orbital rocket recovery.",
+        "The mission deployed 24 Starlink Version 3 satellites; timelines for reflying either stage remain unannounced."
       ],
       "kaynak": [
         [
-          "SpaceX",
-          "https://www.spacex.com/launches/starship-flight-16"
+          "Spaceflight Now",
+          "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
         ]
+      ],
+      "hesap": [
+        "21",
+        "22"
       ]
     },
     {
@@ -1660,16 +1682,16 @@
       "onem": 1,
       "mix": "en",
       "tr": [
-        "Avrupa Birliği ve Hindistan, 16 Aralık'ta Brüksel'deki liderler toplantısında serbest ticaret anlaşmasını imzaladı.",
-        "EY raporuna göre onay sürecinin 2027 yılı içinde tamamlanması bekleniyor."
+        "Avrupa Birliği ve Hindistan, 16 Aralık'ta Brüksel'de düzenlenen liderler toplantısında kapsamlı serbest ticaret anlaşmasını imzaladı.",
+        "EY analizine göre ticari erişim ve gümrük kurallarını yeniden şekillendiren metnin onay sürecinin 2027 yılı boyunca yürütülmesi ve tamamlanması bekleniyor."
       ],
       "de": [
-        "Die EU und Indien unterzeichneten am 16. Dezember beim Gipfeltreffen in Brüssel ein Freihandelsabkommen.",
-        "Laut EY wird das Ratifizierungsverfahren voraussichtlich im Laufe des Jahres 2027 erfolgen."
+        "Die Europäische Union und Indien unterzeichneten am 16. Dezember beim Gipfeltreffen in Brüssel ein umfassendes Freihandelsabkommen.",
+        "Laut EY gestaltet das Abkommen den Marktzugang neu; das Ratifizierungsverfahren dürfte im Laufe des Jahres 2027 erfolgen."
       ],
       "en": [
-        "The European Union and India signed a free trade agreement on Dec. 16 at their leaders' meeting in Brussels.",
-        "According to EY, ratification is expected to take place during 2027."
+        "The European Union and India signed a landmark free trade agreement on Dec. 16 during their leaders' summit in Brussels.",
+        "According to EY, the deal reshapes bilateral trade rules, with ratification expected to proceed during 2027."
       ],
       "kaynak": [
         [
@@ -1764,21 +1786,21 @@
       "onem": 1,
       "mix": "de",
       "tr": [
-        "75. Vierschanzentournee kayakla atlama turnuvası kadınların ilk kez katılımıyla sürüyor; erkeklerde Oberstdorf 29 Aralık, Garmisch 1 Ocak ve Innsbruck 3 Ocak'ta yapılıyor.",
-        "Bu yıl neredeyse 700.000 avro rekor ödül dağıtılıyor; final Bischofshofen'de 6 Ocak'ta tamamlanacak."
+        "75. Vierschanzentournee kadınların ilk kez katılımıyla sürüyor; erkeklerde Oberstdorf 29 Aralık saat 16:00'da, Garmisch yılbaşı günü ve Innsbruck 3 Ocak'ta yapılıyor.",
+        "Turnuva 5 ile 6 Ocak'ta Bischofshofen finaliyle ARD ve ZDF ekranlarında tamamlanacak."
       ],
       "de": [
-        "Die 75. Vierschanzentournee mit Premiere der Damen läuft bis 6. Januar: Die Herren springen am 29. Dezember in Oberstdorf, am 1. Januar in Garmisch-Partenkirchen und am 3. Januar in Innsbruck.",
-        "Insgesamt winkt ein Rekordpreisgeld von fast 700.000 Euro."
+        "Die 75. Vierschanzentournee mit Premiere der Frauen läuft: Oberstdorf startet am 29. Dezember ab 16:00 Uhr, gefolgt von Garmisch-Partenkirchen an Neujahr und Innsbruck am 3. Januar.",
+        "ARD und ZDF zeigen das Finale in Bischofshofen am 5. und 6. Januar live."
       ],
       "en": [
-        "The 75th Four Hills ski-jumping tour runs through Jan. 6 with its first women's edition; men compete in Oberstdorf Dec. 29, Garmisch Jan. 1 and Innsbruck Jan. 3.",
-        "Total prize money reaches nearly €700,000 before the Bischofshofen finale."
+        "The 75th Four Hills ski-jumping tour continues with its first women's edition: men jump in Oberstdorf Dec. 29 at 16:00, Garmisch Jan. 1 and Innsbruck Jan. 3.",
+        "German broadcasters ARD and ZDF air the Bischofshofen finale on Jan. 5 and 6."
       ],
       "kaynak": [
         [
-          "Vierschanzentournee",
-          "https://www.vierschanzentournee.com/"
+          "ZDFheute",
+          "https://www.zdfheute.de/sport/wintersport/vierschanzentournee-2026-27-faq-100.html"
         ]
       ]
     },
@@ -2117,13 +2139,13 @@
       ],
       "puan": 8.6,
       "tr": [
-        "Theranos kurucusu Elizabeth Holmes, hapse girmeden 34 gün önce kuşkulu bir film ekibini her adımını kaydetmeye davet eder ve süreç üç yıllık gerilimli bir yolculuğa dönüşür."
+        "Theranos kurucusu Elizabeth Holmes, hapse girmeden kısa süre önce kuşkulu bir film ekibini her adımını kaydetmeye davet eder ve çekimler üç yıllık gerilimli bir sürece dönüşür."
       ],
       "de": [
-        "34 Tage vor ihrem Haftantritt lädt Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, sie auf Schritt und Tritt zu begleiten."
+        "Kurz vor ihrem Haftantritt lädt Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, sie auf Schritt und Tritt zu begleiten."
       ],
       "en": [
-        "Thirty-four days before entering prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life over three tense years."
+        "Shortly before entering prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life over three tense years."
       ],
       "kaynak": [
         [
@@ -2270,7 +2292,7 @@
         "İki rakip suç ailesi imparatorlukları sarsan bir savaşa tutuşunca, arabulucu Harry Da Souza çapraz ateşin ortasında sadakatini sınamak zorunda kalır."
       ],
       "de": [
-        "Zwei verfeindete Verbrecherfamilien geraten in einen offenen Krieg, in dem Problemlöser Harry Da Souza zwischen den Fronten steht."
+        "In einem erbitterten Konflikt zwischen zwei verfeindeten Verbrecherfamilien gerät ein erfahrener Vermittler mitten zwischen die Fronten und muss seine Loyalität beweisen."
       ],
       "en": [
         "When two rival crime families clash in an empire-shaking war, fixer Harry Da Souza is caught in the crossfire with his loyalty tested."
@@ -2401,22 +2423,109 @@
           "https://www.justwatch.com/de/Serie/From"
         ]
       ]
+    },
+    {
+      "id": "takvim-iss-spacewalk",
+      "bolum": "takvim",
+      "tarih": "2026-12-29",
+      "rozet": "uzay",
+      "mix": "en",
+      "tr": [
+        "NASA, Uluslararası Uzay İstasyonu'ndaki soğutma pompasının sıvı hatlarını bağlayıp test etmek için en erken 29 Aralık'ta üçüncü uzay yürüyüşünü planlıyor.",
+        "27 Aralık'taki ikinci çıkışta arızalı pompa sökülüp yedeği monte edilmişti; yürüyüş NASA yayınlarından izlenebilecek."
+      ],
+      "de": [
+        "Die NASA plant frühestens für den 29. Dezember einen dritten Außenbordeinsatz an der ISS, um vier Flüssigkeitsleitungen der neuen Kühlpumpe anzuschließen und zu testen.",
+        "Beim zweiten Einsatz am 27. Dezember wurde die defekte Pumpe bereits gegen ein Ersatzmodul getauscht."
+      ],
+      "en": [
+        "NASA plans a third ISS spacewalk no earlier than Tuesday, Dec. 29, to reconnect four fluid lines and test the replacement coolant pump.",
+        "Astronauts swapped out the failed pump module during their Dec. 27 excursion."
+      ],
+      "kaynak": [
+        [
+          "Space.com",
+          "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
+        ]
+      ]
+    },
+    {
+      "id": "radar-coinbase-exploit",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "guvenlik",
+      "mix": "en",
+      "tr": [
+        "Kripto para borsası Coinbase, Noel günü yatırma işleme sistemindeki bir açığın istismar edilerek şirket fonlarından para çekildiğini doğruladı.",
+        "Lookonchain 40 cüzdandan 86 milyon doların üzerinde şüpheli çekim raporlarken Coinbase tutarı 'küçük' diye niteleyip müşteri varlıklarının etkilenmediğini bildirdi; açık kapatıldı."
+      ],
+      "de": [
+        "Die Kryptobörse Coinbase bestätigte, dass Angreifer am Weihnachtstag einen Fehler bei der Einzahlungsverarbeitung ausnutzten, um Firmengelder abzuziehen.",
+        "Lookonchain meldete über 86 Millionen Dollar Abflüsse über 40 Wallets; Coinbase sprach von einem kleinen Betrag ohne Schaden für Kundengelder und schloss die Lücke."
+      ],
+      "en": [
+        "Crypto exchange Coinbase confirmed attackers exploited a deposit processing bug on Christmas Day to steal corporate funds, though customer assets were unaffected.",
+        "Lookonchain reported over $86 million withdrawn via 40 wallets; Coinbase called the loss small and said the vulnerability has been patched."
+      ],
+      "kaynak": [
+        [
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-california-sikh",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "uyari",
+      "mix": "en",
+      "tr": [
+        "ABD'nin Kaliforniya eyaletine bağlı San Joaquin County'deki bir Sih tapınağında pazar akşamı düzenlenen silahlı saldırıda altı kişi yaralanarak hastaneye kaldırıldı.",
+        "Polis bir kişiyi gözaltına alıp olayla bağlantısını araştırırken ilk değerlendirmede saldırının münferit göründüğünü duyurdu."
+      ],
+      "de": [
+        "Bei einer Schießerei in einem Sikh-Tempel im kalifornischen San Joaquin County wurden am Sonntag sechs Menschen verletzt und in Krankenhäuser gebracht.",
+        "Die Polizei nahm eine Person vorläufig fest und prüft deren Beteiligung; vorerst gilt der Vorfall als Einzeltat."
+      ],
+      "en": [
+        "Six people were hospitalized Sunday after a shooting at a Sikh temple in California's San Joaquin County.",
+        "Deputies detained one person to examine potential involvement and said the attack initially appears to be an isolated incident."
+      ],
+      "kaynak": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/"
+        ]
+      ]
     }
   ],
   "lab": [
     {
-      "id": "lab-google-resolutions",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "tr": "Google, 2027 hedefleri için Arama'daki yapay zekâ modunda bütçe planlama, egzersiz programı ve yemek listesi oluşturmayı öne çıkaran altı kullanım önerisi paylaştı. ABD'de Google Wallet bağlantısı da destekleniyor.",
       "de": "Google stellte sechs Funktionen im KI-Modus der Suche für Neujahrsvorsätze 2027 vor, darunter Trainings-, Essens- und Budgetpläne. In den USA lässt sich dafür optional Google Wallet verknüpfen.",
       "en": "Google outlined six ways Search's AI Mode can support 2027 goals, from workout and meal planning to budget tracking. Users in the U.S. can optionally connect Google Wallet."
     },
     {
-      "id": "lab-anthropic-oss-scanner",
       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
       "tr": "Anthropic'in ücretsiz OSS Scanner aracına ekimden bu yana 594 açık kaynak proje katıldı ve geliştiriciler bildirilen 21.337 sorunu kapattı. Düzeltme süresi ortanca 6,6 gün oldu.",
       "de": "Seit Oktober haben sich 594 Open-Source-Projekte Anthropics kostenlosem OSS Scanner angeschlossen und 21.337 gemeldete Probleme behoben. Die mittlere Behebungszeit lag bei 6,6 Tagen.",
       "en": "Since October, 594 open-source projects enrolled in Anthropic's free OSS Scanner and maintainers patched 21,337 reported issues. Median time to fix stood at 6.6 days."
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "tr": "OpenAI, seçili ortaklara açık Voyager programı kapsamındaki GPT-Ada modeliyle kod yazarak ve 3B araçlar kullanarak düzenlenebilir animasyon dünyaları oluşturulan bir önizleme paylaştı.",
+      "de": "OpenAI zeigte eine Vorschau, wie das Modell GPT-Ada im Voyager-Programm mithilfe von Code und 3D-Werkzeugen vollständig editierbare Animationswelten erzeugt.",
+      "en": "OpenAI previewed how GPT-Ada inside its Voyager program writes code and drives professional 3D tools to build fully editable animated scenes."
+    },
+    {
+      "lab": "Meta",
+      "tarih": "2026-12-21",
+      "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+      "tr": "Meta, Muse yapay zekâ ajanlarının güvenilen kişilerin ajanlarıyla şifreli kanalda takvim karşılaştırıp plan yapmasını sağlayan Muse Network özelliğini duyurdu.",
+      "de": "Meta führte Muse Network ein, damit Muse-Agenten über einen verschlüsselten Kanal mit Agenten vertrauter Kontakte Termine abgleichen können.",
+      "en": "Meta launched Muse Network, allowing personal Muse agents to coordinate calendars and follow-ups over encrypted channels with trusted contacts."
     }
   ],
   "hn": [
@@ -2485,6 +2594,106 @@
     {
       "olay": "Türkiye ve 5 ülkeden Sudan'a destek",
       "neden": "Ortak açıklama somut yeni karar içermediği için Sudan krizi maddesi tercih edildi."
+    },
+    {
+      "olay": "ZDF denkt über Fortsetzung von \"Wetten, dass...\" nach",
+      "neden": "Televizyon magazin haberi olduğu için dışarıda bırakıldı."
+    },
+    {
+      "olay": "Aktuelle Wetter-Prognose NRW: Es bleibt regnerisch und mild zum Jahreswechsel",
+      "neden": "Rutin bölgesel hava durumu tahmini, olağanüstü uyarı bulunmadığı için alınmadı."
+    },
+    {
+      "olay": "İlk iş gününde trafik yoğun",
+      "neden": "Rutin İstanbul sabah trafiği haberi olduğu için dışarıda bırakıldı."
+    },
+    {
+      "olay": "Konya'nın 3 ilçesinde kar nedeniyle eğitime bir gün ara verildi",
+      "neden": "Yerel kar tatili duyurusu ulusal etki sınırlı olduğu için dışarıda bırakıldı."
+    },
+    {
+      "olay": "Ünlü oyuncu hastaneye kaldırıldı",
+      "neden": "Magazin içeriği olduğundan kapsam dışı bırakıldı."
+    },
+    {
+      "olay": "\"Ein wunderbarer Ort\": Mama Dahlmeier besucht den Berg, an dem Laura gestorben ist",
+      "neden": "Kişisel anma ve magazin içeriği olduğundan dışarıda bırakıldı."
+    },
+    {
+      "olay": "Bitcoin 50 bin doların üzerini test etti",
+      "neden": "Gün içi kripto fiyat hareketi haber yerine piyasa verisinde izlendiği için dışarıda bırakıldı."
+    },
+    {
+      "olay": "Bakan Tekin'den 'ara tatil' açıklaması",
+      "neden": "Somut yeni takvim değişikliği yerine rutin açıklama olduğu için dışarıda bırakıldı."
+    },
+    {
+      "olay": "Kırşehir'de feci kaza! Aynı aileden 4 kişi hayatını kaybetti",
+      "neden": "Yerel trafik kazası olduğu için editoryal kapsam dışında bırakıldı."
+    },
+    {
+      "olay": "Turnier in London: Niko Springer bei Darts-WM ohne Chance ausgeschieden",
+      "neden": "Bireysel spor maçı sonucu olduğu için dışarıda bırakıldı; final takvimde."
+    },
+    {
+      "olay": "Angeschlagene Freitag stark bei Tournee-Premiere",
+      "neden": "Spor turu sonucu olduğu için dışarıda bırakıldı; turnuva programı takvimde."
+    },
+    {
+      "olay": "Kıyı Emniyeti Genel Müdürlüğü İŞKUR işçi alımı başvuruları başladı mı? Kıyı Emniyeti Genel Müdürlüğü 96 işçi alımı başvu",
+      "neden": "Dar kapsamlı tekil kamu ilanı olduğu için dışarıda bırakıldı."
+    },
+    {
+      "olay": "ASELSAN ve TUSAŞ arasında milyon dolarlık sözleşme",
+      "neden": "Mevcut savunma sanayii alt yüklenici sözleşmesi olduğu için ana kriz başlıklarına öncelik verildi."
+    },
+    {
+      "olay": "Ekonomi Koordinasyon Kurulu toplantısı yapıldı",
+      "neden": "Toplantı sonrası bağlayıcı yeni karar açıklanmadığı için dışarıda bırakıldı."
+    },
+    {
+      "olay": "AK Parti'den Küba tepkisi: 'İlkesel olarak bu saldırıların karşısındayız'",
+      "neden": "Küba krizi ana haberde işlendi; ayrıca kuru siyasi tepki ayrı madde yapılmadı."
+    },
+    {
+      "olay": "US launches long-threatened attack on Cuban military targets",
+      "neden": "Küba saldırısı ana kriz maddesinde üç bağımsız kaynakla işlendi."
+    },
+    {
+      "olay": "US Launches ‘Precision Strike’ on Cuban Shipyard",
+      "neden": "Küba saldırısı ana kriz maddesinde üç bağımsız kaynakla işlendi."
+    },
+    {
+      "olay": "What to Know About the U.S. Military Strikes on Cuba",
+      "neden": "Küba saldırısı ana kriz maddesinde işlendi."
+    },
+    {
+      "olay": "Handelsstreit: Trump will Chipgesetz weder unterzeichnen noch stoppen",
+      "neden": "ABD çip yasası dünya bölümünde ayrı madde olarak işlendi."
+    },
+    {
+      "olay": "Mosambik - Gräueltaten an Christen: Mutmaßliche Dschihadisten enthaupten nach Überfall auf Gottesdienst mindes",
+      "neden": "Mozambik saldırısı kısa haberler içinde işlendi."
+    },
+    {
+      "olay": "Notfälle: Hauseinsturz in Leverkusen - was wir wissen und was nicht",
+      "neden": "Leverkusen çöküşü kriz bölümünde iki kaynakla işlendi."
+    },
+    {
+      "olay": "+++ Nachrichten im Ukraine-Krieg +++: Tote bei russischen Angriffen auf Saporischschja und Kyjiw",
+      "neden": "Ukrayna saldırı uyarıları ve can kayıpları kriz bölümünde işlendi."
+    },
+    {
+      "olay": "Zu magere Gehaltszuwächse?: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
+      "neden": "Lufthansa toplu sözleşme reddi hayat bölümünde işlendi."
+    },
+    {
+      "olay": "Treffen mit Putin: Robert Fico pilgert wieder nach Moskau",
+      "neden": "Fico'nun Moskova ziyareti Guardian Ukrayna özetiyle birlikte izlendi; yeni AB kararı bulunmadığı için ayrı madde açılmadı."
+    },
+    {
+      "olay": "İş Sağlığı ve Güvenliği Politika Belgesi genelgesi Resmi Gazete'de: Kamu kurumlarına \"destek\" çağrısı, somut takvim beli",
+      "neden": "Bağlayıcı yeni takvim içermeyen genelge olduğu için dışarıda bırakıldı."
     }
   ]
 }
