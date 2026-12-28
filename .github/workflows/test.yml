@@ -1,0 +1,19 @@
+# Kod degisince testler: hicbir dala yazmaz. taslak ve veri dallarinda calismaz.
+name: Testler
+on:
+  push:
+    branches: [main, "claude/**", "gelistirme/**"]
+    paths: ["araclar/**", "sablon/**", "testler/**", ".github/workflows/test.yml"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s testler

@@ -98,6 +98,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 │   ├── sablon.html               # 593 satır — CSS tasarım sistemi + çevrimdışı JS
 │   ├── ornekler.json             # 22 örnek (20 görsel türü; harita için 3 çeşitleme)
 │   └── dunya.json                # 756.420 bayt — Natural Earth 1:50m TopoJSON (241 ülke/bölge)
+├── .github/workflows/test.yml    # Kod değişince testleri çalıştırır
 ├── testler/test_brifing.py       # Ağsız uçtan uca hat ve denetim testleri
 └── docs/
     ├── SISTEM.md                 # Bu belge: tam teknik mimari ve sıfırdan kurulum
@@ -509,6 +510,8 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 7. **Çökmeler:** eksik alan, sıfıra bölme (`degisim`, `ilerleme`) ve düz `cizgi` serisi artık çökme yerine madde adıyla `HATA` verir veya çizilir.
 8. **Kısmi ağ:** `ag()` dört adresten en az üçü açılmadıkça ağı kapalı sayar; tek açık site yüzünden hazır veri ezilmez.
 9. **Açık sayfa,** aynı saatli tam sayı kısa sayının yerine geçince kendini yeniler.
+
+Yeni komutlar: `oku` (sayfayı açar, metni ekrana yazar), `kanit` (kanıtı kaydedilmiş sayfalarda anında arar), `taze` (hazır veriden sonra çıkan başlıklar). `test.yml` kod değişince testleri çalıştırır, hiçbir dala yazmaz. TV rehberi, çekiliş ve burç başlıkları (`SERVIS`) her masada elenir. GitHub'ın açamadığı siteler `denetim.ACILMAZ` listesindedir. Sıradaki işler: [`DEVAM.md`](DEVAM.md).
 
 ---
 

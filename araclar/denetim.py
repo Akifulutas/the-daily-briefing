@@ -84,10 +84,16 @@ def gorsel_metin(g):
 
 
 # ------------------------------------------------------------ dogrula (ag gerekir)
-def dogrula(I, K):
-    """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti)"""
+# 24-28 Aralik 2026'daki 29 dogrulamada GitHub'a bir kez bile acilmayan siteler (en az 4 deneme). Tek kaynak olamazlar.
+ACILMAZ = set("ekonomim.com dunya.com consilium.europa.eu medyascope.tv dezeen.com apnews.com gazeteoksijen.com arabnews.com timesofisrael.com nacionale.com michiganmedicine.org fh-aachen.de bmv.de vitrincar.com fromtheroad.ford.com".split())
+def acilmaz(u): return _alan(u) in ACILMAZ
+
+
+def dogrula(I, K, yerel=False):
+    """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti). yerel: agsiz, yalniz 'sayfa' ile kaydedilmis metinler"""
     H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
     def ac(u):
+        if yerel: return u, None, "kaydedilmemis", None
         try: b = T.get(u, 25)
         except Exception as e: return u, None, str(e)[:60], None
         d = re.search(r'"datePublished"\s*:\s*"([^"]+)', b); m = re.search(r'"dateModified"\s*:\s*"([^"]+)', b); t = re.search(r"(?s)<title[^>]*>(.*?)</title>", b)

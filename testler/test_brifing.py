@@ -38,6 +38,36 @@ def sayfa(u, *a, **k):      # kaynak sitelerin yerine gecer
     i = int(u.split("//")[1].split(".")[0][1:]); return f"<title>New stations council line</title><p>The council approved {100 + i} new stations for the city line.</p>"
 
 
+class Komutlar(unittest.TestCase):
+    """oku, kanit, taze: ajanin GitHub'i beklemeden kullandigi komutlar"""
+    def setUp(s):
+        s.g = tempfile.TemporaryDirectory(); s.dizin = os.getcwd(); os.chdir(s.g.name); y = mock.patch.object(T, "get", sayfa); y.start(); s.addCleanup(y.stop)
+    def tearDown(s): os.chdir(s.dizin); s.g.cleanup()
+
+    def test_kanit_kayitli_sayfada_hatayi_gosterir(s):
+        I, K = sayi(4); K = K.replace("approved 102 new", "approved 999 new"); I["haberler"][3]["tr"][0] = "Kurul bugün 777 yeni istasyon için ortak karar aldı."
+        with open("icerik.json", "w", encoding="utf8") as f: json.dump(I, f)
+        with open("kanit.tsv", "w", encoding="utf8") as f: f.write(K)
+        _, c = sessiz(T.oku, [u for h in I["haberler"] for _, u in h["kaynak"]]); s.assertIn("council approved 100 new stations", c)
+        n, c = sessiz(B.kanit); s.assertEqual(n, 3, c); s.assertIn("YOK h2", c); s.assertIn("SAYI h3: 777", c)
+
+    def test_kanit_acilmayan_siteyi_soyler(s):
+        I, _ = sayi(1); I["haberler"][0]["kaynak"] = [["Ekonomim", "https://www.ekonomim.com/x"]]
+        with open("icerik.json", "w", encoding="utf8") as f: json.dump(I, f)
+        open("kanit.tsv", "w").close(); _, c = sessiz(B.kanit); s.assertIn("KAYNAK h0", c)
+
+    def test_taze_yalniz_yeni_basliklari_verir(s):
+        n = T.NOW; akis = lambda l: dict(err="", o=[(n - T.H(hours=5), "TR", "A", "a", "H", "Eski haber basligi", "https://a/1", ""), (n - T.H(hours=1), "TR", l.split()[3], l.split()[3], "H", "Yeni deprem haberi Van", "https://a/2", "")])
+        with mock.patch.object(T, "feed", akis): _, c = sessiz(T.taze, 2)
+        s.assertIn("Yeni deprem haberi Van", c); s.assertNotIn("Eski haber", c)
+        with mock.patch.object(T, "feed", lambda l: dict(err="ERISILEMEDI", o=[])): _, c = sessiz(T.taze, 2)
+        s.assertIn("arama araciyla", c)
+
+    def test_servis_basliklari_elenir_haber_kalir(s):
+        for b in ("Fall 2 filminin konusu ne?", "Süper Loto sonuçları açıklandı", "Günlük burç yorumları"): s.assertTrue(T.SERVIS.search(b), b)
+        for b in ("Van'da deprem: son dakika", "Milli Piyango özelleştirme ihalesi iptal edildi", "Film festivali ödülleri verildi"): s.assertFalse(T.SERVIS.search(b), b)
+
+
 class Hat(unittest.TestCase):
     """basla -> denetle -> yayinla -> saatinde, gercek git ile"""
     def setUp(s):

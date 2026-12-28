@@ -3,6 +3,9 @@
 
   python3 araclar/brifing.py basla HESAP      sirayi al, veriyi getir (HESAP: A veya B)
   python3 araclar/brifing.py sayfa URL ...    makale metnini kaydet (ag varsa)
+  python3 araclar/brifing.py oku URL ...      sayfa + metni ekrana yaz: ac, oku, kaniti kopyala
+  python3 araclar/brifing.py taze [SAAT]      hazir veriden sonra cikan basliklar (ag varsa)
+  python3 araclar/brifing.py kanit            kanit.tsv'yi kaydedilmis sayfalarda ara: aninda, beklemeden
   python3 araclar/brifing.py kaydet ASAMA     taslagi GitHub'a yaz: yedek + devir + kaynak dogrulamasi
   python3 araclar/brifing.py denetle          yapi, kapsama, kanit ve gorsel denetimi
   python3 araclar/brifing.py uret             HTML'yi yerelde uret (yayinlamaz)
@@ -409,6 +412,18 @@ def dogrula():
     print("DOGRULAMA", say)
 
 
+def kanit():
+    """GitHub'i beklemeden on kontrol: kanit ifadesi ve sayilar 'oku'/'sayfa' ile kaydedilmis metinde var mi?"""
+    I, K = N.oku("icerik.json"), N.kanitlar()
+    if not I: raise SystemExit("icerik.json yok")
+    H_ = I["haberler"] + N.ek_haber(I); hes = {h["id"]: N.sayilar(" ".join(map(str, h.get("hesap", [])))) for h in H_}
+    D = N.dogrula(I, K, yerel=True); var = sum(d == "VAR" for *_, d, _a in D); kotu = [(n, u, d, a) for n, u, d, a in D if d in ("YOK", "ILGISIZ") or d == "SAYI" and a not in hes.get(n, ())]; yok = {u for _, u, d, _a in D if d == "ACILAMADI"}
+    for n, u, d, a in kotu: print(f"{d} {n}: {a[:110]}" + (f"\n    {u}" if u else "  (sayi hicbir kaynak sayfasinda yok; hesapladiysan 'hesap' alanina yaz)"))
+    for h in H_:
+        if h["kaynak"] and all(N.acilmaz(u) for _, u in h["kaynak"]): print(f"KAYNAK {h['id']}: GitHub bu siteyi acamiyor, dogrulanamaz; acilan bir kaynak ekle")
+    print(f"\n{var} ifade bulundu, {len(kotu)} sorun, {len(yok)} adresin metni kayitli degil" + (" (once 'oku' ile ac; asil dogrulamayi yine 'denetle' yapar)" if yok else "")); return len(kotu)
+
+
 def _ornekler(): return json.load(open(os.path.join(S.KOK, "sablon", "ornekler.json"), encoding="utf8"))
 
 
@@ -457,9 +472,12 @@ def galeri():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if not a or a[0] not in ("basla", "sayfa", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli"): print(__doc__); sys.exit(2)
+    if not a or a[0] not in ("basla", "sayfa", "oku", "taze", "kanit", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli"): print(__doc__); sys.exit(2)
     os.makedirs(CAL, exist_ok=True); os.chdir(CAL); k = a[0]
     if k == "sayfa": T.sayfa(a[1:])
+    elif k == "oku": T.oku(a[1:])
+    elif k == "taze": T.taze(*a[1:2])
+    elif k == "kanit": sys.exit(1 if kanit() else 0)
     elif k == "topla": T.calistir()
     elif k == "denetle":
         with kilit(): sys.exit(1 if denetle() else 0)

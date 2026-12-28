@@ -219,6 +219,7 @@ def rss(b):
         t=tag(x,"title");s=tag(x,"description","summary");v=tag(x,"ht:approx_traffic")
         yield when(tag(x,"pubDate","published","updated","dc:date")),t+(f" [{v} arama]" if v else ""),k,"" if s==t else s
 COP=re.compile(r"Wordle|NYT (?:Mini|Connections|Strands|Pips)|\b(?:best|early|top|today.s|daily|weekend|holiday|christmas|cyber monday|black friday|prime day|new year.s)\b.{0,40}\bdeals?\b|\bdeals\b.{0,25}(?:under \$|\$\d)|^deals?\b|promo code|coupon|discount code|Save (?:up to )?\$?\d+|\d+% off|lowest price|Gutschein|Tagesangebot|Best .{0,40}(?:Gifts|Phone Plans|Mattress)",re.I)   # alisveris ve bulmaca
+SERVIS=re.compile(r"filminin (?:konusu|oyuncular)|(?:Say[ıi]sal Loto|On Numara|S[üu]per Loto|[ŞS]ans Topu|Milli Piyango).{0,60}(?:sonu[çc]|[çc]ekili[şs])|yeni b[öo]l[üu]m ne zaman|\b\d+ bur[çc]\b|bur[çc] yorum|Horoskop|Lottozahlen",re.I)   # TV rehberi, cekilis, burc: haber degil, her masada elenir
 def feed(l):
     p=l.split();desk,h,tur,sahip,n=p[:5];f=globals()[p[5][1:]] if p[5][0]=="@" else rss;u=p[-1]
     err="AKIS BOS";it=[]
@@ -229,7 +230,7 @@ def feed(l):
             if "HTTP Error 4" in str(e):break
             time.sleep(1)
         if it:break
-    o=[(d,desk,n,sahip,tur,t,temiz(k),s[:OZ]) for d,t,k,s in it if d and t and NOW-H(hours=int(h))<=d<=NOW+H(hours=1) and not(tur=="U" and COP.search(t))]
+    o=[(d,desk,n,sahip,tur,t,temiz(k),s[:OZ]) for d,t,k,s in it if d and t and NOW-H(hours=int(h))<=d<=NOW+H(hours=1) and not SERVIS.search(t) and not(tur=="U" and COP.search(t))]
     ds=[d for d,*_ in it if d]
     uzun=[(d,desk,n,sahip,tur,t,temiz(k),"") for d,t,k,s in it if d and t and tur=="K" and desk in("EKO","DE") and NOW-H(days=35)<=d<NOW-H(hours=int(h))]
     return dict(uzun=uzun,n=n,desk=desk,h=int(h),tur=tur,err="" if it else err,top=len(it),nd=len(it)-len(ds),yeni=max(ds,default=None),dolu=bool(ds) and len(o)==len(it) and f is rss,o=o)
@@ -635,8 +636,28 @@ def calistir():
         if k not in PJ and (r.get("aylik") or str(r.get("tarih",""))[:10]>=str((NOW-H(days=5)).date())):PJ[k]=r
     json.dump(dict(alindi=D.now(B).isoformat()[:16],satir=PJ),open("piyasa.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
     open("zaman.txt","w").write(D.now(Z.utc).isoformat()[:19]+"+00:00\n")
+def taze(saat=None):
+    """Hazir veriden sonra cikan basliklar: bu makineden acilan haber akislari dogrudan okunur. Hicbir veri dosyasini degistirmez."""
+    try:t0=when(open("zaman.txt").read().strip())
+    except (OSError,AttributeError):t0=None
+    if saat or not t0:t0=NOW-H(hours=float(saat or 3))
+    L=[l for l in F.splitlines() if l.split()[2] in"HDU" and l.split()[0] in("DE","NRW","TR","DUNYA","EKO","AI","TEK")]
+    with T(24) as e:S=list(e.map(feed,L))
+    acik=[s for s in S if not s["err"]];R=[r for s in acik for r in s["o"] if r[0]>t0]
+    print(f"TAZE: {len(acik)}/{len(S)} akis acildi, {t0.astimezone(B):%d.%m %H:%M} sonrasi {len(R)} baslik")
+    if not acik:print("Bu makineden haber akisi acilmiyor; son saatleri arama araciyla tara.");return
+    G=sorted(([R[i] for i in g] for g in grupla(R)),key=lambda g:(-len({r[3] for r in g}),-max(r[0] for r in g).timestamp()))
+    for g in G[:90]:
+        r=max(g,key=lambda r:r[0]);print(f"[{len({x[3] for x in g})} yayin] {r[0].astimezone(B):%H:%M} {r[2]}: {r[5][:130]}\n    {r[6]}")
+    if len(G)>90:print(f"... +{len(G)-90}")
 # Makale metnini kanit olarak sakla
 def sf(u):return "sayfalar/"+hashlib.sha1(u.encode()).hexdigest()[:12]+".txt"
+def oku(L,n=3500):
+    """sayfa + govde metni: ayni adimda oku ve kanit ifadesini buradan kopyala"""
+    sayfa(L)
+    for u in L:
+        if os.path.exists(sf(u)):
+            a,t,z,v=open(sf(u),encoding="utf8").read().split("\n",3);v=v.split("\n--- sayfanin tamami ---")[0];print(f"\n## {u}\n{t[:140]} | {z}\n{v[:n]}{' [...] devami: '+sf(u) if len(v)>n else ''}")
 def sayfa(L):
     os.makedirs("sayfalar",exist_ok=True)
     def bir(u):
