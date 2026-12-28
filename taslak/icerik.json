@@ -2498,6 +2498,156 @@
           "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/"
         ]
       ]
+    },
+    {
+      "id": "almanya-d-you-wallet",
+      "bolum": "almanya",
+      "yer": "almanya",
+      "rozet": "platform",
+      "mix": "en",
+      "tr": [
+        "Almanya'nın ücretsiz ve gönüllü devlet dijital kimlik cüzdanı d-you, yaklaşık 40 başlangıç ortağıyla 2 Ocak 2027'de iOS ve Android'de kullanıma açılıyor.",
+        "Kimlik kartı ya da elektronik oturma izninin çevrimiçi işleviyle bir kez etkinleştirilen uygulama yaş doğrulama, sözleşme imzalama ve banka hesabı açmada kullanılabilecek; iOS 18 veya NFC'li Android 14 gerektiriyor."
+      ],
+      "de": [
+        "Deutschlands kostenlose und freiwillige staatliche EUDI-Wallet d-you startet am 2. Januar 2027 mit rund 40 Partnern für iOS und Android.",
+        "Einmal per Online-Ausweis oder elektronischem Aufenthaltstitel aktiviert, ermöglicht sie Altersnachweis, Vertragsabschlüsse und Kontoeröffnungen; nötig sind iOS 18 oder Android 14 mit NFC."
+      ],
+      "en": [
+        "Germany's free, voluntary state EUDI Wallet d-you launches on January 2, 2027 for iOS and Android alongside roughly 40 launch partners.",
+        "Set up once with an ID card or electronic residence permit, it covers age checks, contracts, and bank accounts and requires iOS 18 or NFC-enabled Android 14."
+      ],
+      "kaynak": [
+        [
+          "Lissi",
+          "https://www.lissi.id/blog/d-you-wallet-germany-day-one"
+        ]
+      ]
+    },
+    {
+      "id": "degisen-de-spritpreisdeckel",
+      "bolum": "degisen",
+      "yer": "almanya",
+      "rozet": "ekonomi",
+      "mix": "de",
+      "tr": [
+        "Bundeskartellamt ilk ulusal akaryakıt tavan fiyatlarını 5 Ocak 2027'de açıklayacak; uygulama 6 Ocak öğlen 12'de başlayacak ve şimdilik 30 Nisan 2027'ye kadar sürecek.",
+        "1 Ocak 2027'de mevcut öğlen 12 kuralı kalkarken geçici vergi indirimi bitimi litre başına yaklaşık 17 sent artış getirecek. Brüt marj Super E5 için 15,3, E10 için 12,2, dizel için 16,1 sent; otoyolda 35 sent fazla ve ihlal cezası 100.000 euroya kadar."
+      ],
+      "de": [
+        "Das Bundeskartellamt veröffentlicht am 5. Januar 2027 erstmals bundesweite Kraftstoffhöchstpreise; sie gelten ab 6. Januar um 12 Uhr und zunächst bis 30. April 2027.",
+        "Zum 1. Januar 2027 fällt die 12-Uhr-Regelung, während das Ende der Steuersenkung rund 17 Cent je Liter mehr bringt. Die Bruttomarge liegt bei 15,3 Cent (E5), 12,2 Cent (E10) und 16,1 Cent (Diesel), auf Autobahnen 35 Cent höher; Verstöße kosten bis zu 100.000 Euro."
+      ],
+      "en": [
+        "Germany's Federal Cartel Office will publish the first nationwide fuel price caps on January 5, 2027, taking effect January 6 at noon through April 30, 2027.",
+        "The midday pricing rule ends January 1, 2027 while an expiring tax cut adds roughly 17 cents per liter. Gross margins are set at 15.3 cents (E5), 12.2 (E10), and 16.1 (diesel), plus 35 cents on highways; fines reach 100,000 euros."
+      ],
+      "kaynak": [
+        [
+          "Bundeskartellamt",
+          "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_28_2026_Spritpreisdeckel.html?nn=52004"
+        ]
+      ]
+    },
+    {
+      "id": "degisen-ms-exchange-basic-auth",
+      "bolum": "degisen",
+      "yer": "dunya",
+      "rozet": "guvenlik",
+      "mix": "en",
+      "tr": [
+        "Microsoft, Ocak 2027 sonundan itibaren Exchange Online'da SMTP temel kimlik doğrulamasını varsayılan olarak kapatıyor; mevcut müşteriler Mart ortasına dek geçici olarak yeniden açabilecek.",
+        "En fazla 50 posta kutusu 31 Mart 2027'ye kadar self servis muafiyet alabilecek. Şirket verilerine göre parola deneme saldırılarının yüzde 99'dan fazlası temel doğrulamayı kullanıyor ve kapatanlarda ihlaller yüzde 67 azalıyor."
+      ],
+      "de": [
+        "Microsoft schaltet die einfache SMTP-Authentifizierung in Exchange Online ab Ende Januar 2027 standardmäßig ab; Bestandskunden können sie bis Mitte März noch reaktivieren.",
+        "Bis zu 50 Postfächer lassen sich bis zum 31. März 2027 per Selbstbedienung ausnehmen. Laut Microsoft nutzen über 99 Prozent der Password-Spray-Angriffe Basic Auth, ohne sie sinken Kompromittierungen um 67 Prozent."
+      ],
+      "en": [
+        "Microsoft will turn off SMTP basic authentication in Exchange Online by default starting late January 2027, though existing tenants can temporarily re-enable it until mid-March.",
+        "Up to 50 mailboxes can receive self-service exemptions until March 31, 2027. Microsoft says over 99 percent of password spray attacks rely on basic auth, while disabling it cuts compromises by 67 percent."
+      ],
+      "kaynak": [
+        [
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-google-ad-agents",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "aipolitika",
+      "mix": "en",
+      "tr": [
+        "Google, Ocak 2027'den itibaren yapay zeka ajanlarının ve otonom tarayıcıların açık izin olmadan Ad Manager ile Display & Video 360 gibi reklam arayüzlerine erişimini yasaklıyor.",
+        "Kural Google Ads'i kapsamıyor. Şirket, tarayıcı otomasyonu yerine resmi Google Marketing Platform ve Ad Manager API'lerine geçilmesini öneriyor."
+      ],
+      "de": [
+        "Google verbietet KI-Agenten und autonomen Browsern ab Januar 2027 den ungenehmigten Zugriff auf Ad Manager sowie weitere Plattformen wie Display & Video 360.",
+        "Google Ads ist davon ausgenommen. Für Automatisierungen verweist Google auf die offiziellen Marketing-Platform- und Ad-Manager-APIs statt Browser-Skripten."
+      ],
+      "en": [
+        "Starting January 2027, Google will require explicit permission for AI agents and autonomous browsers to access Ad Manager and platforms such as Display & Video 360.",
+        "Google Ads is excluded from the policy update; Google directs automated workflows to its official Marketing Platform and Ad Manager APIs."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-anacron-backdoor",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "guvenlik",
+      "mix": "en",
+      "tr": [
+        "Google araştırmacıları, Debian'ın Anacron paketlerine bir yıl önce yerleştirilen ve yerel kullanıcıların root yetkisi almasına yol açan bir arka kapı (CVE-2026-159651) keşfetti.",
+        "2.3-46 ile 2.3-53 arasındaki sürümler Debian unstable/testing yanında Ubuntu 26.10 ve Kali Linux'ta da yer aldı; kararlı Debian 13 (2.3-43) etkilenmedi. Açık 2.3-53.1 sürümüyle kapatıldı."
+      ],
+      "de": [
+        "Google-Forschende haben eine vor einem Jahr eingeschleuste Hintertür in Debians Anacron-Paketen (CVE-2026-159651) entdeckt, die lokale Root-Rechte ermöglicht.",
+        "Betroffen waren die Versionen 2.3-46 bis 2.3-53 unter anderem in Ubuntu 26.10 und Kali Linux; das stabile Debian 13 (2.3-43) blieb verschont. Debian schloss die Lücke mit 2.3-53.1."
+      ],
+      "en": [
+        "Google researchers uncovered a year-old backdoor in Debian Anacron packages (CVE-2026-159651) letting low-privileged users execute commands as root.",
+        "Versions 2.3-46 through 2.3-53 reached Ubuntu 26.10 and Kali Linux, though stable Debian 13 (2.3-43) was unaffected. Debian removed the backdoor in version 2.3-53.1."
+      ],
+      "kaynak": [
+        [
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-openai-bsd-conjecture",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "bilim",
+      "mix": "en",
+      "tr": [
+        "OpenAI, yapay zeka modelinin yedi Milenyum Ödül Probleminden biri olan Birch ve Swinnerton-Dyer sanısının güçlü biçimini kanıtladığını öne sürüp sonuçlarını GitHub'da paylaştı.",
+        "Şirket zayıf biçim için 19 Aralık'ta önerdiği kanıttan yalnız altı gün sonra güçlü biçime ulaştığını belirtiyor; iki taslağın da bağımsız uzman incelemesinden geçmesi gerekiyor."
+      ],
+      "de": [
+        "OpenAI behauptet, seine KI habe die stärkere Form der Birch-und-Swinnerton-Dyer-Vermutung bewiesen, eines der sieben Millennium-Probleme, und stellte den Entwurf auf GitHub.",
+        "Der Schritt folgte nur sechs Tage auf den am 19. Dezember vorgelegten schwächeren Beweis; beide Vorschläge müssen noch unabhängig geprüft und verifiziert werden."
+      ],
+      "en": [
+        "OpenAI claimed its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems, posting the draft on GitHub.",
+        "The update came six days after a proposed proof of the weaker form on December 19; both drafts still await independent review and verification."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+        ]
+      ]
     }
   ],
   "lab": [
