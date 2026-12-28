@@ -226,6 +226,10 @@ class YeniBolumler(unittest.TestCase):
                 h = haber(0, "ai", rozet="yorum"); h["kaynak"] = [["Video 1", V[0]["url"]]]; K = {"h0": [(V[0]["url"], "Model cok pahali oldu"), (V[0]["url"], "olmayan ifade")]}
                 with mock.patch.object(T, "get", al): O = N.dogrula(dict(haberler=[h]), K)
                 s.assertEqual([x[2] for x in O if x[2] in ("VAR", "YOK", "ACILAMADI")], ["VAR", "YOK"])
+                # GitHub'da ekran.json calisma klasorunde yoktur: liste 'veri' dalindan gelir
+                os.remove("ekran.json"); json.dump(dict(haberler=[h]), open("icerik.json", "w")); open("kanit.tsv", "w").write(f"h0\t{V[0]['url']}\tModel cok pahali oldu\n")
+                with mock.patch.object(T, "get", al), mock.patch.object(B, "depo", lambda: None), mock.patch.object(B, "goster", lambda d, f: json.dumps(dict(yorum=V)).encode()): sessiz(B.dogrula)
+                s.assertEqual([x[2] for x in N.oku("dogrulama.json")["sonuc"] if x[2] in ("VAR", "YOK", "ACILAMADI")], ["VAR"])
             finally: os.chdir(dz)
         s.assertIn("Kullanıcı yorumları", S.uret(dict(tarih=GUN, ozet=[], haberler=[h]), {}, "20:00"))
 

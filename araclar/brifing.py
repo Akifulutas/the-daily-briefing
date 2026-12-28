@@ -478,7 +478,10 @@ def dogrula():
     """Actions: taslak dalindaki kanitlari kaynaklarda ara"""
     I, K = N.oku("icerik.json"), N.kanitlar()
     if not I: print("icerik.json yok, dogrulanacak bir sey yok"); return
-    im = N.imza(I, K); s = N.dogrula(I, K); json.dump(dict(imza=im, zaman=simdi().isoformat()[:16], sonuc=s), open("dogrulama.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    video = None
+    if any("youtube.com/watch" in u for h in I["haberler"] for _, u in h.get("kaynak", [])):
+        depo(); video = json.loads(goster("veri", "ekran.json") or b"{}").get("yorum")
+    im = N.imza(I, K); s = N.dogrula(I, K, video=video); json.dump(dict(imza=im, zaman=simdi().isoformat()[:16], sonuc=s), open("dogrulama.json", "w", encoding="utf8"), ensure_ascii=False, indent=0)
     say = {}
     for *_, d, _a in s: say[d] = say.get(d, 0) + 1
     print("DOGRULAMA", say)

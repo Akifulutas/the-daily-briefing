@@ -89,13 +89,11 @@ ACILMAZ = set("ekonomim.com dunya.com consilium.europa.eu medyascope.tv dezeen.c
 def acilmaz(u): return _alan(u) in ACILMAZ
 
 
-def dogrula(I, K, yerel=False):
+def dogrula(I, K, yerel=False, video=None):
     """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti). yerel: agsiz, yalniz 'sayfa' ile kaydedilmis metinler"""
     H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
-    VD = {}
-    if any("youtube.com/watch" in u for u in adres):       # video sayfasi otomatik okunamaz: toplamanin kanal akisindan aldigi metin
-        try: VD = {v["url"]: v for v in oku("ekran.json", {}).get("yorum") or []} or {v["url"]: v for v in json.loads(T.get("https://raw.githubusercontent.com/Akifulutas/the-daily-briefing/veri/ekran.json", 20)).get("yorum") or []}
-        except Exception: pass
+    VD = {v["url"]: v for v in video or oku("ekran.json", {}).get("yorum") or []}       # video sayfasi otomatik okunamaz: toplamanin kanal akisindan aldigi metin
+    if any("youtube.com/watch" in u and u not in VD for u in adres): print("UYARI: video listesinde olmayan YouTube adresi var, sayfasi denenecek")
     def ac(u):
         if u in VD: return u, VD[u]["baslik"] + " " + VD[u]["metin"], VD[u]["baslik"], T.when(VD[u]["tarih"])
         if yerel: return u, None, "kaydedilmemis", None
