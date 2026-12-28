@@ -19,7 +19,7 @@ Geliştirme yalnız `main` dalında yapılır (kullanıcı kararı, 28 Aralık 2
 | `main` | Kod, talimat ve belgeler |
 | `veri`, `taslak`, `gh-pages`, `raporlar` | Geliştirme dalı değildir: toplanan veri, yazılan sayı, canlı site ve arşiv, inceleme raporları. **Silinirse yayın durur** (`raporlar` hariç). |
 
-`gelistirme/uygulama-00-13` silindi; uygun fikirleri 7.1'de yeniden yazıldı (`SISTEM.md` 9.5). Son kaydı `11fb39b`.
+`gelistirme/uygulama-00-13` ve `erisim-denemesi` artık kullanılmaz, silinebilir. İlkinin uygun fikirleri 7.1'de yeniden yazıldı (`SISTEM.md` 9.5). Son kaydı `11fb39b`.
 
 ## Sayı raporları
 
