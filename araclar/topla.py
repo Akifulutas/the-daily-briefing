@@ -379,18 +379,21 @@ def topla():
         for r in R:
             if id(r) not in icinde and (r[4]=="K" or r[1]=="NRW" or not SPOR.search(r[5]+" "+r[6])):grp[(r[1],r[2],r[4])].append(r)
         for (a,b,c),L in grp.items():
-            s=40 if c in"KI" else 14 if a in("DE","TR","DUNYA","NRW") else 18;f.write(f"## {a} {b}\n")
+            s=8 if a=="FILM" or b=="GDACS" else 12 if a=="ILGI" else 40 if c in"KI" else 14 if a in("DE","TR","DUNYA","NRW") else 18;f.write(f"## {a} {b}\n")
             for r in L[:s]:f.write(f"{no[id(r)]} {ts(r)} {r[5][:130]}\n")
             if len(L)>s:f.write(f"... +{len(L)-s}\n")
         if G[160:]:f.write("## KALAN olaylar: iki ve daha cok yayin yazdi, olaylar.txt'ye sigmadi\n")
-        for g,y,i,k in G[160:]:
-            r=max(g,key=lambda r:(r[4] in"HD",r[0]));f.write(f"{no[id(r)]} {ts(r)} [{len(y)} yayin{', kurum' if k else ''}] {r[5][:130]}\n")
+        UST=[kok(max(g,key=lambda r:(r[4] in"HD",r[0]))[5]) for g,*_ in G[:160]];kl=0
+        for g,y,i,k in G[160:]:      # ustteki bir olayin baska basligi olanlar ve spor tekrar okutulmaz
+            r=max(g,key=lambda r:(r[4] in"HD",r[0]));t=kok(r[5])
+            if kl>=60 or SPOR.search(r[5]+" "+r[6]) or any(len(t&u)>=3 for u in UST):continue
+            kl+=1;f.write(f"{no[id(r)]} {ts(r)} [{len(y)} yayin{', kurum' if k else ''}] {r[5][:130]}\n")
     BO=ekran_oku().get("bozuk",{});BO={s["n"]:BO.get(s["n"],0)+1 for s in S if s["err"]}      # art arda kac toplamada acilmadi
     json.dump({**ekran_oku(),"bozuk":BO},open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
     print("AKIS DURUMU (yalniz sorunlular)");eks=defaultdict(list);iyi=Counter()
     for s in S:
         eski=min((r[0] for r in R if r[2]==s["n"]),default=None);kap=(NOW-eski).total_seconds()/3600 if eski else 0;yas=(NOW-s["yeni"]).total_seconds()/3600 if s["yeni"] else None
-        m=s["err"] or ("TARIH YOK" if s["nd"]==s["top"] else f"KESIK: yalniz son {kap:.0f} saat ({s['top']} kayit)" if s["dolu"] and kap<min(s["h"],24)*.8 else f"HABER YOK: son kayit {yas:.0f} sa once" if s["tur"] in"HD" and not s["o"] else "")
+        m=s["err"] or ("" if not s["top"] else "TARIH YOK" if s["nd"]==s["top"] else f"KESIK: yalniz son {kap:.0f} saat ({s['top']} kayit)" if s["dolu"] and kap<min(s["h"],24)*.8 else f"HABER YOK: son kayit {yas:.0f} sa once" if s["tur"] in"HD" and not s["o"] else "")
         if m:print("  ",s["desk"],s["n"],"|",m+(f" ({BO[s['n']]} toplamadir kapali)" if BO.get(s["n"],0)>1 else " (YENI BOZULDU)" if BO.get(s["n"]) else ""));eks[s["desk"]].append(s["n"])
         else:iyi[s["desk"]]+=1
     print("MASA | saglam akis | sorunlu | bagimsiz yayin grubu")
