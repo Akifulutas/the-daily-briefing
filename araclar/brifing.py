@@ -582,6 +582,20 @@ def iskelet(bolum="", adet="0"):
         for h in O["haberler"]: print(f"\n- {h['id']}: {h['metin'][:260]}")
         print('\n# Maddeye "onceki": "yukaridaki kimlik" yaz. Listede olmayan konu bu bolume girmez.')
         return
+    elif bolum == "gorsel":
+        I = N.oku("icerik.json") or {}; n = 0; ay = "|".join(S.AY["tr"])
+        sy = lambda t: float(t.replace(".", "").replace(",", "."))
+        for h in I.get("haberler", []):
+            if S.gorseller(h) or h["bolum"] in ("kisa", "github", "ekran", "takvim", "firsat"): continue
+            de = " ".join(h["de"]); tr = " ".join(h["tr"]); o = []
+            m = re.search(r"von (?:rund |etwa )?(\d[\d.,]*\d|\d)\s?(Euro|Prozent|%|€|Dollar|Lira)? auf (?:rund |etwa )?(\d[\d.,]*\d|\d)\s?(Euro|Prozent|%|€|Dollar|Lira)?", de)
+            if m and (m[2] or m[4]): b = {"Euro": "€", "Prozent": "%", "Dollar": "$", "Lira": "TL"}.get(m[2] or m[4], m[2] or m[4]); o.append('degisim: "gorsel": ' + json.dumps(dict(tip="degisim", birim=b, baslik=["…"] * 3, satir=[dict(ad=["…"] * 3, once=sy(m[1]), simdi=sy(m[3]))]), ensure_ascii=False))
+            if len(set(re.findall(rf"\d{{1,2}} (?:{ay})", tr))) >= 3: o.append("zaman: en az uc tarih var")
+            if len(re.findall(r"%\s?\d|yüzde \d|\d puan", tr)) >= 3: o.append("cubuk, tablo veya rakamlar: ayni birimde en az uc deger var")
+            if h["bolum"] in ("hayat", "eylem", "degisen") and re.search(r"artık|yerine|bugüne kadar|kaldır", tr) and not m: o.append("once: kuralin eski ve yeni hali")
+            if o: n += 1; print(f"\n- {h['id']} ({h['bolum']}): " + "\n    ".join(o))
+        print(f"\n# {n} haber cizilebilir. Yalniz cumleden hizli anlatani ekle; her sayi haberin kanitinda olmali. Bicim: brifing.py ornek TUR")
+        return
     elif bolum in ("aachen", "kariyer"):
         A = [p for p in (l.rstrip("\n").split("\t") for l in open("adaylar.tsv", encoding="utf8")) if len(p) >= 8]
         if bolum == "aachen": R = sorted((p for p in A if re.search(r"/region-aachen/|aachen-eifel|Aachen|Städteregion", p[6] + " " + p[7].replace("aachener-zeitung.de", "")) and not re.search(r"/sport/|[Bb]litzer", p[6] + p[7])), key=lambda p: "/region-aachen/" not in p[7] and "aachen-eifel" not in p[7])
@@ -598,7 +612,7 @@ def iskelet(bolum="", adet="0"):
         h = dict(id="kullanici-yorumlari", bolum="ai", rozet="yorum", onem=1, mix="tr", tr=bos * 2, de=bos * 2, en=bos * 2, kaynak=[["Video 1", "adres"], ["Video 2", "adres"], ["Video 3", "adres"]])
         print(f"\n# Tek madde. Kisi ve kanal adi YAZMA. Her gorus en az iki ayri kaynakta (iki kanal, iki yorumcu veya bir kanal ve bir tartisma) gecmeli; tek kisinin gorusunu genel gorus gibi yazma. Ayrisiyorlarsa ayristiklarini soyle. Baglanti adi \"Tartisma\" veya \"Video\" olur. Basliktan videoda ne dendigini tahmin etme.\n# Her baglanti icin kanit.tsv satiri: o videonun yukaridaki basligindan veya aciklamasindan 3-14 sozcuk, birebir.\n{json.dumps(h, ensure_ascii=False)}")
         return
-    else: print("Kullanim: iskelet github | iskelet ekran | iskelet kisa | iskelet degisen | iskelet yorum | iskelet aachen | iskelet kariyer"); return
+    else: print("Kullanim: iskelet github | iskelet ekran | iskelet kisa | iskelet degisen | iskelet yorum | iskelet aachen | iskelet kariyer | iskelet gorsel"); return
     for konu, h, kn in L: print(f"\n# {konu[:260]}\n{json.dumps(h, ensure_ascii=False)}\nkanit.tsv: {h['id']}\t{h['kaynak'][0][1]}\t{kn}")
     if not L: print("Liste yok: sayfayi arama veya sayfa acma araciyla bul.")
 

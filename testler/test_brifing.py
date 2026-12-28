@@ -235,7 +235,7 @@ class YeniBolumler(unittest.TestCase):
 
     def test_adres_temizligi(s):
         s.assertEqual(T.temiz("https://e.com/haber?utm_source=rss&amp;id=777#x"), "https://e.com/haber?id=777"); s.assertEqual(T.temiz("https://e.com/s?id=42&fbclid=1&mc_cid=2"), "https://e.com/s?id=42")
-        s.assertEqual(T.temiz("https://e.com/s?utm_source=a"), "https://e.com/s"); s.assertEqual(T.temiz("https://e.com/s?category=4&reference=5"), "https://e.com/s?category=4&reference=5")
+        s.assertEqual(T.temiz("https://e.com/s?utm_source=a"), "https://e.com/s"); s.assertEqual(T.temiz("HTTPS://E.com:443/Yol/?msclkid=1&p=2"), "https://e.com/Yol/?p=2"); s.assertEqual(T.temiz("https://e.com/s?category=4&reference=5"), "https://e.com/s?category=4&reference=5")
 
     def test_degisen_ve_yorum_kurallari(s):
         dz = os.getcwd()
@@ -274,11 +274,20 @@ class YeniBolumler(unittest.TestCase):
         s.assertIn("etki satirindaki sayi", d({**h, "etki": ["Ayda 99 avro.", "99 Euro.", "99 euros."]})); s.assertIn("etki uc dilde", d({**h, "etki": ["Ayda."]}))
 
     def test_pdf_sayfasi(s):
-        pdf = b"%PDF-1.4 x"; cev = mock.MagicMock(); cev.__enter__.return_value.read.return_value = pdf
-        with mock.patch.object(N, "urlopen", return_value=cev), mock.patch.object(N.shutil, "which", return_value="x"), mock.patch.object(N.subprocess, "run", return_value=mock.Mock(stdout=("tarife " * 30).encode())) as c:
-            s.assertIn("tarife", N.pdf_metni("https://e.com/a.pdf#page=11")[0]); s.assertEqual(c.call_args[0][0][2:6], ["-f", "11", "-l", "11"])
-        cev.__enter__.return_value.read.return_value = b"<html>"
-        with mock.patch.object(N, "urlopen", return_value=cev), mock.patch.object(N.shutil, "which", return_value="x"): s.assertIsNone(N.pdf_metni("https://e.com/a.pdf")[0])
+        cev = mock.MagicMock(); cev.__enter__.return_value.read.return_value = b"%PDF-1.4 x"
+        with mock.patch.object(T.U, "urlopen", return_value=cev), mock.patch.object(T.shutil, "which", return_value="x"), mock.patch.object(T.subprocess, "run", return_value=mock.Mock(stdout=("tarife " * 30).encode())) as c:
+            s.assertIn("tarife", T.pdf_metni("https://e.com/a.pdf#page=11")[0]); s.assertEqual(c.call_args[0][0][2:6], ["-f", "11", "-l", "11"])
+            cev.__enter__.return_value.read.return_value = b"<html>"; s.assertIsNone(T.pdf_metni("https://e.com/a.pdf")[0])
+
+    def test_giris_duvari(s):
+        for b, m in (("Just a moment... - Example", "Checking your browser"), ("Just a moment…", "x"), ("Haber", "Access Denied")): s.assertTrue(T.duvar(b, m), b)
+        s.assertFalse(T.duvar("Anmeldung zur Konferenz", "Die Anmeldung ist offen.")); s.assertFalse(T.duvar("Haber", "please sign in to continue " + "metin " * 600))
+
+    def test_kopan_baglanti_curl_ile_denenir(s):
+        with mock.patch.object(T.U, "urlopen", side_effect=T.ssl.SSLEOFError(8, "EOF occurred")), mock.patch.object(T.shutil, "which", return_value="x"), mock.patch.object(T.subprocess, "run", return_value=mock.Mock(returncode=0, stdout="iyi ğ".encode())) as c:
+            s.assertEqual(T.get("https://e.com/a"), "iyi ğ"); s.assertNotIn("-k", c.call_args[0][0])
+        with mock.patch.object(T.U, "urlopen", side_effect=T.urllib.error.HTTPError("u", 403, "yasak", {}, None)), mock.patch.object(T.subprocess, "run") as c:
+            s.assertRaises(T.urllib.error.HTTPError, T.get, "https://e.com/a"); c.assert_not_called()
 
     def test_atom(s):
         import xml.etree.ElementTree as ET
@@ -287,6 +296,15 @@ class YeniBolumler(unittest.TestCase):
             for t in ("2026-12-27-2000", "2026-12-28-0800"): open(f"{g}/archive/Briefing-{t}.html", "w").write('<section class="manset"><div><h2><a href="#x">A &amp; B oldu</a></h2></div></section>')
             B.atom(g); E = ET.parse(g + "/feed.xml").getroot().findall("{http://www.w3.org/2005/Atom}entry")
             s.assertEqual([e[1].text for e in E], ["28.12.2026 08:00: A & B oldu", "27.12.2026 20:00: A & B oldu"])
+
+    def test_yeni_gorseller_ve_sayilar(s):
+        O = {o["tip"]: o["gorsel"] for o in json.load(open(os.path.join(KOK, "sablon", "ornekler.json"), encoding="utf8"))}
+        t = S.gorsel(O["tablo"], 1, S.Metin(), GUN); s.assertEqual(t.count('class="en"'), 3); s.assertIn("30%", t); s.assertIn('class="bos"', t)
+        s.assertIn("30 gün", S.gorsel(O["once"], 1, S.Metin(), GUN)); s.assertNotIn("HATA h0: once", Denetim().denet(haber(0, gorsel=O["once"])))
+        M = S.Metin(); x = lambda i, v: dict(haber=f"h{i}", deger=v, metin=["istasyon"] * 3); no = {f"h{i}": i + 1 for i in range(3)}
+        s.assertEqual(S.gunun_sayilari(dict(sayilar=[x(i, 100 + i) for i in range(3)]), no, M).count("<li>"), 3); s.assertEqual(S.gunun_sayilari(dict(sayilar=[x(0, 100)]), no, M), "")
+        L = [haber(i) for i in range(3)]; d = lambda *y: "\n".join(N.denetle(dict(tarih=GUN, ozet=[], haberler=L, sayilar=list(y)), {}, defaultdict(list), [])[0])
+        s.assertNotIn("HATA sayilar", d(x(0, 100), x(1, 101), x(2, 102))); s.assertIn("haberin Turkce metninde yok", d(x(0, 777)))
 
     def test_eylem_tarihi_denetlenir(s):
         d = Denetim().denet; s.assertIn("alan eksik", d(haber(0, "eylem"))); s.assertIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-27"))); s.assertNotIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-31")))

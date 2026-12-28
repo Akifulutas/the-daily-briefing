@@ -96,7 +96,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 │   └── uret.py                   # 759 satır — statik HTML, 20 grafik/harita, 4 dil, Basic/Pro
 ├── sablon/
 │   ├── sablon.html               # 593 satır — CSS tasarım sistemi + çevrimdışı JS
-│   ├── ornekler.json             # 22 örnek (20 görsel türü; harita için 3 çeşitleme)
+│   ├── ornekler.json             # 24 örnek (22 görsel türü; harita için 3 çeşitleme)
 │   └── dunya.json                # 756.420 bayt — Natural Earth 1:50m TopoJSON (241 ülke/bölge)
 ├── .github/workflows/test.yml    # Kod değişince testleri çalıştırır
 ├── testler/test_brifing.py       # Ağsız uçtan uca hat ve denetim testleri
@@ -104,7 +104,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
     ├── SISTEM.md                 # Bu belge: tam teknik mimari ve sıfırdan kurulum
     ├── OPERASYON.md              # Kurulum, zamanlama, komutlar, sorun giderme özeti
     ├── TASARIM.md                # Tasarım kararları ve eski 4.6 sanat yönetimi arşivi
-    ├── galeri.html               # 20 görsel türünün örnek veriyle üretilmiş galerisi
+    ├── galeri.html               # 22 görsel türünün örnek veriyle üretilmiş galerisi
     └── onizleme.png              # README masaüstü ve telefon önizleme görseli
 ```
 
@@ -290,7 +290,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
   - `BASIC = 3`, `BASIC_PIYASA = ("Altin_vadeli_1g", "EURUSD", "EURTRY", "USDTRY")`. `basic()`: her bölümden (teknolojide `ai` ve diğer teknoloji ayrı ayrı) ilk 3; `ekran`'da 1 film + 1 dizi; `takvim`'de tarihten bağımsız `_onem`'i en yüksek 3.
 - **Piyasa (`PIYASA`, `MAKRO`):** 10 günlük/canlı satır (`Altin_vadeli_1g`, `EURUSD`, `EURTRY`, `USDTRY`, `MSCI_World`, `Nasdaq100`, `DAX40`, `BIST100_USD`, `AI_UCITS`, `CDS_TR`) + 3 aylık satır (`ifo_DE`, `TUFE_DE`, `TUFE_TR`). `CDS_TR` rengi terstir (`ters = -1`). `kapanis()`: piyasa zamanı `alindi`'dan ≥75 dk eskiyse tarih etiketini değerin altına basar.
 - **Otomatik eklemeler (`tamamla()`):** `manset_haber()` (`manset` → `kisa`), `lab_hn_haber()` (`lab` → `ai`, `hn` → `teknoloji`), `ekran` için <3 film veya <3 dizi varsa `ekran_son.json` yedeği.
-- **20 görsel türü (`GORSEL`):** `cubuk`, `sutun`, `yigin`, `cizgi`, `dagilim`, `aralik`, `degisim`, `ilerleme`, `pay`, `sandalye`, `rakamlar`, `zaman`, `akis`, `taraflar`, `sorular`, `adimlar`, `karsilastir`, `olcek`, `harita`, `ulkeler`. Harita `_dunya()` ile `sablon/dunya.json` çözer, 180. boylamı sarar, `_kirp()` Sutherland-Hodgman kırpması yapar; `TAKMA` (`Türkiye`→`Turkey`, `USA`→`United States of America`, `Czech Republic`→`Czechia` vb.) ve `BOLGE` (`dunya`, `avrupa`, `ortadogu`, `asya`, `afrika`, `amerika`) tanımlar.
+- **22 görsel türü (`GORSEL`):** `cubuk`, `sutun`, `yigin`, `cizgi`, `dagilim`, `aralik`, `degisim`, `ilerleme`, `pay`, `sandalye`, `rakamlar`, `zaman`, `akis`, `taraflar`, `sorular`, `adimlar`, `karsilastir`, `olcek`, `harita`, `ulkeler`. Harita `_dunya()` ile `sablon/dunya.json` çözer, 180. boylamı sarar, `_kirp()` Sutherland-Hodgman kırpması yapar; `TAKMA` (`Türkiye`→`Turkey`, `USA`→`United States of America`, `Czech Republic`→`Czechia` vb.) ve `BOLGE` (`dunya`, `avrupa`, `ortadogu`, `asya`, `afrika`, `amerika`) tanımlar.
 - **Künye sayısı:** `X = benzersiz kaynak domain sayısı`; `Y = len(L) + mevcut PIYASA satır sayısı + len(piyasa_ek) + len(ai)`.
 - **Altın not:** `piyasa_notu()` (satır 533–544) tanımlıdır ama `uret()` içinde **şu an çağrılmamaktadır** (Bkz. Bölüm 9).
 
@@ -311,7 +311,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
   - `berlinParts`/`berlinToUtc`: `Europe/Berlin` DST uyumlu geri sayım (`Sonraki sayı` / `Nächste Ausgabe` / `Next edition`, her 15 sn).
   - Dünya simgesi dil açılır menüsü (`#dil-ac` / `#diller`), bilgi modalı (`dialog#hakkinda`), çizgi grafik dokunmatik imleci (`.cizgi`), ve yayın sonrası otomatik sayfa yenileme (30 sn aralıkla `location.pathname?s=...`).
 - **`sablon/dunya.json`:** Natural Earth 1:50m TopoJSON (`world-atlas`, `countries-50m.json`), `objects: ["countries", "land"]`, **241 geometri**, 756.420 bayt.
-- **`sablon/ornekler.json`:** 22 örnek kayıt (20 görsel türü; `harita` için nokta/ülke, rota ve büyüklük balonu örnekleri). 15 örnekte eski `"kaynak": 0|1` tamsayı alanı hâlâ vardır (bkz. Bölüm 9).
+- **`sablon/ornekler.json`:** 24 örnek kayıt (22 görsel türü; `harita` için nokta/ülke, rota ve büyüklük balonu örnekleri). 15 örnekte eski `"kaynak": 0|1` tamsayı alanı hâlâ vardır (bkz. Bölüm 9).
 
 ---
 
@@ -489,7 +489,7 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 | 2026-12-23 | `919e68d` – `6af255d` | v4.4–v4.5: `The-Daily-Briefing.md` adı, minimal üst şerit, README yedek rehberi |
 | 2026-12-24 | `a7077b4` | v4.6: masthead, Apple nude rozetler, sade tablo adları |
 | 2026-12-24 | `fc2c9b9` – `2307bc3` | Şablon tabanlı boru hattına geçiş, GitHub Actions toplayıcı/doğrulayıcı, bilgi modalı, Berlin geri sayımı |
-| 2026-12-24 | `4e0cef9` | **6.0:** tam saatinde yayın, otomatik devralma, 20 görsel türü, AI lab ve HN takibi |
+| 2026-12-24 | `4e0cef9` | **6.0:** tam saatinde yayın, otomatik devralma, 22 görsel türü, AI lab ve HN takibi |
 | 2026-12-24 | `e10c52f` – `e4f9011` | **6.1–6.2:** yalnız başlık yok (her satır 1–2 cümle); `manset` cümleleri |
 | 2026-12-24 | `4f25c37` – `58322b9` | **6.3:** hazır GitHub/JustWatch verisi, `iskelet`, dakika planı, yorum rehberi, iç başlıkların kalkması, eksik bölüm yayını durdurmaz |
 | 2026-12-24 | `a94e753` – `0b4665f` | **6.4:** gündem ve günlük hayat ülke bölümlerine yerleşir, kısa haberler ülke sırasıyla akar |

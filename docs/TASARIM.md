@@ -14,7 +14,7 @@ Bu dosya insan içindir. Günlük çalıştırma onu okumaz; görünüşün tek 
 | Lab duyuruları ve Hacker News listesi | `araclar/uret.py`, `lab_satirlari`, `hn_satirlari` |
 | Basından kısa haberler (`manset` cümleleri, ülke bölümlerinin sonuna karışır) | `araclar/uret.py`, `manset_haber` |
 
-20 görsel türünün tamamı [galeri.html](galeri.html) sayfasında örnek veriyle durur; dosyayı indirip aç veya `python3 araclar/brifing.py galeri` ile yeniden üret.
+22 görsel türünün tamamı [galeri.html](galeri.html) sayfasında örnek veriyle durur; dosyayı indirip aç veya `python3 araclar/brifing.py galeri` ile yeniden üret.
 
 Değişiklikten sonra son sayının verisiyle dene: `python3 araclar/brifing.py uret`. Çıkan dosyayı 360, 390, 768, 1280 ve 1440 piksel genişlikte, açık ve koyu modda, dört dilde aç.
 

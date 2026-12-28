@@ -1,8 +1,9 @@
 """Toplama: haber akislari, piyasa verisi, son 7/35 gunun ufku, sayfa metni saklama.
 Komutlar brifing.py uzerinden calisir. Yalniz Python standart kitapligi kullanir.
 """
-import re,html,json,gzip,sys,os,time,math,hashlib,calendar,subprocess,urllib.request as U,urllib.parse as Q
+import http.client,shutil,ssl,urllib.error,re,html,json,gzip,sys,os,time,math,hashlib,calendar,subprocess,urllib.request as U,urllib.parse as Q
 from collections import Counter,defaultdict
+from threading import Semaphore
 from concurrent.futures import ThreadPoolExecutor as T
 from datetime import datetime as D,timedelta as H,timezone as Z,date
 from email.utils import parsedate_to_datetime as P
@@ -130,7 +131,10 @@ AI 72 K OpenAI Codex-Surum https://github.com/openai/codex/releases.atom
 AI 72 K Google GeminiCLI-Surum https://github.com/google-gemini/gemini-cli/releases.atom
 AI 48 U Decoder TheDecoder https://the-decoder.com/feed/
 GUV 72 K BSI BSI-Mastodon @gonderi https://social.bund.de/@bsi.rss
-DE 24 D ARD Tagesschau-Bluesky @gonderi https://bsky.app/profile/tagesschau.de/rss
+DE 24 K Bundesregierung Bundesregierung-Mastodon @gonderi https://social.bund.de/@bundesregierung.rss
+GUV 72 U Netzpolitik Netzpolitik-Bluesky @gonderi https://bsky.app/profile/netzpolitik.org/rss
+GUV 72 U CCC CCC-Konusmalar @ccc https://api.media.ccc.de/public/events/recent
+TEK 168 U CSS-Tricks CSS-Tricks https://css-tricks.com/feed/
 NRW 24 K DWD DWD-Uyari @dwd https://www.dwd.de/DWD/warnungen/warnapp/json/warnings.json
 AI 168 K vLLM vLLM-Surum https://github.com/vllm-project/vllm/releases.atom
 TEK 168 K Rust Rust-Surum https://github.com/rust-lang/rust/releases.atom
@@ -184,11 +188,37 @@ ILGI 24 I GoogleNews GNews-TR https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr
 ILGI 24 I GoogleNews GNews-US https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"""
 UA={"User-Agent":"Mozilla/5.0 (kisisel RSS okuyucu)"}
 SINIR=25<<20      # tek yanit icin ust sinir: bozuk veya dev bir dosya butun toplamayi kilitlemesin
+ALAN=defaultdict(lambda:Semaphore(3))      # ayni siteye ayni anda en cok uc istek
+DUVAR=re.compile(r"just a moment|checking your browser|verify(?:ing)? (?:that )?you are (?:a )?human|security (?:check|verification)|access denied|enable javascript and cookies|please (?:sign|log) in to continue|are you a robot|Bitte (?:melden Sie sich an|bestätigen Sie, dass Sie kein Roboter)|robot olmadığınızı",re.I)
+def duvar(baslik,metin):
+    """200 doner ama icerik yoktur: giris veya robot dogrulama kabugu. Uzun yazida bu sozlerin gecmesi engel sayilmaz."""
+    m=DUVAR.search((baslik or "")+" "+metin[:1500]);return m[0] if m and len(metin)<2500 else ""
+def pdf_metni(u,en=60):
+    """PDF'in metni; #page=11 varsa yalniz o sayfa. pdftotext yoksa veya belge taranmissa (None, neden)."""
+    s=re.search(r"#page=(\d+)",u);a=["-f",s[1],"-l",s[1]] if s else ["-l",str(en)]
+    if not shutil.which("pdftotext") and os.environ.get("GITHUB_ACTIONS"):subprocess.run(["sudo","apt-get","install","-y","-q","poppler-utils"],capture_output=True)
+    try:
+        with U.urlopen(U.Request(u.split("#")[0],headers=UA),timeout=25) as r:b=r.read(SINIR+1)
+        if len(b)>SINIR or b[:5]!=b"%PDF-":return None,"PDF degil veya cok buyuk"
+        m=subprocess.run(["pdftotext","-layout",*a,"-","-"],input=b,capture_output=True,timeout=40).stdout.decode("utf8","replace")
+    except FileNotFoundError:return None,"pdftotext yok"
+    except Exception as e:return None,str(e)[:60]
+    return (m,"") if len(m.split())>=20 else (None,"PDF'te metin yok (taranmis belge)")
+def pdfmi(u):return bool(re.search(r"\.pdf(?:$|[?#])",u,re.I))
 def get(u,t=20,d=None,h={}):
-    u=Q.quote(u,safe=":/?&=%#+,;@!()*'~$[]|");r=U.urlopen(U.Request(u,data=d,headers={**UA,**h}),timeout=t);b=r.read(SINIR+1)
+    u=Q.quote(u,safe=":/?&=%#+,;@!()*'~$[]|");ust=None
+    with ALAN[Q.urlsplit(u).netloc]:
+        try:
+            with U.urlopen(U.Request(u,data=d,headers={**UA,**h}),timeout=t) as r:b=r.read(SINIR+1);ust=r.headers
+        except (ssl.SSLEOFError,http.client.IncompleteRead,ConnectionResetError,urllib.error.URLError) as e:
+            # baglanti yarida koptuysa bir kez curl ile dene; sertifika denetimi acik kalir
+            if d or isinstance(e,urllib.error.HTTPError) or not re.search("EOF|IncompleteRead|reset",repr(e)) or not shutil.which("curl"):raise
+            c=subprocess.run(["curl","-fsSL","--proto","=https","--max-time",str(t),"--max-filesize",str(SINIR),"-A",UA["User-Agent"],"--",u],capture_output=True)
+            if c.returncode:raise
+            b=c.stdout
     if len(b)>SINIR:raise ValueError("sayfa cok buyuk")
     b=gzip.decompress(b) if b[:2]==b"\x1f\x8b" else b
-    m=re.search(rb"(?:encoding|charset)=[\"']?([\w-]+)",b[:3000]);k=(m[1].decode() if m else None) or r.headers.get_content_charset() or "utf8"
+    m=re.search(rb"(?:encoding|charset)=[\"']?([\w-]+)",b[:3000]);k=(m[1].decode() if m else None) or (ust.get_content_charset() if ust else None) or "utf8"
     for c in (k,"utf8","cp1254"):
         try:return b.decode(c)
         except (LookupError,UnicodeDecodeError):pass
@@ -208,9 +238,9 @@ def when(s):
         try:
             d=f(s);return d if d.tzinfo else d.replace(tzinfo=B)
         except Exception:pass
-IZ=re.compile(r"(?:utm_|at_|wt_|mc_|xtor|maca|cmp|traffic_source|fbclid|gclid|igshid|ref$)",re.I)      # izleme parametresi; haberin kimligini tasiyan id gibi parametreler kalir
+IZ=re.compile(r"(?:utm_|at_|wt_|mc_|xtor|maca|cmp|traffic_source|fbclid$|gclid$|dclid$|msclkid$|ttclid$|twclid$|li_fat_id$|igshid$|_ga$|vero_id$|sara_ref$|ref$)",re.I)      # izleme parametresi; haberin kimligini tasiyan id gibi parametreler kalir
 def temiz(k):
-    u,_,q=html.unescape(k).split("#")[0].strip().partition("?");q="&".join(p for p in q.split("&") if p and not IZ.match(p.split("=")[0]));return u+("?"+q if q else "")
+    u,_,q=html.unescape(k).split("#")[0].strip().partition("?");q="&".join(p for p in q.split("&") if p and not IZ.match(p.split("=")[0]));u=re.sub(r"^(https?://)([^/]+)",lambda m:m[1].lower()+re.sub(r":(?:80|443)$","",m[2].lower()),u,flags=re.I);return u+("?"+q if q else "")
 # RSS olmayan kaynaklar -> (tarih, baslik, url, ozet)
 def rg(b):
     d=D.now(B).replace(hour=0,minute=0,second=0,microsecond=0);m=re.search(r"(\d{1,2}) (\w+) (\d{4}) Tarihli ve (\d+) Sayılı",duz(b))
@@ -240,6 +270,9 @@ def rss(b):
         if not isinstance(k,str):k=k[1] or k[2]
         t=tag(x,"title");s=tag(x,"description","summary");v=tag(x,"ht:approx_traffic")
         yield when(tag(x,"pubDate","published","updated","dc:date")),t+(f" [{v} arama]" if v else ""),k,"" if s==t else s
+def ccc(b):
+    """media.ccc.de: Chaos Computer Club konusmalari"""
+    for x in json.loads(b)["events"]:yield when(x.get("release_date") or x.get("date") or ""),x["title"],x["frontend_link"],duz(x.get("description") or "")
 def gonderi(b):
     """Mastodon ve Bluesky akisi: baslik alani yoktur, gonderinin ilk cumlesi basliktir. Yalniz kurumun kendi hesabi."""
     for x in re.findall(r"<item[ >].*?</item>",b,re.S):
@@ -358,7 +391,7 @@ def topla():
     for s in S:
         eski=min((r[0] for r in R if r[2]==s["n"]),default=None);kap=(NOW-eski).total_seconds()/3600 if eski else 0;yas=(NOW-s["yeni"]).total_seconds()/3600 if s["yeni"] else None
         m=s["err"] or ("TARIH YOK" if s["nd"]==s["top"] else f"KESIK: yalniz son {kap:.0f} saat ({s['top']} kayit)" if s["dolu"] and kap<min(s["h"],24)*.8 else f"HABER YOK: son kayit {yas:.0f} sa once" if s["tur"] in"HD" and not s["o"] else "")
-        if m:print("  ",s["desk"],s["n"],"|",m+(f" ({BO[s['n']]} toplamadir kapali)" if BO.get(s["n"],0)>1 else ""));eks[s["desk"]].append(s["n"])
+        if m:print("  ",s["desk"],s["n"],"|",m+(f" ({BO[s['n']]} toplamadir kapali)" if BO.get(s["n"],0)>1 else " (YENI BOZULDU)" if BO.get(s["n"]) else ""));eks[s["desk"]].append(s["n"])
         else:iyi[s["desk"]]+=1
     print("MASA | saglam akis | sorunlu | bagimsiz yayin grubu")
     for d in dict.fromkeys(s["desk"] for s in S):print("  ",d,"|",iyi[d],"|",len(eks[d]),"|",len({r[3] for r in R if r[1]==d}),"" if iyi[d] else "  << BU MASAYI ELLE TAMAMLA")
@@ -779,6 +812,11 @@ def oku(L,n=3500):
 def sayfa(L):
     os.makedirs("sayfalar",exist_ok=True)
     def bir(u):
+        if pdfmi(u):
+            m,ne=pdf_metni(u)
+            if m is None:return f"ACILAMADI {u} | {ne}"
+            v="\n".join(f"[s. {i}] {duz(x)}" for i,x in enumerate(m.split("\f"),int((re.search(r"#page=(\d+)",u) or [0,1])[1])) if x.strip())
+            open(sf(u),"w",encoding="utf8").write(f"{u}\nPDF\nalindi {NOW.isoformat()[:16]}\n{v}\n--- sayfanin tamami ---\n{duz(m)}\n");return f"{sf(u)} | PDF | {len(v)} karakter | {u} (kaynak adresinin sonuna #page=NO ekle)"
         try:b=get(u,25)
         except Exception as e:return f"ACILAMADI {u} | {str(e)[:60]}"
         g=lambda p:(re.search(p,b) or [0,"-"])[1];a=g(r'"datePublished"\s*:\s*"([^"]+)');a=a if a!="-" else g(r'article:published_time"[^>]*content="([^"]+)');m=g(r'"dateModified"\s*:\s*"([^"]+)')

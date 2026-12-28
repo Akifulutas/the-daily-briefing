@@ -2,12 +2,11 @@
   dogrula  Kaynaklari acar; kanit ifadesi ve sayilar sayfada var mi bakar. Ag gerekir (GitHub Actions veya kendi bilgisayarin).
   denetle  Agsiz calisir: yapi, kaynak dengesi, kapsama, tazelik, gorsel kurallari + dogrulama sonuclari.
 """
-import hashlib, json, os, re, shutil, subprocess
+import hashlib, json, os, re
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from urllib.parse import unquote, urlsplit
-from urllib.request import Request, urlopen
 
 import topla as T
 import uret as S
@@ -103,19 +102,6 @@ def baska_kaynak(h, n=4):
     return list({a: u for _, a, u in sorted(R, reverse=True)}.values())[::-1][:n]
 
 
-def pdf_metni(u):
-    """PDF'in metni; #page=11 varsa yalniz o sayfa okunur, ifade o sayfada aranir. pdftotext yoksa veya belge taranmissa ACILAMADI."""
-    s = re.search(r"#page=(\d+)", u); a = ["-f", s[1], "-l", s[1]] if s else ["-l", "60"]
-    if not shutil.which("pdftotext") and os.environ.get("GITHUB_ACTIONS"): subprocess.run(["sudo", "apt-get", "install", "-y", "-q", "poppler-utils"], capture_output=True)
-    try:
-        with urlopen(Request(u.split("#")[0], headers=T.UA), timeout=25) as r: b = r.read(T.SINIR + 1)
-        if len(b) > T.SINIR or b[:5] != b"%PDF-": return None, "PDF degil veya cok buyuk"
-        m = subprocess.run(["pdftotext", "-layout", *a, "-", "-"], input=b, capture_output=True, timeout=40).stdout.decode("utf8", "replace")
-    except FileNotFoundError: return None, "pdftotext yok"
-    except Exception as e: return None, str(e)[:60]
-    return (T.duz(m), "") if len(m.split()) >= 20 else (None, "PDF'te metin yok (taranmis belge)")
-
-
 def dogrula(I, K, yerel=False, video=None):
     """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti). yerel: agsiz, yalniz 'sayfa' ile kaydedilmis metinler"""
     H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
@@ -124,10 +110,12 @@ def dogrula(I, K, yerel=False, video=None):
     def ac(u):
         if u in VD: return u, VD[u]["baslik"] + " " + VD[u]["metin"], VD[u]["baslik"], T.when(VD[u]["tarih"])
         if yerel: return u, None, "kaydedilmemis", None
-        if re.search(r"\.pdf(?:$|[?#])", u, re.I): return u, *pdf_metni(u), None
+        if T.pdfmi(u): m, t = T.pdf_metni(u); return u, m and T.duz(m), t, None
         try: b = T.get(u, 25)
         except Exception as e: return u, None, str(e)[:60], None
         d = re.search(r'"datePublished"\s*:\s*"([^"]+)', b); m = re.search(r'"dateModified"\s*:\s*"([^"]+)', b); t = re.search(r"(?s)<title[^>]*>(.*?)</title>", b)
+        dv = T.duvar(T.duz(t[1]) if t else "", T.duz(b))
+        if dv: return u, None, "giris veya robot duvari: " + dv, None
         return u, T.duz(b), T.duz(t[1]) if t else "", T.when((m or d)[1]) if (m or d) else None
     with ThreadPoolExecutor(10) as e: P = {u: x for u, *x in e.map(ac, sorted(adres))}
     # ajanin veya senin 'sayfa' komutuyla kaydettigi metin, site otomatik acilmiyorsa yedektir
@@ -207,11 +195,12 @@ def denetle(I, P, K, D=None, olaylar=None):
         for d in ("de", "en"):
             fz = {x for x in z(re.sub(r"\b\d{1,2}[:.]\d\d\b(?: ?[ap]\.?m\.?)?|\b20\d\d\b", " ", " ".join(h[d]))) - tz if len(x) > 1 and not any(x in t or t in x for t in tz if len(t) > 1)}
             if fz: e(f"UYARI {n}: {d} metnindeki sayi Turkcede yok: {', '.join(sorted(fz))}")
-        if "etki" in h:
-            if not uc(h["etki"]): e(f"HATA {n}: etki uc dilde olmali")
-            elif len(h["etki"][0].split()) > 22: e(f"UYARI {n}: etki tek kisa cumledir, en cok 22 sozcuk")
-            elif CIZGI.search("\n".join(h["etki"])): e(f"HATA {n}: etki satirinda cumle cizgisi")
-            elif not z(h["etki"][0]) <= tz | {x for u, i in K[n] for x in z(i)}: e(f"HATA {n}: etki satirindaki sayi haberde ve kanitta yok; haberde yaz veya cikar")
+        for a in ("etki", "arkaplan", "kanit_notu"):
+            if a not in h: continue
+            if not uc(h[a]): e(f"HATA {n}: {a} uc dilde olmali")
+            elif len(h[a][0].split()) > (22 if a == "etki" else 30): e(f"UYARI {n}: {a} tek kisa cumledir")
+            elif CIZGI.search("\n".join(h[a])): e(f"HATA {n}: {a} satirinda cumle cizgisi")
+            elif not z(h[a][0]) <= tz | {x for u, i in K[n] for x in z(i)}: e(f"HATA {n}: {a} satirindaki sayi haberde ve kanitta yok; kanit satiri ekle veya cikar")
         # kaynak
         if not src: e(f"HATA {n}: kaynaksiz"); return
         for ad, u in src:
@@ -250,9 +239,10 @@ def denetle(I, P, K, D=None, olaylar=None):
                     if S.ulke_adi(u) not in S.ulke_adlari(): e(f"HATA {n}: haritada ulke bulunamadi: {u} (Ingilizce adini yaz)")
             if g["tip"] == "yigin" and (len(g["seri"]) > 4 or any(len(x["deger"]) != len(g["x"]) for x in g["seri"])): e(f"HATA {n}: yigin en cok 4 parca ve esit uzunlukta olmali")
             if g["tip"] != "harita" and not uc(g.get("baslik")): e(f"HATA {n}: gorsel basligi uc dilde olmali")
-            say = {"cubuk": ("satir", 2, 10), "sutun": ("satir", 3, 12), "degisim": ("satir", 1, 5), "pay": ("parca", 2, 6), "zaman": ("olay", 3, 8), "taraflar": ("taraf", 2, 3), "adimlar": ("adim", 3, 7), "karsilastir": ("satir", 2, 7), "harita": ("nokta", 1, 12), "cizgi": ("x", 5, 400), "yigin": ("x", 3, 10), "dagilim": ("nokta", 3, 10), "aralik": ("satir", 2, 8), "ilerleme": ("satir", 1, 5), "sandalye": ("parti", 2, 8), "rakamlar": ("satir", 2, 4), "akis": ("adim", 3, 5), "sorular": ("soru", 2, 4), "olcek": ("kademe", 3, 6), "ulkeler": ("ulke", 1, 60)}[g["tip"]]
+            say = {"cubuk": ("satir", 2, 10), "sutun": ("satir", 3, 12), "degisim": ("satir", 1, 5), "once": ("satir", 1, 4), "tablo": ("satir", 3, 8), "pay": ("parca", 2, 6), "zaman": ("olay", 3, 8), "taraflar": ("taraf", 2, 3), "adimlar": ("adim", 3, 7), "karsilastir": ("satir", 2, 7), "harita": ("nokta", 1, 12), "cizgi": ("x", 5, 400), "yigin": ("x", 3, 10), "dagilim": ("nokta", 3, 10), "aralik": ("satir", 2, 8), "ilerleme": ("satir", 1, 5), "sandalye": ("parti", 2, 8), "rakamlar": ("satir", 2, 4), "akis": ("adim", 3, 5), "sorular": ("soru", 2, 4), "olcek": ("kademe", 3, 6), "ulkeler": ("ulke", 1, 60)}[g["tip"]]
             m = len(g.get(say[0], []))
             if not say[1] <= m <= say[2]: e(f"HATA {n}: {g['tip']} icin {say[1]}-{say[2]} deger gerekir, {m} var")
+            if g["tip"] == "tablo" and (not 2 <= len(g["sutun"]) <= 4 or any(len(r["deger"]) != len(g["sutun"]) for r in g["satir"])): e(f"HATA {n}: tablo 2-4 sutun ister, her satirda sutun kadar deger (bilinmeyen: null)")
             if g["tip"] == "sutun" and any(r["deger"] < 0 for r in g["satir"]): e(f"HATA {n}: eksi deger icin 'cubuk' kullan")
             if g["tip"] == "cizgi" and (len(g["seri"]) > 3 or any(len(x["deger"]) != m for x in g["seri"])): e(f"HATA {n}: cizgi en cok 3 seri ve esit uzunlukta olmali")
             try: S.gorsel(g, 1, S.Metin(), I["tarih"])
@@ -292,6 +282,16 @@ def denetle(I, P, K, D=None, olaylar=None):
         if len(n) > 1: e(f"HATA ayni adres {len(n)} haberde: {sorted(n)} {u}")
     gs = [g.get("tip") for h in L for g in S.gorseller(h)]
     # gorsel istege baglidir: yalniz anlatimi kolaylastirdiginda. Ne eksigi ne tekduzesi yayini durdurur, fazlasi uyarilir.
+    if len(gs) < 6 and len(L) >= 60: e(f"UYARI yalniz {len(gs)} gorsel var, olagan 6-14: 'iskelet gorsel' yazdigin haberlerden cizilebilecekleri ve hazir kalibi gosterir")
+    for x in I.get("sayilar", []):
+        h = next((h for h in L if h["id"] == x.get("haber")), None); ad = f"sayilar:{x.get('haber')}"
+        if not h: e(f"HATA {ad}: haber yok"); continue
+        if isinstance(x.get("deger"), bool) or not isinstance(x.get("deger"), (int, float)) or not uc(x.get("metin")): e(f"HATA {ad}: 'deger' sayi, 'metin' uc dilde olmali"); continue
+        r = lambda t: {q.lstrip("0").rstrip("0") for q in sayilar(t) | sayilar(turkce_sayi(t))}; v = re.sub(r"\D", "", f"{x['deger']:.10g}").strip("0")
+        if v not in r(" ".join(h["tr"]) + " " + " ".join(map(gorsel_metin, S.gorseller(h)))): e(f"HATA {ad}: {x['deger']} haberin Turkce metninde yok; gunun sayisi haberde gecen sayidir")
+        if max(len(q.split()) for q in S.uc(x["metin"])) > 12: e(f"UYARI {ad}: metin en cok 12 sozcuk")
+    if I.get("sayilar") and not 3 <= len(I["sayilar"]) <= 4: e("UYARI 'sayilar' 3 veya 4 oge ister")
+    if not I.get("sayilar") and len(L) >= 60: e("UYARI 'sayilar' yok: gunun en carpici 4 sayisini, anlatildigi haberin kimligiyle yaz")
     if len(gs) > 16: e(f"UYARI {len(gs)} gorsel var, fazla: cumleden hizli anlatmayanlari cikar (olagan sayi 6-14)")
     ard = [h["id"] for h, x in zip(L[1:], L) if len(S.gorseller(h)) + len(S.gorseller(x)) > 2]
     if ard: e(f"UYARI pes pese cok gorsel: {', '.join(ard[:5])}")

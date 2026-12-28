@@ -68,7 +68,7 @@ PIYASA = [("Altin_vadeli_1g", ("1 g altın", "1 g Gold", "1 g gold"), 2, "EUR"),
           ("CDS_TR", ("Türkiye 5Y CDS", "Türkei 5J CDS", "Türkiye 5Y CDS"), 2, "bp")]
 MAKRO = [("ifo_DE", ("Almanya ifo endeksi", "ifo-Geschäftsklima", "Germany ifo index")), ("TUFE_DE", ("Almanya enflasyonu", "Inflation Deutschland", "Germany inflation")),
          ("TUFE_TR", ("Türkiye enflasyonu", "Inflation Türkei", "Türkiye inflation"))]
-GORSEL = ("cubuk", "sutun", "yigin", "cizgi", "dagilim", "aralik", "degisim", "ilerleme", "pay", "sandalye", "rakamlar", "zaman", "akis", "taraflar", "sorular", "adimlar", "karsilastir", "olcek", "harita", "ulkeler")
+GORSEL = ("cubuk", "sutun", "yigin", "cizgi", "dagilim", "aralik", "degisim", "ilerleme", "pay", "sandalye", "rakamlar", "zaman", "akis", "taraflar", "sorular", "adimlar", "karsilastir", "olcek", "harita", "ulkeler", "once", "tablo")
 
 
 # ---------------------------------------------------------------- yazim
@@ -259,6 +259,33 @@ def g_karsilastir(g, M, a):
     return f'<div class="kar"><table><thead><tr>{bas}</tr></thead><tbody>{sat}</tbody></table></div>'
 
 
+def g_once(g, M, a):
+    """Kural, hak veya ozellik degisimi: solda eski, sagda yeni durum. Sayi icin 'degisim' kullanilir."""
+    b1, b2 = g.get("sutun", [("Önce", "Vorher", "Before"), ("Şimdi", "Jetzt", "Now")])
+    return '<ul class="once">' + "".join(f'<li>{M.ic(a(), r["ad"], "span", "ad2") if r.get("ad") else ""}<div><span class="es"><em>{M.ic(a(), b1)}</em>{M.ic(a(), r["once"])}</span><span class="yn"><em>{M.ic(a(), b2)}</em>{M.ic(a(), r["simdi"], "b")}</span></div></li>' for r in g["satir"]) + "</ul>"
+
+
+def g_tablo(g, M, a):
+    """Renkli tablo: her sutun kendi icinde, iyi deger koyu. sutun: {ad, birim, iyi: yuksek|dusuk, hane}"""
+    C = g["sutun"]; bas = "<td></td>" + "".join(M.ic(a(), c["ad"], "th") for c in C); o = []
+    for r in g["satir"]:
+        t = f'<tr>{M.ic(a(), r["ad"], "th")}'
+        for j, (c, v) in enumerate(zip(C, r["deger"])):
+            if v is None: t += '<td class="bos">–</td>'; continue
+            K = [x["deger"][j] for x in g["satir"] if x["deger"][j] is not None]; p = _pay100(v, min(K), max(K)) / 100; en = v == (min(K) if c.get("iyi") == "dusuk" else max(K))
+            t += M.ic(a(), [birimli(v, c.get("birim"), d, c.get("hane")) for d in DILLER], "td", "en" if en and len(set(K)) > 1 else "", f' style="--y:{4 + 26 * (1 - p if c.get("iyi") == "dusuk" else p):.0f}%"')
+        o.append(t + "</tr>")
+    return f'<div class="kar renkli"><table><thead><tr>{bas}</tr></thead><tbody>{"".join(o)}</tbody></table></div>'
+
+
+def gunun_sayilari(I, no, M):
+    """I['sayilar']: gunun 3-4 carpici sayisi; her biri anlatildigi habere goturur"""
+    L = [x for x in I.get("sayilar", []) if x.get("haber") in no][:4]
+    if len(L) < 3: return ""
+    return '<section class="bolum b-sayilar">' + M.ic("s-sayilar", ("Günün sayıları", "Zahlen des Tages", "Numbers of the day"), "h2") + '<div class="yuzey"><ul class="sayilar n' + str(len(L)) + '">' + "".join(
+        f'<li><a href="#haber-{no[x["haber"]]}">{M.ic(f"sd{i}", [birimli(x["deger"], x.get("birim"), d, x.get("hane"), x.get("isaretli")) for d in DILLER], "b")}{M.ic(f"sm{i}", x["metin"])}</a></li>' for i, x in enumerate(L)) + "</ul></div></section>\n"
+
+
 def _pay100(v, lo, hi): return 100 * (v - lo) / ((hi - lo) or 1)
 
 
@@ -447,6 +474,7 @@ def g_ulkeler(g, M, a):
     return f'<div class="harita"><svg viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{yol}</svg>{et}</div>' + (f'<ul class="acik">{ac}</ul>' if ac else "")
 
 
+EKLER = (("etki", ("Sana etkisi:", "Was das heißt:", "What it means:")), ("arkaplan", ("Bağlam:", "Hintergrund:", "Context:")), ("kanit_notu", ("Kanıtın sınırı:", "Grenze der Belege:", "Limits of the evidence:")))      # son ikisi yalniz Pro
 def gorseller(h): g = h.get("gorsel"); return [] if not g else g if isinstance(g, list) else [g]
 
 
@@ -534,20 +562,6 @@ def basic(I, L):
     _, tasi = bolumler(I); G = {}
     for h in L: b = yeri(h); G.setdefault((tasi.get(b, b), b == "ai", h.get("rozet") if b == "ekran" else ""), []).append(h)
     return {h["id"] for (s, _, _), X in G.items() for h in (sorted(X, key=lambda h: -h.get("_onem", 0)) if s == "takvim" else X)[:1 if s == "ekran" else BASIC]}
-
-
-def piyasa_notu(P):
-    s = P.get("satir", {}); g = lambda k: s.get(k) or {}
-    def z(k, d):
-        x = g(k)
-        if not x: return "–"
-        t = x["tarih"]; t = "-".join(reversed(t.split("."))) if "." in t else t
-        return tarih(t, d, True) + (f" {x['saat'][-5:]}" if re.search(r"\d\d:\d\d$", x.get("saat") or "") else "")
-    fon = g("AI_UCITS").get("fon", {})
-    f = lambda d: ", ".join(f"{k} {sayi(v, d)}" for k, v in fon.items())
-    return tuple(x.replace("..", ".") for x in (f"Kaynak ve saatler (Berlin): 1 g altın goldpreis.de spot, {z('Altin_spot','tr')}. Altın vadeli, COMEX vadelisinin gram başına euro karşılığı, {z('Altin_vadeli_1g','tr')}. EUR/USD, ECB referans kuru, {z('ECB_referans_EURUSD','tr')}. EUR/TRY ve USD/TRY piyasa kuru, {z('EURTRY','tr')}. MSCI World {z('MSCI_World','tr')}, Nasdaq-100 {z('Nasdaq100','tr')}, DAX {z('DAX40','tr')}, BIST 100 {z('BIST100','tr')}. AI UCITS sepetinin değeri fonların toplam büyüklüğü ({f('tr')} Mio EUR, justETF); getirisi büyüklük ağırlıklı ve yaklaşık, {z('AI_UCITS','tr')} kapanışı. Eğri son 24 işlem gününü gösterir.",
-            f"Quellen und Zeiten (Berlin): 1 g Gold Spot goldpreis.de, {z('Altin_spot','de')}. Gold-Future: COMEX-Kontrakt in Euro je Gramm, {z('Altin_vadeli_1g','de')}. EUR/USD: EZB-Referenzkurs, {z('ECB_referans_EURUSD','de')}. EUR/TRY und USD/TRY: Marktkurse, {z('EURTRY','de')}. MSCI World {z('MSCI_World','de')}, Nasdaq-100 {z('Nasdaq100','de')}, DAX {z('DAX40','de')}, BIST 100 {z('BIST100','de')}. Der Wert des AI-UCITS-Korbs ist das Gesamtvolumen der Fonds ({f('de')} Mio. EUR, justETF); Rendite volumengewichtet und näherungsweise, Schluss {z('AI_UCITS','de')}. Die Kurve zeigt die letzten 24 Handelstage.",
-            f"Sources and times (Berlin): 1 g gold is goldpreis.de spot, {z('Altin_spot','en')}. Gold futures: COMEX contract in euros per gram, {z('Altin_vadeli_1g','en')}. EUR/USD: ECB reference rate, {z('ECB_referans_EURUSD','en')}. EUR/TRY and USD/TRY: market rates, {z('EURTRY','en')}. MSCI World {z('MSCI_World','en')}, Nasdaq-100 {z('Nasdaq100','en')}, DAX {z('DAX40','en')}, BIST 100 {z('BIST100','en')}. The AI UCITS basket value is the funds' combined size ({f('en')} EUR million, justETF); its return is size-weighted and approximate, {z('AI_UCITS','en')} close. The curve shows the last 24 trading days."))
 
 
 def kapanis(k, r, alindi):
@@ -738,7 +752,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         kay = "" if not K else '<div class="kaynak">' + "".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + "</div>"
         ust = '<div class="ust">' + M.ic("r-" + h["rozet"], rz[1:], "span", "rozet", f' data-cat="{rz[0]}"') + "</div>" if rz else ""
         if h.get("etiket"): ust = f'<div class="ust"><span class="rozet" data-cat="{h["etiket"][1]}">{esc(h["etiket"][0])}</span></div>'
-        etk = f'<p class="etki">{M.ic(f"eb{n}", ("Sana etkisi:", "Was das heißt:", "What it means:"), "b")} {M.ic(f"et{n}", h["etki"])}</p>' if h.get("etki") else ""
+        etk = "".join(f'<p class="etki{" pro" if a != "etki" else ""}">{M.ic(f"{a[:2]}b{n}", ad, "b")} {M.ic(f"{a[:2]}t{n}", h[a])}</p>' for a, ad in EKLER if h.get(a))
         bas = f'<strong data-t="{tk}">{esc(h[dil][0])}</strong>'; par = f' <span data-t="{n}-p">{esc(h[dil][1])}</span>' if gov else ""
         gor = "".join(gorsel(g, n, M, gun, j) for j, g in enumerate(gorseller(h)))
         o_ = []; w = o_.append
@@ -758,6 +772,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         else:
             w(f"{ust}<p>{bas}{par}</p>{etk}{gor}{kay}")
         w("</article>\n"); return "".join(o_)
+    w(gunun_sayilari(I, no, M))
     BL, tasi = bolumler(I)
     for bo in BL:
         LB = [h for h in L if tasi.get(yeri(h), yeri(h)) == bo]

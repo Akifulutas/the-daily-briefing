@@ -31,6 +31,7 @@ Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldek
 | 25–36 | `ai`, `iskelet yorum`, `lab`, `teknoloji`, `hn`, `radar`, `hafta`, `ay`, `takvim`. |
 | 36–40 | `iskelet degisen`, `iskelet aachen`, `iskelet kariyer`; sonra `degisen`, `aachen`, `kariyer`, `firsat`. Vakit yoksa her birine 1–2 madde. |
 | 40–45 | `iskelet github`, `iskelet ekran`, `iskelet kisa`: kalıp dolu gelir, yalnız cümleleri yaz. |
+| 45 | `iskelet gorsel`, `sayilar`. |
 | 45–50 | `denetle`, düzelt, `yayinla`. |
 
 Geç başladıysan aynı sırayla ilerle ve adetleri azalt; `github` ve `ekran` yine de yazılır, çünkü kalıpları hazırdır ve birkaç dakika sürer.
@@ -223,7 +224,7 @@ Görsel zorunlu değildir ve sayısı hedef değildir. Tek ölçüt: okur bunu g
 | --- | --- |
 | Hangisi büyük, kim önde? | `cubuk` (sıralama), `dagilim` (iki ölçü birden: puan ve fiyat) |
 | Zamanla nasıl değişti? | `sutun` (3–12 değer), `cizgi` (uzun seri), `yigin` (toplam ve parçaları) |
-| Önce neydi, şimdi ne? | `degisim` |
+| Önce neydi, şimdi ne? | `degisim` (tutar, oran), `once` (kural, hak, özellik) |
 | Hedefe veya sınıra ne kadar kaldı? | `ilerleme` |
 | Tahminler veya kaynaklar ne kadar ayrışıyor? | `aralik` |
 | Bütün nasıl bölünüyor? | `pay`, seçimde `sandalye` |
@@ -232,9 +233,13 @@ Görsel zorunlu değildir ve sayısı hedef değildir. Tek ölçüt: okur bunu g
 | Neden oldu, neye yol açar? | `akis` |
 | Taraflar ne diyor? | `taraflar` |
 | Bana ne değişiyor, ne yapmalıyım? | `sorular`, `adimlar` |
-| Seçenekler nasıl ayrışıyor? | `karsilastir` |
+| Seçenekler nasıl ayrışıyor? | `karsilastir`; 3+ seçenek ve 2+ sayısal ölçü varsa renkli `tablo` |
 | Hangi uyarı basamağındayız? | `olcek` |
 | Nerede oldu, hangi yoldan? | `harita` (kırmızı nokta, `rota`, büyüklük), hangi ülkeler: `ulkeler` |
+
+Haberler bitince `python3 araclar/brifing.py iskelet gorsel` çalıştır: yazdığın haberlerden çizilebilecekleri ve “A'dan B'ye” cümleleri için hazır kalıbı verir. Bir sayıda 6'dan az görsel varsa denetim uyarır.
+
+`sayilar` günün en çarpıcı 4 sayısıdır ve piyasa tablosundan sonra büyük rakamlarla görünür. Dördü farklı konudan olsun; sayı bağlandığı haberin Türkçe metninde geçmeli, `metin` en çok 12 sözcükle neyin sayısı olduğunu söyler.
 
 Biçimi ezberleme: `python3 araclar/brifing.py ornek zaman harita` seçtiğin türlerin kopyalanacak JSON'unu verir, `ornek` tek başına listeyi yazar. Oradaki sayılar uydurmadır.
 
@@ -256,6 +261,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
     {"rol": "Daily driver", "model": "…", "puan": 0, "metin": ["…", "…", "…"]},
     {"rol": "Efficient", "model": "…", "puan": 0, "metin": ["…", "…", "…"]}
   ],
+  "sayilar": [{"haber": "kimlik-2", "deger": 66.8, "birim": "€", "hane": 2, "metin": ["Deutschlandticket'in yeni aylık fiyatı", "…", "…"]}],
   "haberler": [
     {
       "id": "kisa-kimlik", "bolum": "hayat", "yer": "almanya", "rozet": "sontarih", "mix": "de",
@@ -275,6 +281,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 - `yer`: `kriz`, `hayat`, `radar`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
 - `onem`: isteğe bağlı, yalnız `1`; madde bölümünün ilk üçüne girer ve Basic'te görünür.
 - `etki`: isteğe bağlı, en çok 8 maddede. Haber okurun parasını, hakkını, yolunu veya güvenliğini doğrudan değiştiriyorsa üç dilde tek kısa cümle: `["Yeni başvuruda 1,50 avro fazla ödersin.", "…", "…"]`. Paragrafı tekrar etme; sayı haberde veya kanıtta geçmeli. Genel haberde yazma.
+- `arkaplan` ve `kanit_notu`: isteğe bağlı, yalnız Pro görünümde, en çok beşer maddede ve biçimi `etki` gibi. `arkaplan` haberi anlamak için şart olan önceki gelişmedir; `kanit_notu` araştırma ve benchmark haberinde örneklem, ön baskı, hayvan deneyi veya şirketin kendi ölçümü gibi sınırı söyler. Paragrafta zaten varsa yazma.
 - Resmî PDF kaynak olabilir: adresin sonuna `#page=11` ekle, ifade o sayfada aranır; bağlantı adı “Karar metni s. 11” olur.
 - `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
 - `eylem`: ek olarak `"tarih"` (son gün). `degisen`: ek olarak `"onceki"` (`iskelet degisen` listesindeki kimlik; konu listede yoksa haber ülke bölümüne gider). `aachen`, `kariyer`, `firsat` ek alan istemez, `yer` yazılmaz.

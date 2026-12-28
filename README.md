@@ -80,7 +80,7 @@ Ajan yalnız araştırır ve yazar. Tasarım, dört dil, grafikler ve mobil gör
 | [`The-Daily-Briefing.md`](The-Daily-Briefing.md) | Ajanın okuduğu yayın talimatı |
 | [`AGENTS.md`](AGENTS.md) | Repoyu açan her ajan için kısa kural |
 | [`araclar/`](araclar) | Toplama, denetim, sayfa üretimi, yayın komutları |
-| [`sablon/`](sablon) | Sabit tasarım, 20 görsel türünün örnekleri, harita verisi |
+| [`sablon/`](sablon) | Sabit tasarım, 22 görsel türünün örnekleri, harita verisi |
 | [`docs/`](docs) | [Sistem mimarisi](docs/SISTEM.md), [kurulum ve işletim](docs/OPERASYON.md), [tasarım notları](docs/TASARIM.md), [görsel galerisi](docs/galeri.html) |
 | [`.github/workflows/`](.github/workflows) | `topla` (saatte bir), `dogrula` (kaynak kontrolü), `yayin` (tam saatinde yayın) |
 | `veri`, `taslak`, `gh-pages` dalları | Toplanan veri, yazılmakta olan sayı, canlı sayfa ve arşiv |
