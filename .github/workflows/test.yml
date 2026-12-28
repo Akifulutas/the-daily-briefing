@@ -2,7 +2,7 @@
 name: Testler
 on:
   push:
-    branches: [main, "claude/**", "gelistirme/**"]
+    branches: [main]
     paths: ["araclar/**", "sablon/**", "testler/**", ".github/workflows/test.yml"]
   pull_request:
   workflow_dispatch:

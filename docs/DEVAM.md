@@ -4,7 +4,7 @@ Günlük sayıyı hazırlayan ajan bu dosyayı okumaz; o yalnız `The-Daily-Brie
 
 ## Kurallar
 
-1. Üretim `main` dalındaki kodu çalıştırır. Bir düzeltme `main`'e girmeden 08:00 ve 20:00 sayılarını etkilemez. `main`'e birleştirme kararını kullanıcı verir.
+1. Üretim `main` dalındaki kodu çalıştırır. Bir düzeltme `main`'e girmeden 08:00 ve 20:00 sayılarını etkilemez.
 2. Küçük, tek konulu değişiklik yap. Bitmemiş veya hiçbir yerden çağrılmayan modülü `main`'e taşıma.
 3. Her değişiklikten sonra `python3 -m unittest discover -s testler`. `test.yml` aynısını GitHub'da çalıştırır.
 4. Denetimi değiştirdiysen gerçek bir sayıyla da dene: `taslak` dalındaki `icerik.json` ve `kanit.tsv` dosyalarını geçici bir klasöre al, `BRIFING_CALISMA` ile orayı göster. Yapay test verisi aşağıdaki 1. hatayı göstermemişti.
@@ -12,46 +12,18 @@ Günlük sayıyı hazırlayan ajan bu dosyayı okumaz; o yalnız `The-Daily-Brie
 
 ## Dallar
 
-| Dal | Durum |
+Geliştirme yalnız `main` dalında yapılır (kullanıcı kararı, 28 Aralık 2026). Kullanıcı istemedikçe yeni dal açma. Sayı hazırlanırken (07:00–08:00 ve 19:00–20:00) `main`'e yazma.
+
+| Dal | Görev |
 | --- | --- |
-| `main` | Sürüm 7.1, testleri geçiyor. **Taban bu olmalı.** |
-| `gelistirme/uygulama-00-13` | 13 görevlik büyük paket. Kendi 59 testi geçiyor ama **olduğu gibi birleştirilemez** (aşağıda 1). 6.9 ile dört dosyada çakışır: `brifing.py`, `denetim.py`, `topla.py`, `OPERASYON.md`. |
+| `main` | Kod, talimat ve belgeler |
+| `veri`, `taslak`, `gh-pages`, `raporlar` | Geliştirme dalı değildir: toplanan veri, yazılan sayı, canlı site ve arşiv, inceleme raporları. **Silinirse yayın durur** (`raporlar` hariç). |
+
+`gelistirme/uygulama-00-13` silindi; uygun fikirleri 7.1'de yeniden yazıldı (`SISTEM.md` 9.5). Son kaydı `11fb39b`.
 
 ## Sayı raporları
 
 `raporlar` dalında her incelenen sayının klasörü vardır (`DİLİM/rapor.md`). Yeni bir işe başlamadan son rapora bak: orada tekrar eden hata varsa bu listeye ekle.
-
-## 7.1 sonrası
-
-Bu daldaki fikirlerin büyük bölümü 7.1 ile `main`'e daha küçük biçimde yazıldı (`docs/SISTEM.md` 9.5). Dalı birleştirmek yerine aşağıdaki listeden yalnız hâlâ eksik olanı al. Kalan iki ölçüm: 14 sayılık gölge karşılaştırma ve 200 etiketli olay çifti.
-
-## Sırayla yapılacaklar (`gelistirme/uygulama-00-13`)
-
-### 1. Yayını durduran hata, önce bu
-
-`brifing.py` içindeki `dogrula()` önce `N.dogrula(I, K)` çalıştırıyor, özeti sonra hesaplıyor. `K` bir `defaultdict` olduğu için `K[n]` okumak boş anahtar ekler, `_kanonik_kanit` bunları da sayar ve özet değişir. `karar_ver(mod="tam")` eşleşmeyen özeti `HATA` sayar.
-
-28 Aralık sabah sayısıyla ölçüldü: ajanın özeti `bb6452f6…`, Actions'ın özeti `2fded5a3…`, karar `onay=False`. Bu hâliyle birleştirilirse kanıtsız kimliği olan hiçbir tam sayı onaylanmaz.
-
-- Düzeltme: özeti doğrulamadan önce hesapla ve `_kanonik_kanit` içinde boş listeleri atla.
-- Kabul: aynı `icerik.json` ve `kanit.tsv` için ajan ile Actions özeti eşit; gerçek bir sayıyla da denendi.
-
-### 2. `main` dalını (6.9) bu dala birleştir
-
-- `sahip()` 6.9'dan gelir. `karar_ver` içindeki `urlsplit(u).netloc` yerine `N.sahip(u)` kullan: `INCELEME_TUR2.md` P0-2'nin AA ve ARD kısmı kapanır.
-- `_yedek()` (6.9) ile `hazir_html_gecerli()` (bu dal) birbirini tamamlar: yedeği seç, sonra geçerliliğini denetle.
-- Kısa sayıda iki koşulu birleştir: `hesap` alanındaki sayılar hata sayılmasın (6.9), her kanıt adresi `VAR` olsun (bu dal).
-- `DOSYA` listesine yalnız gerçekten üretilen dosyaları ekle.
-- Kabul: iki dalın bütün testleri birlikte geçer.
-
-### 3. Kalan P0 maddeleri
-
-- `rapor_ozet=None` tam sayıda onay vermesin. Ama GitHub işi hiç sonuç yazmazsa yayın tümüyle durmasın: bu durumda bugünkü davranış (uyarıyla devam) korunmalı, yoksa tek bir Actions arızası sayıyı yok eder.
-- Basic görünümünden “Hızlı geçiş” ve “Bugün bak” şeritlerini kaldır. Kullanıcı sade görünüm istiyor.
-
-### 4. Parça parça `main`'e hazırla
-
-Sıra: `ag.py` (güvenli ağ katmanı), kanıt ve çeviri sayısı denetimi, `olay.py`. Her biri ayrı ve kendi testiyle. `pilot.py`, `topluluk.py`, `belge.py`, `hafiza.py`, `dagitim.py`, `profiller.py` günlük akışta kullanılana kadar beklesin.
 
 ## Açık geliştirme fikirleri
 
@@ -60,4 +32,4 @@ Sıra: `ag.py` (güvenli ağ katmanı), kanıt ve çeviri sayısı denetimi, `ol
 | `ACILMAZ` listesini `dogrulama.json` geçmişinden kendiliğinden güncelle | Liste elle yazıldı; siteler açılıp kapanıyor. 24–28 Aralık'ta 293 adres denemesi açılmadı, 115'i yalnız ekonomim.com ve dunya.com | Haftada bir yenilenir, bir kez açılan site listeden çıkar |
 | Toplamanın seyrekliğini gider | “Saatte bir” iş günde 1–4 kez çalıştı; 28 Aralık öğleden sonra veri 8 saat eskiydi. `basla` yeni toplamayı tetikler ama 5 dakika bekletir | Ajan başladığında veri 60 dakikadan yeni |
 | Doğrulama hatalarının özetini tut | 29 çalışmada 238 `YOK`, 171 `SAYI` hatası çıktı. Hangi masada toplandığı bilinirse talimat düzeltilir | `docs/` altında kaynak ve bölüm başına sayım |
-| Denetimde `de` ve `en` sayılarını da ara | `dogrula()` yalnız Türkçe metindeki sayılara bakıyor; çeviri yanlış sayı taşıyabilir | Bilerek bozulmuş Almanca sayı `HATA` verir |
+| 14 sayılık kalite ölçümü | Kaç yayının yazdığı olayın kaçı sayıda, kaç bölüm zayıf, süre kaç dakika: 7.1'in etkisi ancak böyle görülür | 14 ardışık sayının tablosu |
