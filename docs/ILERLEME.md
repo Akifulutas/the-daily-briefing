@@ -12,3 +12,4 @@
 | 02 | yerelde doğrulandı | `araclar/kanit.py`, `test_kanit.py`; 20/20 geçti. `Belge`/`BagimsizKoken`/`Iddia`/`DogrulamaKaydi`, `topla.F` sahiplik eşleme, `kanit_meta.json` şema/hata denetimi, risk sınıfı, `Decimal`/birim/`%`-puan/tarih/durum/çeviri farkı ve `golge_rapor` hazır. Yaptırım 03'te bağlandı. |
 | 03 | yerelde doğrulandı | `denetim.py` (`girdi_ozeti`/`karar_ver`/`hazir_html_gecerli`), `uret.py` (`girdi-ozeti` meta), `brifing.py` (`TASLAK`+`kanit_meta.json`, yarış koruması, sıkı `_kisa_sayi`), `dogrula.yml`; 25/25 geçti. |
 | 04 | yerelde doğrulandı | `araclar/olay.py`, `topla.DOSYA`/`topla.yml` (`olaylar_tam.jsonl`, `kritik_kuyruk.json`, `olay_gunluk_v2.jsonl`), `test_olay.py`; 29/29 geçti. `OLAY_V2=0` gölge mod; 200 çift etiketli kıyas saha kabulü bekliyor. |
+| 05 | yerelde doğrulandı | `araclar/kaynaklar.py`, `brifing.py` (`--json`, `json_zarf`, `_yerel`/`tazele`+`kaynak_saglik.json`), `test_kaynak_saglik.py`; 33/33 geçti. |

@@ -213,7 +213,7 @@ def _sure(): k = kalan() / 60; return f"Yayina {k:.0f} dk var." if k > 0 else f"
 
 def _yerel():
     if dal("veri"):
-        for f in ("arsiv.tsv", "olay_gunlugu.tsv", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt", "github.json", "ekran.json"):
+        for f in ("arsiv.tsv", "olay_gunlugu.tsv", "kaynak_saglik.json", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt", "github.json", "ekran.json"):
             b = goster("veri", f)
             if b: open(f, "wb").write(b)
     s = io.StringIO()
@@ -226,7 +226,7 @@ def tazele():
     if T.ag() or not dal("veri"): return
     z = goster("veri", "zaman.txt").decode().strip()
     if z and (not os.path.exists("zaman.txt") or z > open("zaman.txt").read().strip()):
-        for f in ("olaylar.json", "olaylar.txt", "adaylar.tsv", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt", "github.json", "ekran.json", "zaman.txt"):
+        for f in ("olaylar.json", "olaylar.txt", "olaylar_tam.jsonl", "kritik_kuyruk.json", "adaylar.tsv", "kaynak_saglik.json", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt", "github.json", "ekran.json", "zaman.txt"):
             b = goster("veri", f)
             if b: open(f, "wb").write(b)
         print(f"VERI TAZELENDI: {T.when(z).astimezone(T.B):%H:%M} toplamasi")
@@ -488,14 +488,76 @@ def galeri():
     ad = os.path.join(S.KOK, "docs", "galeri.html"); open(ad, "w", encoding="utf8").write(S.uret(I, {}, "00:00")); print("GALERI:", ad)
 
 
-if __name__ == "__main__":
-    a = sys.argv[1:]
-    if not a or a[0] not in ("basla", "sayfa", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli"): print(__doc__); sys.exit(2)
+def json_zarf(action, *, ok=True, result=None, hata_kodu=None, hata_ileti=None, hint=""):
+    """--json modu icin tek JSON nesnesi zarfi; sirlar ve URL kimlikleri maskelenir."""
+    import ag as AG
+    return {
+        "schema_version": 1,
+        "ok": bool(ok),
+        "action": str(action),
+        "result": result,
+        "error": None if ok else {
+            "code": str(hata_kodu or "ERROR"),
+            "message": AG.scrub_url_credentials(hata_ileti or "")[:400],
+            "hint": AG.scrub_url_credentials(hint or "")[:240],
+        },
+    }
+
+
+def _cli_calistir(args):
+    json_modu = "--json" in args
+    a = [x for x in args if x != "--json"]
+    if not a or a[0] not in ("basla", "sayfa", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli", "belge", "gecmis"):
+        if json_modu:
+            print(json.dumps(json_zarf(a[0] if a else "", ok=False, hata_kodu="BAD_INPUT", hata_ileti="Gecersiz komut"), ensure_ascii=False))
+        else:
+            print(__doc__)
+        sys.exit(2)
     os.makedirs(CAL, exist_ok=True); os.chdir(CAL); k = a[0]
-    if k == "sayfa": T.sayfa(a[1:])
-    elif k == "topla": T.calistir()
-    elif k == "denetle":
-        with kilit(): sys.exit(1 if denetle() else 0)
-    elif k in ("basla", "kaydet", "yayinla", "guncelle"):
-        with kilit(): globals()[k](*a[1:3])
-    else: globals()[k](*(a[1:] if k == "ornek" else a[1:3]))
+    buf = io.StringIO()
+    kod = 0
+    hata_ileti = ""
+    hata_kodu = None
+    sonuc = None
+    ctx = contextlib.redirect_stdout(buf) if json_modu else contextlib.nullcontext()
+    try:
+        with ctx:
+            if k == "sayfa": T.sayfa(a[1:])
+            elif k == "topla": T.calistir()
+            elif k == "denetle":
+                with kilit():
+                    h = denetle()
+                    if h: kod = 1
+            elif k in ("basla", "kaydet", "yayinla", "guncelle"):
+                with kilit(): sonuc = globals()[k](*a[1:3])
+            elif k == "belge":
+                import belge as BL
+                sonuc = BL.cli(a[1:])
+            elif k == "gecmis":
+                import hafiza as HF
+                sonuc = HF.cli(a[1:])
+            else:
+                sonuc = globals()[k](*(a[1:] if k == "ornek" else a[1:3]))
+    except SystemExit as exc:
+        kod = exc.code if isinstance(exc.code, int) else 1
+        if isinstance(exc.code, str):
+            hata_ileti = exc.code
+            hata_kodu = "ERROR"
+    except Exception as exc:
+        kod = 1
+        hata_ileti = str(exc)
+        hata_kodu = type(exc).__name__
+    if json_modu:
+        import ag as AG
+        cikti = AG.scrub_url_credentials(buf.getvalue()).strip()
+        if cikti:
+            print(cikti, file=sys.stderr)
+        ok = kod == 0
+        res = sonuc if isinstance(sonuc, (dict, list, str, int, float, bool)) else ({"cikti": cikti} if ok and cikti else None)
+        print(json.dumps(json_zarf(k, ok=ok, result=res, hata_kodu=hata_kodu or ("EXIT_" + str(kod) if not ok else None), hata_ileti=hata_ileti or cikti), ensure_ascii=False))
+    if kod:
+        sys.exit(kod)
+
+
+if __name__ == "__main__":
+    _cli_calistir(sys.argv[1:])
