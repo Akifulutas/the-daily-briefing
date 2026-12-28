@@ -9,3 +9,4 @@
 | --- | --- | --- |
 | 00 | yerelde doğrulandı | `yardimci.py`, `test_karakterizasyon.py`, `test.yml`; 8/8 geçti. Sentetik HTML: 86.766 B, gzip: 19.990 B. `ornekler.json` 15 üst + 2 `taraf` eski sayısal `kaynak` temizlendi. |
 | 01 | yerelde doğrulandı | `araclar/ag.py`, `topla.py` (`temiz`/`url_anahtari`/`get`/`sayfa`/`arsivle`), `test_ag.py`; 16/16 geçti. `id=42` vs `id=43` hatası düzeltildi, PDF/duvar/SSRF/Retry-After/maskeleme eklendi. Canlı site kabulü bekliyor. |
+| 02 | yerelde doğrulandı | `araclar/kanit.py`, `test_kanit.py`; 20/20 geçti. `Belge`/`BagimsizKoken`/`Iddia`/`DogrulamaKaydi`, `topla.F` sahiplik eşleme, `kanit_meta.json` şema/hata denetimi, risk sınıfı, `Decimal`/birim/`%`-puan/tarih/durum/çeviri farkı ve `golge_rapor` hazır. Yaptırım 03'te bağlandı. |
