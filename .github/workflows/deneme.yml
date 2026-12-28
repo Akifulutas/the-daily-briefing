@@ -1,0 +1,24 @@
+name: Deneme mydealz
+on:
+  push:
+    branches: ["claude/pensive-ride-3f3m3v"]
+    paths: [".github/workflows/deneme.yml"]
+permissions:
+  contents: read
+jobs:
+  bak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          python3 - <<'PY'
+          import sys,re,time; sys.path.insert(0,"araclar"); import topla as T
+          B="https://www.mydealz.de/rss/"
+          for u in ("hot","hot?page=2","gruppe/elektronik","gruppe/elektronik-hot","gruppe/reisen","gruppe/urlaub-reisen","gruppe/handyvertraege","gruppe/telefon-internet","gruppe/lebensmittel-haushalt","gruppe/amazon","highlights","top"):
+              time.sleep(1)
+              try: b=T.get(B+u,15)
+              except Exception as e: print("##",u,"HATA",str(e)[:60]); continue
+              I=re.findall(r"(?s)<item>.*?</item>",b); print("##",u,len(I),"madde")
+              for x in I[:30 if u=="hot" else 6]: print("  ",T.tag(x,"pubDate")[5:22],"|",T.tag(x,"category"),"|",(re.search(r'price="([^"]*)',x) or [0,"-"])[1],"|",T.tag(x,"title")[:95])
+          PY
