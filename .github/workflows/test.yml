@@ -1,0 +1,36 @@
+# Salt okunur otomatik test isi. Hicbir dala yazmaz, dis ag cagrisi yapmaz.
+name: Yerel testler
+
+on:
+  push:
+    paths: ["araclar/**", "sablon/**", "testler/**", ".github/workflows/test.yml"]
+  pull_request:
+    paths: ["araclar/**", "sablon/**", "testler/**", ".github/workflows/test.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Europe/Berlin
+    steps:
+      - uses: actions/checkout@v5
+      - name: Derleme kontrolu
+        run: python3 -m compileall -q araclar testler
+      - name: Birim ve karakterizasyon testleri
+        run: python3 -m unittest discover -s testler -p 'test_*.py' -v
+      - name: Galeri 20 tur kontrolu
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, "araclar")
+          import uret as S
+          g = open("docs/galeri.html", encoding="utf8").read()
+          missing = [t for t in S.GORSEL if f"{t}g" not in g]
+          assert not missing, f"Eksik galeri turleri: {missing}"
+          print(f"OK: {len(S.GORSEL)} gorsel turu galeride mevcut")
+          PY
