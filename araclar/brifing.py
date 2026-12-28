@@ -279,13 +279,20 @@ def denetle(sessiz=False):
 def uret(saat=None, girdi_ozeti=None):
     I, P = N.oku("icerik.json"), _otomatik(N.oku("piyasa.json", {})); saat = saat or simdi().strftime("%H:%M")
     ad = f"Briefing-{I['tarih']}-{saat.replace(':', '')}.html"
+    atom_links = None
+    if os.environ.get("ATOM_AKTIF") == "1":
+        import dagitim as DG
+        atom_links = DG.alternate_baglantilar()
     with open(ad, "w", encoding="utf8") as f:
-        f.write(S.uret(I, P, saat, girdi_ozeti=girdi_ozeti))
+        f.write(S.uret(I, P, saat, girdi_ozeti=girdi_ozeti, atom_links=atom_links))
     print("URETILDI:", os.path.join(CAL, ad)); return ad, saat
 
 
-def _bas(html, saat, ara=False, yeniden=False):
+def _bas(html, saat, ara=False, yeniden=False, ek_dosyalar=None):
     """gh-pages'e yaz: index.html + arsiv (kisa sayi arsive girmez). Zorla yazma yok; dilim bu arada yayinlandiysa durur."""
+    for f_ad in (ek_dosyalar or {}):
+        if not f_ad or f_ad != os.path.basename(f_ad) or "/" in f_ad or "\\" in f_ad or ".." in f_ad:
+            raise ValueError(f"Guvenli olmayan ek dosya adi: {f_ad!r}")
     ad = f"Briefing-{simdi().date()}-{saat.replace(':', '')}.html"; ag = os.path.join(CAL, "agac-yayin")
     for deneme in range(4):
         depo(); y = yayinlandi(ara)
@@ -293,6 +300,9 @@ def _bas(html, saat, ara=False, yeniden=False):
         git("worktree", "remove", "--force", ag, sus=True); shutil.rmtree(ag, ignore_errors=True); git("worktree", "prune")
         git("worktree", "add", "-q", "--force", "--detach", ag, "origin/gh-pages"); os.makedirs(f"{ag}/archive", exist_ok=True)
         shutil.copy(html, f"{ag}/index.html"); ara or shutil.copy(html, f"{ag}/archive/{ad}"); open(f"{ag}/.nojekyll", "a").close()
+        for f_ad, f_icerik in (ek_dosyalar or {}).items():
+            with open(os.path.join(ag, f_ad), "w", encoding="utf8") as f:
+                f.write(f_icerik)
         git("add", "-A", ".", cwd=ag); git("commit", "-q", "-m", f"Briefing: {ad[9:19]} {saat} Europe/Berlin{' (ara)' if ara else ''}", cwd=ag)
         r = subprocess.run(["git", "push", "-q", "origin", "HEAD:refs/heads/gh-pages"], cwd=ag, capture_output=True, text=True)
         if not r.returncode: return ad
