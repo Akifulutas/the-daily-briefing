@@ -657,8 +657,8 @@ def firsat_html(L, F, M):
     if not L: return ""
     s = F["alindi"][11:]; o = [M.ic("fr-not", (f"mydealz topluluğunun öne çıkardığı ilanlar. Fiyatlar {s} itibarıyladır, bitmiş veya değişmiş olabilir.", f"Angebote, die bei der mydealz-Community gut ankommen. Preise Stand {s} Uhr, können abgelaufen oder geändert sein.", f"Deals popular with the mydealz community. Prices as of {s}; they may have ended or changed."), "p", "firsat-not")]
     for i, x in enumerate(L):
-        f = f'<strong>{esc(x["fiyat"])}</strong> · ' if x["fiyat"] else ""; y = f' · {esc(x["yer"])}' if x["yer"] else ""; d = f' {x["derece"]}°' if x.get("derece") else ""
-        o.append(f'<div class="haber kucuk{"" if i < BASIC else " pro"}"><div class="tek"><p lang="de">{f}{esc(x["ad"])}{y} <a href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">mydealz{d}</a></p></div></div>')
+        f = f'<strong>{esc(x["fiyat"])}</strong> · ' if x["fiyat"] else ""; y = f' · {esc(x["yer"])}' if x["yer"] else ""; n = x.get("derece") or 0; d = f' <span class="isi{" isi3" if n >= 1000 else " isi2" if n >= 300 else ""}">{n}°</span>' if n else ""
+        o.append(f'<div class="haber kucuk{"" if i < BASIC else " pro"}"><div class="tek"><p lang="de">{f}{esc(x["ad"])}{y} <a href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">mydealz</a>{d}</p></div></div>')
     return "".join(o) + "\n"
 
 

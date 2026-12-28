@@ -207,7 +207,7 @@ class YeniBolumler(unittest.TestCase):
             finally: os.chdir(dz)
         P = dict(firsat=dict(E["firsat"], alindi=GUN + "T18:00")); I = dict(tarih=GUN, ozet=[], haberler=[haber(0)]); t = S.uret(I, P, "20:00")
         y = [t.index(x) for x in ("Kopfhörer A &amp; B", "Prag 2", "20 GB 5G", "Chips &amp; Dip")]; s.assertEqual(y, sorted(y))
-        s.assertIn("mydealz 900°", t); s.assertNotIn("Lauwarmware", t); s.assertNotIn("143€", t); s.assertIn("mydealz-Community", t)
+        s.assertIn('mydealz</a> <span class="isi isi2">900°</span>', t); s.assertIn('<span class="isi">150°</span>', t); s.assertNotIn("Lauwarmware", t); s.assertNotIn("143€", t); s.assertIn("mydealz-Community", t)
         s.assertNotIn("b-firsat", S.uret(I, dict(firsat=dict(E["firsat"], alindi="2026-12-20T18:00")), "20:00"))
 
     def test_eylem_tarihi_denetlenir(s):
