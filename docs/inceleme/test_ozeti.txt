@@ -1,0 +1,38 @@
+=== SÜRÜM SABİTLEME ===
+Dal: gelistirme/uygulama-00-13
+HEAD: a5591f71e0e4620ce7cbe850dfadee39b258a22c (beklenen: a5591f7 - ESLESTI)
+Taban: 9afcefe65f6e36dfdbfbbe6c12984669941b1c60 (main / origin/main dokunulmadi)
+git status -sb: ## gelistirme/uygulama-00-13 (temiz)
+Commit sayisi: 15 (00, 00b, 01..13)
+Diff stat: 48 dosya, 4724 ekleme, 111 silme
+git diff --check 9afcefe HEAD: EXIT=2 -> docs/SISTEM.md:538: new blank line at EOF.
+
+=== İZOLE BİRİM VE REGRESYON TESTLERİ (3.1) ===
+Ortam: HOME=<tmp>, BRIFING_CALISMA=<tmp>/calisma, GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, AF_UNIX disi socket.connect ve getaddrinfo engelli
+Assertion: B.CAL, B.DEPO ve HOME gecici dizin icinde
+Sonuc: 59 test, 0 hata, 0 failure, EXIT=0
+ResourceWarning (6 adet, mevcut kod):
+  - araclar/brifing.py:92 (durum.json write, open() with blogu disinda) x1
+  - araclar/brifing.py:100 (durum.json read, open() with blogu disinda) x3
+  - araclar/denetim.py:26 (icerik.json ve piyasa.json read, open() with blogu disinda) x2
+
+=== PLAYWRIGHT 80 DURUM VE GÖRSEL MATRİS (2) ===
+ortak_sentetik     | 9afcefe: 80/80 PASS | a5591f7: 80/80 PASS (ancak Basic'te 1 hidden target: #haber-11)
+yeni_alan_sentetik | 9afcefe: 16/16 PASS | a5591f7: 16/16 PASS (ancak Basic'te 1 hidden target: #haber-11)
+tam_2026_12_28     | 9afcefe: 32/32 PASS | a5591f7: 32/32 PASS (Basic'te 0 hidden target; yerel public taslak/veri kesiti, fetch yok)
+Toplam matris.csv: 256 satir, 0 FAIL, 0 yatay tasma, 0 JS hatasi, 0 cift id, 0 harici istek.
+Gzip boyutu (tam_2026_12_28): 94.900 B -> 99.188 B (+4,5%, %20 esigi altinda).
+200% zoom reflow (640px CSS): 0 px tasma (iki surumde de).
+Klavye odak (2x Tab): solid 3px rgb(0, 102, 204) (iki surumde de).
+prefers-reduced-motion: 0s (iki surumde de).
+JS kapali: 17/17 haber gorunur, #filtre-cubuk gizli, 0 px tasma.
+
+=== ENTEGRASYON VE GİZLİ RİSK SONUÇLARI (3.2 - 3.6) ===
+- denetim.py:190 rapor_ozet=None -> tam modda onay=True (BYPASS!)
+- denetim.py:202 www.aa.com.tr vs aa.com.tr ve tagesschau.de vs wdr.de (meta olmadan) -> onay=True (iki kaynak sayildi!)
+- denetim.py:211 ceviri_sayisi -> UYARI (HATA degil); taze raporla DE/EN eksik sayi yayini durdurmuyor.
+- topla.py: olay.py, kaynaklar.py, pilot.py, topluluk.py, profiller.py import edilmiyor (golge dosyalar uretilmiyor!).
+- pilot.py URL uyusmazligi: Quanta ve SemiAnalysis URL'leri pilot.txt ile uyusmuyor.
+- belge.py cli(): izole_is_bekliyor donen stub; VM'de mineru/mineru-kit kurulu degil.
+- belge.yml: ${{ inputs.belge_url }} ve ${{ inputs.sayfa }} dogrudan shell satirina gomulu (env: uzerinden gecirilmeli).
+- brifing.py Atom: saatinde(), guncelle(), yayinla() ve basla() _bas() cagrisina ek_dosyalar gondermiyor; 30 sayi gecmisi deposu yok.

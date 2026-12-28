@@ -5,6 +5,8 @@
 - **Eksik bulunan dış referans dosyaları:** `Rapor.md`, `pilot.txt`, `uyum.txt`, `detay.txt`, `tarife.py`, `mineru.json`, `middle.json` (yükleme dizininde ve repoda yok; uydurulmadı, ilgili görevlerde sentetik fikstür kullanıldı ve saha kabulü bekliyor olarak işaretlendi).
 - **Ortam:** Python 3.12.16, SQLite FTS5 (`unicode61 remove_diacritics 2`) mevcut, `google-chrome` ve `playwright` mevcut, `curl` ve `git` mevcut.
 
+> **Güncel devir ve bağımsız inceleme:** Bu tablo ilk uygulama (`00`–`13`, `a5591f7`) kayıtlarını gösterir. Sonraki bağımsız incelemede tespit edilen **P0/P1/P2 bulguları**, minimal görünüm ölçümleri ve sıradaki adımlar için önce **[`docs/DEVIR_OZETI.md`](DEVIR_OZETI.md)** ve **[`docs/inceleme/INCELEME_TUR2.md`](inceleme/INCELEME_TUR2.md)** dosyalarını okuyun. Ar-Ge planı: **[`docs/AR_GE_PLANI.md`](AR_GE_PLANI.md)**.
+
 | Görev | Durum | Özet / Komut / Not |
 | --- | --- | --- |
 | 00 | yerelde doğrulandı | `yardimci.py`, `test_karakterizasyon.py`, `test.yml`; 8/8 geçti. Sentetik HTML: 86.766 B, gzip: 19.990 B. `ornekler.json` 15 üst + 2 `taraf` eski sayısal `kaynak` temizlendi. |

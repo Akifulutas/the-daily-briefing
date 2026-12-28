@@ -1,0 +1,63 @@
+{
+  "sizes": {
+    "ortak_sentetik__9afcefe": {
+      "raw": 91045,
+      "gz": 20688
+    },
+    "ortak_sentetik__a5591f7": {
+      "raw": 103035,
+      "gz": 22950
+    },
+    "yeni_alan_sentetik__9afcefe": {
+      "raw": 91045,
+      "gz": 20688
+    },
+    "yeni_alan_sentetik__a5591f7": {
+      "raw": 105869,
+      "gz": 23888
+    },
+    "tam_2026_12_28__9afcefe": {
+      "raw": 265201,
+      "gz": 94900
+    },
+    "tam_2026_12_28__a5591f7": {
+      "raw": 290411,
+      "gz": 99188
+    }
+  },
+  "total_rows": 256,
+  "extra": {
+    "9afcefe": {
+      "zoom_200_reflow_overflow_px": 0,
+      "keyboard_focus_after_2_tabs": {
+        "tag": "BUTTON",
+        "text": "Pro",
+        "outline": "solid 3px rgb(0, 102, 204)"
+      },
+      "reduced_motion_anim_duration": "0s",
+      "js_disabled": {
+        "h1": "Dünya yansa haberin olur, korkma.",
+        "haberCount": 17,
+        "visibleHaberCount": 17,
+        "filterBarHidden": true,
+        "overflow": 0
+      }
+    },
+    "a5591f7": {
+      "zoom_200_reflow_overflow_px": 0,
+      "keyboard_focus_after_2_tabs": {
+        "tag": "BUTTON",
+        "text": "Pro",
+        "outline": "solid 3px rgb(0, 102, 204)"
+      },
+      "reduced_motion_anim_duration": "0s",
+      "js_disabled": {
+        "h1": "Dünya yansa haberin olur, korkma.",
+        "haberCount": 17,
+        "visibleHaberCount": 17,
+        "filterBarHidden": true,
+        "overflow": 0
+      }
+    }
+  }
+}

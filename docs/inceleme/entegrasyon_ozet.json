@@ -1,0 +1,139 @@
+{
+  "3_1_isolated_tests": {
+    "returncode": 0,
+    "temp_root": "/tmp/tmpop3p4_t4",
+    "summary": {
+      "tests": 28,
+      "failures": 0,
+      "errors": 8,
+      "resource_warnings": [
+        "/home/antigravity/Akifulutas/the-daily-briefing/araclar/brifing.py:92: unclosed file <_io.TextIOWrapper name='durum.json' mode='w' encoding='utf8'>",
+        "/home/antigravity/Akifulutas/the-daily-briefing/araclar/brifing.py:100: unclosed file <_io.TextIOWrapper name='durum.json' mode='r' encoding='utf8'>",
+        "/home/antigravity/Akifulutas/the-daily-briefing/araclar/brifing.py:100: unclosed file <_io.TextIOWrapper name='durum.json' mode='r' encoding='utf8'>",
+        "/home/antigravity/Akifulutas/the-daily-briefing/araclar/brifing.py:100: unclosed file <_io.TextIOWrapper name='durum.json' mode='r' encoding='utf8'>",
+        "/home/antigravity/Akifulutas/the-daily-briefing/araclar/denetim.py:26: unclosed file <_io.TextIOWrapper name='icerik.json' mode='r' encoding='utf8'>",
+        "/home/antigravity/Akifulutas/the-daily-briefing/araclar/denetim.py:26: unclosed file <_io.TextIOWrapper name='piyasa.json' mode='r' encoding='utf8'>"
+      ]
+    },
+    "stderr_tail": "r: Failed to import test module: test_kaynak_saglik\nTraceback (most recent call last):\n  File \"/opt/pyenv/versions/3.12.16/lib/python3.12/unittest/loader.py\", line 396, in _find_test_path\n    module = self._get_module_from_name(name)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/pyenv/versions/3.12.16/lib/python3.12/unittest/loader.py\", line 339, in _get_module_from_name\n    __import__(name)\n  File \"/home/antigravity/Akifulutas/the-daily-briefing/testler/test_kaynak_saglik.py\", line 9, in <module>\n    import testler.yardimci as Y\nModuleNotFoundError: No module named 'testler'\n\n\n======================================================================\nERROR: test_olay (unittest.loader._FailedTest.test_olay)\n----------------------------------------------------------------------\nImportError: Failed to import test module: test_olay\nTraceback (most recent call last):\n  File \"/opt/pyenv/versions/3.12.16/lib/python3.12/unittest/loader.py\", line 396, in _find_test_path\n    module = self._get_module_from_name(name)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/pyenv/versions/3.12.16/lib/python3.12/unittest/loader.py\", line 339, in _get_module_from_name\n    __import__(name)\n  File \"/home/antigravity/Akifulutas/the-daily-briefing/testler/test_olay.py\", line 6, in <module>\n    import testler.yardimci as Y\nModuleNotFoundError: No module named 'testler'\n\n\n----------------------------------------------------------------------\nRan 28 tests in 9.860s\n\nFAILED (errors=8)\n"
+  },
+  "3_2_decision_paths": {
+    "de_only_changes_girdi_ozeti": true,
+    "de_only_with_stale_report_tam": false,
+    "de_only_with_fresh_report_tam_no_meta": true,
+    "de_only_with_fresh_report_tam_msgs": [
+      "UYARI 'kriz' icin 1 madde var, olagan en az 3; o gun gercekten azsa sorun degil",
+      "UYARI 'hayat' icin 1 madde var, olagan en az 5; o gun gercekten azsa sorun degil",
+      "UYARI 'almanya' icin 0 madde var, olagan en az 3; o gun gercekten azsa sorun degil",
+      "UYARI 'turkiye' icin 0 madde var, olagan en az 3; o gun gercekten azsa sorun degil",
+      "UYARI 'dunya ve avrupa' icin 1 madde var, olagan en az 7; o gun gercekten azsa sorun degil",
+      "UYARI 'hafta' icin 1 madde var, olagan en az 6; o gun gercekten azsa sorun degil",
+      "UYARI 'ay' icin 0 madde var, olagan en az 7; o gun gercekten azsa sorun degil",
+      "UYARI 'ai' icin 1 madde var, olagan en az 5; o gun gercekten azsa sorun degil",
+      "UYARI 'teknoloji' icin 0 madde var, olagan en az 6; o gun gercekten azsa sorun degil",
+      "UYARI 'takvim' icin 1 madde var, olagan en az 6; o gun gercekten azsa sorun degil",
+      "UYARI ekran: 1 film ve 1 dizi var, hedef 5 film ve 5 dizi: python3 araclar/brifing.py iskelet ekran",
+      "UYARI 'radar' icin 0 madde var, olagan en az 5: basliklar.txt'den beklenmedik ve ise yarar olani sec",
+      "UYARI kaynak-a.example 8 haberde kullanilmis, cesitlendir",
+      "UYARI yalniz 4 kaynak alani var, hedef 30+",
+      "UYARI piyasa verisi 9.5 saat onceye ait",
+      "UYARI 'ai' bolumunde OpenAI, Anthropic, Google, Meta, xAI yok; ai_lablar.txt ve arama ile son duyurularina bak",
+      "UYARI Anthropic: son 14 gunde resmi kayit yok, arama araciyla bak ve bulursan 'lab' satiri ekle",
+      "UYARI Google: son 14 gunde resmi kayit yok, arama araciyla bak ve bulursan 'lab' satiri ekle",
+      "UYARI Meta: son 14 gunde resmi kayit yok, arama araciyla bak ve bulursan 'lab' satiri ekle",
+      "UYARI xAI: son 14 gunde resmi kayit yok, arama araciyla bak ve bulursan 'lab' satiri ekle",
+      "UYARI Hacker News'ten 1 konu anlatilmis, olagan en az 6 ('teknoloji'/'ai' haberi veya bir iki cumlelik 'hn' satiri): ",
+      "UYARI kriz-1: tr dilinde eksik sayi ['99999']",
+      "UYARI kriz-1: en dilinde eksik sayi ['99999']"
+    ],
+    "en_only_changes_girdi_ozeti": true,
+    "en_only_with_stale_report_guncelle": false,
+    "tam_with_rapor_ozet_None_bypass": true,
+    "same_agency_kriz_no_meta_onay": true,
+    "same_agency_kriz_no_meta_hatalar": [],
+    "same_owner_ard_two_domains_no_meta_onay": true,
+    "same_owner_ard_with_meta_error": "TypeError(\"string indices must be integers, not 'str'\")",
+    "hayat_single_url_no_meta_onay": true,
+    "hayat_url_count": 1,
+    "lab_change_changes_girdi_ozeti": true,
+    "lab_change_stale_report_tam_onay": false,
+    "saatinde_hazir_check_snippet": "    P = None; onceki = None; html = None; tam = False; saat = f\"{hedef():%H:%M}\"\n    while True:\n        depo(); d = durum(); tam = d.get(\"asama\") == \"hazir\"; im = (tam, dal(\"taslak\"))\n        if im != onceki and (onceki is None or tam or kalan() > 150):\n            onceki = im; P = P or _otomatik(_son_piyasa(), True); I = json.loads(goster(\"taslak\", \"taslak/icerik.json\") or b\"null\"); html = None; saat = f\"{hedef():%H:%M}\" if kalan() > -300 else f\"{simdi():%H:%M}\"\n            km_raw = goster(\"taslak\", \"taslak/kanit_meta.json\"); meta = json.loads(km_raw) if km_raw else None\n            open(\"kanit.tsv\", \"wb\").write(goster(\"taslak\", \"taslak/kanit.tsv\")); K = N.kanitlar()\n            if not tam and I:\n                I = _kisa_sayi(I, K, P)\n            elif tam and I:\n                bek = d.get(\"girdi_ozeti\") or N.imza(I, K, meta=meta, P=P)\n                son = json.loads(goster(\"taslak\", \"taslak/dogrulama.json\") or b\"{}\")\n                kr = N.karar_ver(I, P, K, son.get(\"sonuc\"), meta=meta, hedef_ozet=bek, rapor_ozet=son.get(\"imza\"), mod=\"tam\")\n                if not kr[\"onay\"]:\n                    print(\"HAZIR ONAYI DUSTU:\", kr[\"sebep\"]); tam = False; I = _kisa_sayi(I, K, P)\n            if I:\n                try: html = S.uret(I, P, saat, ara=not tam, girdi_ozeti=d.get(\"girdi_ozeti\"))\n                except Exception as e: print(\"yeniden kurulamadi:\", e)\n            if tam and not html:\n                yedek = goster(\"taslak\", \"taslak/hazir.html\").decode(\"utf8\", \"ignore\")\n                if N.hazir_html_gecerli(yedek, d.get(\"girdi_ozeti\")): html = yedek\n                else: print(\"Yedek hazir.html bozuk veya eski ozetli; kullanilmadi.\")\n        if kalan() <= PAY + 5: break\n        time.sleep(min(20, max(1, kalan() - PAY)))          # ajan son dakikada bitirirse tam sayi secilir",
+    "saatinde_calls_uret_with_atom": false,
+    "saatinde_calls_bas_with_ek_dosyalar": false
+  },
+  "3_3_olay_shadow": {
+    "topla_imports_olay": false,
+    "topla_imports_kaynaklar": false,
+    "topla_writes_olaylar_tam": true,
+    "serbia_cluster_count": 1,
+    "serbia_member_count": 3,
+    "van_ege_distinct_event_ids": 2,
+    "total_clusters": 5,
+    "kritik_kuyruk_len": 0,
+    "iz_eksiksiz": true,
+    "labeled_200_pairs_status": "bekliyor (gerçek veri üzerinde yürütülmedi)",
+    "shadow_14_slices_status": "bekliyor (0/14 gözlem)"
+  },
+  "3_4_belge_and_pilot": {
+    "middle_page_idx": 10,
+    "derived_reader_page": 11,
+    "mineru_range_end": "doc:132f95e/tier:flash/page:11/block:8",
+    "konum_dogrula_page_11": {
+      "ok": true,
+      "sayfa": 11,
+      "beklenen": 11
+    },
+    "konum_dogrula_page_10_rejected": {
+      "ok": false,
+      "sayfa": 11,
+      "beklenen": 10
+    },
+    "middle_merged_label_block": [
+      "Öğrenci* Tam"
+    ],
+    "tablo_grafik_uygun_broken": {
+      "uygun": false,
+      "sebep": "etiket veya deger baglantisi kopuk"
+    },
+    "belge_cli_is_stub": true,
+    "belge_cli_result": {
+      "durum": "izole_is_bekliyor",
+      "belge_id": "doc-59fbcadb4d3e",
+      "yetki": "bilinmiyor",
+      "sayfa": 11,
+      "limit": 25000,
+      "ocr_aktif": false,
+      "kapsam_eksik": true,
+      "devam": null,
+      "not": "Cekirdek MinerU import etmez; PDF ayristirma yalniz salt okunur belge.yml isinde yapilir."
+    },
+    "belge_yml_shell_interpolates_inputs": true,
+    "mineru_binary_in_vm": false,
+    "pilot_registry_count": 15,
+    "pilot_all_default_off": true,
+    "pilot_url_mismatches_vs_ref": {
+      "Quanta_in_pilot_py": "https://www.quantamagazine.org/feed/",
+      "Quanta_in_pilot_txt": "https://api.quantamagazine.org/feed/",
+      "SemiAnalysis_in_pilot_py": "https://semianalysis.com/feed/",
+      "SemiAnalysis_in_pilot_txt": "https://newsletter.semianalysis.com/feed"
+    },
+    "uyum_txt_totals": {
+      "feeds": 14,
+      "sum_parsed": 215,
+      "sum_last_72h": 8,
+      "note": "Onceki olcum (uyum.txt); yeni canli deneme degil. Benzersiz katki henuz olculmedi."
+    },
+    "detay_txt_lines": 8,
+    "pilot_imported_anywhere_in_araclar": false
+  },
+  "3_5_atom_and_notify": {
+    "atom_uret_kisa_tam_duzeltme_entries": 1,
+    "brifing_imports_ek_feed_dosyalari": false,
+    "brifing_uret_checks_ATOM_AKTIF": true,
+    "yayinla_passes_ek_dosyalar": true,
+    "saatinde_passes_ek_dosyalar": false,
+    "guncelle_passes_ek_dosyalar": false,
+    "bildirim_default_closed": true,
+    "past_30_editions_source": "YOK: gh-pages/archive icinden 30 sayiyi tarayip besleme ureten baglanti henuz brifing.py icinde yok."
+  }
+}
