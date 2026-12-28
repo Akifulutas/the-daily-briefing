@@ -38,7 +38,7 @@ Repo herkese açık olduğu için `taslak` dalındaki taslak da herkese açıkt�
 
 ## Bir kerelik kurulum
 
-`kur.py` dosyaları `main` dalına yazar ve eski `taslak` dalını siler. Sonra:
+Sıfırdan yeni repo kurulumu (dal oluşturma, `Akifulutas/the-daily-briefing` referanslarını güncelleme, Actions/Pages ayarları ve harici zamanlanmış görevler) adım adım [docs/SISTEM.md](SISTEM.md) Bölüm 8'de anlatılır. (Not: bu belgenin eski sürümünde anılan `kur.py` betiği repoda bulunmaz.)
 
 1. Settings > Actions > General > Workflow permissions: **Read and write permissions** seçili olsun.
 2. Actions > `Haber verisi topla` son çalışması yeşil olsun; `veri` dalında `ai_lablar.txt` ve `hn.txt` görünür.

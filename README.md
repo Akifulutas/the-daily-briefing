@@ -11,6 +11,8 @@
   <a href="https://github.com/Akifulutas/the-daily-briefing/tree/gh-pages/archive">Arşiv</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="docs/OPERASYON.md">Kurulum ve işletim</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="docs/SISTEM.md">Sistem mimarisi</a>
 </p>
 
 <p align="center">
@@ -36,7 +38,7 @@ Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi 
 
 ## Doğruluk nasıl korunuyor?
 
-1. **Geniş tarama.** Saatte bir yaklaşık 150 akış, 110'dan fazla bağımsız yayın grubu, 18 yapay zekâ lab'i ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar tek olayda birleşir.
+1. **Geniş tarama.** Saatte bir **152 akış satırı** (151 benzersiz akış, 127 bağımsız yayın grubu), 18 yapay zekâ lab'i (29 uç nokta) ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar tek olayda birleşir.
 2. **Önce kanıt.** Haberden önce kaynak sayfa açılır ve dayanak ifade kaydedilir.
 3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar.
 4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa denetim uyarır.
@@ -79,7 +81,7 @@ Ajan yalnız araştırır ve yazar. Tasarım, dört dil, grafikler ve mobil gör
 | [`AGENTS.md`](AGENTS.md) | Repoyu açan her ajan için kısa kural |
 | [`araclar/`](araclar) | Toplama, denetim, sayfa üretimi, yayın komutları |
 | [`sablon/`](sablon) | Sabit tasarım, 20 görsel türünün örnekleri, harita verisi |
-| [`docs/`](docs) | [Kurulum ve işletim](docs/OPERASYON.md), [tasarım notları](docs/TASARIM.md), [görsel galerisi](docs/galeri.html) |
+| [`docs/`](docs) | [Sistem mimarisi](docs/SISTEM.md), [kurulum ve işletim](docs/OPERASYON.md), [tasarım notları](docs/TASARIM.md), [görsel galerisi](docs/galeri.html) |
 | [`.github/workflows/`](.github/workflows) | `topla` (saatte bir), `dogrula` (kaynak kontrolü), `yayin` (tam saatinde yayın) |
 | `veri`, `taslak`, `gh-pages` dalları | Toplanan veri, yazılmakta olan sayı, canlı sayfa ve arşiv |
 

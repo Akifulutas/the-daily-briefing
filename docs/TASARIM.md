@@ -1,6 +1,6 @@
 # Tasarım notları
 
-Bu dosya insan içindir. Günlük çalıştırma onu okumaz; görünüşün tek kaynağı `sablon/sablon.html` dosyasıdır.
+Bu dosya insan içindir. Günlük çalıştırma onu okumaz; görünüşün tek kaynağı `sablon/sablon.html` dosyasıdır. Dosya/şema/iş akışı düzeyindeki tam teknik döküm için [SISTEM.md](SISTEM.md) dosyasına bak.
 
 ## Nerede ne değişir?
 
