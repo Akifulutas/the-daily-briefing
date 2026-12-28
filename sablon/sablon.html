@@ -127,6 +127,26 @@ a:hover { text-decoration: underline; text-underline-offset: .18em; }
 .manset .iki span { font-size: 1.1875rem; font-weight: 650; line-height: 1.28; letter-spacing: -.014em; }
 .manset .iki a:hover { text-decoration: none; }
 .manset .iki a:hover span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
+.hizli { padding: 14px clamp(20px, 4.4vw, 52px) 18px; border-top: 1px solid var(--cizgi); }
+.hizli .hz-bas { display: inline-block; margin-bottom: 8px; color: var(--ikincil); font-size: .75rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
+.hizli ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; margin: 0; padding: 0; list-style: none; }
+.hizli li a { display: block; color: var(--metin); font-size: .9375rem; line-height: 1.35; }
+.hizli li a:hover { color: var(--mavi); }
+.hizli .eylem { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--cizgi); }
+.hizli .eylem .hz-bas { margin: 0; }
+.hizli .eylem a { font-size: .875rem; font-weight: 600; }
+.filtre { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 22px; }
+.filtre button { min-height: 36px; padding: 0 14px; border: 1px solid var(--cizgi); border-radius: 999px; background: var(--yuzey); color: var(--metin); font: 500 .875rem/1 var(--yazi); cursor: pointer; }
+.filtre button[aria-pressed="true"] { background: var(--mavi); border-color: var(--mavi); color: #FFFFFF; }
+.filtre-say { margin-left: auto; color: var(--ikincil); font-size: .875rem; font-variant-numeric: tabular-nums; }
+.altblok { margin-top: 10px; padding: 2px 0 2px 12px; border-left: 2px solid var(--cizgi); max-width: 66ch; }
+.altblok.ab-etki { border-left-color: var(--mavi); }
+.altblok.ab-kanit_notu { border-left-color: var(--s2); }
+.altblok .ab-et { display: block; margin-bottom: 2px; color: var(--ikincil); font-size: .75rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.altblok p { font-size: .9375rem; line-height: 1.44; color: var(--metin); }
+.olay-capa { display: block; position: relative; top: -24px; height: 0; }
+.filtre-gizli { display: none !important; }
+@media (max-width: 700px) { .hizli ol { grid-template-columns: minmax(0, 1fr); } .filtre-say { width: 100%; margin-left: 0; } }
 
 /* Bolum: baslik solda kalir, okur uzun akista yerini kaybetmez */
 .bolum { display: grid; grid-template-columns: 212px minmax(0, 1fr); gap: 16px 36px; padding-top: 52px; }
@@ -525,11 +545,60 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 
   // Basic ve Pro: ilk acilista Basic; secim bu cihazda hatirlanir
   const modlar = [...document.querySelectorAll('.mod button')];
-  function mod(m) { kok.classList.toggle('promod', m === 'pro'); modlar.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mod === m))); }
+  const filtreCubuk = document.getElementById('filtre-cubuk');
+  const filtreSay = document.getElementById('filtre-say');
+  const filtreSifir = document.getElementById('filtre-sifir');
+  const filtreDugmeler = filtreCubuk ? [...filtreCubuk.querySelectorAll('button[data-filtre]')] : [];
+  let aktifFiltre = 'tumu';
+  function filtreUygula(f) {
+    aktifFiltre = f || 'tumu';
+    const kartlar = [...document.querySelectorAll('.haber')];
+    let gorunen = 0;
+    kartlar.forEach(k => {
+      const gizle = aktifFiltre !== 'tumu' && k.dataset.konu !== aktifFiltre;
+      k.classList.toggle('filtre-gizli', gizle);
+      if (!gizle) gorunen += 1;
+    });
+    document.querySelectorAll('.bolum').forEach(b => {
+      if (!b.querySelector('.haber')) return;
+      const acikVar = [...b.querySelectorAll('.haber')].some(k => !k.classList.contains('filtre-gizli'));
+      b.classList.toggle('filtre-gizli', !acikVar);
+    });
+    filtreDugmeler.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.filtre === aktifFiltre)));
+    if (filtreSay) {
+      const a = arayuz(aktifDil);
+      filtreSay.textContent = a === 'de' ? `${gorunen} sichtbar` : a === 'en' ? `${gorunen} visible` : `${gorunen} görünür`;
+    }
+    if (filtreSifir) filtreSifir.hidden = aktifFiltre === 'tumu';
+  }
+  function mod(m) {
+    kok.classList.toggle('promod', m === 'pro');
+    modlar.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mod === m)));
+    if (filtreCubuk) filtreCubuk.hidden = m !== 'pro';
+    if (m === 'basic' && aktifFiltre !== 'tumu') filtreUygula('tumu');
+    else if (m === 'pro') filtreUygula(aktifFiltre);
+  }
+  if (filtreCubuk) {
+    filtreDugmeler.forEach(btn => btn.addEventListener('click', () => filtreUygula(btn.dataset.filtre)));
+    if (filtreSifir) filtreSifir.addEventListener('click', () => filtreUygula('tumu'));
+  }
   mod(kok.classList.contains('promod') ? 'pro' : 'basic');
   modlar.forEach(b => b.addEventListener('click', () => { mod(b.dataset.mod); try { localStorage.setItem('brifing-mod', b.dataset.mod); } catch (e) {} }));
-  // Basic'te gizli bir habere baglanti gelirse Pro acilir
-  const hedef = h => { const e = /^#haber-\d+$/.test(h) && document.getElementById(h.slice(1)); if (e && e.classList.contains('pro') && !kok.classList.contains('promod')) { mod('pro'); e.scrollIntoView(); } };
+  // Basic'te veya aktif filtrede gizli bir habere baglanti gelirse Pro acilir, filtre sifirlanir ve kart odaklanir
+  const hedef = h => {
+    let e = null;
+    if (/^#haber-\d+$/.test(h)) e = document.getElementById(h.slice(1));
+    else if (/^#olay-[a-zA-Z0-9_-]+$/.test(h)) {
+      const capa = document.getElementById(h.slice(1));
+      if (capa) e = capa.closest('.haber');
+    }
+    if (!e) return;
+    if ((e.classList.contains('pro') || e.classList.contains('filtre-gizli')) && !kok.classList.contains('promod')) mod('pro');
+    if (e.classList.contains('filtre-gizli')) filtreUygula('tumu');
+    e.setAttribute('tabindex', '-1');
+    e.scrollIntoView();
+    e.focus({ preventScroll: true });
+  };
   addEventListener('hashchange', () => hedef(location.hash)); hedef(location.hash);
   if (bilgiAc && hakkinda) {
     bilgiAc.addEventListener('click', () => {
@@ -544,11 +613,14 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
       if (e.target === hakkinda && hakkinda.close) hakkinda.close();
     });
   }
+  // Atom dil surumleri icin ?lang= parametresi: kayitli okur tercihini degistirmez
+  const qLang = new URLSearchParams(location.search).get('lang');
   try {
     const s = localStorage.getItem('brifing-dil');
-    if (['tr', 'de', 'en'].includes(s)) dil(s);
+    if (['tr', 'de', 'en'].includes(qLang)) dil(qLang);
+    else if (['tr', 'de', 'en'].includes(s)) dil(s);
     else guncelleSonraki();
-  } catch (e) { guncelleSonraki(); }
+  } catch (e) { if (['tr', 'de', 'en'].includes(qLang)) dil(qLang); else guncelleSonraki(); }
   setInterval(guncelleSonraki, 15000);
 
 

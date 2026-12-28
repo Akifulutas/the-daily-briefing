@@ -531,17 +531,29 @@ def basic(I, L):
 
 
 def piyasa_notu(P):
-    s = P.get("satir", {}); g = lambda k: s.get(k) or {}
-    def z(k, d):
-        x = g(k)
-        if not x: return "–"
-        t = x["tarih"]; t = "-".join(reversed(t.split("."))) if "." in t else t
-        return tarih(t, d, True) + (f" {x['saat'][-5:]}" if re.search(r"\d\d:\d\d$", x.get("saat") or "") else "")
-    fon = g("AI_UCITS").get("fon", {})
-    f = lambda d: ", ".join(f"{k} {sayi(v, d)}" for k, v in fon.items())
-    return tuple(x.replace("..", ".") for x in (f"Kaynak ve saatler (Berlin): 1 g altın goldpreis.de spot, {z('Altin_spot','tr')}. Altın vadeli, COMEX vadelisinin gram başına euro karşılığı, {z('Altin_vadeli_1g','tr')}. EUR/USD, ECB referans kuru, {z('ECB_referans_EURUSD','tr')}. EUR/TRY ve USD/TRY piyasa kuru, {z('EURTRY','tr')}. MSCI World {z('MSCI_World','tr')}, Nasdaq-100 {z('Nasdaq100','tr')}, DAX {z('DAX40','tr')}, BIST 100 {z('BIST100','tr')}. AI UCITS sepetinin değeri fonların toplam büyüklüğü ({f('tr')} Mio EUR, justETF); getirisi büyüklük ağırlıklı ve yaklaşık, {z('AI_UCITS','tr')} kapanışı. Eğri son 24 işlem gününü gösterir.",
-            f"Quellen und Zeiten (Berlin): 1 g Gold Spot goldpreis.de, {z('Altin_spot','de')}. Gold-Future: COMEX-Kontrakt in Euro je Gramm, {z('Altin_vadeli_1g','de')}. EUR/USD: EZB-Referenzkurs, {z('ECB_referans_EURUSD','de')}. EUR/TRY und USD/TRY: Marktkurse, {z('EURTRY','de')}. MSCI World {z('MSCI_World','de')}, Nasdaq-100 {z('Nasdaq100','de')}, DAX {z('DAX40','de')}, BIST 100 {z('BIST100','de')}. Der Wert des AI-UCITS-Korbs ist das Gesamtvolumen der Fonds ({f('de')} Mio. EUR, justETF); Rendite volumengewichtet und näherungsweise, Schluss {z('AI_UCITS','de')}. Die Kurve zeigt die letzten 24 Handelstage.",
-            f"Sources and times (Berlin): 1 g gold is goldpreis.de spot, {z('Altin_spot','en')}. Gold futures: COMEX contract in euros per gram, {z('Altin_vadeli_1g','en')}. EUR/USD: ECB reference rate, {z('ECB_referans_EURUSD','en')}. EUR/TRY and USD/TRY: market rates, {z('EURTRY','en')}. MSCI World {z('MSCI_World','en')}, Nasdaq-100 {z('Nasdaq100','en')}, DAX {z('DAX40','en')}, BIST 100 {z('BIST100','en')}. The AI UCITS basket value is the funds' combined size ({f('en')} EUR million, justETF); its return is size-weighted and approximate, {z('AI_UCITS','en')} close. The curve shows the last 24 trading days."))
+    """Kosullu kaynak ve saat aciklamasi: eksik satir, kapanis veya tatilde celisen bilgi gostermez."""
+    s = (P or {}).get("satir", {})
+    if not s:
+        return ("", "", "")
+    alindi = (P or {}).get("alindi") or ""
+    saat_ek = f" {alindi[-5:]}" if re.search(r"\d\d:\d\d$", alindi) else ""
+    mevcut = [k for k, *_ in PIYASA if k in s]
+    eksik = [ad for k, ad, *_ in PIYASA if k not in s]
+    def _sat(d_idx, dil):
+        etiket = ("Kaynak ve saatler (Berlin)", "Quellen und Zeiten (Berlin)", "Sources and times (Berlin)")[d_idx]
+        parca = [f"{etiket}: {len(mevcut)}/{len(PIYASA)} " + ("gösterge mevcut", "Indikatoren vorhanden", "indicators available")[d_idx] + (f" ({alindi[:10]}{saat_ek})" if alindi else "") + "."]
+        if "Altin_vadeli_1g" in s:
+            parca.append(("1 g altın: COMEX vadelisi EUR/g.", "1 g Gold: COMEX-Kontrakt EUR/g.", "1 g gold: COMEX futures EUR/g.")[d_idx])
+        if "EURUSD" in s or "EURTRY" in s:
+            parca.append(("Kurlar: piyasa verisi.", "Kurse: Marktdaten.", "FX: market data.")[d_idx])
+        if "AI_UCITS" in s and s["AI_UCITS"].get("fon"):
+            fon = ", ".join(f"{k} {sayi(v, dil)}" for k, v in s["AI_UCITS"]["fon"].items())
+            parca.append((f"AI UCITS sepeti (justETF, Mio EUR): {fon}.", f"AI-UCITS-Korb (justETF, Mio. EUR): {fon}.", f"AI UCITS basket (justETF, EUR m): {fon}.")[d_idx])
+        if eksik:
+            ex = ", ".join(x[d_idx] for x in eksik[:3])
+            parca.append((f"Eksik veya kapalı: {ex}.", f"Fehlend oder geschlossen: {ex}.", f"Missing or closed: {ex}.")[d_idx])
+        return " ".join(parca)
+    return tuple(_sat(i, d) for i, d in enumerate(DILLER))
 
 
 def kapanis(k, r, alindi):
@@ -635,7 +647,21 @@ def tamamla(I, P):
 def alanlar(L): return {urlsplit(u).netloc.removeprefix("www.") for h in L for _, u in h["kaynak"]}
 
 
-def uret(I, P, saat=None, sablon=None, ara=False, girdi_ozeti=None):
+ALT_ETIKET = {
+    "etki": ("Sana etkisi", "Für dich wichtig", "What it means for you"),
+    "arkaplan": ("Bağlam", "Hintergrund", "Background"),
+    "kanit_notu": ("Kanıt ve sınır", "Evidenz und Grenzen", "Evidence and limits"),
+    "topluluk": ("Topluluk ne diyor", "Stimmen aus der Community", "Community discussion"),
+    "degisim": ("Önceki durumdan farkı", "Was sich geändert hat", "What changed"),
+}
+KONU_HARITA = {
+    "hayat": "hayat", "kriz": "dunya", "almanya": "hayat", "turkiye": "dunya",
+    "avrupa": "dunya", "dunya": "dunya", "ai": "tek", "teknoloji": "tek", "github": "tek",
+    "takvim": "hayat", "hafta": "dunya", "ay": "dunya", "ekran": "kultur", "radar": "hayat", "kisa": "dunya",
+}
+
+
+def uret(I, P, saat=None, sablon=None, ara=False, girdi_ozeti=None, atom_links=None):
     I = tamamla(I, P); no, L = sirala(I); TEMEL = basic(I, L); M = Metin(); M.mix = {str(no[h["id"]]): h.get("mix", "tr") for h in L}; gun = I["tarih"]; saat = saat or I["saat"]; h_ = []; w = h_.append
     X, Y = len(alanlar(L)), len(L) + sum(1 for k, *_ in PIYASA if k in P.get("satir", {})) + len(I.get("piyasa_ek", [])) + len(I.get("ai", []))
     M.ekle("baslik", [f"The Daily Briefing · {tarih(gun, d, yil=True)}" for d in DILLER])
@@ -662,7 +688,30 @@ def uret(I, P, saat=None, sablon=None, ara=False, girdi_ozeti=None):
     b = ilk_haber(I); w(f'<section class="manset"><div class="ana"><h2><a href="#haber-{no[b["id"]]}" data-t="m0">{esc(b["tr"][0])}</a></h2>'); M.ekle("m0", [b[d][0] for d in DILLER])
     w(M.ic("m1", [b[d][1] if len(b[d]) > 1 else "" for d in DILLER], "p") + '</div><div class="iki">')
     for i, o in enumerate(I["ozet"], 1): w(f'<a href="#haber-{no[o["haber"]]}">{M.ic(f"oe{i}", o["etiket"], "b")}{M.ic(f"om{i}", o["metin"])}</a>')
-    w("</div></section>\n")
+    w("</div>")
+    # Hizli baglantilar (mevcut 2 ozeti ve manseti tekrar etmeden en cok 6) + eylem (en cok 3)
+    haric = {b["id"], *(o["haber"] for o in I["ozet"])}
+    aday_hizli = [h for h in sorted(L, key=lambda x: -x.get("_onem", 0)) if h["id"] not in haric and h["bolum"] not in ("ekran", "github", "kisa")]
+    hizli = aday_hizli[:6]
+    eylem = [h for h in aday_hizli if h.get("bolum") in ("hayat", "takvim") or h.get("etki") or h.get("rozet") in ("sontarih", "uyari", "odeme", "tasarruf")][:3]
+    if hizli:
+        w('<nav class="hizli" aria-label="Hızlı geçiş">' + M.ic("hz-bas", ("Hızlı geçiş", "Schnellzugriff", "Quick links"), "span", "hz-bas") + '<ol>')
+        for i, h in enumerate(hizli, 1):
+            w(f'<li><a href="#haber-{no[h["id"]]}">{M.ic(f"hz{i}", [h[d][0] for d in DILLER])}</a></li>')
+        w("</ol>")
+        if eylem:
+            w('<div class="eylem">' + M.ic("ey-bas", ("Bugün bak", "Heute prüfen", "Check today"), "span", "hz-bas"))
+            for i, h in enumerate(eylem, 1):
+                w(f'<a href="#haber-{no[h["id"]]}">{M.ic(f"ey{i}", [h[d][0] for d in DILLER])}</a>')
+            w("</div>")
+        w("</nav>")
+    w("</section>\n")
+    # Pro konu filtre cubugu (yalniz Pro + JS acikken gorunur; innerHTML kullanilmaz)
+    w('<div class="filtre pro" id="filtre-cubuk" role="toolbar" aria-label="Konu filtresi" hidden>'
+      + "".join(f'<button type="button" data-filtre="{k}" aria-pressed="{"true" if k == "tumu" else "false"}">{M.ic("fl-" + k, et)}</button>'
+                for k, et in (("tumu", ("Tümü", "Alle", "All")), ("hayat", ("Günlük hayat", "Alltag", "Daily life")), ("dunya", ("Gündem/Dünya", "Welt/Politik", "World/Policy")), ("tek", ("Teknoloji/AI", "Technik/KI", "Tech/AI")), ("guv", ("Güvenlik/Uyarı", "Sicherheit", "Security"))))
+      + '<span class="filtre-say" id="filtre-say" aria-live="polite"></span>'
+      + '<button type="button" class="filtre-sifir" id="filtre-sifir" hidden>' + M.ic("fl-sif", ("Sıfırla", "Zurücksetzen", "Reset")) + '</button></div>\n')
     # piyasa
     w('<section class="bolum">' + M.ic("s-piyasa", ("Piyasalar ve ekonomi", "Märkte und Wirtschaft", "Markets and economy"), "h2") + '<div class="yuzey"><table class="piyasa"><thead><tr>')
     TH = (("Gösterge", "Indikator", "Indicator"), ("Son bir ay", "Letzter Monat", "Past month"), ("Değer", "Wert", "Value"), ("Gün", "Tag", "Day"), ("Hafta", "Woche", "Week"), ("Ay", "Monat", "Month"))
@@ -693,10 +742,24 @@ def uret(I, P, saat=None, sablon=None, ara=False, girdi_ozeti=None):
             for j, v in enumerate((b(r["onceki"]), f, b(r["yil_once"]))): w(M.ic(f"mc{i}{j}", v, "td", "", f' data-ad="{TM[3 + j][0]}" data-k="tm{3 + j}"'))
             w("</tr>\n")
         w("</tbody></table>")
+    pn = piyasa_notu(P)
+    if any(pn):
+        w(M.ic("p-not", pn, "p", "dipnot"))
     w("</div></section>\n")
     # haberler
     tasi_ = bolumler(I)[1]
     BOS = '<div class="haber bos pro" aria-hidden="true"></div>'; gor_ = {tasi_.get(yeri(h), yeri(h)): h["id"] for h in reversed(L) if h["id"] in TEMEL}      # bolumde Basic'in ilk maddesi
+
+    def alt_bloklar(h, n):
+        out = []
+        for ak, et in ALT_ETIKET.items():
+            val = h.get(ak)
+            if not (isinstance(val, (list, tuple)) and len(val) == 3 and all(val)):
+                continue
+            basic_acik = ak == "etki" or (ak == "kanit_notu" and bool(h.get("kritik_uyari")))
+            sinif = f"altblok ab-{ak}" + ("" if basic_acik else " pro")
+            out.append(f'<div class="{sinif}">{M.ic(f"{n}-al-{ak}", et, "span", "ab-et")}{M.ic(f"{n}-ab-{ak}", val, "p")}</div>')
+        return "".join(out)
 
     def madde(h):
         n = no[h["id"]]; bo = h["bolum"]; tk = f'{n}-h'; K = h["kaynak"]
@@ -709,21 +772,26 @@ def uret(I, P, saat=None, sablon=None, ara=False, girdi_ozeti=None):
         if h.get("etiket"): ust = f'<div class="ust"><span class="rozet" data-cat="{h["etiket"][1]}">{esc(h["etiket"][0])}</span></div>'
         bas = f'<strong data-t="{tk}">{esc(h[dil][0])}</strong>'; par = f' <span data-t="{n}-p">{esc(h[dil][1])}</span>' if gov else ""
         gor = "".join(gorsel(g, n, M, gun, j) for j, g in enumerate(gorseller(h)))
+        ab = alt_bloklar(h, n)
+        konu = "guv" if h.get("rozet") in ("uyari", "guvenlik", "sontarih", "afet", "aiguvenlik") else KONU_HARITA.get(bo, "dunya")
+        guvenli_oid = re.sub(r"[^a-zA-Z0-9_-]+", "-", str(h["id"]))
+        capa = f'<span class="olay-capa" id="olay-{guvenli_oid}" aria-hidden="true"></span>'
         o_ = []; w = o_.append
-        w(f'<article class="haber{" kucuk" if bo == "kisa" else ""}{"" if h["id"] in TEMEL else " pro"}{" ilkb" if h["id"] in gor_.values() else ""}" id="haber-{n}" lang="{dil}">')
+        # Mevcut id="haber-N" korunur (JS id.slice(6) bozulmaz)
+        w(f'<article class="haber{" kucuk" if bo == "kisa" else ""}{"" if h["id"] in TEMEL else " pro"}{" ilkb" if h["id"] in gor_.values() else ""}" id="haber-{n}" data-olay-id="{nit(h["id"])}" data-konu="{konu}" lang="{dil}">{capa}')
         if bo == "kisa":
-            w(f'<div class="tek"><p>{bas} ' + " ".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + "</p></div>")
+            w(f'<div class="tek"><p>{bas} ' + " ".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + f"</p>{ab}</div>")
         elif bo in ("takvim", "hafta", "ay"):
             t = h["tarih"]; hf = [GUN[d][gunler(t).weekday()] for d in DILLER] if not h.get("bitis") else ("", "", "")
-            w(f'<div class="takvim"><div class="gun">{M.ic(f"g{n}", [aralik(t, h.get("bitis"), d) for d in DILLER])}{M.ic(f"gh{n}", hf, "small") if hf[0] else ""}</div><div>{ust}<p>{bas}{par}</p>{gor}{kay}</div></div>')
+            w(f'<div class="takvim"><div class="gun">{M.ic(f"g{n}", [aralik(t, h.get("bitis"), d) for d in DILLER])}{M.ic(f"gh{n}", hf, "small") if hf[0] else ""}</div><div>{ust}<p>{bas}{par}</p>{ab}{gor}{kay}</div></div>')
         elif bo == "github":
             bil = "".join(f"<span>{x}</span>" for x in (esc(h.get("dil", "")), M.ic(f"y{n}", [f"★ {sayi(h['yildiz'], d)}" for d in DILLER]), M.ic(f"b{n}", [f"{s} +{sayi(h['bugun'], d)}" for s, d in zip(("bugün", "heute", "today"), DILLER)])))
-            w(f'{ust}<h3 class="ad"><a href="{nit(K[0][1])}" target="_blank" rel="noopener noreferrer">{esc(h["repo"])}</a></h3><div class="bilgi">{bil}</div><p>{bas}{par}</p>{gor}')
+            w(f'{ust}<h3 class="ad"><a href="{nit(K[0][1])}" target="_blank" rel="noopener noreferrer">{esc(h["repo"])}</a></h3><div class="bilgi">{bil}</div><p>{bas}{par}</p>{ab}{gor}')
         elif bo == "ekran":
             w(f'{ust}<div class="bas"><div><h3 class="ad"><a href="{nit(K[0][1])}" target="_blank" rel="noopener noreferrer">{esc(h["ad"])}</a></h3><div class="bilgi"><span>{h["yil"]}</span><span>{M.ic(f"yr{n}", h["yer"])}</span><span>{M.ic(f"tu{n}", h["tur"])}</span></div></div>'
               f'<div class="puan">{M.ic(f"pu{n}", [sayi(h["puan"], d, 1) for d in DILLER])}<small>IMDb</small></div></div><p>{bas}</p>')
         else:
-            w(f"{ust}<p>{bas}{par}</p>{gor}{kay}")
+            w(f"{ust}<p>{bas}{par}</p>{ab}{gor}{kay}")
         w("</article>\n"); return "".join(o_)
     BL, tasi = bolumler(I)
     for bo in BL:
@@ -750,7 +818,8 @@ def uret(I, P, saat=None, sablon=None, ara=False, girdi_ozeti=None):
         s = f.read()
     veri = json.dumps(dict(t=M.t, mix=M.mix), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     meta_ozet = f'<meta name="girdi-ozeti" content="{nit(girdi_ozeti)}">\n' if girdi_ozeti else ""
-    s = s.replace("<title>", f'<meta name="sayi" content="{gun}T{saat}">\n{meta_ozet}<title>', 1)
+    atom_satir = "".join(f'<link rel="alternate" type="application/atom+xml" title="{nit(ad)}" href="{nit(href)}">\n' for ad, href in (atom_links or ()))
+    s = s.replace("<title>", f'<meta name="sayi" content="{gun}T{saat}">\n{meta_ozet}{atom_satir}<title>', 1)
     for a, c in (("{{BASLIK}}", esc(M.t["tr"]["baslik"])), ("{{ICERIK}}", "".join(h_)), ("{{VERI}}", veri)): s = s.replace(a, c)
     return s
 
