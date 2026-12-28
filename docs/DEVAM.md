@@ -14,7 +14,7 @@ Günlük sayıyı hazırlayan ajan bu dosyayı okumaz; o yalnız `The-Daily-Brie
 
 | Dal | Durum |
 | --- | --- |
-| `claude/pensive-ride-3f3m3v` | Sürüm 6.9. `main` üzerine kurulu, testleri geçiyor. **Taban bu olmalı.** |
+| `main` | Sürüm 6.9, testleri geçiyor. **Taban bu olmalı.** |
 | `gelistirme/uygulama-00-13` | 13 görevlik büyük paket. Kendi 59 testi geçiyor ama **olduğu gibi birleştirilemez** (aşağıda 1). 6.9 ile dört dosyada çakışır: `brifing.py`, `denetim.py`, `topla.py`, `OPERASYON.md`. |
 
 ## Sırayla yapılacaklar (`gelistirme/uygulama-00-13`)
@@ -28,7 +28,7 @@ Günlük sayıyı hazırlayan ajan bu dosyayı okumaz; o yalnız `The-Daily-Brie
 - Düzeltme: özeti doğrulamadan önce hesapla ve `_kanonik_kanit` içinde boş listeleri atla.
 - Kabul: aynı `icerik.json` ve `kanit.tsv` için ajan ile Actions özeti eşit; gerçek bir sayıyla da denendi.
 
-### 2. 6.9'u bu dala birleştir
+### 2. `main` dalını (6.9) bu dala birleştir
 
 - `sahip()` 6.9'dan gelir. `karar_ver` içindeki `urlsplit(u).netloc` yerine `N.sahip(u)` kullan: `INCELEME_TUR2.md` P0-2'nin AA ve ARD kısmı kapanır.
 - `_yedek()` (6.9) ile `hazir_html_gecerli()` (bu dal) birbirini tamamlar: yedeği seç, sonra geçerliliğini denetle.
