@@ -282,6 +282,8 @@ class YeniBolumler(unittest.TestCase):
     def test_akis_ayiklama(s):
         z = T.NOW.isoformat(); a = "<feed>" + "".join(f'<entry><title>{t}</title><updated>{z}</updated><link href="https://e.com/{t}"/></entry>' for t in ("v1.2", "Nvim nightly", "0.181.0-alpha.3", "v2.0-rc1")) + "</feed>"
         with mock.patch.object(T, "get", lambda u, *x: a): s.assertEqual([r[5] for r in T.feed("TEK 168 K Zig Zig-Surum https://e.com/a")["o"]], ["Zig v1.2"])
+        b = a.replace("v1.2", "v3-beta")
+        with mock.patch.object(T, "get", lambda u, *x: b): r = T.feed("AI 168 K Codex Codex-Surum https://e.com/a"); s.assertEqual((r["err"], r["o"]), ("", []))
         with mock.patch.object(T, "get", lambda u, *x: 'warnWetter.loadWarnings({"warnings":{}});'): s.assertEqual(T.feed("NRW 24 K DWD DWD-Uyari @dwd https://e.com/a")["err"], "")
 
     def test_giris_duvari(s):

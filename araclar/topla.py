@@ -296,11 +296,12 @@ def feed(l):
             if "HTTP Error 4" in str(e) and not(getattr(e,"code",0)==429 and 0<bek<=20):break      # 429: site kisa sure istediyse bekle, uzunsa sonraki saate birak
             time.sleep(max(1,bek))
         if it:break
-    if n.endswith("-Surum"):it=[(d,f"{n[:-6]} {t}",k,s) for d,t,k,s in it if not re.search(r"nightly|alpha|beta|[-.\d]rc\d*|\bdev\b|preview|stable$",t,re.I)]      # yalniz kararli surum, adiyla
+    if it:err=""      # akis acildi; asagida hepsi elense de bozuk sayilmaz
+    if n.endswith("-Surum"):it=[(d,t if n[:-6].lower() in t.lower() else f"{n[:-6]} {t}",k,s) for d,t,k,s in it if not re.search(r"nightly|alpha|beta|[-.\d]rc\d*|\bdev\b|preview|stable$",t,re.I)]      # yalniz kararli surum, adiyla
     o=[(d,desk,n,sahip,tur,t,temiz(k),s[:OZ]) for d,t,k,s in it if d and t and NOW-H(hours=int(h))<=d<=NOW+H(hours=1) and not SERVIS.search(t) and not(tur=="U" and COP.search(t))]
     ds=[d for d,*_ in it if d]
     uzun=[(d,desk,n,sahip,tur,t,temiz(k),"") for d,t,k,s in it if d and t and tur=="K" and desk in("EKO","DE") and NOW-H(days=35)<=d<NOW-H(hours=int(h))]
-    return dict(uzun=uzun,n=n,desk=desk,h=int(h),tur=tur,err="" if it else err,top=len(it),nd=len(it)-len(ds),yeni=max(ds,default=None),dolu=bool(ds) and len(o)==len(it) and f is rss,o=o)
+    return dict(uzun=uzun,n=n,desk=desk,h=int(h),tur=tur,err=err,top=len(it),nd=len(it)-len(ds),yeni=max(ds,default=None),dolu=bool(ds) and len(o)==len(it) and f is rss,o=o)
 # Ayni olayi farkli dil/yazimda gruplama
 DUR=set("der die das und ist ein eine von mit den dem des fur auf nach bei uber wird sind nicht auch mehr als wie the and for with from that this after over says new will has have are was its into about bir ile icin olan oldu daha gibi kadar sonra yeni son dakika haber haberleri video live liveblog ticker news aralik dezember december".split())
 def kok(t):
