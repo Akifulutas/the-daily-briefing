@@ -92,7 +92,12 @@ def acilmaz(u): return _alan(u) in ACILMAZ
 def dogrula(I, K, yerel=False):
     """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti). yerel: agsiz, yalniz 'sayfa' ile kaydedilmis metinler"""
     H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
+    VD = {}
+    if any("youtube.com/watch" in u for u in adres):       # video sayfasi otomatik okunamaz: toplamanin kanal akisindan aldigi metin
+        try: VD = {v["url"]: v for v in oku("ekran.json", {}).get("yorum") or []} or {v["url"]: v for v in json.loads(T.get("https://raw.githubusercontent.com/Akifulutas/the-daily-briefing/veri/ekran.json", 20)).get("yorum") or []}
+        except Exception: pass
     def ac(u):
+        if u in VD: return u, VD[u]["baslik"] + " " + VD[u]["metin"], VD[u]["baslik"], T.when(VD[u]["tarih"])
         if yerel: return u, None, "kaydedilmemis", None
         try: b = T.get(u, 25)
         except Exception as e: return u, None, str(e)[:60], None
@@ -112,7 +117,7 @@ def dogrula(I, K, yerel=False):
                 eksik = True; O.append((n, u, "OLU" if re.search(r"HTTP Error (404|410)", t) else "ACILAMADI", t)); continue
             tum += " " + m; met = " ".join(sum((h[x] for x in S.DILLER), []))
             if t and not any(a == u and duz(i) in duz(m) for a, i in K[n]) and len(T.kok(t + " " + unquote(u).replace("-", " ")) & T.kok(met)) < 2 and len(T.kok(m) & T.kok(met)) < 8: O.append((n, u, "ILGISIZ", t[:80]))
-            if d and h["bolum"] not in ("ay", "ekran", "github", "takvim", "radar", "eylem", "kariyer", "aachen", "firsat") and d < T.NOW - timedelta(days=9 if h["bolum"] == "hafta" else 4): O.append((n, u, "ESKI", str(d.date())))
+            if d and h["bolum"] not in ("ay", "ekran", "github", "takvim", "radar", "eylem", "kariyer", "aachen", "firsat") and u not in VD and d < T.NOW - timedelta(days=9 if h["bolum"] == "hafta" else 4): O.append((n, u, "ESKI", str(d.date())))
         for u, i in K[n]:
             m = P[u][0]
             if m is not None: O.append((n, u, "VAR" if duz(i) in duz(m) else "YOK", i))

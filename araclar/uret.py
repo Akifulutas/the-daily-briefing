@@ -39,6 +39,7 @@ ROZET = {
     "dogrulandi": ("sage", "Doğrulandı", "Bestätigt", "Confirmed"), "gelisiyor": ("peach", "Gelişiyor", "In Entwicklung", "Developing"),
     "uyari": ("rose", "Uyarı", "Warnung", "Warning"), "sontarih": ("rose", "Son tarih", "Frist", "Deadline"),
     "guvenlik": ("rose", "Güvenlik", "Sicherheit", "Security"), "afet": ("rose", "Afet", "Katastrophe", "Disaster"),
+    "yorum": ("sand", "Kullanıcı yorumları", "Nutzerstimmen", "User opinions"),
     "bilgi": ("sand", "Bilgi", "Info", "Info"), "iddia": ("sand", "Yaygın iddia", "Verbreitete Behauptung", "Common claim"),
     "tasarruf": ("sage", "Tasarruf", "Sparen", "Save"), "odeme": ("sage", "Ödeme", "Bezahlen", "Payments"), "saglik": ("sage", "Sağlık", "Gesundheit", "Health"),
     "ekonomi": ("mist", "Ekonomi", "Wirtschaft", "Economy"), "mimarlik": ("mist", "Mimarlık", "Architektur", "Architecture"),

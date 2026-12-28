@@ -28,7 +28,7 @@ Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldek
 | 0–8 | Dosyaları oku, 60 olaya karar ver, açılacak sayfaları listele. |
 | 8–25 | `kriz`, `eylem`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`. Sayfaları 6–10'lu gruplar hâlinde aç. |
 | 25 | **İlk `denetle`.** Yarım sayıda da çalışır; hatayı erken görürsen yalnız o maddeyi düzeltirsin. |
-| 25–36 | `ai`, `lab`, `teknoloji`, `hn`, `radar`, `hafta`, `ay`, `takvim`. |
+| 25–36 | `ai`, `iskelet yorum`, `lab`, `teknoloji`, `hn`, `radar`, `hafta`, `ay`, `takvim`. |
 | 36–40 | `iskelet degisen`, `degisen`, `aachen`, `kariyer`, `firsat`. Vakit yoksa her birine 1–2 madde. |
 | 40–45 | `iskelet github`, `iskelet ekran`, `iskelet kisa`: kalıp dolu gelir, yalnız cümleleri yaz. |
 | 45–50 | `denetle`, düzelt, `yayinla`. |
@@ -140,6 +140,8 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 Yayın sayısı yanıltabilir: ücret, son tarih veya güvenlik açığı az yayında çıkar ama okuru doğrudan etkiler. Böyle bir haber ilk üçe girmeliyse maddeye `"onem": 1` ekle; bölüm başına en çok 3. `hafta`, `ay` ve `takvim` için yayın sayısı çoğu zaman bilinmez, oradaki en önemli üçü hep işaretle. Karar için iki soru yeter: kaç kişiyi etkiliyor, okurun bugün bilmesi veya yapması gereken bir şey var mı? Basic'te kalan maddeler tek başına günü anlatmalı; kısa ve net yaz.
 
 **Yeni bölümler nasıl ayrılır:** Bir olay yine tek yerde durur. Okurun yapacağı bir iş ve son günü varsa `eylem`, yoksa `hayat`. Yerel haber `aachen`, öğrenciyi ilgilendiren `kariyer`; başvuru son günü bu ay içindeyse `eylem`. Bugünün belirleyici olayı dün de verilmişse `kriz` olarak kalır, `degisen` yalnız geri kalanlar içindir. `takvim` izlenecek veya bilinecek olay, `eylem` yapılacak iştir. `firsat` reklam değildir: fiyatı satıcının veya bağımsız bir yayının sayfasında gör, ortaklık (affiliate) listesini kaynak alma, “en düşük fiyat” iddiasını yalnız kaynağın adıyla yaz. mydealz'in en çok oylanan ilanları bu bölüme kendiliğinden girer: mydealz sayfası açma ve oradan madde yazma, sen yalnız başka kaynaktaki önemli fiyat haberlerini yaz. Bu bölümler boş kalabilir; doldurmak için madde uydurma. GitHub'ın daha önce açabildiği başlangıç adresleri: rwth-aachen.de, top-aachen.de, bahn.de, verbraucherzentrale.nrw, produktwarnung.eu, test.de. fh-aachen.de ve aachen.de açılmıyor; bu haberleri Aachener Zeitung veya WDR sayfasından bağla.
+
+**Kullanıcı yorumları:** `iskelet yorum`, YouTube'da AI kullanan ve yorumlayan kanalların son videolarını listeler. Bundan `ai` bölümüne tek madde yaz (`rozet: "yorum"`, `onem: 1`): bu günlerde genel olarak ne düşünüyorlar, neyi beğeniyor, neyi eleştiriyorlar, nerede ayrışıyorlar. Haber gibi kısa, 3–4 cümle. Kişi, kanal veya “YouTuber” adı yazma; “Kullanıcı yorumlarında…” de. Görüşü olgu gibi yazma, videoda söyleneni başlıktan tahmin etme. İki kanalda ortak görüş çıkmıyorsa maddeyi yazma.
 
 **`takvim` nasıl seçilir:** Soru “önümüzdeki 7 günde bilmeye, izlemeye veya hazırlanmaya değer ne var?” Haberlerden bekleme, ayrıca ara. En az dört farklı türden seç: son tarih ve yürürlük günü, tatil ve market saatleri, büyük spor olayı, konser, yayın veya vizyon, teknoloji etkinliği ve ürün çıkışı (Apple, CES, 40C3), uzay ve gökyüzü olayı, seçim, zirve ve merkez bankası kararı, büyük veri açıklaması, yerel etkinlik (NRW, Aachen). Birinci cümle ne olduğunu, ikincisi neden değerli olduğunu, saatini veya nerede izleneceğini söyler. Tarihi düzenleyenin sayfasından veya güncel bir haberden bu yıl için doğrula; geçen yılın tarihini alma.
 

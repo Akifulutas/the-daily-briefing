@@ -210,6 +210,25 @@ class YeniBolumler(unittest.TestCase):
         s.assertIn('mydealz</a> <span class="isi isi2">900°</span>', t); s.assertIn('<span class="isi">150°</span>', t); s.assertNotIn("Lauwarmware", t); s.assertNotIn("143€", t); s.assertIn("mydealz-Community", t)
         s.assertNotIn("b-firsat", S.uret(I, dict(firsat=dict(E["firsat"], alindi="2026-12-20T18:00")), "20:00"))
 
+    def test_kullanici_yorumlari(s):
+        ak = lambda k, v, t: f'<feed><entry><yt:videoId>{v}</yt:videoId><title>{t}</title><author><name>{k}</name></author><published>2026-12-27T10:00:00+00:00</published><media:group><media:description>Fiyat artisi kullaniciyi yordu.\nBurs: https://reklam.example\nIkinci satir</media:description><media:statistics views="50"/></media:group></entry></feed>'
+        S1 = {T.YT[0]: ak("Kanal A", "aaaaaaaaaaa", "Model cok pahali oldu"), T.YT[1]: ak("Kanal B", "bbbbbbbbbbb", "Is this model worth it")}
+        def al(u, *a):
+            if u[-24:] not in S1: raise OSError("404")
+            return S1[u[-24:]]
+        dz = os.getcwd()
+        with tempfile.TemporaryDirectory() as g:
+            os.chdir(g)
+            try:
+                with mock.patch.object(T, "get", al), mock.patch.object(T, "NOW", datetime.fromisoformat(GUN + "T18:00+00:00")): sessiz(T.youtube)
+                V = T.ekran_oku()["yorum"]; s.assertEqual(V[0]["metin"], "Fiyat artisi kullaniciyi yordu. Ikinci satir")
+                _, c = sessiz(B.iskelet, "yorum"); s.assertIn("Model cok pahali oldu", c); s.assertIn('"rozet": "yorum"', c)
+                h = haber(0, "ai", rozet="yorum"); h["kaynak"] = [["Video 1", V[0]["url"]]]; K = {"h0": [(V[0]["url"], "Model cok pahali oldu"), (V[0]["url"], "olmayan ifade")]}
+                with mock.patch.object(T, "get", al): O = N.dogrula(dict(haberler=[h]), K)
+                s.assertEqual([x[2] for x in O if x[2] in ("VAR", "YOK", "ACILAMADI")], ["VAR", "YOK"])
+            finally: os.chdir(dz)
+        s.assertIn("Kullanıcı yorumları", S.uret(dict(tarih=GUN, ozet=[], haberler=[h]), {}, "20:00"))
+
     def test_eylem_tarihi_denetlenir(s):
         d = Denetim().denet; s.assertIn("alan eksik", d(haber(0, "eylem"))); s.assertIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-27"))); s.assertNotIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-31")))
 

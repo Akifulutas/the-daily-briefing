@@ -519,6 +519,8 @@ Yeni komutlar: `oku` (sayfayı açar, metni ekrana yazar), `kanit` (kanıtı kay
 
 `firsat` bölümünün altına mydealz listesi kendiliğinden gelir (`topla.mydealz`, `uret.firsatlar`): herkese açık genel, elektronik, seyahat, telefon/internet ve oyun akışları; son 7 gün; bir gündür hiçbir akışta görünmeyen ilan düşer. Teknoloji, tatil, SIM, Amazon ve diğer ilanlar dönüşümlü sıralanır: Pro'da en çok 15, Basic'te 3. Araç kiralama, kredi, bahis, alkol, tütün, yalnız bir şubede geçerli ve cihazlı sözleşme ilanları elenir. Site AI botlarını engellediği için ilan sayfaları açılmaz. Liste `ekran.json` içindeki `firsat` alanında durur.
 
+“Kullanıcı yorumları” `ai` bölümünde tek maddedir. `topla.youtube` seçili kanalların herkese açık akışından son 7 günün başlık ve açıklamalarını `ekran.json` içindeki `yorum` alanına alır (altyazı otomatik erişime kapalıdır), `iskelet yorum` ajana listeler. Doğrulama video sayfası yerine bu kayda bakar. Kişi ve kanal adı yayımlanmaz.
+
 ---
 
 ## 10. Yeni Bir Yapay Zekâya Bu Repoyu Verirken Okuma Sırası

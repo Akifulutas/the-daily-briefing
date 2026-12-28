@@ -474,6 +474,25 @@ def mydealz():
     L=[x for x in L.values() if x.get("goruldu") and when(x["goruldu"])>NOW-H(hours=24)]
     E["firsat"]=dict(alindi=D.now(B).isoformat()[:16],liste=sorted(L,key=lambda x:-x["puan"])[:120])
     json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"MYDEALZ {n} ilan okundu, {len(L)} uygun")
+# YouTube'da AI kullanan ve yorumlayan kanallar: herkese acik kanal akisindan baslik ve aciklama. Altyazi alinmaz (YouTube otomatik erisime kapali).
+# Kanal adi sayfada yazilmaz; ajan yalniz ortak gorusu 'Kullanici yorumlari' maddesinde ozetler: iskelet yorum
+YT="UC55jMR5jmEvvkTZNBbvYdvg UCbRP3c757lWg9M-U7TyEkXA UCsBjURrPoezykLs9EqgamOA UCawZsQWqfGSbCI5yjkdVkTA UCNJ1Ymd5yFuUPtn21xtRbbw UCbfYPyITQ-7l4upoX8nvctg UCqcbQf6yw5KzRoDDcZ_wBSw UCUyeluBRhGPCW4rPe_UvBZQ UCMwVTLZIRRUyyVrkjDpn4pA UCLKPca3kwwd-B59HNr-_lvA UCXl4i9dYBrFOabk0xGmbkRA UC1t9VFj-O6YUDPQxaVg-NkQ".split()
+def youtube():
+    def bir(k):
+        try:b=get("https://www.youtube.com/feeds/videos.xml?channel_id="+k,12)
+        except Exception as e:return k+" "+str(e)[:40]
+        R=[]
+        for x in re.findall(r"(?s)<entry>.*?</entry>",b):
+            d=when(tag(x,"published"));v=re.search(r"<yt:videoId>([\w-]{11})<",x);m=re.search(r"(?s)<media:description>(.*?)</media:description>",x)
+            if not(d and v and d>NOW-H(days=7)):continue
+            # baglanti, reklam ve etiket satirlari gorus tasimaz
+            s=" ".join(" ".join(z for z in html.unescape(m[1] if m else "").split("\n") if not re.search(r"https?://|www\.|#\w|sponsor|discount|coupon|indirim|newsletter|patreon|instagram|@\w|\d+% off",z,re.I)).split())
+            R.append(dict(kanal=tag(x,"name"),baslik=tag(x,"title"),metin=s[:1200],izlenme=int((re.search(r'views="(\d+)',x) or [0,0])[1]),tarih=d.isoformat(),url="https://www.youtube.com/watch?v="+v[1]))
+        return R[:5]
+    with T(6) as e:S=list(e.map(bir,YT))
+    L=[x for r in S if isinstance(r,list) for x in r];print("YOUTUBE",len(L),"video,",sum(isinstance(r,list) for r in S),"kanal acildi",*[r for r in S if isinstance(r,str)],sep=" ")
+    if not L:return
+    E=ekran_oku();E["yorum"]=sorted(L,key=lambda x:-x["izlenme"]);json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
 def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin
 def gunluk(G):
@@ -660,7 +679,7 @@ def calistir():
     """Ag olan yerde (GitHub Actions veya kendi bilgisayarin) topla ve piyasayi hesapla."""
     try:E=json.load(open("piyasa.json",encoding="utf8"))["satir"]
     except Exception:E={}
-    topla();lablar();hn();git_trend();vizyon();mydealz();piyasa();makro()
+    topla();lablar();hn();git_trend();vizyon();mydealz();youtube();piyasa();makro()
     for k,r in E.items():      # kaynak bir kosuda yanit vermezse kendi tarihiyle onceki deger kalir
         if k not in PJ and (r.get("aylik") or str(r.get("tarih",""))[:10]>=str((NOW-H(days=5)).date())):PJ[k]=r
     json.dump(dict(alindi=D.now(B).isoformat()[:16],satir=PJ),open("piyasa.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
