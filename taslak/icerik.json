@@ -131,6 +131,10 @@
       "bolum": "kriz",
       "yer": "dunya",
       "rozet": "aipolitika",
+      "hesap": [
+        "2027",
+        "21"
+      ],
       "mix": "en",
       "tr": [
         "ABD Başkanı Donald Trump, Çin'e yapay zekâ çipi ihracatını sıkılaştıran 2026 İhracat Kontrollerinin Modernizasyonu Yasası'nı imzalamayı reddetti ama veto etmeyecek.",
@@ -530,6 +534,9 @@
       "bolum": "almanya",
       "rozet": "afet",
       "onem": 1,
+      "hesap": [
+        "11"
+      ],
       "mix": "de",
       "tr": [
         "NRW'nin Leverkusen kentindeki Alkenrath mahallesinde sabaha karşı dört katlı bir apartman çöktü; itfaiye 11 kişinin kayıp olduğunu bildirdi.",
@@ -1389,7 +1396,8 @@
     },
     {
       "id": "nvidia-euv-capacity",
-      "bolum": "teknoloji",
+      "bolum": "hafta",
+      "tarih": "2026-12-22",
       "rozet": "bilim",
       "onem": 1,
       "mix": "en",
@@ -1689,6 +1697,9 @@
       "id": "mimed-2026",
       "bolum": "teknoloji",
       "rozet": "mimarlik",
+      "hesap": [
+        "25"
+      ],
       "mix": "tr",
       "tr": [
         "Mimarlık Eğitimi Derneğinin 25. kez düzenlediği MimED2026 Mimarlık Öğrencileri Proje Ödülleri sonuçlandı.",
@@ -1840,6 +1851,10 @@
       "tarih": "2026-12-22",
       "rozet": "uzay",
       "onem": 1,
+      "hesap": [
+        "22,5",
+        "22.5"
+      ],
       "mix": "en",
       "tr": [
         "SpaceX, Starship'in 16. uçuşunda hem Booster 23'ü hem de Ship 43'ü fırlatma kulesiyle yakalayarak tarihte ilk kez bir yörünge roketinin iki kademesini de eksiksiz geri kazandı.",
@@ -2167,8 +2182,8 @@
         "Kadın yarışları 28 ve 31 Aralık'ta Oberstdorf ile Garmisch-Partenkirchen'de, 2 ve 5 Ocak'ta Innsbruck ile Bischofshofen'de yapılacak."
       ],
       "de": [
-        "Die 75. Vierschanzentournee findet vom 28. Dezember bis 6. Januar erstmals mit der Premiere der Damen statt.",
-        "Die Damenwettkämpfe laufen am 28. und 31. Dezember in Oberstdorf und Garmisch-Partenkirchen sowie am 2. und 5. Januar in Innsbruck und Bischofshofen."
+        "Vom 28. Dezember bis 6. Januar trägt die 75. Vierschanzentournee erstmals auch Wettbewerbe der Skispringerinnen aus.",
+        "Ihre vier Springen steigen in Oberstdorf (28. Dezember), Garmisch-Partenkirchen (31. Dezember), Innsbruck (2. Januar) und Bischofshofen (5. Januar)."
       ],
       "en": [
         "The 75th Four Hills Tournament runs December 28 to January 6, marking the historic debut of the women's competition.",
@@ -2353,7 +2368,7 @@
       "yer": "turkiye",
       "mix": "tr",
       "tr": [
-        "Kıyı Emniyeti Genel Müdürlüğü, 24'er ikinci kaptan, ikinci mühendis, gemici ve yağcı olmak üzere toplam 96 daimi işçiyi İŞKUR üzerinden işe alacak."
+        "Kıyı Emniyeti Genel Müdürlüğü, İŞKUR aracılığıyla gemici, yağcı, ikinci kaptan ve ikinci mühendisten 24'er kişi alarak toplam 96 daimi personel istihdam edecek."
       ],
       "de": [
         "Die türkische Küstensicherheitsbehörde Kıyı Emniyeti stellt über İŞKUR 96 unbefristete Arbeitskräfte ein, darunter jeweils 24 zweite Kapitäne, Ingenieure, Matrosen und Öler."
@@ -2633,6 +2648,9 @@
           "JustWatch",
           "https://www.justwatch.com/de/Film/you-can-see-everything"
         ]
+      ],
+      "hesap": [
+        "34"
       ]
     },
     {
