@@ -1,0 +1,29 @@
+# Izole belge ve PDF ayristirma isi. Yazma yetkisi yoktur; cekirdek MinerU import etmez.
+name: Belge ayristir (izole)
+
+on:
+  workflow_dispatch:
+    inputs:
+      belge_url:
+        description: "Acik PDF URL adresi"
+        required: true
+      sayfa:
+        description: "Sayfa numarasi (1-tabanli)"
+        required: false
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  belge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Europe/Berlin
+      MINERU_OCR: "0"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Izole sozlesme ozeti (OCR kapali)
+        run: |
+          python3 araclar/brifing.py --json belge "${{ inputs.belge_url }}" --sayfa "${{ inputs.sayfa }}" --limit 25000
