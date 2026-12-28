@@ -62,13 +62,14 @@ NRW'de yaşayan, evli, Almanya ve Türkiye çifte vatandaşı üniversite öğre
 `basla` şu dosyaları getirir. Bu sırayla ve belirtilen kapsamda oku:
 
 1. `topla_out.txt`: sorunlu akışlar ve masa tablosu. “BU MASAYI ELLE TAMAMLA” yazan masayı arama aracıyla doldur. KESIK, akışın 24 saati kapsamadığı anlamına gelir; o yayının sessizliği haber yok demek değildir.
-2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim hatırlatır.
+2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim hatırlatır. `~` satırı aynı olayın başka dildeki kümesini gösterir: tek kararda birleştir, ama önce iki sayfanın aynı olayı anlattığını gör.
 3. `ai_lablar.txt`: 18 yapay zekâ şirketinin kendi sayfalarındaki son duyurular (OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Mistral, Microsoft, NVIDIA, Qwen, Kimi ve diğerleri). “elle bak” yazan lab için arama yap.
 4. `hn.txt`: Hacker News'in son 36 saatte en çok konuşulan 40 başlığı, puan ve yorum sayısıyla. En az üçünü haber yap, birkaçını da `hn` satırında bir iki cümleyle anlat.
 5. `basliklar.txt`: tek yayında kalan başlıklar. Resmî kurum, NRW, tüketici, mühendislik, mimarlık, bilim ve güvenlik haberlerinin çoğu buradadır. Tamamını oku.
+   Sondaki “KALAN olaylar” iki veya daha çok yayının yazdığı ama `olaylar.txt`'ye sığmayan olaylardır.
    GitHub Trending ve JustWatch listesi de hazır gelir; dosyayı açma, `python3 araclar/brifing.py iskelet github` ve `iskelet ekran` kullan.
 6. `hafta_ay.txt`: son 7 ve 35 günün olay listesi ve kurum kararları. Bu dosya yalnız keşif içindir; içindeki hiçbir satır kanıt sayılmaz.
-7. `adaylar.tsv`: yalnız seçtiğin numaraların adresi için ara, tamamını okuma.
+7. `adaylar.tsv`: açma. Seçtiğin numaraların adresini tek seferde al: `python3 araclar/brifing.py adresler 12 45 99`.
 
 Hazır veri birkaç saat eski olabilir (`basla` yaşını yazar). `python3 araclar/brifing.py taze` ondan sonra çıkan başlıkları listeler; yayından 20 dakika önce bir kez daha çalıştır, belirleyici bir gelişme varsa ekle. Akış açılmıyorsa komut bunu söyler, o zaman son saatleri arama aracıyla tara.
 
@@ -155,7 +156,11 @@ Hafta ve ay maddeleri günün haberini tekrar etmez. Bir olay yalnız bir yerde 
 
 ## Yorumla
 
-Kaynağı özetleme, okurun sorusunu yanıtla. Haberin türünü bul, sayfada ikinci sütundakini ara, üçüncü sütundaki kalıpla yaz. Kalıptaki bir bilgi sayfada yoksa o cümleyi atla, uydurma.
+Kaynağı özetleme, okurun sorusunu yanıtla. Haberin türünü bul, sayfada ikinci sütundakini ara, üçüncü sütundaki kalıpla yaz. Kalıptaki bir bilgi sayfada yoksa o cümleyi atla, uydurma. Para, hak ve sağlık haberinde kararın veya tarifenin kendisini de aç; tek yayına dayanan `hayat` maddesi uyarı alır.
+
+Her sayıda olumlu bir gelişme de ara (“Wartezeit gesunken”, “erişim arttı”, “deaths fell study”): ölçülmüş sonucu olan bir iki haberi kendi bölümüne yaz, sayı ve dönem ver. Yalnız duyuru veya vaat varsa yazma.
+
+Konunun geçmişi gerekiyorsa `python3 araclar/brifing.py gecmis KELİME` son 35 günün başlıklarını verir; bu liste kanıt değildir.
 
 | Tür | Sayfada ara | Yazım kalıbı |
 | --- | --- | --- |
@@ -269,6 +274,8 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 
 - `yer`: `kriz`, `hayat`, `radar`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
 - `onem`: isteğe bağlı, yalnız `1`; madde bölümünün ilk üçüne girer ve Basic'te görünür.
+- `etki`: isteğe bağlı, en çok 8 maddede. Haber okurun parasını, hakkını, yolunu veya güvenliğini doğrudan değiştiriyorsa üç dilde tek kısa cümle: `["Yeni başvuruda 1,50 avro fazla ödersin.", "…", "…"]`. Paragrafı tekrar etme; sayı haberde veya kanıtta geçmeli. Genel haberde yazma.
+- Resmî PDF kaynak olabilir: adresin sonuna `#page=11` ekle, ifade o sayfada aranır; bağlantı adı “Karar metni s. 11” olur.
 - `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
 - `eylem`: ek olarak `"tarih"` (son gün). `degisen`: ek olarak `"onceki"` (`iskelet degisen` listesindeki kimlik; konu listede yoksa haber ülke bölümüne gider). `aachen`, `kariyer`, `firsat` ek alan istemez, `yer` yazılmaz.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.

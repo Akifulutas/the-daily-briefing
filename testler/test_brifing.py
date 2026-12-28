@@ -258,6 +258,36 @@ class YeniBolumler(unittest.TestCase):
                 s.assertEqual([(x["url"][-4:], x["metin"].count("|")) for x in R], [("id=1", 1)])
             finally: os.chdir(dz)
 
+    def test_diller_arasi_olay_isareti(s):
+        G = [["Serbien: Vucic siegt bei Präsidentenwahl", "Wahl in Serbien"], ["Serbia election: Vucic wins", "Serbia vote"], ["Sırbistan'da seçim: Vucic önde", "Sırbistan seçimi"], ["Van'da deprem"], ["Ege'de deprem"], ["Poland election results"]]
+        s.assertEqual(T.esler(G), {0: [], 1: [0], 2: [0, 1], 3: [], 4: [], 5: []})
+
+    def test_kurum_gonderisi_ve_hava_uyarisi(s):
+        R = list(T.gonderi('<rss><item><description>Warnung: kritische Sicherheitslücke in Produkt X, bitte sofort aktualisieren https://a.b/c</description><pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate><link>https://e.com/1</link></item></rss>'))
+        s.assertTrue(R[0][0] and R[0][1].startswith("Warnung") and "https" not in R[0][1] and R[0][2] == "https://e.com/1")
+        w = lambda ad, l: dict(regionName=ad, level=l, event="GLATTEIS", start=1798500000000, end=None, description="d")
+        s.assertEqual([x[1][:29] for x in T.dwd("warnWetter.loadWarnings(" + json.dumps(dict(warnings={"1": [w("Städteregion Aachen", 2), w("Städteregion Aachen", 1)], "2": [w("Kreis Berlin", 3)]})) + ");")], ["Städteregion Aachen: GLATTEIS"])
+
+    def test_dil_sayisi_ve_etki(s):
+        d = Denetim().denet; h = haber(0, "hayat"); h["tr"] = [h["tr"][0] + " 1.460 avro.", *h["tr"][1:]]; h["de"] = [h["de"][0] + " 1.640 Euro.", *h["de"][1:]]; h["en"] = [h["en"][0] + " 1,460 euros.", *h["en"][1:]]
+        r = d(h); s.assertIn("de metnindeki sayi", r); s.assertNotIn("en metnindeki sayi", r); s.assertNotIn("tek yayina dayaniyor", r); s.assertIn("tek yayina dayaniyor", d({**h, "kaynak": h["kaynak"][:1]}))
+        s.assertIn("etki satirindaki sayi", d({**h, "etki": ["Ayda 99 avro.", "99 Euro.", "99 euros."]})); s.assertIn("etki uc dilde", d({**h, "etki": ["Ayda."]}))
+
+    def test_pdf_sayfasi(s):
+        pdf = b"%PDF-1.4 x"; cev = mock.MagicMock(); cev.__enter__.return_value.read.return_value = pdf
+        with mock.patch.object(N, "urlopen", return_value=cev), mock.patch.object(N.shutil, "which", return_value="x"), mock.patch.object(N.subprocess, "run", return_value=mock.Mock(stdout=("tarife " * 30).encode())) as c:
+            s.assertIn("tarife", N.pdf_metni("https://e.com/a.pdf#page=11")[0]); s.assertEqual(c.call_args[0][0][2:6], ["-f", "11", "-l", "11"])
+        cev.__enter__.return_value.read.return_value = b"<html>"
+        with mock.patch.object(N, "urlopen", return_value=cev), mock.patch.object(N.shutil, "which", return_value="x"): s.assertIsNone(N.pdf_metni("https://e.com/a.pdf")[0])
+
+    def test_atom(s):
+        import xml.etree.ElementTree as ET
+        with tempfile.TemporaryDirectory() as g:
+            os.mkdir(g + "/archive")
+            for t in ("2026-12-27-2000", "2026-12-28-0800"): open(f"{g}/archive/Briefing-{t}.html", "w").write('<section class="manset"><div><h2><a href="#x">A &amp; B oldu</a></h2></div></section>')
+            B.atom(g); E = ET.parse(g + "/feed.xml").getroot().findall("{http://www.w3.org/2005/Atom}entry")
+            s.assertEqual([e[1].text for e in E], ["28.12.2026 08:00: A & B oldu", "27.12.2026 20:00: A & B oldu"])
+
     def test_eylem_tarihi_denetlenir(s):
         d = Denetim().denet; s.assertIn("alan eksik", d(haber(0, "eylem"))); s.assertIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-27"))); s.assertNotIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-31")))
 

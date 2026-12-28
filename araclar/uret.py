@@ -738,6 +738,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         kay = "" if not K else '<div class="kaynak">' + "".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + "</div>"
         ust = '<div class="ust">' + M.ic("r-" + h["rozet"], rz[1:], "span", "rozet", f' data-cat="{rz[0]}"') + "</div>" if rz else ""
         if h.get("etiket"): ust = f'<div class="ust"><span class="rozet" data-cat="{h["etiket"][1]}">{esc(h["etiket"][0])}</span></div>'
+        etk = f'<p class="etki">{M.ic(f"eb{n}", ("Sana etkisi:", "Was das heißt:", "What it means:"), "b")} {M.ic(f"et{n}", h["etki"])}</p>' if h.get("etki") else ""
         bas = f'<strong data-t="{tk}">{esc(h[dil][0])}</strong>'; par = f' <span data-t="{n}-p">{esc(h[dil][1])}</span>' if gov else ""
         gor = "".join(gorsel(g, n, M, gun, j) for j, g in enumerate(gorseller(h)))
         o_ = []; w = o_.append
@@ -747,7 +748,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         elif bo in ("takvim", "hafta", "ay", "eylem"):
             t = h["tarih"]; hf = [GUN[d][gunler(t).weekday()] for d in DILLER] if not h.get("bitis") else ("", "", "")
             if bo == "eylem": hf = [f"{x}{', ' if g else ''}{g}" for x, g in zip(("Son gün", "Frist", "Deadline"), hf)]
-            w(f'<div class="takvim"><div class="gun">{M.ic(f"g{n}", [aralik(t, h.get("bitis"), d) for d in DILLER])}{M.ic(f"gh{n}", hf, "small") if hf[0] else ""}</div><div>{ust}<p>{bas}{par}</p>{gor}{kay}</div></div>')
+            w(f'<div class="takvim"><div class="gun">{M.ic(f"g{n}", [aralik(t, h.get("bitis"), d) for d in DILLER])}{M.ic(f"gh{n}", hf, "small") if hf[0] else ""}</div><div>{ust}<p>{bas}{par}</p>{etk}{gor}{kay}</div></div>')
         elif bo == "github":
             bil = "".join(f"<span>{x}</span>" for x in (esc(h.get("dil", "")), M.ic(f"y{n}", [f"★ {sayi(h['yildiz'], d)}" for d in DILLER]), M.ic(f"b{n}", [f"{s} +{sayi(h['bugun'], d)}" for s, d in zip(("bugün", "heute", "today"), DILLER)])))
             w(f'{ust}<h3 class="ad"><a href="{nit(K[0][1])}" target="_blank" rel="noopener noreferrer">{esc(h["repo"])}</a></h3><div class="bilgi">{bil}</div><p>{bas}{par}</p>{gor}')
@@ -755,7 +756,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
             w(f'{ust}<div class="bas"><div><h3 class="ad"><a href="{nit(K[0][1])}" target="_blank" rel="noopener noreferrer">{esc(h["ad"])}</a></h3><div class="bilgi"><span>{h["yil"]}</span><span>{M.ic(f"yr{n}", h["yer"])}</span><span>{M.ic(f"tu{n}", h["tur"])}</span></div></div>'
               f'<div class="puan">{M.ic(f"pu{n}", [sayi(h["puan"], d, 1) for d in DILLER])}<small>IMDb</small></div></div><p>{bas}</p>')
         else:
-            w(f"{ust}<p>{bas}{par}</p>{gor}{kay}")
+            w(f"{ust}<p>{bas}{par}</p>{etk}{gor}{kay}")
         w("</article>\n"); return "".join(o_)
     BL, tasi = bolumler(I)
     for bo in BL:

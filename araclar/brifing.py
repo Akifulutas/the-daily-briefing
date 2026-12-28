@@ -12,6 +12,8 @@
   python3 araclar/brifing.py denetle          yapi, kapsama, kanit ve gorsel denetimi
   python3 araclar/brifing.py uret             HTML'yi yerelde uret (yayinlamaz)
   python3 araclar/brifing.py iskelet BOLUM    hazir kalip: github, ekran, kisa; onceki sayinin buyuk haberleri: degisen
+  python3 araclar/brifing.py adresler NO ...  aday numaralarinin adresleri
+  python3 araclar/brifing.py gecmis KELIME .. konunun son 35 gundeki basliklari (yalniz kesif)
   python3 araclar/brifing.py guncelle         yayindaki sayiyi ayni saatle duzelt
   python3 araclar/brifing.py yayinla          denetle + uret; saat gelmediyse siraya koy, geldiyse hemen yayinla
 
@@ -305,12 +307,50 @@ def denetle(sessiz=False):
         except Exception as x: E.append(f"HATA sayfa kurulamiyor: {type(x).__name__} {x}")
     sira = {"HATA": 0, "UYARI": 1, "BILGI": 2}; E.sort(key=lambda x: sira[x.split()[0]]); h = sum(x.startswith("HATA") for x in E)
     with open("denetim_gecmisi.txt", "a", encoding="utf8") as f: f.write(f"## {simdi():%Y-%m-%d %H:%M} | {h} hata | {oz}\n" + "\n".join(E) + "\n\n")
-    print("\n".join(E) or "TEMIZ"); print(f"\n{oz}\n{h} hata, {sum(x.startswith('UYARI') for x in E)} uyari | {_sure()}"); return h
+    # Ayni uyariyi her calistirmada yeniden okutma: HATA hep, UYARI ilk goruldugunde yazilir; tamami denetim_gecmisi.txt'de
+    es = set(N.oku("denetim_son.json", [])); json.dump(E, open("denetim_son.json", "w", encoding="utf8"), ensure_ascii=False)
+    yeni = [x for x in E if x.startswith("HATA") or x not in es]; ayni = [x for x in E if x not in yeni]
+    print("\n".join(yeni) or ("TEMIZ" if not E else "Yeni ileti yok"))
+    if ayni: print(f"Oncekiyle ayni {sum(x.startswith('UYARI') for x in ayni)} uyari ve {sum(x.startswith('BILGI') for x in ayni)} bilgi: " + ", ".join(dict.fromkeys(x.split()[1].rstrip(":") for x in ayni if x.startswith("UYARI"))) + " (metinleri denetim_gecmisi.txt sonunda)")
+    print(f"\n{oz}\n{h} hata, {sum(x.startswith('UYARI') for x in E)} uyari | {_sure()}"); return h
 
 
 def uret(saat=None):
     I, P = N.oku("icerik.json"), _otomatik(N.oku("piyasa.json", {})); saat = saat or simdi().strftime("%H:%M")
     ad = f"Briefing-{I['tarih']}-{saat.replace(':', '')}.html"; open(ad, "w", encoding="utf8").write(S.uret(I, P, saat)); print("URETILDI:", os.path.join(CAL, ad)); return ad, saat
+
+
+SITE = "https://akifulutas.github.io/the-daily-briefing/"
+def atom(ag):
+    """RSS okuyucusu icin feed.xml: arsivdeki son 20 sayi, her dilim tek kayit. Kimlik adrestir, duzeltmede degismez."""
+    x = lambda t: re.sub("[<>&]", lambda m: {"<": "&lt;", ">": "&gt;", "&": "&amp;"}[m[0]], t); R = []
+    for f in sorted((f for f in os.listdir(f"{ag}/archive") if re.fullmatch(r"Briefing-\d{4}-\d\d-\d\d-\d{4}\.html", f)), reverse=True)[:20]:
+        with open(f"{ag}/archive/{f}", encoding="utf8") as d: s = d.read()
+        m = re.search(r'<section class="manset">(.*?)</section>', s, re.S); bas = re.search(r"<h2[^>]*>(.*?)</h2>", m[1], re.S) if m else None
+        ozet = T.duz(bas[1]) if bas else ""; t = datetime.strptime(f[9:24], "%Y-%m-%d-%H%M").replace(tzinfo=T.B).isoformat()
+        R.append(f'<entry><id>{SITE}archive/{f}</id><title>{f[17:19]}.{f[14:16]}.{f[9:13]} {f[20:22]}:{f[22:24]}{x(": " + ozet) if ozet else ""}</title><link rel="alternate" href="{SITE}archive/{f}"/><updated>{t}</updated><summary>{x(ozet)}</summary></entry>')
+        if len(R) == 1: son = t
+    if R: open(f"{ag}/feed.xml", "w", encoding="utf8").write(f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><id>{SITE}</id><title>The Daily Briefing</title><link href="{SITE}"/><link rel="self" href="{SITE}feed.xml"/><updated>{son}</updated><author><name>The Daily Briefing</name></author>\n' + "\n".join(R) + "\n</feed>\n")
+
+
+def adresler(L):
+    """Aday numaralarinin adresleri: adaylar.tsv'yi acmadan"""
+    I_ = set(L)
+    for l in open("adaylar.tsv", encoding="utf8"):
+        p = l.rstrip("\n").split("\t")
+        if p[0] in I_: print(f"{p[0]} {p[2]} {p[5]} | {p[6][:110]} | {p[7]}")
+
+
+def gecmis(L):
+    """Konunun son 35 gundeki basliklari (toplama gunlugu). Kesif icindir: eski gazete metni degildir, kanit sayilmaz."""
+    K_ = [k.lower() for k in L]; R = {}
+    for f, i in (("olay_gunlugu.tsv", (0, 2, 3)), ("arsiv.tsv", None)):
+        if not os.path.exists(f): continue
+        for l in open(f, encoding="utf8"):
+            p = l.rstrip("\n").split("\t"); a = next((x for x in p if x.startswith("http")), "")
+            if a and all(k in l.lower() for k in K_): R.setdefault(a, (p[0][:10], max((x for x in p if not x.startswith("http")), key=len)[:140]))
+    for a, (t, b) in sorted(R.items(), key=lambda x: x[1][0], reverse=True)[:40]: print(f"{t} | {b} | {a}")
+    print(f"{len(R)} baslik. Yalniz kesif; degisimi yazmak icin sayfayi ac.")
 
 
 def _bas(html, saat, ara=False, yeniden=False):
@@ -322,6 +362,8 @@ def _bas(html, saat, ara=False, yeniden=False):
         git("worktree", "remove", "--force", ag, sus=True); shutil.rmtree(ag, ignore_errors=True); git("worktree", "prune")
         git("worktree", "add", "-q", "--force", "--detach", ag, "origin/gh-pages"); os.makedirs(f"{ag}/archive", exist_ok=True)
         shutil.copy(html, f"{ag}/index.html"); ara or shutil.copy(html, f"{ag}/archive/{ad}"); open(f"{ag}/.nojekyll", "a").close()
+        try: atom(ag)
+        except Exception as e: print("feed.xml yazilamadi, sayi yine yayinlaniyor:", str(e)[:80])
         git("add", "-A", ".", cwd=ag); git("commit", "-q", "-m", f"Ek sayi: {_ek()} {saat}" if _ek() else f"Briefing: {ad[9:19]} {saat} Europe/Berlin{' (ara)' if ara else ''}", cwd=ag)
         r = subprocess.run(["git", "push", "-q", "origin", "HEAD:refs/heads/gh-pages"], cwd=ag, capture_output=True, text=True)
         if not r.returncode: return ad
@@ -570,13 +612,14 @@ def galeri():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if not a or a[0] not in ("basla", "sayfa", "oku", "taze", "kanit", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli", "rapor"): print(__doc__); sys.exit(2)
+    if not a or a[0] not in ("basla", "sayfa", "oku", "taze", "kanit", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli", "rapor", "gecmis", "adresler"): print(__doc__); sys.exit(2)
     os.makedirs(CAL, exist_ok=True); os.chdir(CAL); k = a[0]
     if k == "sayfa": T.sayfa(a[1:])
     elif k == "oku": T.oku(a[1:])
     elif k == "taze": T.taze(*a[1:2])
     elif k == "kanit": sys.exit(1 if kanit() else 0)
     elif k == "topla": T.calistir()
+    elif k in ("gecmis", "adresler"): globals()[k](a[1:])
     elif k == "denetle":
         with kilit(): sys.exit(1 if denetle() else 0)
     elif k in ("basla", "kaydet", "yayinla", "guncelle", "rapor"):

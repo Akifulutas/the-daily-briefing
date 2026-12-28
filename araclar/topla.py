@@ -129,6 +129,14 @@ AI 72 K Anthropic ClaudeCode-Surum https://github.com/anthropics/claude-code/rel
 AI 72 K OpenAI Codex-Surum https://github.com/openai/codex/releases.atom
 AI 72 K Google GeminiCLI-Surum https://github.com/google-gemini/gemini-cli/releases.atom
 AI 48 U Decoder TheDecoder https://the-decoder.com/feed/
+GUV 72 K BSI BSI-Mastodon @gonderi https://social.bund.de/@bsi.rss
+DE 24 D ARD Tagesschau-Bluesky @gonderi https://bsky.app/profile/tagesschau.de/rss
+NRW 24 K DWD DWD-Uyari @dwd https://www.dwd.de/DWD/warnungen/warnapp/json/warnings.json
+AI 168 K vLLM vLLM-Surum https://github.com/vllm-project/vllm/releases.atom
+TEK 168 K Rust Rust-Surum https://github.com/rust-lang/rust/releases.atom
+TEK 168 K Zig Zig-Surum https://github.com/ziglang/zig/releases.atom
+TEK 168 K Neovim Neovim-Surum https://github.com/neovim/neovim/releases.atom
+TEK 168 K KiCad KiCad-Surum https://github.com/KiCad/kicad-source-mirror/releases.atom
 AI 168 K vLLM vLLM https://blog.vllm.ai/feed.xml
 AI 96 U SemiAnalysis SemiAnalysis https://newsletter.semianalysis.com/feed
 TEK 96 U LWN LWN https://lwn.net/headlines/rss
@@ -175,8 +183,11 @@ ILGI 24 I GoogleNews GNews-DE https://news.google.com/rss?hl=de&gl=DE&ceid=DE:de
 ILGI 24 I GoogleNews GNews-TR https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr
 ILGI 24 I GoogleNews GNews-US https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"""
 UA={"User-Agent":"Mozilla/5.0 (kisisel RSS okuyucu)"}
+SINIR=25<<20      # tek yanit icin ust sinir: bozuk veya dev bir dosya butun toplamayi kilitlemesin
 def get(u,t=20,d=None,h={}):
-    u=Q.quote(u,safe=":/?&=%#+,;@!()*'~$[]|");r=U.urlopen(U.Request(u,data=d,headers={**UA,**h}),timeout=t);b=r.read();b=gzip.decompress(b) if b[:2]==b"\x1f\x8b" else b
+    u=Q.quote(u,safe=":/?&=%#+,;@!()*'~$[]|");r=U.urlopen(U.Request(u,data=d,headers={**UA,**h}),timeout=t);b=r.read(SINIR+1)
+    if len(b)>SINIR:raise ValueError("sayfa cok buyuk")
+    b=gzip.decompress(b) if b[:2]==b"\x1f\x8b" else b
     m=re.search(rb"(?:encoding|charset)=[\"']?([\w-]+)",b[:3000]);k=(m[1].decode() if m else None) or r.headers.get_content_charset() or "utf8"
     for c in (k,"utf8","cp1254"):
         try:return b.decode(c)
@@ -229,6 +240,18 @@ def rss(b):
         if not isinstance(k,str):k=k[1] or k[2]
         t=tag(x,"title");s=tag(x,"description","summary");v=tag(x,"ht:approx_traffic")
         yield when(tag(x,"pubDate","published","updated","dc:date")),t+(f" [{v} arama]" if v else ""),k,"" if s==t else s
+def gonderi(b):
+    """Mastodon ve Bluesky akisi: baslik alani yoktur, gonderinin ilk cumlesi basliktir. Yalniz kurumun kendi hesabi."""
+    for x in re.findall(r"<item[ >].*?</item>",b,re.S):
+        s=re.sub(r"https?://\S+","",tag(x,"description") or "").strip()
+        if len(s)>=40:yield when(tag(x,"pubDate")),s[:170],tag(x,"link"),s
+def dwd(b):
+    """Alman Meteoroloji Servisi'nin gecerli uyarilari: Aachen, Koln, Duren cevresi, en az 2. derece"""
+    for L in json.loads(b[b.index("(")+1:b.rindex(")")])["warnings"].values():
+        for w in L:
+            if re.search(r"Aachen|Köln|Düren",w.get("regionName","")) and w.get("level",0)>=2:
+                s,e=(D.fromtimestamp(w[k]/1000,B) if w.get(k) else None for k in("start","end"))
+                yield NOW,f"{w['regionName']}: {w['event']}, {s:%d.%m %H:%M}"+(f" ile {e:%d.%m %H:%M} arasi" if e else " sonrasi"),"https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort="+Q.quote(w["regionName"]),w.get("description","")
 COP=re.compile(r"Wordle|NYT (?:Mini|Connections|Strands|Pips)|\b(?:best|early|top|today.s|daily|weekend|holiday|christmas|cyber monday|black friday|prime day|new year.s)\b.{0,40}\bdeals?\b|\bdeals\b.{0,25}(?:under \$|\$\d)|^deals?\b|promo code|coupon|discount code|Save (?:up to )?\$?\d+|\d+% off|lowest price|Gutschein|Tagesangebot|Best .{0,40}(?:Gifts|Phone Plans|Mattress)",re.I)   # alisveris ve bulmaca
 SERVIS=re.compile(r"filminin (?:konusu|oyuncular)|(?:Say[ıi]sal Loto|On Numara|S[üu]per Loto|[ŞS]ans Topu|Milli Piyango).{0,60}(?:sonu[çc]|[çc]ekili[şs])|yeni b[öo]l[üu]m ne zaman|\b\d+ bur[çc]\b|bur[çc] yorum|Horoskop|Lottozahlen",re.I)   # TV rehberi, cekilis, burc: haber degil, her masada elenir
 def feed(l):
@@ -238,8 +261,9 @@ def feed(l):
         try:it=list(f(get(u)))
         except Exception as e:
             err="ERISILEMEDI "+str(e)[:45]
-            if "HTTP Error 4" in str(e):break
-            time.sleep(1)
+            bek=getattr(e,"headers",None) and e.headers.get("Retry-After","");bek=int(bek) if bek and bek.isdigit() else 0
+            if "HTTP Error 4" in str(e) and not(getattr(e,"code",0)==429 and 0<bek<=20):break      # 429: site kisa sure istediyse bekle, uzunsa sonraki saate birak
+            time.sleep(max(1,bek))
         if it:break
     o=[(d,desk,n,sahip,tur,t,temiz(k),s[:OZ]) for d,t,k,s in it if d and t and NOW-H(hours=int(h))<=d<=NOW+H(hours=1) and not SERVIS.search(t) and not(tur=="U" and COP.search(t))]
     ds=[d for d,*_ in it if d]
@@ -250,6 +274,19 @@ DUR=set("der die das und ist ein eine von mit den dem des fur auf nach bei uber 
 def kok(t):
     t=t.lower().replace("ı","i").replace("ß","ss").translate(str.maketrans("äöüâîûçğşéèáóíñ","aouaiucgseeaoin")).replace("i̇","i")
     return {w[:6] for w in re.findall(r"[a-zа-я0-9]{3,}",t) if w not in DUR}
+# Ayni olay uc dilde uc ayri kume olarak kalabilir. Otomatik birlestirilmez, yalniz isaret edilir: ayni ulke + ayni olay turu, farkli dil.
+YER={k:r for r,ks in (("Sirbistan","sırbistan serbia serbien vucic"),("Kuba","küba cuba kuba"),("Ukrayna","ukrayna ukraine kiev kyiv kiew"),("Rusya","rusya russia russland moskova moscow moskau"),("Iran","iran tahran tehran teheran"),("Israil","israil israel"),("Suriye","suriye syria syrien"),("Venezuela","venezuela"),("ABD","trump beyaz-saray"),("Fransa","fransa france frankreich"),("Italya","italya italy italien"),("Ispanya","ispanya spain spanien"),("Polonya","polonya poland polen"),("Yunanistan","yunanistan greece griechenland"),("Cin","çin china"),("Japonya","japonya japan"),("Hindistan","hindistan india indien"),("Pakistan","pakistan"),("Tayvan","tayvan taiwan"),("Kore","kore korea südkorea nordkorea"),("Mozambik","mozambik mozambique mosambik"),("Nijerya","nijerya nigeria"),("Sudan","sudan"),("Yemen","yemen jemen"),("Lubnan","lübnan lebanon libanon"),("Irak","irak iraq"),("Brezilya","brezilya brazil brasilien"),("Meksika","meksika mexico mexiko"),("Misir","mısır egypt ägypten"),("Hurmuz","hürmüz hormuz hormus"),("ECB","ecb ezb"),("Fed","fed")) for k in ks.split()}
+TUR={k:r for r,ks in (("secim","seçim seçimi seçimleri seçimlerinde sandık election elections vote wahl präsidentenwahl präsidentschaftswahl parlamentswahl"),("ateskes","ateşkes ceasefire truce waffenruhe waffenstillstand"),("saldiri","saldırı saldırısı saldırdı attack attacks strike strikes angriff angriffe drohnenangriff"),("faiz","faiz faizi rate rates zins zinsen leitzins"),("yaptirim","yaptırım yaptırımlar sanctions sanktionen"),("grev","grev strike-action streik warnstreik"),("istifa","istifa resigns resignation rücktritt"),("kaza","kaza kazası crash absturz unglück"),("dava","mahkeme dava court lawsuit gericht klage"),("anlasma","anlaşma anlaşması deal agreement abkommen"),("tarife","gümrük tariff tariffs zoll zölle")) for k in ks.split()}
+def kavram(t):W=re.findall(r"\w+",t.replace("İ","i").replace("I","ı" if re.search("[ışğİ]",t) else "i").lower());return {YER[w] for w in W if w in YER},{TUR[w] for w in W if w in TUR}
+def dil_izi(t):return "tr" if re.search(r"[ışğİ]|\b(?:ve|için|ile|bir)\b",t) else "de" if re.search(r"[äöüß]|\b(?:der|die|das|und|nach|bei|von|für|im|mit|in der)\b",t,re.I) else "en"
+def esler(G):
+    """G: her kumenin baslik listesi. Donen: kume -> ayni olay olabilecek onceki kumeler"""
+    O=[]
+    for L in G:
+        n=len(L);y,t=Counter(),Counter()
+        for x in L:a,b=kavram(x);y.update(a);t.update(b)
+        O.append(({k for k,v in y.items() if v>=.4*n},{k for k,v in t.items() if v>=.25*n},Counter(map(dil_izi,L)).most_common(1)[0][0] if L else ""))
+    return {i:[j for j in range(i) if O[j][2]!=O[i][2] and O[i][0]&O[j][0] and O[i][1]&O[j][1]] for i in range(len(O))}
 def grupla(R):
     K=[kok(r[5]) for r in R];n=len(R);df=Counter(w for k in K for w in k)
     W=lambda w:math.log(1+n/df[w]);N=[math.sqrt(sum(W(w)**2 for w in k)) or 1 for k in K]
@@ -297,24 +334,31 @@ def topla():
     G.sort(key=lambda x:(-len(x[1])-.5*len(x[2]),-max(r[0] for r in x[0]).timestamp()));icinde={id(r) for x in G for r in x[0]}
     with open("olaylar.txt","w",encoding="utf8") as f:
         f.write("# yayin = bagimsiz yayin grubu sayisi; ilgi = HN / Google News manseti; kurum = resmi kaynak\n")
-        for g,y,i,k in G[:160]:
+        ES=esler([[r[5] for r in g] for g,*_ in G[:160]])
+        for sn,(g,y,i,k) in enumerate(G[:160]):
             bas=max(g,key=lambda r:(r[4] in"HD",r[0]))
             f.write(f"[{len(y)} yayin{', ilgi '+'+'.join(sorted(i)) if i else ''}{', kurum '+'+'.join(sorted(k)) if k else ''}] {ts(bas)} {bas[5][:150]}\n    {', '.join(f'{r[2]}:{no[id(r)]}' for r in sorted(g,key=lambda r:-r[0].timestamp())[:9])}\n")
+            if ES[sn]:f.write("    ~ baska dilde ayni olay olabilir: "+" / ".join(max(G[j][0],key=lambda r:(r[4] in"HD",r[0]))[5][:70] for j in ES[sn][:2])+"\n")
     json.dump([dict(masa=Counter(r[1] for r in g if r[1]!="ILGI").most_common(1)[0][0] if any(r[1]!="ILGI" for r in g) else "",ad=max(g,key=lambda r:(r[4] in"HD",r[0]))[2],adres=max(g,key=lambda r:(r[4] in"HD",r[0]))[6],zaman=str(max(r[0] for r in g).astimezone(B))[:16],yayin=len(y),kurum=len(k),ilgi=len(i),baslik=max(g,key=lambda r:(r[4] in"HD",r[0]))[5][:180],basliklar=[r[5][:140] for r in g[:12]],url=[r[6] for r in g if r[1]!="ILGI"]) for g,y,i,k in G[:160]],open("olaylar.json","w",encoding="utf8"),ensure_ascii=False)
     gunluk(G);ufuk(KUR)
     with open("basliklar.txt","w",encoding="utf8") as f:
         f.write("# olaylar.txt icinde olmayan tekil basliklar; sinir asilirsa kalani adaylar.tsv dosyasinda\n");grp=defaultdict(list)
         for r in R:
-            if id(r) not in icinde:grp[(r[1],r[2],r[4])].append(r)
+            if id(r) not in icinde and (r[4]=="K" or r[1]=="NRW" or not SPOR.search(r[5]+" "+r[6])):grp[(r[1],r[2],r[4])].append(r)
         for (a,b,c),L in grp.items():
             s=40 if c in"KI" else 14 if a in("DE","TR","DUNYA","NRW") else 18;f.write(f"## {a} {b}\n")
             for r in L[:s]:f.write(f"{no[id(r)]} {ts(r)} {r[5][:130]}\n")
             if len(L)>s:f.write(f"... +{len(L)-s}\n")
+        if G[160:]:f.write("## KALAN olaylar: iki ve daha cok yayin yazdi, olaylar.txt'ye sigmadi\n")
+        for g,y,i,k in G[160:]:
+            r=max(g,key=lambda r:(r[4] in"HD",r[0]));f.write(f"{no[id(r)]} {ts(r)} [{len(y)} yayin{', kurum' if k else ''}] {r[5][:130]}\n")
+    BO=ekran_oku().get("bozuk",{});BO={s["n"]:BO.get(s["n"],0)+1 for s in S if s["err"]}      # art arda kac toplamada acilmadi
+    json.dump({**ekran_oku(),"bozuk":BO},open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
     print("AKIS DURUMU (yalniz sorunlular)");eks=defaultdict(list);iyi=Counter()
     for s in S:
         eski=min((r[0] for r in R if r[2]==s["n"]),default=None);kap=(NOW-eski).total_seconds()/3600 if eski else 0;yas=(NOW-s["yeni"]).total_seconds()/3600 if s["yeni"] else None
         m=s["err"] or ("TARIH YOK" if s["nd"]==s["top"] else f"KESIK: yalniz son {kap:.0f} saat ({s['top']} kayit)" if s["dolu"] and kap<min(s["h"],24)*.8 else f"HABER YOK: son kayit {yas:.0f} sa once" if s["tur"] in"HD" and not s["o"] else "")
-        if m:print("  ",s["desk"],s["n"],"|",m);eks[s["desk"]].append(s["n"])
+        if m:print("  ",s["desk"],s["n"],"|",m+(f" ({BO[s['n']]} toplamadir kapali)" if BO.get(s["n"],0)>1 else ""));eks[s["desk"]].append(s["n"])
         else:iyi[s["desk"]]+=1
     print("MASA | saglam akis | sorunlu | bagimsiz yayin grubu")
     for d in dict.fromkeys(s["desk"] for s in S):print("  ",d,"|",iyi[d],"|",len(eks[d]),"|",len({r[3] for r in R if r[1]==d}),"" if iyi[d] else "  << BU MASAYI ELLE TAMAMLA")
@@ -519,6 +563,8 @@ def youtube():
     E=ekran_oku();E["yorum"]=H_+sorted(L,key=lambda x:-x["izlenme"]);json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
 def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin
+# Yalniz basliklar.txt'den (ajanin okudugu liste) dusen konular; adaylar.tsv'de dururlar. Resmi kurum (K) ve NRW satirlari hic elenmez.
+SPOR=re.compile(r"\bBundesliga\b|Premier League|Champions League|Süper Lig|\bNFL\b|\bNBA\b|\bNHL\b|\bMLB\b|Galatasaray|Fenerbahçe|Beşiktaş|Trabzonspor|\bDarts\b|Vierschanzentournee|Skispringen|\bBiathlon\b|Teknik direktör|\bFC Bayern\b|\bBVB\b|Formel 1|Formula 1|\bcricket\b|Horoskop|horoscope|\bburç(?:lar)?\b|Goldpreis heute|gram altın|Sudoku|Kreuzworträtsel|/sport/|/spor/|/fussball/",re.I)
 def gunluk(G):
     """olay_gunlugu.tsv: gun, yayin sayisi, baslik, adres. En az 4 bagimsiz yayinin yazdigi olaylar, 35 gun."""
     S=[]

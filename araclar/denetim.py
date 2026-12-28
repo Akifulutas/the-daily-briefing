@@ -2,11 +2,12 @@
   dogrula  Kaynaklari acar; kanit ifadesi ve sayilar sayfada var mi bakar. Ag gerekir (GitHub Actions veya kendi bilgisayarin).
   denetle  Agsiz calisir: yapi, kaynak dengesi, kapsama, tazelik, gorsel kurallari + dogrulama sonuclari.
 """
-import hashlib, json, os, re
+import hashlib, json, os, re, shutil, subprocess
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from urllib.parse import unquote, urlsplit
+from urllib.request import Request, urlopen
 
 import topla as T
 import uret as S
@@ -43,6 +44,7 @@ def ek_haber(I):
             for a in ("lab", "hn", "manset") for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x)]
 
 
+RESMI = re.compile(r"(?:^|\.)(?:bund|bundesregierung|bundestag|bundesrat|bundesbank|bundesanzeiger|bafin|destatis|arbeitsagentur|deutsche-rentenversicherung|gkv-spitzenverband|rki|dwd|verbraucherzentrale(?:-nrw|\.nrw)?|vzbv|zoll|finanztip|test|aachen|staedteregion-aachen|aseag|avv|vrs|bahn|rwth-aachen|fh-aachen|studierendenwerk-aachen)\.(?:de|nrw)$|\.nrw$|\.gov\.tr$|\.bund\.de$|europa\.eu$|\.gov$")
 def imza(I, K):
     """Taslagin parmak izi. Kaniti olmayan kimlikler sayilmaz: K bir defaultdict'tir, yalniz okumak bile bos anahtar ekler."""
     return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"] + ek_haber(I)] + sorted((k, v) for k, v in K.items() if v), ensure_ascii=False).encode()).hexdigest()[:16]
@@ -101,6 +103,19 @@ def baska_kaynak(h, n=4):
     return list({a: u for _, a, u in sorted(R, reverse=True)}.values())[::-1][:n]
 
 
+def pdf_metni(u):
+    """PDF'in metni; #page=11 varsa yalniz o sayfa okunur, ifade o sayfada aranir. pdftotext yoksa veya belge taranmissa ACILAMADI."""
+    s = re.search(r"#page=(\d+)", u); a = ["-f", s[1], "-l", s[1]] if s else ["-l", "60"]
+    if not shutil.which("pdftotext") and os.environ.get("GITHUB_ACTIONS"): subprocess.run(["sudo", "apt-get", "install", "-y", "-q", "poppler-utils"], capture_output=True)
+    try:
+        with urlopen(Request(u.split("#")[0], headers=T.UA), timeout=25) as r: b = r.read(T.SINIR + 1)
+        if len(b) > T.SINIR or b[:5] != b"%PDF-": return None, "PDF degil veya cok buyuk"
+        m = subprocess.run(["pdftotext", "-layout", *a, "-", "-"], input=b, capture_output=True, timeout=40).stdout.decode("utf8", "replace")
+    except FileNotFoundError: return None, "pdftotext yok"
+    except Exception as e: return None, str(e)[:60]
+    return (T.duz(m), "") if len(m.split()) >= 20 else (None, "PDF'te metin yok (taranmis belge)")
+
+
 def dogrula(I, K, yerel=False, video=None):
     """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti). yerel: agsiz, yalniz 'sayfa' ile kaydedilmis metinler"""
     H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
@@ -109,6 +124,7 @@ def dogrula(I, K, yerel=False, video=None):
     def ac(u):
         if u in VD: return u, VD[u]["baslik"] + " " + VD[u]["metin"], VD[u]["baslik"], T.when(VD[u]["tarih"])
         if yerel: return u, None, "kaydedilmemis", None
+        if re.search(r"\.pdf(?:$|[?#])", u, re.I): return u, *pdf_metni(u), None
         try: b = T.get(u, 25)
         except Exception as e: return u, None, str(e)[:60], None
         d = re.search(r'"datePublished"\s*:\s*"([^"]+)', b); m = re.search(r'"dateModified"\s*:\s*"([^"]+)', b); t = re.search(r"(?s)<title[^>]*>(.*?)</title>", b)
@@ -186,6 +202,16 @@ def denetle(I, P, K, D=None, olaylar=None):
         gm = " ".join(map(gorsel_metin, S.gorseller(h)))
         if CIZGI.search(hepsi) or CIZGI.search(gm): e(f"HATA {n}: cumle cizgisi kullanilmis ({(CIZGI.search(hepsi) or CIZGI.search(gm))[0].strip()}); nokta, virgul veya iki noktayla yaz")
         if re.search(ORTAM, hepsi, re.I): e(f"HATA {n}: calisma ortami notu okura yazilmis")
+        # uc dil ayni sayiyi soylemeli; imza yalniz Turkceye baktigi icin DE ve EN'deki sayi burada denetlenir
+        z = lambda t: {x.lstrip("0").rstrip("0") for x in sayilar(t) | sayilar(turkce_sayi(t))} - {""}; tz = z(" ".join(h["tr"])) | z(gm) | z(" ".join(map(str, h.get("hesap", []))))
+        for d in ("de", "en"):
+            fz = {x for x in z(re.sub(r"\b\d{1,2}[:.]\d\d\b(?: ?[ap]\.?m\.?)?|\b20\d\d\b", " ", " ".join(h[d]))) - tz if len(x) > 1 and not any(x in t or t in x for t in tz if len(t) > 1)}
+            if fz: e(f"UYARI {n}: {d} metnindeki sayi Turkcede yok: {', '.join(sorted(fz))}")
+        if "etki" in h:
+            if not uc(h["etki"]): e(f"HATA {n}: etki uc dilde olmali")
+            elif len(h["etki"][0].split()) > 22: e(f"UYARI {n}: etki tek kisa cumledir, en cok 22 sozcuk")
+            elif CIZGI.search("\n".join(h["etki"])): e(f"HATA {n}: etki satirinda cumle cizgisi")
+            elif not z(h["etki"][0]) <= tz | {x for u, i in K[n] for x in z(i)}: e(f"HATA {n}: etki satirindaki sayi haberde ve kanitta yok; haberde yaz veya cikar")
         # kaynak
         if not src: e(f"HATA {n}: kaynaksiz"); return
         for ad, u in src:
@@ -195,6 +221,7 @@ def denetle(I, P, K, D=None, olaylar=None):
             elif "wikipedia.org" in q.netloc or "news.google." in q.netloc: e(f"HATA {n}: kesif sayfasi kaynak olamaz, birincil kaynagi ac: {u}")
             if re.search(r"\S\s*[/+]\s*\S", ad): e(f"HATA {n}: tek baglantida birden cok kaynak adi: {ad}")
         if b == "kriz" and len({sahip(u) for _, u in src}) < 2: e(f"HATA {n}: belirleyici gelisme tek kaynakli (ayni yayin grubu tek kaynak sayilir): {', '.join(sorted({sahip(u) for _, u in src}))}")
+        if b == "hayat" and len({sahip(u) for _, u in src}) < 2 and not any(RESMI.search(urlsplit(u).netloc) for _, u in src): e(f"UYARI {n}: para, hak veya saglik haberi tek yayina dayaniyor; kurumun kendi sayfasini veya ikinci bir yayini ekle")
         # kanit
         ku = {u for u, _ in K[n]}
         if not ku: e(f"HATA {n}: kanit satiri yok")
