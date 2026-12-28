@@ -14,3 +14,4 @@
 | 04 | yerelde doğrulandı | `araclar/olay.py`, `topla.DOSYA`/`topla.yml` (`olaylar_tam.jsonl`, `kritik_kuyruk.json`, `olay_gunluk_v2.jsonl`), `test_olay.py`; 29/29 geçti. `OLAY_V2=0` gölge mod; 200 çift etiketli kıyas saha kabulü bekliyor. |
 | 05 | yerelde doğrulandı | `araclar/kaynaklar.py`, `brifing.py` (`--json`, `json_zarf`, `_yerel`/`tazele`+`kaynak_saglik.json`), `test_kaynak_saglik.py`; 33/33 geçti. |
 | 06 | yerelde doğrulandı (saha kabulü bekliyor) | `araclar/pilot.py`, `docs/KAYNAK_PILOT.md`, `test_pilot.py`; 38/38 geçti. Tüm pilot kaynaklar varsayılan kapalı; `pilot.txt`/`uyum.txt`/`detay.txt` eksik olduğu için canlı uyumluluk ve 14 sayılık gölge ölçüm bekliyor. |
+| 07 | yerelde doğrulandı | `araclar/profiller.py`, `docs/EDITOR_PROFILLERI.md`, `The-Daily-Briefing.md` (10 soru + alt blok şema atfı), `test_profiller.py`; 41/41 geçti. |

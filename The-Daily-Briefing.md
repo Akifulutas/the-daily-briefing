@@ -99,6 +99,19 @@ Sıra değişmez: sayfayı aç → `kanit.tsv` satırını yaz → haberi bu sat
 
 Yazım bittikten sonra belirleyici gelişmelerin her biri için bir tarafsız soru sor (“Karar ne zaman ve kim tarafından alındı?”) ve yanıtı taslağa bakmadan kaynaktan bul. Farklıysa haberi düzelt.
 
+### Her önemli adayda 10 soru (ayrıntı: `docs/EDITOR_PROFILLERI.md`)
+
+1. Olay mı, iddia mı, kurum duyurusu mu, gözlem mi? Olay zamanı ile haber zamanı aynı mı?
+2. Aynı gelişme başka dilde veya farklı başlıkla var mı? Durum değişti mi? Yer, dönem ve aktör uyuyor mu?
+3. Okurun hangi kararı etkileniyor? Kim kapsam dışında? Tasarı mı, yürürlük mü, ilk ödeme mi?
+4. İlk belgeyi aç; ifade, sayı, tarih, birim ve koşulu yazmadan kaydet (PDF'te sayfa, videoda zaman aralığı).
+5. İkinci kaynak gerçekten bağımsız mı? Ajans kopyası ve basın bülteni çevirisi ikinci teyit değildir; çelişkiyi aktörlere atfet veya tartışmalı kısmı çıkar.
+6. Başka açı için etkilenen grubu veya bağımsız incelemeyi ara; görüşü olgudan ayır, kanıt yoksa alanı boş bırak.
+7. Olumlu gelişmede başlangıç değerini, sonucu, süreyi ve sınırı karşılaştır; vaadi sonuç gibi sunma.
+8. İlk cümle tek başına yeterli olsun; kritik istisna Basic'te görünsün; etkiyi koşullu ve somut yaz.
+9. TR, DE ve EN'de sayı, birim, dönem, olumsuzluk, kesinlik ve atfı karşılaştır.
+10. Zaman daralınca önce opsiyonel araştırmayı bırak; kanıt standardını indirme. İsteğe bağlı alt blokları (`etki`, `arkaplan`, `kanit_notu`, `topluluk`, `degisim`) yalnız kurulu şema ve kanıt destekliyorsa doldur.
+
 ## Seç
 
 Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak veya masraf değişikliği, yaklaşan son tarih. Kalanını şu ağırlıkla sırala: toplumsal etki 25, kişisel etki 25, yaygınlık 15, ölçülmüş ilgi 15, yenilik 10, zaman hassasiyeti 10. Magazin, spor ve yerel asayişi yalnız yaygın diye alma; büyük bir ismin ölümü veya ülke çapında etkisi olan olay ise haberdir.
