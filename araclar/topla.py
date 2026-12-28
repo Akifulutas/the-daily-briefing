@@ -444,7 +444,26 @@ def vizyon():
             if yer and (s.get("imdbScore") or 0)>=6.5 and (s.get("imdbVotes") or 0)>=8000 and c.get("shortDescription"):L.append(dict(ad=c["title"],yil=c["originalReleaseYear"],puan=s["imdbScore"],yer=sorted(yer,key=lambda y:next((i for i,z in enumerate(ONCE) if y.startswith(z)),99))[:3],tur=[g["translation"] for g in c.get("genres") or []][:2],konu=" ".join(c["shortDescription"].split()),url="https://www.justwatch.com"+c["fullPath"]))
         if len(L)<5:print(f"JustWatch {ad}: yalniz {len(L)} kayit, onceki liste kalir");return
         O[ad]=L[:16]
-    json.dump(O,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"EKRAN ekran.json: {len(O['film'])} film, {len(O['dizi'])} dizi")
+    json.dump({**ekran_oku(),**O},open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"EKRAN ekran.json: {len(O['film'])} film, {len(O['dizi'])} dizi")
+def ekran_oku():
+    try:
+        with open("ekran.json",encoding="utf8") as f:return json.load(f)
+    except (OSError,ValueError):return {}
+# mydealz: sitenin herkese acik "hot" akisi. Yalniz akis okunur, ilan sayfalari acilmaz (site AI botlarina kapali). Liste ekran.json icinde
+# durur: taslak dalindaki eski topla.yml yalniz bildigi dosyalari 'veri' dalina yazar.
+AYLIK=re.compile(r"\bÜF\b|Leasing|WLTP|Kredit|Girokonto|Tagesgeld|Depot|Prämie|Tarif|Vertrag|\bGB (?:LTE|5G)|mtl|(?:/|pro|im) ?Monat|Fehler|FSK ?18|Casino|Tipico|Wett|Sexspiel|Vibrator|Zigar|Tabak|Vape|Whisk|Vodka|\bGin\b|\bRum\b",re.I)      # fiyati tek basina yaniltan veya sayfaya uymayan ilan
+def mydealz():
+    try:b=get("https://www.mydealz.de/rss/hot",20)
+    except Exception as e:print("mydealz alinamadi, onceki liste kalir:",str(e)[:60]);return
+    E=ekran_oku();L={x["url"]:x for x in (E.get("firsat") or {}).get("liste",[]) if when(x["tarih"]) and when(x["tarih"])>NOW-H(hours=30)};n=0
+    for x in re.findall(r"(?s)<item>.*?</item>",b):
+        m=re.search(r'<pepper:merchant([^>]*)',x);a=lambda k:html.unescape((re.search(k+r'="([^"]*)"',m[1]) or ["",""])[1]).strip();t=re.match(r"(-?\d+)° - (.+)",html.unescape(re.sub(r"<!\[CDATA\[|\]\]>","",tag(x,"title"))).strip());d=when(tag(x,"pubDate"))
+        if not(m and t and d and a("price") and a("name")):continue
+        n+=1;ad=" ".join(t[2].split());u=temiz(tag(x,"link"));L.pop(u,None)
+        if d>NOW-H(hours=30) and not AYLIK.search(ad):L[u]=dict(ad=ad[:160],fiyat=a("price"),yer=a("name"),derece=int(t[1]),tarih=d.isoformat(),url=u)
+    if not n:print("mydealz bicimi degismis olabilir, onceki liste kalir");return
+    E["firsat"]=dict(alindi=D.now(B).isoformat()[:16],liste=sorted(L.values(),key=lambda x:-x["derece"])[:40])
+    json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"MYDEALZ {n} ilan okundu, {len(L)} uygun")
 def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin
 def gunluk(G):
@@ -631,7 +650,7 @@ def calistir():
     """Ag olan yerde (GitHub Actions veya kendi bilgisayarin) topla ve piyasayi hesapla."""
     try:E=json.load(open("piyasa.json",encoding="utf8"))["satir"]
     except Exception:E={}
-    topla();lablar();hn();git_trend();vizyon();piyasa();makro()
+    topla();lablar();hn();git_trend();vizyon();mydealz();piyasa();makro()
     for k,r in E.items():      # kaynak bir kosuda yanit vermezse kendi tarihiyle onceki deger kalir
         if k not in PJ and (r.get("aylik") or str(r.get("tarih",""))[:10]>=str((NOW-H(days=5)).date())):PJ[k]=r
     json.dump(dict(alindi=D.now(B).isoformat()[:16],satir=PJ),open("piyasa.json","w",encoding="utf8"),ensure_ascii=False,indent=1)

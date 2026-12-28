@@ -517,6 +517,8 @@ Yeni komutlar: `oku` (sayfayı açar, metni ekrana yazar), `kanit` (kanıtı kay
 
 `BOLUM` içindeki sıraya göre: `eylem` (sayfanın ilk haber bölümü; `tarih` = son gün, tarih sırasında, en çok 31 gün ileri), `degisen`, Almanya'dan sonra `aachen` ve `kariyer`, filmlerden önce `firsat`. Boş bölüm görünmez, Basic'te her birinden en çok üç madde kalır. `basla`, taslağı ezmeden önce önceki sayının büyük haberlerini `onceki.json` dosyasına alır; dosya taslakla birlikte devralan hesaba geçer ve `iskelet degisen` onu listeler. Bu liste kanıt sayılmaz.
 
+`firsat` bölümünün altına mydealz listesi kendiliğinden gelir (`topla.mydealz`, `uret.firsatlar`): herkese açık `rss/hot` akışı, son 30 saat, en az 100°, en çok 10 ilan, Basic'te 3. Aylık ödemeli ve fiyatı tek başına yanıltan ilanlar elenir. Site AI botlarını engellediği için ilan sayfaları açılmaz. Liste `ekran.json` içindeki `firsat` alanında durur.
+
 ---
 
 ## 10. Yeni Bir Yapay Zekâya Bu Repoyu Verirken Okuma Sırası

@@ -274,6 +274,8 @@ def _otomatik(P, uzak=False):
     for ad, f in (("lablar", "ai_lablar.json"), ("olaylar", "olaylar.json"), ("hn", "hn.json"), ("github", "github.json")):
         try: P[ad] = json.loads(goster("veri", f)) if uzak else N.oku(f, [])
         except ValueError: P[ad] = []
+    try: P["firsat"] = (json.loads(goster("veri", "ekran.json") or b"{}") if uzak else N.oku("ekran.json", {})).get("firsat") or {}
+    except (ValueError, AttributeError): P["firsat"] = {}
     try: P["ekran_son"] = json.loads(goster("taslak", "taslak/ekran_son.json"))
     except ValueError: pass
     return P

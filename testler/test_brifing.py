@@ -184,6 +184,24 @@ class YeniBolumler(unittest.TestCase):
         s.assertLess(t.index("106 yeni"), t.index("105 yeni"))        # yakin tarih once
         s.assertNotIn("b-eylem", S.uret(dict(tarih=GUN, ozet=[], haberler=[haber(0)]), {}, "20:00"))       # bos bolum gorunmez
 
+    def test_mydealz_akisi(s):
+        o = lambda t, f, y, u, d="Mon, 28 Dec 2026 17:00:00 +0100": f'<item><pepper:merchant name="{y}" price="{f}"/><title><![CDATA[{t}]]></title><link>https://www.mydealz.de/deals/{u}?utm_source=rss</link><pubDate>{d}</pubDate></item>'
+        akis = o("150° - Chips & Dip", "0,89€", "ALDI SÜD", "a") + o("900° - Kopfhörer A & B", "49€", "Shop", "b") + o("500° - BMW 540d | 1.499€ ÜF", "299€", "BMW", "c") + o("300° - Alt", "1€", "S", "d", "Fri, 25 Dec 2026 10:00:00 +0100") + o("200° - Preislos", "", "S", "e") + o("60° - Lauwarmware", "2€", "S", "f")
+        dz = os.getcwd()
+        with tempfile.TemporaryDirectory() as g:
+            os.chdir(g)
+            try:
+                with open("ekran.json", "w") as f: json.dump(dict(film=[1]), f)
+                an = datetime.fromisoformat(GUN + "T18:00+00:00")
+                with mock.patch.object(T, "get", lambda *a: akis), mock.patch.object(T, "NOW", an): sessiz(T.mydealz)
+                E = T.ekran_oku(); s.assertEqual(E["film"], [1]); s.assertEqual([x["url"][-1] for x in E["firsat"]["liste"]], ["b", "a", "f"])
+                with mock.patch.object(T, "get", lambda *a: "<html>"): sessiz(T.mydealz)
+                s.assertEqual(T.ekran_oku(), E)
+            finally: os.chdir(dz)
+        P = dict(firsat=dict(E["firsat"], alindi=GUN + "T18:00")); I = dict(tarih=GUN, ozet=[], haberler=[haber(0)]); t = S.uret(I, P, "20:00")
+        s.assertIn("Kopfhörer A &amp; B", t); s.assertIn("mydealz 900°", t); s.assertNotIn("Lauwarmware", t); s.assertIn("mydealz-Community", t)
+        s.assertNotIn("b-firsat", S.uret(I, dict(firsat=dict(E["firsat"], alindi="2026-12-20T18:00")), "20:00"))
+
     def test_eylem_tarihi_denetlenir(s):
         d = Denetim().denet; s.assertIn("alan eksik", d(haber(0, "eylem"))); s.assertIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-27"))); s.assertNotIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-31")))
 

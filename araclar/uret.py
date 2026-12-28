@@ -638,6 +638,21 @@ def tamamla(I, P):
     Y = yayin_say(L, P); return dict(I, haberler=[dict(h, _onem=onem(h, Y[h["id"]], I)) for h in L])
 
 
+def firsatlar(I, P):
+    """mydealz akisindaki en cok oy alan ilanlar; ajan yazmaz. Bir gunden eski liste gosterilmez."""
+    F = P.get("firsat") or {}
+    try: taze = 0 <= (gunler(I["tarih"]) - gunler(F["alindi"][:10])).days <= 1
+    except (KeyError, ValueError): return []
+    return [x for x in F.get("liste", []) if x["derece"] >= 100][:10] if taze else []
+
+
+def firsat_html(L, F, M):
+    if not L: return ""
+    s = F["alindi"][11:]; o = [M.ic("fr-not", (f"mydealz topluluğunun en çok oyladığı ilanlar. Fiyatlar {s} itibarıyladır, bitmiş veya değişmiş olabilir.", f"Von der mydealz-Community am höchsten bewertete Angebote. Preise Stand {s} Uhr, können abgelaufen oder geändert sein.", f"Deals rated highest by the mydealz community. Prices as of {s}; they may have ended or changed."), "p", "firsat-not")]
+    for i, x in enumerate(L): o.append(f'<div class="haber kucuk{"" if i < BASIC else " pro"}"><div class="tek"><p lang="de"><strong>{esc(x["fiyat"])}</strong> · {esc(x["ad"])} · {esc(x["yer"])} <a href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">mydealz {x["derece"]}°</a></p></div></div>')
+    return "".join(o) + "\n"
+
+
 def alanlar(L): return {urlsplit(u).netloc.removeprefix("www.") for h in L for _, u in h["kaynak"]}
 
 
@@ -735,7 +750,8 @@ def uret(I, P, saat=None, sablon=None, ara=False):
     BL, tasi = bolumler(I)
     for bo in BL:
         LB = [h for h in L if tasi.get(yeri(h), yeri(h)) == bo]
-        if not LB and not (bo == "teknoloji" and I.get("ai")): continue
+        fr = firsatlar(I, P) if bo == "firsat" else []
+        if not LB and not fr and not (bo == "teknoloji" and I.get("ai")): continue
         w(f'<section class="bolum b-{bo}">' + M.ic("s-" + bo, BL[bo], "h2") + f'<div class="yuzey{" filmler" if bo == "ekran" else ""}">\n')
         if bo == "ekran":           # solda hep film, sagda hep dizi; sayilar esit degilse karsi hucre bos kalir
             F, D_ = [h for h in LB if h.get("rozet") != "dizi"], [h for h in LB if h.get("rozet") == "dizi"]; O = []
@@ -746,7 +762,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
             for i, x in enumerate(I.get("ai", [])):
                 w(f'<div class="ai">{M.ic(f"ar{i}", x["rol"], "span", "rol")}<span class="model">{esc(x["model"])}</span><span class="olcek"><i style="--p:{x["puan"] / en:.3f}"></i><b>{x["puan"]}</b></span>{M.ic(f"am{i}", x["metin"], "span", "olcum")}</div>')
             w("".join(map(madde, LB)))
-        else: w("".join(map(madde, LB)))
+        else: w("".join(map(madde, LB)) + firsat_html(fr, P.get("firsat"), M))
         w("</div></section>\n")
     w('</main>\n<footer class="altbilgi">' +
       M.ic("imza", (f"Mehmet Akif Ulutaş · {X} kaynaktan {Y} veriyle hazırlanmıştır.", f"Mehmet Akif Ulutaş · erstellt aus {X} Quellen und {Y} Datenpunkten.", f"Mehmet Akif Ulutaş · prepared from {X} sources and {Y} data points."), "p") +
