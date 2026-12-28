@@ -1,0 +1,25 @@
+name: Deneme mydealz
+on:
+  push:
+    branches: ["claude/pensive-ride-3f3m3v"]
+    paths: [".github/workflows/deneme.yml"]
+permissions:
+  contents: read
+jobs:
+  bak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          python3 - <<'PY'
+          import sys,re; sys.path.insert(0,"araclar"); import topla as T
+          for u in ("https://www.mydealz.de/robots.txt","https://www.mydealz.de/rss/hot","https://www.mydealz.de/rss/alle","https://www.mydealz.de/rss","https://www.mydealz.de/hot"):
+              try: b=T.get(u,20)
+              except Exception as e: print("##",u,"HATA",str(e)[:120]); continue
+              print("##",u,len(b))
+              if "robots" in u: print(b[:2500])
+              elif "<item" in b:
+                  I=re.findall(r"(?s)<item.*?</item>",b); print(len(I),"madde"); print(I[0][:2200]); print("\n".join(re.search(r"(?s)<title>(.*?)</title>",x)[1][:140] for x in I[:15]))
+              else: print(re.sub(r"\s+"," ",b)[:300], "vote" , re.findall(r"\d+°",b)[:10])
+          PY
