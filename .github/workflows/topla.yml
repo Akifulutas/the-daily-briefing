@@ -35,7 +35,7 @@ jobs:
         run: |
           mkdir -p calisma
           if git fetch -q --depth=1 origin veri; then
-            for f in arsiv.tsv olay_gunlugu.tsv piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt github.json ekran.json; do git show FETCH_HEAD:$f > calisma/$f 2>/dev/null || rm -f calisma/$f; done
+            for f in arsiv.tsv olay_gunlugu.tsv kaynak_saglik.json piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt github.json ekran.json; do git show FETCH_HEAD:$f > calisma/$f 2>/dev/null || rm -f calisma/$f; done
           fi
 
       - name: Topla
@@ -52,7 +52,7 @@ jobs:
           git init -q -b veri
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in olaylar.txt olaylar.json basliklar.txt hafta_ay.txt adaylar.tsv arsiv.tsv olay_gunlugu.tsv piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt github.json ekran.json topla_out.txt zaman.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in olaylar.txt olaylar.json olaylar_tam.jsonl kritik_kuyruk.json olay_gunluk_v2.jsonl basliklar.txt hafta_ay.txt adaylar.tsv arsiv.tsv olay_gunlugu.tsv kaynak_saglik.json piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt github.json ekran.json topla_out.txt zaman.txt; do [ -f "$f" ] && git add "$f"; done
           git commit -q -m "Veri: $(cat zaman.txt)"
           # Tek commit'lik dal: gecmis birikmez. Zorla yazma yalniz bu dal icindir.
           git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" veri

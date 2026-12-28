@@ -621,7 +621,7 @@ def ag():
         try:get(u,8);return 1
         except Exception:return 0
     with T(4) as e:return sum(e.map(d,("https://www.tagesschau.de/index~rss2.xml","https://feeds.bbci.co.uk/news/world/rss.xml","https://www.ecb.europa.eu/rss/press.html","https://feeds.arstechnica.com/arstechnica/index")))
-DOSYA=("olaylar.txt","olaylar.json","basliklar.txt","hafta_ay.txt","adaylar.tsv","arsiv.tsv","olay_gunlugu.tsv","piyasa.json","ai_lablar.json","ai_lablar.txt","hn.json","hn.txt","github.json","ekran.json","topla_out.txt","zaman.txt")
+DOSYA=("olaylar.txt","olaylar.json","olaylar_tam.jsonl","kritik_kuyruk.json","olay_gunluk_v2.jsonl","basliklar.txt","hafta_ay.txt","adaylar.tsv","arsiv.tsv","olay_gunlugu.tsv","kaynak_saglik.json","piyasa.json","ai_lablar.json","ai_lablar.txt","hn.json","hn.txt","github.json","ekran.json","topla_out.txt","zaman.txt")
 def calistir():
     """Ag olan yerde (GitHub Actions veya kendi bilgisayarin) topla ve piyasayi hesapla."""
     try:E=json.load(open("piyasa.json",encoding="utf8"))["satir"]
