@@ -37,6 +37,15 @@ Değişiklikten sonra son sayının verisiyle dene: `python3 araclar/brifing.py 
 - Harita verisi Natural Earth 1:50m (world-atlas, `sablon/dunya.json`). Sayfaya yalnız gereken bölge girer.
 - MIX görünümünde başlık ve gövde aynı dilden gelir; grafik metni de haberin dilini izler.
 
+### Görev 08 geliştirmeleri (`gelistirme/uygulama-00-13`)
+
+- Mevcut `id="haber-N"` ve `id.slice(6)` dil seçimi korunur; sabit olay hedefi ayrı `id="olay-..."` / `data-olay-id` olarak eklenir.
+- İki üst özeti tekrar etmeyen en fazla 6 hızlı bağlantı (`.hizli`) ve en fazla 3 eylem bağlantısı (`.eylem`); içerik yoksa boş kutu gösterilmez.
+- Üç dilli isteğe bağlı alt bloklar (`.altblok`: `etki`, `arkaplan`, `kanit_notu`, `topluluk`, `degisim`): Basic görünümde `etki` ve kritik `kanit_notu`, Pro'da yalnız dolu alanlar.
+- Pro görünümde güvenli DOM tabanlı filtre çubuğu (`.filtre`, `innerHTML` yok): görünür sayı, boş bölüm gizleme, sıfırlama ve hash hedefinde gizli kartı açıp odaklama.
+- `?lang=tr|de|en` parametresi `localStorage` okur tercihini değiştirmeden dili seçer; koşullu `piyasa_notu(P)` piyasa altbilgisine bağlanır.
+- Playwright kontrolü (1280 açık, 390 koyu, `reduced-motion`, sıfır yatay taşma, `js_errors=0`) geçildi; sentetik HTML/gzip `86.766 / 19.990 B` → `99.569 / 22.372 B`. `docs/onizleme.png` insan görsel onayından sonra yenilenecektir.
+
 ## Eski sanat yönetimi metni (4.6)
 
 Aşağısı, şablondan önce her gün yeniden okunan metindir. Tasarım niyetini belgelediği için saklandı; şablonla çeliştiği yerde şablon geçerlidir.

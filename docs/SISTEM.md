@@ -506,3 +506,33 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 4. `docs/TASARIM.md` — görsel ilkeler ve eski v4.6 sanat yönetimi arşivi.
 5. `The-Daily-Briefing.md` — v6.8 editöryel ve doğrulama kuralları.
 6. Kod: `araclar/brifing.py` → `araclar/topla.py` → `araclar/denetim.py` → `araclar/uret.py` → `sablon/sablon.html` → `.github/workflows/*.yml`.
+
+---
+
+## 11. Geliştirme Dalı Eklentileri (`gelistirme/uygulama-00-13`, v7.0 Hazırlığı)
+
+Bu bölüm, henüz `main` dalına birleştirilmemiş yerel geliştirme dalındaki (`gelistirme/uygulama-00-13`, başlangıç `9afcefe`) yeni modülleri, iş akışlarını ve kapalı özellik bayraklarını özetler. Tamamı yalnız Python standart kitaplığı kullanır.
+
+### 11.1 Yeni modüller ve iş akışları
+
+- **Modüller (`araclar/`):** `ag.py` (güvenli URL/SSRF/`url_anahtari`/PDF/duvar/`Retry-After`), `kanit.py` (kanıt/risk/bağımsız köken/`Decimal`/çeviri kontrolü), `olay.py` (gölge çok dilli olay kümeleme), `kaynaklar.py` (kayıpsız `F` defteri ve `kaynak_saglik.json`), `pilot.py` (15 kapalı pilot kaynak adaptörü), `profiller.py` (6 editöryel profil ve aşamalı seçim), `belge.py` (izole PDF arayüzü; çekirdekte MinerU importu yok), `topluluk.py` (kapalı HN/GitHub/VTT adaptörü), `hafiza.py` (90 günlük FTS5/yedek kaynak olayı hafızası), `dagitim.py` (Atom 1.0 + sahte-güvenli bildirim katmanı), `kiyas.py` (eski/yeni kümeleme ve seçici kıyas CLI).
+- **Yeni salt okunur iş akışları:** `.github/workflows/test.yml` (`compileall` + `unittest` + galeri 20 tür), `.github/workflows/belge.yml` (`workflow_dispatch`, `MINERU_OCR: "0"`).
+- **Yeni veri/gölge dosyaları (`topla.DOSYA` ve `topla.yml` izin listesi):** `olaylar_tam.jsonl`, `kritik_kuyruk.json`, `olay_gunluk_v2.jsonl`, `kaynak_saglik.json`, `taslak/kanit_meta.json` (`dogrula.yml` paths + `TASLAK` devir dahil). Yerel `*.sqlite`/`*.db` dosyaları `.gitignore` içindedir.
+- **Düzeltilen v6.8 pürüzleri (Bölüm 9.1):** `sablon/ornekler.json` içindeki kullanılmayan sayısal `kaynak` alanları temizlendi; `uret.piyasa_notu()` koşullu kaynak/saat dipnotu olarak bağlandı; `denetim.imza` yerine sürümlü deterministik `girdi_ozeti` (`KURAL_SURUMU = "v7.0"`) getirildi (`imza` uyumluluk takma adı korundu).
+- **İzleme belgeleri:** `docs/ILERLEME.md`, `docs/KAYNAK_PILOT.md`, `docs/EDITOR_PROFILLERI.md`, `docs/BELGE_VE_LISANS.md`, `docs/OLCUM_SOZLUGU.md`, `docs/GOLGE_14_DILIM.md`.
+
+### 11.2 Özellik bayrağı matrisi
+
+| Bayrak / Anahtar | Varsayılan | Açma koşulu | Kapatma / Geri alma | Eski sürümde okuma / etki |
+| --- | --- | --- | --- | --- |
+| `OLAY_V2` (`araclar/olay.py`) | `0` (gölge) | 200 çift etiketli kıyas + ayrı doğrulama sonrası | `0` yap (yalnız `topla.grupla` kullanılır) | `olaylar.json` ilk 160 şeması korunur; ek `.jsonl` dosyalarını eski kod yok sayar |
+| `PILOT_*` (15 kaynak, `araclar/pilot.py`) | `aktif: False` | Kaynak başına son 72sa geçerli katkı + kullanım koşulu onayı | İlgili kaynağı `aktif: False` yap | `topla.F` 152 satır tabanı bozulmaz; kapalı kaynak çekilmez |
+| `MINERU_OCR` (`araclar/belge.py`, `belge.yml`) | `"0"` | Dijital metin vs `mineru-kit` seçili sayfa kıyas raporu | `MINERU_OCR=0` | `belge` işi yokken HTML haber üretimi etkilenmez; çekirdekte MinerU importu yoktur |
+| `DIS_SES_ISLEME_AKTIF` (`araclar/topluluk.py`) | `False` | Ayrıca yazılı karar/altyapı onayı | `False` | Tüm topluluk kanalları kapalıyken ana yayın birebir aynıdır |
+| `ATOM_AKTIF` (`araclar/dagitim.py`, `brifing.py`) | `"0"` | Canlı GitHub Pages üzerinde Atom doğrulaması | `ATOM_AKTIF=0` | Kapalıyken `atom_links` eklenmez, HTML ve `gh-pages` çıktısı değişmez |
+| `OZETSIZ` (`araclar/topla.py`, `topla.yml`) | `"1"` (`topla.yml`) | Kamu `veri` dalında özet tutmama politikası | Yalnız özel yerel denemede kaldır | Eski davranışla aynı |
+| `kanit_meta.json` (`araclar/kanit.py`) | Opsiyonel | Mevcutsa şema doğrulaması ve `girdi_ozeti` dahil edilir | Dosyayı ekleme | Yoksa eski `kanit.tsv` okuyucusu çalışır; eksik kanıt yine geçemez |
+| Alt bloklar (`etki`, `arkaplan`, `kanit_notu`, `topluluk`, `degisim`) | Opsiyonel | Şema + kanıt kimliği uyduğunda | Alanı yazma | Eski `icerik.json` ve `#haber-N` / `id.slice(6)` bozulmaz |
+
+> **Üretime geçiş notu:** Bu dalı `main` dalına alırken `.github/workflows/*.yml` değişiklikleri `taslak` dalına da senkronize edilmelidir.
+

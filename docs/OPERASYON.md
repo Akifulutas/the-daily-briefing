@@ -94,6 +94,17 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | `denetle` | Yapı, kapsama, kaynak dengesi, tarih, grafik ve kanıt denetimi. HATA varsa yayın olmaz |
 | `uret` | HTML'yi yalnız yerelde üretir |
 | `yayinla` | Denetler ve sıraya koyar; saat geçtiyse hemen yayımlar |
+| `--json` (bayrak) | Tek JSON zarfı stdout'a, tanı stderr'e yazar (gizli değerler maskelenir; eski metin çıktısı değişmez) |
+| `belge URL --sayfa N --limit M` | İzole belge/PDF meta ve sayfa okuma JSON zarfını döner (`MINERU_OCR=0`) |
+| `gecmis SORGU` | 90 günlük kaynak olayı hafızasında sızıntısız arama (yalnız `event_id` ve yeniden araştır alanı) |
+| `python3 araclar/kiyas.py --ham ham.json [--aday aday.json] --json` | Eski ve yeni olay kümeleme/seçici çıktısını çevrimdışı kıyaslar |
+
+## Geliştirme testleri ve geri alma
+
+- Çevrimdışı doğrulama: `python3 -m compileall -q araclar testler && python3 -m unittest discover -s testler -p 'test_*.py' -v`
+- Yeni salt okunur iş akışları: `test.yml` (test ve 20 görsel türü) ile `belge.yml` (elle `workflow_dispatch`, `MINERU_OCR: "0"`).
+- Geri alma: `main` dalı `9afcefe` kesitindedir; yeni özelliklerin tamamı varsayılan kapalı bayraklarla ayrılır (`OLAY_V2=0`, `PILOT_*`, `MINERU_OCR=0`, `DIS_SES_ISLEME_AKTIF=False`, `ATOM_AKTIF=0`). Üretimde sorun görülürse ilgili bayrak kapatılır veya ilgili görev commit'i geri alınır; `gh-pages/archive/` ve `taslak/` denetim kayıtlarına dokunulmaz.
+- Ayrıntılı metrik ve 14 dilim gözlem planı: [OLCUM_SOZLUGU.md](OLCUM_SOZLUGU.md), [GOLGE_14_DILIM.md](GOLGE_14_DILIM.md), [BELGE_VE_LISANS.md](BELGE_VE_LISANS.md).
 
 ## Sorun giderme
 
@@ -112,4 +123,4 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | Sayfa 08:00'de değişmedi | Actions'ta `Saatinde yayinla` işinin günlüğüne bak. “kısa sayı için de yeterli madde yok” yazıyorsa iki hesap da çalışmamıştır. |
 | Üstte “kısa sayı” yazıyor | Ajan yetişmemiş. `sureler.tsv` sürelerine bak, A'yı 15 dakika öne al. |
 
-Repoya yazmadan denemek için yalnız `topla` ve `uret` komutlarını kullan; `basla`, `kaydet`, `denetle` ve `yayinla` dallara yazabilir.
+Repoya yazmadan denemek için yalnız `topla`, `uret`, `kiyas.py` ve `unittest` komutlarını kullan; `basla`, `kaydet`, `denetle` ve `yayinla` dallara yazabilir.

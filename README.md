@@ -79,10 +79,18 @@ Ajan yalnız araştırır ve yazar. Tasarım, dört dil, grafikler ve mobil gör
 | --- | --- |
 | [`The-Daily-Briefing.md`](The-Daily-Briefing.md) | Ajanın okuduğu yayın talimatı |
 | [`AGENTS.md`](AGENTS.md) | Repoyu açan her ajan için kısa kural |
-| [`araclar/`](araclar) | Toplama, denetim, sayfa üretimi, yayın komutları |
+| [`araclar/`](araclar) | Toplama, güvenli ağ, kanıt/risk, gölge olay, kaynak sağlığı, belge/topluluk/hafıza/dağıtım, denetim, sayfa üretimi, kıyas ve yayın komutları |
 | [`sablon/`](sablon) | Sabit tasarım, 20 görsel türünün örnekleri, harita verisi |
-| [`docs/`](docs) | [Sistem mimarisi](docs/SISTEM.md), [kurulum ve işletim](docs/OPERASYON.md), [tasarım notları](docs/TASARIM.md), [görsel galerisi](docs/galeri.html) |
-| [`.github/workflows/`](.github/workflows) | `topla` (saatte bir), `dogrula` (kaynak kontrolü), `yayin` (tam saatinde yayın) |
+| [`testler/`](testler) | Çevrimdışı karakterizasyon, birim, 80 durum erişilebilirlik ve son prova testleri |
+| [`docs/`](docs) | [Sistem mimarisi](docs/SISTEM.md), [kurulum ve işletim](docs/OPERASYON.md), [tasarım notları](docs/TASARIM.md), [geliştirme ilerlemesi](docs/ILERLEME.md), [ölçüm sözlüğü](docs/OLCUM_SOZLUGU.md), [14 dilim şablonu](docs/GOLGE_14_DILIM.md), [belge ve lisans](docs/BELGE_VE_LISANS.md), [görsel galerisi](docs/galeri.html) |
+| [`.github/workflows/`](.github/workflows) | `topla` (saatte bir), `dogrula` (kaynak kontrolü), `yayin` (tam saatinde yayın), `test` (salt okunur test), `belge` (elle salt okunur belge işi) |
 | `veri`, `taslak`, `gh-pages` dalları | Toplanan veri, yazılmakta olan sayı, canlı sayfa ve arşiv |
+
+Yerel doğrulama (ağ ve Git yazımı olmadan):
+
+```bash
+python3 -m compileall -q araclar testler
+python3 -m unittest discover -s testler -p 'test_*.py' -v
+```
 
 Harita verisi: [Natural Earth](https://www.naturalearthdata.com/), [world-atlas](https://github.com/topojson/world-atlas) üzerinden.
