@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor as T
 from datetime import datetime as D,timedelta as H,timezone as Z,date
 from email.utils import parsedate_to_datetime as P
 from zoneinfo import ZoneInfo
+import ag as AG
 REPO=os.environ.get("BRIFING_REPO","https://github.com/Akifulutas/the-daily-briefing")
 OZ=0 if os.environ.get("OZETSIZ") else 160   # herkese acik veri dalina ozet yazilmaz
 B=ZoneInfo("Europe/Berlin");NOW=D.now(Z.utc)
@@ -166,13 +167,8 @@ ILGI 24 I GoogleNews GNews-DE https://news.google.com/rss?hl=de&gl=DE&ceid=DE:de
 ILGI 24 I GoogleNews GNews-TR https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr
 ILGI 24 I GoogleNews GNews-US https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"""
 UA={"User-Agent":"Mozilla/5.0 (kisisel RSS okuyucu)"}
-def get(u,t=20,d=None,h={}):
-    u=Q.quote(u,safe=":/?&=%#+,;@!()*'~$[]|");r=U.urlopen(U.Request(u,data=d,headers={**UA,**h}),timeout=t);b=r.read();b=gzip.decompress(b) if b[:2]==b"\x1f\x8b" else b
-    m=re.search(rb"(?:encoding|charset)=[\"']?([\w-]+)",b[:3000]);k=(m[1].decode() if m else None) or r.headers.get_content_charset() or "utf8"
-    for c in (k,"utf8","cp1254"):
-        try:return b.decode(c)
-        except (LookupError,UnicodeDecodeError):pass
-    return b.decode("utf8","replace")
+def get(u,t=20,d=None,h=None):
+    return AG.VARSAYILAN_ISTEMCI.metin_al(u,timeout=t,data=d,headers={**UA,**(h or {})})
 def duz(s):return " ".join(html.unescape(re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>"," ",s,flags=re.S)).split())
 def tag(b,*n):
     for x in n:
@@ -188,7 +184,8 @@ def when(s):
         try:
             d=f(s);return d if d.tzinfo else d.replace(tzinfo=B)
         except Exception:pass
-def temiz(k):return re.sub(r"[?&](utm_|at_|wt_|xtor|maca|cmp|traffic_source|ref=)[^#]*","",html.unescape(k).split("#")[0]).strip()
+url_anahtari=AG.url_anahtari
+def temiz(k):return AG.sunum_url(k)
 # RSS olmayan kaynaklar -> (tarih, baslik, url, ozet)
 def rg(b):
     d=D.now(B).replace(hour=0,minute=0,second=0,microsecond=0);m=re.search(r"(\d{1,2}) (\w+) (\d{4}) Tarihli ve (\d+) Sayılı",duz(b))
@@ -265,7 +262,7 @@ def arsivle(R):
             p=l.rstrip("\n").split("\t")
             if len(p)==7 and when(p[0]) and when(p[0])>NOW-(H(days=35) if p[4]=="K" and p[1] in("EKO","DE") else H(hours=72)):A.append((when(p[0]),*p[1:],""))
     S={}
-    for r in A+R:S[(r[6] or r[5]) if r[1]!="ILGI" else r[5]]=r
+    for r in A+R:S[(url_anahtari(r[6]) or r[5]) if r[1]!="ILGI" else r[5]]=r
     with open("arsiv.tsv","w",encoding="utf8") as f:
         for r in sorted(S.values(),key=lambda r:r[0]):
             if r[1] not in("ILGI","GIT"):f.write("\t".join((r[0].isoformat(),*r[1:7]))+"\n")
@@ -640,11 +637,13 @@ def sayfa(L):
     os.makedirs("sayfalar",exist_ok=True)
     def bir(u):
         try:b=get(u,25)
-        except Exception as e:return f"ACILAMADI {u} | {str(e)[:60]}"
+        except Exception as e:return f"ACILAMADI {u} | {AG.scrub_url_credentials(e)[:80]}"
         g=lambda p:(re.search(p,b) or [0,"-"])[1];a=g(r'"datePublished"\s*:\s*"([^"]+)');a=a if a!="-" else g(r'article:published_time"[^>]*content="([^"]+)');m=g(r'"dateModified"\s*:\s*"([^"]+)')
         t=duz(g(r"(?s)<title[^>]*>(.*?)</title>"));w=re.sub(r"(?s)<(script|style|nav|header|footer|aside|form|svg)\b.*?</\1>"," ",b)
         gov=max(re.findall(r"(?s)<article\b.*?</article>|<main\b.*?</main>",w),key=len,default="");v=duz(gov)
         if len(v)<600:v=duz(" ".join(x for x in re.findall(r"(?s)<(?:h1|h2|h3|p|li|td|th|dd|time)\b.*?</(?:h1|h2|h3|p|li|td|th|dd|time)>",w) if len(duz(x))>25 or re.match(r"<t|<h1|<dd",x)))
-        v+="\n--- sayfanin tamami ---\n"+duz(w)
+        if AG.duvar_mi(t,v):return f"DUVAR {u} | giris veya dogrulama kabugu | {t[:70]}"
+        tam=duz(w);on=AG.metin_kes(v,8000,mod="onizleme")
+        v=on+"\n--- sayfanin tamami ---\n"+AG.metin_kes(tam,200000,mod="kanit")
         open(sf(u),"w",encoding="utf8").write(f"{u}\n{t}\nyayin {a} | degisiklik {m} | alindi {NOW.isoformat()[:16]}\n{v}\n");return f"{sf(u)} | {a[:16]} | {len(v)} karakter | {t[:90]} | {u}"
     with T(8) as e:print("\n".join(e.map(bir,L)))
