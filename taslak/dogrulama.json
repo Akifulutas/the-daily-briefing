@@ -1,6 +1,6 @@
 {
-"imza": "317ff63a261cf958",
-"zaman": "2026-12-28T07:22",
+"imza": "cc0739727ac72cfe",
+"zaman": "2026-12-28T07:33",
 "sonuc": [
 [
 "serbia-election",
@@ -90,7 +90,13 @@
 "singapore-megaspeed",
 "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
 "YOK",
-"illegal transfer of 576 servers containing Nvidia chips valued at approximately $161.8m"
+"illegal transfer of 576 servers"
+],
+[
+"singapore-megaspeed",
+"https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+"VAR",
+"valued at approximately $161.8m"
 ],
 [
 "singapore-megaspeed",
@@ -191,8 +197,8 @@
 [
 "de-2027-consumer",
 "https://www.verbraucherzentrale.nrw/aenderungen2027",
-"YOK",
-"Ab 1. Januar 2027 können keine neuen Riester-Verträge"
+"VAR",
+"Ab dem 1. Januar 2027 können keine neuen Riester-Verträge"
 ],
 [
 "de-2027-consumer",
@@ -251,8 +257,14 @@
 [
 "db-2027-baustellen",
 "https://www.drweb.de/deutsche-bahn-28000-baustellen-2027/",
-"YOK",
-"brauchen rund 80 Minuten länger, die Arbeiten sollen Ende 2027"
+"VAR",
+"brauchen rund 80 Minuten länger"
+],
+[
+"db-2027-baustellen",
+"https://www.drweb.de/deutsche-bahn-28000-baustellen-2027/",
+"VAR",
+"die Arbeiten sollen Ende 2027 fertig sein"
 ],
 [
 "db-2027-baustellen",
@@ -305,8 +317,8 @@
 [
 "tr-credit-card-tiers",
 "https://www.sozcu.com.tr/kredi-kartinin-asgarisini-odeyenler-dikkat-4-gun-sonra-yeni-donem-basliyor-p394224",
-"YOK",
-"azami akdi faiz yüzde 4,08 olarak uygulanacak"
+"VAR",
+"azami akdi faiz yüzde 4,08, gecikme faizi"
 ],
 [
 "de-basiszinssatz-2027",
@@ -779,14 +791,32 @@
 [
 "anthropic-umber-finch",
 "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"VAR",
+"Anthropic has shut off an encrypted device-inspection test"
+],
+[
+"anthropic-umber-finch",
+"https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+"VAR",
+"executed 153 native system queries and generated an 8,291-byte, 136-field report"
+],
+[
+"anthropic-umber-finch",
+"https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+"VAR",
+"did not read user conversations, that Anthropic had disabled the test"
 ],
 [
 "china-draft-ai-law",
 "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"VAR",
+"six chapters and 81 articles, according to Xinhua"
+],
+[
+"china-draft-ai-law",
+"https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
+"VAR",
+"first reading on Monday, Dec. 28"
 ],
 [
 "mistral-vibe-breach",
@@ -803,14 +833,8 @@
 [
 "openai-bsd-preprint",
 "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-"VAR",
-"stronger form of the Birch and Swinnerton-Dyer conjecture"
-],
-[
-"openai-bsd-preprint",
-"https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-"VAR",
-"Both proposed proofs still need to be independently reviewed and verified"
+"ACILAMADI",
+"<urlopen error timed out>"
 ],
 [
 "minimax-55nm-chip",
@@ -841,12 +865,6 @@
 "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
 "VAR",
 "up to 7.86x comes from the project team's own evaluation"
-],
-[
-"nvidia-euv-capacity",
-"https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-"ESKI",
-"2026-12-22"
 ],
 [
 "nvidia-euv-capacity",
@@ -899,20 +917,8 @@
 [
 "ai-fake-citations",
 "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"analyzed 5.5 million papers from arXiv, bioRxiv"
-],
-[
-"ai-fake-citations",
-"https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"more than 100,000 appeared in 2025 alone"
-],
-[
-"ai-fake-citations",
-"https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-"VAR",
-"about 46 percent of fabricated references made it into the published"
+"ACILAMADI",
+"<urlopen error timed out>"
 ],
 [
 "asahi-linux-7-4",
@@ -1151,14 +1157,14 @@
 [
 "hafta-us-china-truce",
 "https://meridianintermediaries.com/insights/us-china-truce-10-january-affiliates-rule",
-"YOK",
-"truce now runs to the 10th of July 2027"
+"VAR",
+"US-China truce extended to 10 July 2027"
 ],
 [
 "hafta-us-china-truce",
 "https://meridianintermediaries.com/insights/us-china-truce-10-january-affiliates-rule",
-"YOK",
-"China's commerce ministry confirmed it on the 24th of December"
+"VAR",
+"Updated 24 December 2026"
 ],
 [
 "hafta-us-china-truce",
@@ -1235,8 +1241,8 @@
 [
 "ay-belgium-de-wever",
 "https://www.trtworld.com/article/665e74815a4f",
-"YOK",
-"delay the purchase of 11 additional F-35 fighter jets"
+"VAR",
+"delays the purchase of 11 additional F-35 fighter jets"
 ],
 [
 "ay-belgium-de-wever",
@@ -1465,6 +1471,12 @@
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
+],
+[
+"hn:51065904",
+"https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+"ACILAMADI",
+"<urlopen error timed out>"
 ],
 [
 "manset:kubadan-abdye-sert-tepki-kirli-siyaset-y",
