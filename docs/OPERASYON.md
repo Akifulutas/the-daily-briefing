@@ -113,6 +113,12 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | Düzeltmeye dönülmüş sayı yarıda kaldı | Sıraya konmuş son tam sayı yayımlanır; günlükte “siraya konmus son tam sayi” yazar. |
 | Üstte “kısa sayı” yazıyor | Ajan yetişmemiş. `sureler.tsv` sürelerine bak, A'yı 15 dakika öne al. |
 
+### Ek sayı ve inceleme raporu
+
+`python3 araclar/brifing.py basla A ek`, 08:00 ve 20:00 dışında bir sayı başlatır. `yayinla` beklemeden canlı sayfaya yazar; sıradaki olağan sayı bundan etkilenmez ve saatinde onun yerine geçer. Sıradaki sayıya 85 dakikadan az kaldıysa veya olağan bir sayı yazılıyorsa komut durur.
+
+`python3 araclar/brifing.py rapor`, inceleme paketini `raporlar` dalında `DİLİM/` klasörüne koyar: `rapor.md` (sayılar, denetim turları, kalan kaynak sorunları, ajanın notları), `icerik.json`, `kanit.tsv`, `dogrulama.json`, `denetim_gecmisi.txt`. Ajan notlarını önce `calisma/notlar.md` dosyasına yazar. Olağan sayıda da çalışır.
+
 Repoya yazmadan denemek için yalnız `topla` ve `uret` komutlarını kullan; `basla`, `kaydet`, `denetle` ve `yayinla` dallara yazabilir.
 
 Bütün hattı canlı dallara dokunmadan sınamak için (`araclar/` veya `sablon/` değişince çalıştır, birkaç saniye sürer):

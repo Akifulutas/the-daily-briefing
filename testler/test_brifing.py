@@ -112,6 +112,26 @@ class Hat(unittest.TestCase):
     def test_duzeltme_yarida_kalirsa_siradaki_tam_sayi_cikar(s):
         s.sirala(); sessiz(B.kaydet, "denetim"); c = s.yayin(); s.assertIn("tam sayi", c); s.assertNotIn("(ara)", s.uzak("log", "-1", "--format=%s", "gh-pages"))
 
+    def test_ek_sayi_siradaki_sayiyi_yakmaz(s):
+        with mock.patch.object(B, "simdi", saat("17:45")): _, c = sessiz(B.basla, "A", "ek")
+        s.assertIn("EK SAYI: en gec 18:45", c); s.assertEqual(json.loads(s.uzak("show", "taslak:taslak/durum.json"))["dilim"], f"{GUN}-ek1745")
+        I, K = sayi(); s.yaz(I, K)
+        with mock.patch.object(B, "simdi", saat("18:30")), mock.patch.object(B, "_sonuc", lambda I, K: N.dogrula(I, K)): _, c = sessiz(B.yayinla)
+        s.assertIn("YAYINLANDI", c); s.assertIn(f'content="{GUN}T18:30"', s.uzak("show", "gh-pages:index.html")); s.assertEqual(s.uzak("log", "-1", "--format=%s", "gh-pages").strip(), f"Ek sayi: {GUN}-ek1745 18:30")
+        with open("notlar.md", "w", encoding="utf8") as f: f.write("Deneme notu")
+        with mock.patch.object(B, "simdi", saat("18:31")): sessiz(B.rapor); _, c = sessiz(B.rapor)
+        r = s.uzak("show", f"raporlar:{GUN}-ek1745/rapor.md"); s.assertIn("Deneme notu", r); s.assertIn("0 hata", r); s.assertIn("Ek sayi", r)
+        s.assertNotIn("oku", s.uzak("ls-tree", "--name-only", "raporlar").split())
+        s.sirala(); s.assertFalse(os.path.exists("ek.txt")); s.assertIn("tam sayi", s.yayin()); s.assertIn(f'content="{GUN}T20:00"', s.uzak("show", "gh-pages:index.html"))       # olagan 20:00
+
+    def test_ek_sayi_olagan_taslagi_ezmez(s):
+        s.sirala(); once = s.uzak("rev-parse", "taslak")
+        with mock.patch.object(B, "simdi", saat("18:00")), s.assertRaises(SystemExit) as x: sessiz(B.basla, "A", "ek")
+        s.assertEqual(x.exception.code, 11); s.assertEqual(once, s.uzak("rev-parse", "taslak"))
+        os.remove("ek.txt")
+        with s.assertRaises(SystemExit) as x: sessiz(B.basla, "A", "ek")       # 19:00: vakit yok
+        s.assertEqual(x.exception.code, 12)
+
     def test_yarim_taslaktan_kisa_sayi(s):
         sessiz(B.basla, "A"); I, K = sayi(); I["haberler"][5]["tr"][0] = "Kurul bugün 987 yeni istasyon için ortak karar aldı."      # sayfada olmayan sayi
         I["haberler"][6]["tr"][0] = "Kurul bugün 654 yeni istasyon için ortak karar aldı."; I["haberler"][6]["hesap"] = ["654"]; s.yaz(I, K); sessiz(B.kaydet, "yazim")

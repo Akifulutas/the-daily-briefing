@@ -17,6 +17,10 @@ Günlük sayıyı hazırlayan ajan bu dosyayı okumaz; o yalnız `The-Daily-Brie
 | `main` | Sürüm 6.9, testleri geçiyor. **Taban bu olmalı.** |
 | `gelistirme/uygulama-00-13` | 13 görevlik büyük paket. Kendi 59 testi geçiyor ama **olduğu gibi birleştirilemez** (aşağıda 1). 6.9 ile dört dosyada çakışır: `brifing.py`, `denetim.py`, `topla.py`, `OPERASYON.md`. |
 
+## Sayı raporları
+
+`raporlar` dalında her incelenen sayının klasörü vardır (`DİLİM/rapor.md`). Yeni bir işe başlamadan son rapora bak: orada tekrar eden hata varsa bu listeye ekle.
+
 ## Sırayla yapılacaklar (`gelistirme/uygulama-00-13`)
 
 ### 1. Yayını durduran hata, önce bu

@@ -2,6 +2,8 @@
 """Gunluk brifing komutlari. Depo kokunden calistir:
 
   python3 araclar/brifing.py basla HESAP      sirayi al, veriyi getir (HESAP: A veya B)
+  python3 araclar/brifing.py basla HESAP ek   08:00 ve 20:00 disinda ek sayi: hemen yayinlanir, siradaki sayiya dokunmaz
+  python3 araclar/brifing.py rapor            inceleme paketini 'raporlar' dalina yazar (notlar: calisma/notlar.md)
   python3 araclar/brifing.py sayfa URL ...    makale metnini kaydet (ag varsa)
   python3 araclar/brifing.py oku URL ...      sayfa + metni ekrana yaz: ac, oku, kaniti kopyala
   python3 araclar/brifing.py taze [SAAT]      hazir veriden sonra cikan basliklar (ag varsa)
@@ -29,6 +31,7 @@ TASLAK = ("icerik.json", "kanit.tsv", "durum.json", "hazir.html")
 SURE = 20            # dakika: bu kadar kayit gelmezse sira devredilir
 SAAT = {"sabah": 8, "aksam": 20}   # yayin saatleri, Europe/Berlin
 ERKEN = 120          # dakika: yayina bundan cok varsa baslama (gunduz denemesi aksam sayisini yakmasin)
+EK_PAY = 65          # dakika: ek sayi siradaki sayinin ajanindan (yayindan 60 dk once) once bitmeli
 PAY = 45             # saniye: GitHub Pages derlemesi icin saatten bu kadar once yaz
 HAZIRLIK = 300       # saniye: GitHub piyasa verisini saatten bu kadar once tazelemeye baslar
 ARA_EN_AZ = 10       # yarim taslaktan kisa sayi cikmasi icin gereken dogrulanmis madde
@@ -41,8 +44,18 @@ def git(*a, cwd=None, sus=False):
 
 
 def simdi(): return datetime.now(T.B)
-def dilim(t=None): t = t or simdi(); return f"{t.date()}-{'sabah' if t.hour < 14 else 'aksam'}"
-def hedef(): return simdi().replace(hour=SAAT[dilim().rsplit("-", 1)[1]], minute=0, second=0, microsecond=0)
+def _ek():
+    """Ek sayinin kimligi (2026-12-28-ek1745) veya bos. 'basla HESAP ek' yazar, olagan 'basla' siler."""
+    try:
+        with open(os.path.join(CAL, "ek.txt")) as f: return f.read().strip()
+    except OSError: return ""
+def _siradaki(): t = simdi(); return min(x for g in (0, 1) for s in SAAT.values() if (x := (t + timedelta(days=g)).replace(hour=s, minute=0, second=0, microsecond=0)) > t)
+def dilim(t=None):
+    if t is None and _ek(): return _ek()
+    t = t or simdi(); return f"{t.date()}-{'sabah' if t.hour < 14 else 'aksam'}"
+def hedef():
+    if e := _ek(): b = datetime.strptime(e, "%Y-%m-%d-ek%H%M").replace(tzinfo=T.B); return min(b + timedelta(minutes=60), _siradaki() - timedelta(minutes=EK_PAY))
+    return simdi().replace(hour=SAAT[dilim().rsplit("-", 1)[1]], minute=0, second=0, microsecond=0)
 def kalan(): return (hedef() - simdi()).total_seconds()      # saniye; eksi ise saat gecmis
 
 
@@ -66,7 +79,8 @@ def goster(ad, yol): return subprocess.run(["git", "show", f"origin/{ad}:{yol}"]
 
 def yayinlandi(ara=False):
     """Bu dilimde gh-pages'e giden tam sayi. Commit basligi: Briefing: YYYY-AA-GG SS:DD Europe/Berlin
-    "(ara)" ile biten kisa sayidir; tam sayi onun yerine gecebilir."""
+    "(ara)" ile biten kisa sayidir; tam sayi onun yerine gecebilir. Ek sayinin basligi "Ek sayi: KIMLIK SS:DD" olur ve olagan dilimi doldurmaz."""
+    if e := _ek(): return next((s for s in (git("log", "origin/gh-pages", "-40", "--format=%s", sus=True) or "").splitlines() if s.startswith(f"Ek sayi: {e} ")), None)
     for s in (git("log", "origin/gh-pages", "-40", "--format=%s", sus=True) or "").splitlines():
         m = re.search(r"(\d{4}-\d\d-\d\d)[ _-](\d\d):?(\d\d)", s)
         if m and (ara or not s.endswith("(ara)")) and dilim(datetime.fromisoformat(f"{m[1]}T{m[2]}:{m[3]}")) == dilim(): return s
@@ -94,6 +108,7 @@ def gonder(ileti):
         d = durum()
         if d.get("oturum") != ben["oturum"] and (mesgul(d) or d.get("dilim") == ben["dilim"] and d.get("asama") in ("hazir", "bitti")):
             print(f"DUR: bu dilim hesap {d['hesap']} tarafinda ({d['asama']}, {_yas(d):.0f} dk once). Calismayi birak."); sys.exit(11)
+        if _ek() and d.get("oturum") != ben["oturum"] and _olagan_is(d): print(f"DUR: {d['dilim']} sayisi hazirlaniyor veya sirada; ek sayi onun taslagini ezemez. Ek sayiyi birak, 'rapor' calistir."); sys.exit(11)
         git("worktree", "remove", "--force", ag, sus=True); shutil.rmtree(ag, ignore_errors=True); git("worktree", "prune")
         git("worktree", "add", "-q", "--force", "--detach", ag, "origin/taslak" if dal("taslak") else "origin/main")
         os.makedirs(f"{ag}/taslak", exist_ok=True)
@@ -114,6 +129,12 @@ def gonder(ileti):
     print("TASLAK YAZILAMADI:", r.stderr.strip()[:300]); return False
 
 
+def _olagan_is(d):
+    """Taslakta 08:00/20:00 sayisi yaziliyor veya yayin saatini bekliyor mu?"""
+    if "-ek" in d.get("dilim", "-ek"): return False
+    return _yas(d) < SURE if d.get("asama") not in ("hazir", "bitti") else d["asama"] == "hazir" and d["dilim"] == dilim(simdi()) and simdi().hour < SAAT[d["dilim"].rsplit("-", 1)[1]]
+
+
 def _yas(d):
     try: return (simdi() - datetime.fromisoformat(d["zaman"]).replace(tzinfo=T.B)).total_seconds() / 60
     except Exception: return 1e9
@@ -121,6 +142,12 @@ def _yas(d):
 
 # ---------------------------------------------------------------- komutlar
 def basla(hesap="A", erken=""):
+    if erken == "ek":
+        k = (_siradaki() - simdi()).total_seconds() / 60
+        if _ek()[:10] != str(simdi().date()):
+            if k < EK_PAY + 20: print(f"ERKEN: siradaki sayi {_siradaki():%H:%M}'de, ek sayi icin vakit kalmadi. Dur."); sys.exit(12)
+            open("ek.txt", "w").write(f"{simdi():%Y-%m-%d-ek%H%M}")
+    elif os.path.exists("ek.txt"): os.remove("ek.txt")
     depo(); y = yayinlandi(); k = kalan() / 60
     if y: print(f"YAYIN VAR: {y}\nBu dilim tamam. Hicbir sey yapma, dur."); sys.exit(10)
     d = durum(); ayni = d.get("dilim") == dilim()
@@ -129,11 +156,11 @@ def basla(hesap="A", erken=""):
         open("hazir.html", "wb").write(goster("taslak", "taslak/hazir.html")); _bas("hazir.html", d["saat"])     # GitHub isi calismadiysa: arastirma gerekmez
         print("HAZIR SAYI YAYINLANDI: GitHub isi gecikmisti. Baska bir sey yapma, dur."); sys.exit(10)
     if mesgul(d): print(f"CALISIYOR: hesap {d['hesap']}, asama '{d['asama']}', son kayit {_yas(d):.0f} dk once. {SURE} dk kayit gelmezse sonraki kontrolde devralinir. Simdi dur."); sys.exit(11)
-    if k > ERKEN and erken != "erken": print(f"ERKEN: yayin {hedef():%H:%M}'de, {k:.0f} dk var. Dur. (Bilerek erken baslatmak icin: basla {hesap} erken)"); sys.exit(12)
+    if k > ERKEN and erken not in ("erken", "ek"): print(f"ERKEN: yayin {hedef():%H:%M}'de, {k:.0f} dk var. Dur. (Bilerek erken baslatmak icin: basla {hesap} erken)"); sys.exit(12)
     # her sayi bagimsiz: onceki dilimin dosyalari silinir
     if not os.path.exists("dilim.txt") or open("dilim.txt").read() != dilim():
         for f in glob.glob("*"):
-            if f != "depo": shutil.rmtree(f) if os.path.isdir(f) else os.remove(f)
+            if f not in ("depo", "ek.txt"): shutil.rmtree(f) if os.path.isdir(f) else os.remove(f)
         open("dilim.txt", "w").write(dilim())
     devam = False
     if ayni:
@@ -152,7 +179,8 @@ def basla(hesap="A", erken=""):
         print(f"VERI DALI: {s:.1f} saat once toplandi" + (" << ESKI: Actions sekmesine bak; son saatleri arama araciyla tamamla" if s > 3 else "") + "\n"); print(open("topla_out.txt", encoding="utf8").read())
     else: print("VERI YOK: veri dali henuz olusmamis. GitHub > Actions > 'Haber verisi topla' bir kez calistirilmali. Akislari sayfa acma araciyla tara."); sys.exit(3)
     print(("DEVAM: diger hesabin taslagi geldi (asama: %s). icerik.json ve kanit.tsv hazir; eksik kalan yerden surdur." % d["asama"]) if devam else "BASLA: yeni sayi. calisma/ icinde icerik.json ve kanit.tsv yaz.")
-    print(f"YAYIN SAATI {hedef():%H:%M}, {k:.0f} dk var. 'yayinla' en gec {hedef() - timedelta(minutes=10):%H:%M}'de calissin." if k > 15 else "SAAT DAR VEYA GECTI: once kriz, hayat, bolgeler ve ai; hazir olunca hemen 'yayinla'.")
+    if _ek(): print(f"EK SAYI: en gec {hedef():%H:%M}'de 'yayinla' calissin; komut beklemez, hemen yayimlar. {_siradaki():%H:%M} sayisi ayrica cikar. Bitince 'rapor' calistir.")
+    else: print(f"YAYIN SAATI {hedef():%H:%M}, {k:.0f} dk var. 'yayinla' en gec {hedef() - timedelta(minutes=10):%H:%M}'de calissin." if k > 15 else "SAAT DAR VEYA GECTI: once kriz, hayat, bolgeler ve ai; hazir olunca hemen 'yayinla'.")
 
 
     _bekci_ac()
@@ -264,6 +292,7 @@ def denetle(sessiz=False):
         try: S.uret(I, P, "00:00")
         except Exception as x: E.append(f"HATA sayfa kurulamiyor: {type(x).__name__} {x}")
     sira = {"HATA": 0, "UYARI": 1, "BILGI": 2}; E.sort(key=lambda x: sira[x.split()[0]]); h = sum(x.startswith("HATA") for x in E)
+    with open("denetim_gecmisi.txt", "a", encoding="utf8") as f: f.write(f"## {simdi():%Y-%m-%d %H:%M} | {h} hata | {oz}\n" + "\n".join(E) + "\n\n")
     print("\n".join(E) or "TEMIZ"); print(f"\n{oz}\n{h} hata, {sum(x.startswith('UYARI') for x in E)} uyari | {_sure()}"); return h
 
 
@@ -281,7 +310,7 @@ def _bas(html, saat, ara=False, yeniden=False):
         git("worktree", "remove", "--force", ag, sus=True); shutil.rmtree(ag, ignore_errors=True); git("worktree", "prune")
         git("worktree", "add", "-q", "--force", "--detach", ag, "origin/gh-pages"); os.makedirs(f"{ag}/archive", exist_ok=True)
         shutil.copy(html, f"{ag}/index.html"); ara or shutil.copy(html, f"{ag}/archive/{ad}"); open(f"{ag}/.nojekyll", "a").close()
-        git("add", "-A", ".", cwd=ag); git("commit", "-q", "-m", f"Briefing: {ad[9:19]} {saat} Europe/Berlin{' (ara)' if ara else ''}", cwd=ag)
+        git("add", "-A", ".", cwd=ag); git("commit", "-q", "-m", f"Ek sayi: {_ek()} {saat}" if _ek() else f"Briefing: {ad[9:19]} {saat} Europe/Berlin{' (ara)' if ara else ''}", cwd=ag)
         r = subprocess.run(["git", "push", "-q", "origin", "HEAD:refs/heads/gh-pages"], cwd=ag, capture_output=True, text=True)
         if not r.returncode: return ad
         time.sleep(3)
@@ -292,7 +321,8 @@ def yayinla():
     if denetle(): raise SystemExit("YAYINLANMADI: once hatalari duzelt.")
     y = yayinlandi(); h = N.oku("durum.json", {}).get("hesap", "A")
     if y: print("YAYIN VAR:", y, "- ikinci kez yayinlanmadi."); sys.exit(10)
-    if kalan() > 90:
+    if _ek() and (_siradaki() - simdi()).total_seconds() < 600: raise SystemExit("YAYINLANMADI: siradaki sayiya 10 dakikadan az kaldi, ek sayi onun onune gecmesin. 'rapor' calistir.")
+    if kalan() > 90 and not _ek():
         saat = f"{hedef():%H:%M}"; ad, _ = uret(saat); shutil.copy(ad, "hazir.html"); yaz_durum(h, "hazir", saat=saat)
         if gonder(f"Hazir: {dilim()} {saat}"): print(f"HAZIR: sayi sirada. GitHub {saat}'de yayina alacak. Bekleme, raporu yaz ve bitir." + (f"\nAMA {kalan() / 60:.0f} dk var: yukarida eksik gorunen bolum varsa simdi tamamla ve 'yayinla' komutunu yeniden calistir; siradaki sayinin yerine gecer." if kalan() > 480 else "")); return
         print("SIRAYA KONAMADI, hemen yayinlaniyor.")
@@ -309,6 +339,36 @@ def guncelle():
     if denetle(): raise SystemExit("GUNCELLENMEDI: once hatalari duzelt.")
     saat = re.search(r"\d\d:\d\d", y)[0]; ad, _ = uret(saat)
     if _bas(ad, saat, yeniden=True): yaz_durum(N.oku("durum.json", {}).get("hesap", "A"), "bitti", saat=saat); gonder(f"Taslak: {dilim()} guncellendi"); print(f"GUNCELLENDI: {ad}")
+
+
+def rapor():
+    """Inceleme paketi: 'raporlar' dalinda DILIM/ klasoru. Canli dallara dokunmaz; ayni dilimde yeniden calisirsa ustune yazar."""
+    depo(); I, K = N.oku("icerik.json"), N.kanitlar(); d = N.oku("durum.json", {})
+    if not I: raise SystemExit("icerik.json yok")
+    H_ = I["haberler"] + N.ek_haber(I); son = json.loads(goster("taslak", "taslak/dogrulama.json") or b"{}"); eslesti = son.get("imza") == N.imza(I, K); R = son.get("sonuc", []) if eslesti else []
+    say = lambda L: ", ".join(f"{a} {n}" for a, n in sorted(((a, L.count(a)) for a in set(L)), key=lambda x: -x[1])) or "yok"
+    not_ = open("notlar.md", encoding="utf8").read().strip() if os.path.exists("notlar.md") else "Ajan not yazmadi."
+    gec = open("denetim_gecmisi.txt", encoding="utf8").read() if os.path.exists("denetim_gecmisi.txt") else ""; tur = [x for x in gec.splitlines() if x.startswith("## ")]
+    m = [f"# {dilim()} inceleme raporu", "", f"- Rapor saati: {simdi():%Y-%m-%d %H:%M}, baslama: {d.get('bas', '-')}, hesap: {d.get('hesap', '-')}, asama: {d.get('asama', '-')}", f"- Kod: {git('rev-parse', '--short', 'HEAD', cwd=KOK, sus=True) or 'bilinmiyor'}", f"- Yayin: {yayinlandi() or 'YAYINLANMADI'}",
+         f"- Madde: {len(H_)}, gorsel: {sum(len(S.gorseller(h)) for h in H_)}, kaynak alani: {len({N._alan(u) for h in H_ for _, u in h['kaynak']})}", f"- Bolumler: {say([h['bolum'] for h in H_])}",
+         f"- GitHub dogrulamasi: {say([x[2] for x in R]) if eslesti else 'SONUC YOK: son metin icin dogrulama gelmedi'}", "", "## Denetim turlari", ""] + [f"- {x[3:]}" for x in tur] + ["", "## Kalan kaynak sorunlari", ""]
+    m += [f"- {x[2]} `{x[0]}` {x[3]} {x[1]}".rstrip() for x in R if x[2] != "VAR"] or ["Yok." if eslesti else "Bilinmiyor: dogrulama sonucu yok."]; m += ["", "## Ajanin notlari", "", not_, ""]
+    ag = os.path.join(CAL, "agac-rapor")
+    for deneme in range(3):
+        depo(); git("worktree", "remove", "--force", ag, sus=True); shutil.rmtree(ag, ignore_errors=True); git("worktree", "prune")
+        if dal("raporlar"): git("worktree", "add", "-q", "--force", "--detach", ag, "origin/raporlar")
+        else: git("branch", "-D", "ilk-rapor", sus=True); git("worktree", "add", "-q", "--orphan", "-b", "ilk-rapor", ag)
+        k = f"{ag}/{dilim()}"; os.makedirs(k, exist_ok=True)
+        with open(f"{k}/rapor.md", "w", encoding="utf8") as f: f.write("\n".join(m))
+        for f in ("icerik.json", "kanit.tsv", "denetim_gecmisi.txt"):
+            if os.path.exists(f): shutil.copy(f, k)
+        if eslesti:
+            with open(f"{k}/dogrulama.json", "w", encoding="utf8") as f: json.dump(son, f, ensure_ascii=False, indent=0)
+        git("add", "-A", ".", cwd=ag); git("commit", "-q", "--allow-empty", "-m", f"Rapor: {dilim()}", cwd=ag)
+        r = subprocess.run(["git", "push", "-q", "origin", "HEAD:refs/heads/raporlar"], cwd=ag, capture_output=True, text=True)
+        if not r.returncode: print("\n".join(m)); print(f"RAPOR YAZILDI: 'raporlar' dali, {dilim()}/rapor.md"); return
+        time.sleep(2)
+    raise SystemExit("RAPOR YAZILAMADI: " + r.stderr.strip()[:300])
 
 
 def canli(sayi):
@@ -472,7 +532,7 @@ def galeri():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if not a or a[0] not in ("basla", "sayfa", "oku", "taze", "kanit", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli"): print(__doc__); sys.exit(2)
+    if not a or a[0] not in ("basla", "sayfa", "oku", "taze", "kanit", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli", "rapor"): print(__doc__); sys.exit(2)
     os.makedirs(CAL, exist_ok=True); os.chdir(CAL); k = a[0]
     if k == "sayfa": T.sayfa(a[1:])
     elif k == "oku": T.oku(a[1:])
@@ -481,6 +541,6 @@ if __name__ == "__main__":
     elif k == "topla": T.calistir()
     elif k == "denetle":
         with kilit(): sys.exit(1 if denetle() else 0)
-    elif k in ("basla", "kaydet", "yayinla", "guncelle"):
+    elif k in ("basla", "kaydet", "yayinla", "guncelle", "rapor"):
         with kilit(): globals()[k](*a[1:3])
     else: globals()[k](*(a[1:] if k == "ornek" else a[1:3]))
