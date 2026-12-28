@@ -112,7 +112,7 @@ def dogrula(I, K, yerel=False):
                 eksik = True; O.append((n, u, "OLU" if re.search(r"HTTP Error (404|410)", t) else "ACILAMADI", t)); continue
             tum += " " + m; met = " ".join(sum((h[x] for x in S.DILLER), []))
             if t and not any(a == u and duz(i) in duz(m) for a, i in K[n]) and len(T.kok(t + " " + unquote(u).replace("-", " ")) & T.kok(met)) < 2 and len(T.kok(m) & T.kok(met)) < 8: O.append((n, u, "ILGISIZ", t[:80]))
-            if d and h["bolum"] not in ("ay", "ekran", "github", "takvim", "radar") and d < T.NOW - timedelta(days=9 if h["bolum"] == "hafta" else 4): O.append((n, u, "ESKI", str(d.date())))
+            if d and h["bolum"] not in ("ay", "ekran", "github", "takvim", "radar", "eylem", "kariyer", "aachen", "firsat") and d < T.NOW - timedelta(days=9 if h["bolum"] == "hafta" else 4): O.append((n, u, "ESKI", str(d.date())))
         for u, i in K[n]:
             m = P[u][0]
             if m is not None: O.append((n, u, "VAR" if duz(i) in duz(m) else "YOK", i))
@@ -192,9 +192,10 @@ def denetle(I, P, K, D=None, olaylar=None):
             if any(duz(" ".join(w[x:x + 9])) in duz(hepsi) for x in range(len(w) - 8)): e(f"HATA {n}: metin kaynakla 9+ sozcuk ayni (kopya veya geriye donuk kanit)")
         if b == "ekran" and h.get("rozet") not in ("film", "dizi"): e(f"HATA {n}: ekran maddesinde rozet 'film' veya 'dizi' olmali (film solda, dizi sagda durur)")
         # tarihli bolumler
-        if b in ("takvim", "hafta", "ay"):
+        if b in ("takvim", "hafta", "ay", "eylem"):
             t = date.fromisoformat(h["tarih"]); son = date.fromisoformat(h.get("bitis", h["tarih"]))
             if b == "takvim" and not (son >= gun and t <= gun + timedelta(days=8)): e(f"HATA {n}: takvim tarihi pencere disinda: {t}")
+            if b == "eylem" and not gun <= t <= gun + timedelta(days=31): e(f"HATA {n}: eylem tarihi son gundur, bugun ile 31 gun sonrasi arasinda olmali: {t}")
             if b == "hafta" and not gun - timedelta(days=7) <= t <= gun: e(f"HATA {n}: son 7 gun disinda: {t}")
             if b == "ay" and not gun - timedelta(days=31) <= t <= gun: e(f"HATA {n}: son 30 gun disinda: {t}")
         # gorsel
@@ -226,7 +227,7 @@ def denetle(I, P, K, D=None, olaylar=None):
     say = defaultdict(int)
     for h in L: say[h["bolum"]] += 1
     say["dunya ve avrupa"] = say["dunya"] + say["avrupa"]      # bolumlerin buyuklugu gunun yogunluguna gore degisir; yalniz belirgin bosluk uyarilir
-    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 6)):
+    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 6), ("eylem", 3), ("degisen", 3), ("aachen", 2), ("kariyer", 2), ("firsat", 1)):
         if say[b] < az: e(f"UYARI '{b}' icin {say[b]} madde var, olagan en az {az}; o gun gercekten azsa sorun degil")
     ek = [h.get("rozet") for h in L if h["bolum"] == "ekran"]; son = (P or {}).get("ekran_son") or {}
     if not ek and son.get("tarih", "") >= str(gun - timedelta(days=2)): e(f"BILGI ekran: {son['tarih']} listesi yeniden gosterilecek; vakit varsa 'iskelet ekran' ile yenile")

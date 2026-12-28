@@ -1,4 +1,4 @@
-# Sistem Mimarisi ve Sıfırdan Yeniden Kurulum Rehberi (v6.9)
+# Sistem Mimarisi ve Sıfırdan Yeniden Kurulum Rehberi (v7.0)
 
 Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, dosya ve dal haritasını, veri şemalarını, algoritmalarını, GitHub dışındaki zamanlanmış görev ayarlarını ve sıfırdan yeniden kurulum adımlarını tek yerde toplar. Amaç: **yalnız bu GitHub reposu verilen bir yapay zekâ veya geliştirici**, hiçbir gizli varsayıma gerek kalmadan tüm sistemi eksiksiz anlayıp yeniden kurabilsin.
 
@@ -83,7 +83,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 .
 ├── AGENTS.md                     # Bu repoyu açan her ajan için kısa giriş kuralı
 ├── README.md                     # Genel tanıtım, diyagram, saat tablosu
-├── The-Daily-Briefing.md         # v6.9 günlük yayın ve editöryel üretim talimatı
+├── The-Daily-Briefing.md         # v7.0 günlük yayın ve editöryel üretim talimatı
 ├── .gitignore                    # calisma/, __pycache__/, *.pyc
 ├── .github/workflows/
 │   ├── topla.yml                 # Saatte bir (17 * * * *) + main/taslak tetikli toplayıcı
@@ -512,6 +512,10 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 9. **Açık sayfa,** aynı saatli tam sayı kısa sayının yerine geçince kendini yeniler.
 
 Yeni komutlar: `oku` (sayfayı açar, metni ekrana yazar), `kanit` (kanıtı kaydedilmiş sayfalarda anında arar), `taze` (hazır veriden sonra çıkan başlıklar). `test.yml` kod değişince testleri çalıştırır, hiçbir dala yazmaz. TV rehberi, çekiliş ve burç başlıkları (`SERVIS`) her masada elenir. GitHub'ın açamadığı siteler `denetim.ACILMAZ` listesindedir. Sıradaki işler: [`DEVAM.md`](DEVAM.md).
+
+### 9.4 Sürüm 7.0: beş yeni bölüm
+
+`BOLUM` içindeki sıraya göre: `eylem` (sayfanın ilk haber bölümü; `tarih` = son gün, tarih sırasında, en çok 31 gün ileri), `degisen`, Almanya'dan sonra `aachen` ve `kariyer`, filmlerden önce `firsat`. Boş bölüm görünmez, Basic'te her birinden en çok üç madde kalır. `basla`, taslağı ezmeden önce önceki sayının büyük haberlerini `onceki.json` dosyasına alır; dosya taslakla birlikte devralan hesaba geçer ve `iskelet degisen` onu listeler. Bu liste kanıt sayılmaz.
 
 ---
 

@@ -11,7 +11,7 @@
   python3 araclar/brifing.py kaydet ASAMA     taslagi GitHub'a yaz: yedek + devir + kaynak dogrulamasi
   python3 araclar/brifing.py denetle          yapi, kapsama, kanit ve gorsel denetimi
   python3 araclar/brifing.py uret             HTML'yi yerelde uret (yayinlamaz)
-  python3 araclar/brifing.py iskelet BOLUM    hazir kalip: github, ekran, kisa
+  python3 araclar/brifing.py iskelet BOLUM    hazir kalip: github, ekran, kisa; onceki sayinin buyuk haberleri: degisen
   python3 araclar/brifing.py guncelle         yayindaki sayiyi ayni saatle duzelt
   python3 araclar/brifing.py yayinla          denetle + uret; saat gelmediyse siraya koy, geldiyse hemen yayinla
 
@@ -27,7 +27,7 @@ import denetim as N
 
 CAL = os.environ.get("BRIFING_CALISMA", os.path.join(KOK, "calisma"))
 DEPO = os.path.join(CAL, "depo")
-TASLAK = ("icerik.json", "kanit.tsv", "durum.json", "hazir.html")
+TASLAK = ("icerik.json", "kanit.tsv", "durum.json", "hazir.html", "onceki.json")
 SURE = 20            # dakika: bu kadar kayit gelmezse sira devredilir
 SAAT = {"sabah": 8, "aksam": 20}   # yayin saatleri, Europe/Berlin
 ERKEN = 120          # dakika: yayina bundan cok varsa baslama (gunduz denemesi aksam sayisini yakmasin)
@@ -164,9 +164,10 @@ def basla(hesap="A", erken=""):
         open("dilim.txt", "w").write(dilim())
     devam = False
     if ayni:
-        for f in ("icerik.json", "kanit.tsv"):
+        for f in ("icerik.json", "kanit.tsv", "onceki.json"):
             b = goster("taslak", "taslak/" + f)
-            if b: open(f, "wb").write(b); devam = True
+            if b: open(f, "wb").write(b); devam = devam or f != "onceki.json"
+    else: _onceki_yaz()
     yaz_durum(hesap, d["asama"] if devam else "basladi", yeni=True)
     if not gonder(f"Taslak: {dilim()} hesap {hesap} {'devraldi' if devam else 'basladi'}"): print("UYARI: kilit yazilamadi; yazma izni var mi? Devir ve kaynak dogrulamasi calismaz.")
     if T.ag(): print("AG ACIK: akislar burada toplaniyor.\n"); _yerel()
@@ -184,6 +185,15 @@ def basla(hesap="A", erken=""):
 
 
     _bekci_ac()
+
+
+def _onceki_yaz():
+    """'Dunden bugune' bolumu icin onceki sayinin buyuk haberleri. Kayit taslagi ezmeden once alinir, devralan hesaba da gecer."""
+    try:
+        I = json.loads(goster("taslak", "taslak/icerik.json")); ust = {o["haber"] for o in I.get("ozet", [])}
+        L = [dict(id=h["id"], metin=" ".join(h["tr"]), kaynak=[u for _, u in h["kaynak"]]) for h in sorted(I["haberler"], key=lambda h: (h["bolum"] != "kriz", h["id"] not in ust)) if h["bolum"] in ("kriz", "degisen") or h["id"] in ust or h.get("onem") == 1 and h["bolum"] in ("hayat", *S.SIRA_ULKE)][:10]
+        with open("onceki.json", "w", encoding="utf8") as f: json.dump(dict(tarih=I["tarih"], haberler=L), f, ensure_ascii=False)
+    except (ValueError, KeyError, TypeError, AttributeError): pass
 
 
 def _veri_bekle(yas=40, en_cok=5):
@@ -518,7 +528,13 @@ def iskelet(bolum="", adet="0"):
         for _, R in S.mansetler(I, P):
             for o in R: print(f"\n# [{o['yayin']} yayin] {o['baslik'][:120]}\n{json.dumps(dict(url=o['adres'], yer='turkiye | almanya | avrupa | dunya', tr='YAZ', de='YAZ', en='YAZ'), ensure_ascii=False)}")
         return
-    else: print("Kullanim: iskelet github | iskelet ekran | iskelet kisa"); return
+    elif bolum == "degisen":
+        O = N.oku("onceki.json", {})
+        if not O.get("haberler"): print("Onceki sayinin listesi yok; 'degisen' bolumunu bos birak."); return
+        print(f"# {O['tarih']} sayisinin buyuk haberleri. Yalniz KONU listesidir, kanit degildir: her biri icin bugun cikan yeni sayfayi bul, yeni gelisme yoksa atla. Ayni olay bugun kriz veya ulke haberi ise buraya yazma.")
+        for h in O["haberler"]: print(f"\n- {h['id']}: {h['metin'][:260]}")
+        return
+    else: print("Kullanim: iskelet github | iskelet ekran | iskelet kisa | iskelet degisen"); return
     for konu, h, kn in L: print(f"\n# {konu[:260]}\n{json.dumps(h, ensure_ascii=False)}\nkanit.tsv: {h['id']}\t{h['kaynak'][0][1]}\t{kn}")
     if not L: print("Liste yok: sayfayi arama veya sayfa acma araciyla bul.")
 

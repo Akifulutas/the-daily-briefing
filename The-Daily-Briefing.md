@@ -1,4 +1,4 @@
-# The Daily Briefing · 6.9
+# The Daily Briefing · 7.0
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -12,7 +12,7 @@ Sayı **tam 08:00 ve 20:00'de** yayına girer. Bunu GitHub yapar; sen sayıyı e
    - `YAYIN VAR`, `HAZIR`, `CALISIYOR`, `ERKEN`: yapılacak iş yok. Hemen bitir, başka hiçbir şey okuma ve yazma.
    - `BASLA`: yeni sayı hazırla. `DEVAM`: `calisma/` içindeki taslaktan sürdür, baştan başlama ve yazılmış maddeyi yeniden araştırma.
 2. Topla ve seç: aşağıdaki okuma sırası.
-3. Her haberin sayfasını aç, `kanit.tsv` satırını yaz, sonra haberi `icerik.json` içine yaz. **Önem sırasıyla yaz:** `kriz`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`, `ai`, sonra diğerleri. Beş on haberde bir dosyaya işle; dosya iki dakikada bir kendiliğinden yedeklenir, `kaydet` çalıştırman gerekmez. Dosya her kayıtta geçerli JSON olsun.
+3. Her haberin sayfasını aç, `kanit.tsv` satırını yaz, sonra haberi `icerik.json` içine yaz. **Önem sırasıyla yaz:** `kriz`, `eylem`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`, `ai`, sonra diğerleri. Beş on haberde bir dosyaya işle; dosya iki dakikada bir kendiliğinden yedeklenir, `kaydet` çalıştırman gerekmez. Dosya her kayıtta geçerli JSON olsun.
    Kotan biterse bir şey yapman gerekmez: diğer hesap 20 dakika kayıt görmezse kaldığın yerden sürdürür. Saat gelir de sayı bitmemişse GitHub yalnız doğrulanmış maddelerle kısa sayı yayımlar, tam sayı bitince onun yerine geçer.
    Ağın açıksa sayfayı `python3 araclar/brifing.py oku ADRES1 ADRES2 …` ile aç: metin ekrana gelir, kanıt ifadesini oradan kopyala. Her on haberde bir `python3 araclar/brifing.py kanit` çalıştır: kaydedilmiş sayfalarda bulunmayan ifade ve sayıları GitHub'ı beklemeden gösterir.
 4. `python3 araclar/brifing.py denetle`. GitHub, yazdığın her kaynağı ayrıca açar ve kanıt ifadesini, metindeki ve grafikteki sayıları sayfada arar. Bütün HATA satırlarını düzelt ve yeniden çalıştır. UYARI satırlarını tek tek değerlendir. Denetimi geçmek için kaynağı değil haberi düzelt.
@@ -26,10 +26,11 @@ Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldek
 | Dakika | İş |
 | --- | --- |
 | 0–8 | Dosyaları oku, 60 olaya karar ver, açılacak sayfaları listele. |
-| 8–25 | `kriz`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`. Sayfaları 6–10'lu gruplar hâlinde aç. |
+| 8–25 | `kriz`, `eylem`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`. Sayfaları 6–10'lu gruplar hâlinde aç. |
 | 25 | **İlk `denetle`.** Yarım sayıda da çalışır; hatayı erken görürsen yalnız o maddeyi düzeltirsin. |
-| 25–38 | `ai`, `lab`, `teknoloji`, `hn`, `radar`, `hafta`, `ay`, `takvim`. |
-| 38–45 | `iskelet github`, `iskelet ekran`, `iskelet kisa`: kalıp dolu gelir, yalnız cümleleri yaz. |
+| 25–36 | `ai`, `lab`, `teknoloji`, `hn`, `radar`, `hafta`, `ay`, `takvim`. |
+| 36–40 | `iskelet degisen`, `degisen`, `aachen`, `kariyer`, `firsat`. Vakit yoksa her birine 1–2 madde. |
+| 40–45 | `iskelet github`, `iskelet ekran`, `iskelet kisa`: kalıp dolu gelir, yalnız cümleleri yaz. |
 | 45–50 | `denetle`, düzelt, `yayinla`. |
 
 Geç başladıysan aynı sırayla ilerle ve adetleri azalt; `github` ve `ekran` yine de yazılır, çünkü kalıpları hazırdır ve birkaç dakika sürer.
@@ -38,7 +39,7 @@ Emeğin yaklaşık yarısını taramaya ve sayfa açmaya, üçte birini senteze 
 
 ## Her sayı tek başına tamdır
 
-Önceki sayıları, arşivi veya canlı sayfayı okuma ve onlardan hiçbir metin, sayı ya da bağlantı alma. Bir olay dün de verilmiş olabilir; bugün hâlâ önemliyse son durumuyla yeniden yaz. Yalnız bu sayıyı okuyan biri şu üç soruyu yanıtlayabilmeli:
+Tek istisna `degisen` bölümüdür: `iskelet degisen` önceki sayının konularını listeler, sen her konunun bugünkü sayfasını açıp yeni gelişmeyi yazarsın. Bunun dışında önceki sayıları, arşivi veya canlı sayfayı okuma ve onlardan hiçbir metin, sayı ya da bağlantı alma. Bir olay dün de verilmiş olabilir; bugün hâlâ önemliyse son durumuyla yeniden yaz. Yalnız bu sayıyı okuyan biri şu üç soruyu yanıtlayabilmeli:
 
 - Son 24 saatte ne oldu ve bugün ne yapmalıyım?
 - Bu hafta neler değişti?
@@ -111,7 +112,11 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | --- | --- | --- |
 | `kriz` | Günün belirleyici gelişmeleri; ilki sayfanın en üstünde büyük durur. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin başına yerleşir. | 4–7 |
 | `hayat` | Günlük hayat haberleri. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin içine karışır (çoğu `almanya`). Hak, alışveriş, ulaşım, uyarı. Son cümlede somut etki veya yapılacak iş. | 6–10 |
-| `almanya` | Almanya, NRW ve Aachen dahil | 5–8 |
+| `eylem` | “Bugün yapman gerekenler”, sayfanın ilk bölümü. Son başvuru, zam veya kural değişikliği öncesi yapılacak iş, geri çağrılan ürün, güvenlik güncellemesi. `tarih` zorunlu: işin son günü (hemen yapılacaksa bugün), en çok 31 gün sonrası. İlk cümle yapılacak işi, ikincisi kimin için ve yapılmazsa ne olacağını söyler. | 3–6 |
+| `degisen` | “Dünden bugüne ne değişti?”: önceki sayıdaki büyük haberlerin yeni durumu. `iskelet degisen` konuları verir. İlk cümle yeni gelişme, ikincisi dünkü durum. Yeni gelişme yoksa yazma. | 3–5 |
+| `almanya` | Almanya ve NRW | 5–8 |
+| `aachen` | “Aachen ve çevresi”: şehir ve StädteRegion, yol ve tren kesintisi, etkinlik, yerel karar | 2–5 |
+| `kariyer` | “Öğrenci ve kariyer”: burs, BAföG, öğrenci işi, staj, RWTH ve FH Aachen tarihleri, mühendislik iş piyasası | 2–4 |
 | `turkiye` | Türkiye | 5–8 |
 | `avrupa` | Avrupa: AB kararları ve Almanya dışındaki Avrupa ülkeleri. Üçten az haber varsa Dünya ile kendiliğinden birleşir. | 3–6 |
 | `dunya` | Dünya; en az üç kıta | 5–10 |
@@ -122,6 +127,7 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | `teknoloji` | Aynı bölümün ikinci yarısı, AI haberlerinden sonra: Apple, Hacker News gündemi, mühendislik, mimarlık, bilim | 8–12 |
 | `radar` | Gözden kaçanlar. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin içine karışır. Beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
 | `takvim` | Önümüzdeki 7 günün en değerli olayları; haber olması gerekmez (aşağıya bak). `tarih`, gerekirse `bitis`. | 6–10 |
+| `firsat` | “İndirim ve fiyat takibi”: şimdiki ve önceki fiyat, bitiş günü, nerede geçerli. Yalnız Almanya'da geçerli ve gerçekten değerli olan; şüpheliyse yazma. | 1–4 |
 | `github` | GitHub'da yükselenler (Trending, Today). **Her sayıda bulunması hedeflenir**, en az 6. | 6–10 |
 | `ekran` | Ne izlesem? 5 film ve 5 dizi, IMDb puanıyla. **Her sayıda bulunması hedeflenir**; dünküyle aynı yapım yine önerilebilir. | 10 |
 
@@ -132,6 +138,8 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 **Önem sırası ve Basic görünümü:** Sayfa Basic ile açılır; okur her ülkeden, haftadan, aydan ve takvimden en önemli 3 maddeyi, 3 AI ve 3 teknoloji haberini, 3 GitHub projesini, 1 film ve 1 diziyi görür. Pro her şeyi gösterir. Sıralamayı script yapar, ek iş gerekmez: üstteki büyük haber ve iki `ozet` haberi, sonra `kriz`, sonra haberi yazan yayın sayısı; GitHub'da bugünkü yıldız, filmde IMDb puanı. Eşitlikte senin yazdığın sıra geçerlidir, bu yüzden her bölümde en önemliyi başa yaz.
 
 Yayın sayısı yanıltabilir: ücret, son tarih veya güvenlik açığı az yayında çıkar ama okuru doğrudan etkiler. Böyle bir haber ilk üçe girmeliyse maddeye `"onem": 1` ekle; bölüm başına en çok 3. `hafta`, `ay` ve `takvim` için yayın sayısı çoğu zaman bilinmez, oradaki en önemli üçü hep işaretle. Karar için iki soru yeter: kaç kişiyi etkiliyor, okurun bugün bilmesi veya yapması gereken bir şey var mı? Basic'te kalan maddeler tek başına günü anlatmalı; kısa ve net yaz.
+
+**Yeni bölümler nasıl ayrılır:** Bir olay yine tek yerde durur. Okurun yapacağı bir iş ve son günü varsa `eylem`, yoksa `hayat`. Yerel haber `aachen`, öğrenciyi ilgilendiren `kariyer`; başvuru son günü bu ay içindeyse `eylem`. Bugünün belirleyici olayı dün de verilmişse `kriz` olarak kalır, `degisen` yalnız geri kalanlar içindir. `takvim` izlenecek veya bilinecek olay, `eylem` yapılacak iştir. `firsat` reklam değildir: fiyatı satıcının veya bağımsız bir yayının sayfasında gör, ortaklık (affiliate) listesini kaynak alma, “en düşük fiyat” iddiasını yalnız kaynağın adıyla yaz. Bu bölümler boş kalabilir; doldurmak için madde uydurma. GitHub'ın daha önce açabildiği başlangıç adresleri: rwth-aachen.de, top-aachen.de, bahn.de, verbraucherzentrale.nrw, produktwarnung.eu, test.de. fh-aachen.de ve aachen.de açılmıyor; bu haberleri Aachener Zeitung veya WDR sayfasından bağla.
 
 **`takvim` nasıl seçilir:** Soru “önümüzdeki 7 günde bilmeye, izlemeye veya hazırlanmaya değer ne var?” Haberlerden bekleme, ayrıca ara. En az dört farklı türden seç: son tarih ve yürürlük günü, tatil ve market saatleri, büyük spor olayı, konser, yayın veya vizyon, teknoloji etkinliği ve ürün çıkışı (Apple, CES, 40C3), uzay ve gökyüzü olayı, seçim, zirve ve merkez bankası kararı, büyük veri açıklaması, yerel etkinlik (NRW, Aachen). Birinci cümle ne olduğunu, ikincisi neden değerli olduğunu, saatini veya nerede izleneceğini söyler. Tarihi düzenleyenin sayfasından veya güncel bir haberden bu yıl için doğrula; geçen yılın tarihini alma.
 
@@ -198,7 +206,7 @@ Sayfada: “Der Monatspreis steigt von 63 auf 66,80 Euro … Es gelten dann mind
 - Yapay zekâ yazısı gibi durmasın: cümle içinde uzun çizgi veya aralıklı tire (`—`, ` – `, ` - `) hiçbir dilde kullanma, denetim durdurur; nokta, virgül, iki nokta ya da ayrı cümle kur. Çizgi yalnız sayı aralığında (24–26) ve bileşik adda (Nasdaq-100) olur. “Yalnızca X değil, aynı zamanda Y”, “sonuç olarak”, “önemli bir adım” gibi kalıpları da kullanma.
 - Kesinleşmeyeni açıkça söyle: “öneri”, “taslak”, “Spiegel'e göre”.
 - Üç dili de yaz (`tr`, `de`, `en`): aynı bilgi, her dilde doğal cümle. Sayılar o dilin yazımıyla: 1.234,5 / 1.234,5 / 1,234.5.
-- `mix` varsayılan görünümdeki dildir: Türkiye, takvim ve ekran `tr`; Almanya, NRW ve Almanya odaklı AB `de`; dünya, teknoloji, AI, bilim ve GitHub `en`.
+- `mix` varsayılan görünümdeki dildir: Türkiye, takvim, eylem, değişen ve ekran `tr`; Almanya, Aachen, kariyer, fırsat ve Almanya odaklı AB `de`; dünya, teknoloji, AI, bilim ve GitHub `en`.
 
 ## Göster
 
@@ -260,6 +268,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 - `yer`: `kriz`, `hayat`, `radar`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
 - `onem`: isteğe bağlı, yalnız `1`; madde bölümünün ilk üçüne girer ve Basic'te görünür.
 - `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
+- `eylem`: ek olarak `"tarih"` (son gün); `degisen`, `aachen`, `kariyer`, `firsat` ek alan istemez, `yer` yazılmaz.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.
 - `github`: ek olarak `"repo"`, `"dil"`, `"yildiz"`, `"bugun"`; ilk cümle ne yaptığını, ikincisi okurun işine nasıl yarayacağını söyler.
 - `ekran`: ek olarak `"ad"`, `"yil"`, `"yer"` (Almanya'da nerede), `"tur"`, `"puan"`; metin tek öğelidir ve sürprizi bozmaz. `rozet` `film` veya `dizi` olur: filmler solda, diziler sağda durur, bu yüzden sayıları eşit olsun.

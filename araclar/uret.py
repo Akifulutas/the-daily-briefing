@@ -13,11 +13,15 @@ DILLER = ("tr", "de", "en")
 
 # anahtar: (Turkce, Almanca, Ingilizce); sayfadaki sira bu siradir
 BOLUM = {
+    "eylem": ("Bugün yapman gerekenler", "Heute zu erledigen", "To do today"),       # son tarih, zam oncesi, geri cagirma; tarih = son gun
+    "degisen": ("Dünden bugüne ne değişti?", "Was hat sich seit gestern geändert?", "What changed since yesterday?"),
     "teknoloji": ("Teknoloji ve AI", "Technik und KI", "Technology and AI"),       # en iyi modeller, AI haberleri, teknoloji ve bilim
     "github": ("GitHub'da yükselenler", "Im Trend auf GitHub", "Trending on GitHub"),
     "kriz": ("Günün gündemi", "Das Wichtigste heute", "Top stories today"),
     "hayat": ("Günlük hayat", "Alltag", "Daily life"),
     "almanya": ("Almanya", "Deutschland", "Germany"),
+    "aachen": ("Aachen ve çevresi", "Aachen und Umgebung", "Aachen and nearby"),
+    "kariyer": ("Öğrenci ve kariyer", "Studium und Karriere", "Study and career"),
     "turkiye": ("Türkiye", "Türkei", "Türkiye"),
     "avrupa": ("Avrupa", "Europa", "Europe"),
     "dunya": ("Dünya", "Welt", "World"),
@@ -27,6 +31,7 @@ BOLUM = {
     "ai": ("AI: benchmarks ve resmî duyurular", "KI: Benchmarks und offizielle Neuigkeiten", "AI: benchmarks and official updates"),
     "radar": ("Gözden kaçanlar", "Leicht zu übersehen", "Easy to miss"),
     "takvim": ("Önümüzdeki 7 gün", "Die nächsten 7 Tage", "The next 7 days"),
+    "firsat": ("İndirim ve fiyat takibi", "Angebote und Preise", "Deals and prices"),
     "ekran": ("Ne izlesem?", "Was schauen?", "What to watch"),
 }
 # anahtar: (renk, Turkce, Almanca, Ingilizce)
@@ -495,7 +500,7 @@ def yayin_say(L, P):
     R = {}
     for h in L:
         n = max((U.get(u, 0) for _, u in h["kaynak"]), default=0)
-        if not n and O and h["bolum"] not in ("github", "ekran", "takvim", "hafta", "ay") and not h.get("etiket"):
+        if not n and O and h["bolum"] not in ("github", "ekran", "takvim", "hafta", "ay", "eylem", "firsat") and not h.get("etiket"):
             ok = denetim.kapsama([h]); n = max((o["yayin"] for o in O if ok(o)), default=0)
         R[h["id"]] = n
     return R
@@ -512,11 +517,11 @@ def onem(h, n, I):
 
 def sirala(I):
     """Bolum sirasina, bolum icinde onem puanina gore dizer ve numara verir; ajan numara yazmaz. Kisa haberler ulkenin sonunda,
-    'teknoloji' icinde once AI, 'takvim' tarih sirasinda."""
+    'teknoloji' icinde once AI, 'takvim' ve 'eylem' tarih sirasinda."""
     B, tasi = bolumler(I); S = list(B)
     def yer_(h):
         b = yeri(h); s = tasi.get(b, b)
-        if h["bolum"] == "takvim": return S.index(s), 0, False, date.fromisoformat(h["tarih"]).toordinal()
+        if h["bolum"] in ("takvim", "eylem"): return S.index(s), 0, False, date.fromisoformat(h["tarih"]).toordinal()
         return S.index(s), int(s == "teknoloji" and b != "ai"), h["bolum"] == "kisa", -h.get("_onem", onem(h, 0, I))
     L = sorted(I["haberler"], key=yer_)
     return {h["id"]: i for i, h in enumerate(L, 1)}, L
@@ -714,8 +719,9 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         w(f'<article class="haber{" kucuk" if bo == "kisa" else ""}{"" if h["id"] in TEMEL else " pro"}{" ilkb" if h["id"] in gor_.values() else ""}" id="haber-{n}" lang="{dil}">')
         if bo == "kisa":
             w(f'<div class="tek"><p>{bas} ' + " ".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + "</p></div>")
-        elif bo in ("takvim", "hafta", "ay"):
+        elif bo in ("takvim", "hafta", "ay", "eylem"):
             t = h["tarih"]; hf = [GUN[d][gunler(t).weekday()] for d in DILLER] if not h.get("bitis") else ("", "", "")
+            if bo == "eylem": hf = [f"{x}{', ' if g else ''}{g}" for x, g in zip(("Son gün", "Frist", "Deadline"), hf)]
             w(f'<div class="takvim"><div class="gun">{M.ic(f"g{n}", [aralik(t, h.get("bitis"), d) for d in DILLER])}{M.ic(f"gh{n}", hf, "small") if hf[0] else ""}</div><div>{ust}<p>{bas}{par}</p>{gor}{kay}</div></div>')
         elif bo == "github":
             bil = "".join(f"<span>{x}</span>" for x in (esc(h.get("dil", "")), M.ic(f"y{n}", [f"★ {sayi(h['yildiz'], d)}" for d in DILLER]), M.ic(f"b{n}", [f"{s} +{sayi(h['bugun'], d)}" for s, d in zip(("bugün", "heute", "today"), DILLER)])))

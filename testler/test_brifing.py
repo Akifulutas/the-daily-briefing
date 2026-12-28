@@ -138,6 +138,14 @@ class Hat(unittest.TestCase):
         c = s.yayin(); s.assertIn("11/12 madde dogrulandi", c); h = s.uzak("show", "gh-pages:index.html"); s.assertIn("data-kisa", h); s.assertNotIn("987", h); s.assertIn("654", h)
         s.assertNotIn("archive/", s.uzak("ls-tree", "-r", "--name-only", "gh-pages"))
 
+    def test_onceki_sayi_konulari_devralana_gecer(s):
+        s.sirala(); s.yayin()
+        ertesi = lambda t: mock.patch.object(B, "simdi", lambda: datetime.fromisoformat(f"2026-12-29T{t}").replace(tzinfo=T.B))
+        with ertesi("07:00"): sessiz(B.basla, "A"); _, c = sessiz(B.iskelet, "degisen")
+        s.assertIn("h0: Kurul", c); os.remove("onceki.json")
+        with ertesi("07:30"): sessiz(B.basla, "B"); _, c = sessiz(B.iskelet, "degisen")
+        s.assertIn("h0: Kurul", c)
+
     def test_ikinci_hesap_bekler(s):
         sessiz(B.basla, "A")
         with s.assertRaises(SystemExit) as x: sessiz(B.basla, "B")
@@ -165,6 +173,19 @@ class Denetim(unittest.TestCase):
         U = ["a", "b", "c"]
         for g in (dict(tip="degisim", baslik=U, satir=[dict(ad=U, once=0, simdi=3)]), dict(tip="ilerleme", baslik=U, satir=[dict(ad=U, deger=1, hedef=0)])): s.assertIn("cizilemiyor", s.denet(haber(0, gorsel=g)))
         S.gorsel(dict(tip="cizgi", baslik=U, x=list("12345"), seri=[dict(ad=U, deger=[3] * 5)]), 1, S.Metin(), GUN)       # duz seri
+
+
+class YeniBolumler(unittest.TestCase):
+    def test_bolumler_sirayla_ve_uc_dilde(s):
+        L = [haber(0), *[haber(i, b) for i, b in enumerate(("firsat", "kariyer", "aachen", "degisen"), 1)], *[haber(5 + i, "eylem", tarih=t, rozet="sontarih") for i, t in enumerate(("2026-12-31", "2026-12-28"))]]
+        t = S.uret(dict(tarih=GUN, ozet=[dict(haber=f"h{i}", etiket=["a", "b", "c"], metin=["a", "b", "c"]) for i in (1, 2)], haberler=L), {}, "20:00")
+        yer = [t.index(f'b-{b}"') for b in ("eylem", "degisen", "aachen", "kariyer", "dunya", "firsat")]; s.assertEqual(yer, sorted(yer))
+        for x in ("Bugün yapman gerekenler", "Heute zu erledigen", "Öğrenci ve kariyer", "Deals and prices", "Son gün, Perşembe"): s.assertIn(x, t)
+        s.assertLess(t.index("106 yeni"), t.index("105 yeni"))        # yakin tarih once
+        s.assertNotIn("b-eylem", S.uret(dict(tarih=GUN, ozet=[], haberler=[haber(0)]), {}, "20:00"))       # bos bolum gorunmez
+
+    def test_eylem_tarihi_denetlenir(s):
+        d = Denetim().denet; s.assertIn("alan eksik", d(haber(0, "eylem"))); s.assertIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-27"))); s.assertNotIn("eylem tarihi", d(haber(0, "eylem", tarih="2026-12-31")))
 
 
 class Suzgec(unittest.TestCase):
