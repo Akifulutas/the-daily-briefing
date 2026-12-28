@@ -12,6 +12,7 @@
   python3 araclar/brifing.py denetle          yapi, kapsama, kanit ve gorsel denetimi
   python3 araclar/brifing.py uret             HTML'yi yerelde uret (yayinlamaz)
   python3 araclar/brifing.py iskelet BOLUM    hazir kalip: github, ekran, kisa; onceki sayinin buyuk haberleri: degisen
+  python3 araclar/brifing.py akislar [AD]     akislari dener, dosya yazmaz
   python3 araclar/brifing.py adresler NO ...  aday numaralarinin adresleri
   python3 araclar/brifing.py gecmis KELIME .. konunun son 35 gundeki basliklari (yalniz kesif)
   python3 araclar/brifing.py guncelle         yayindaki sayiyi ayni saatle duzelt
@@ -333,6 +334,14 @@ def atom(ag):
     if R: open(f"{ag}/feed.xml", "w", encoding="utf8").write(f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><id>{SITE}</id><title>The Daily Briefing</title><link href="{SITE}"/><link rel="self" href="{SITE}feed.xml"/><updated>{son}</updated><author><name>The Daily Briefing</name></author>\n' + "\n".join(R) + "\n</feed>\n")
 
 
+def akislar(L=()):
+    """Akislari salt okunur dener, hicbir dosya yazmaz: ad parcasi verilirse yalniz onlari"""
+    S_ = [l for l in T.F.splitlines() if not L or any(x.lower() in l.lower() for x in L)]
+    with T.T(16) as e: R = list(e.map(T.feed, S_))
+    for r in sorted(R, key=lambda r: (not r["err"], r["desk"])): print(f"{'HATA ' + r['err'] if r['err'] else 'tamam'} | {r['desk']} {r['n']} | {r['top']} kayit, pencerede {len(r['o'])}, son {r['yeni']} | {r['o'][0][5][:90] if r['o'] else ''}")
+    print(f"{sum(not r['err'] for r in R)}/{len(R)} akis acildi")
+
+
 def adresler(L):
     """Aday numaralarinin adresleri: adaylar.tsv'yi acmadan"""
     I_ = set(L)
@@ -626,14 +635,14 @@ def galeri():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if not a or a[0] not in ("basla", "sayfa", "oku", "taze", "kanit", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli", "rapor", "gecmis", "adresler"): print(__doc__); sys.exit(2)
+    if not a or a[0] not in ("basla", "sayfa", "oku", "taze", "kanit", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli", "rapor", "gecmis", "adresler", "akislar"): print(__doc__); sys.exit(2)
     os.makedirs(CAL, exist_ok=True); os.chdir(CAL); k = a[0]
     if k == "sayfa": T.sayfa(a[1:])
     elif k == "oku": T.oku(a[1:])
     elif k == "taze": T.taze(*a[1:2])
     elif k == "kanit": sys.exit(1 if kanit() else 0)
     elif k == "topla": T.calistir()
-    elif k in ("gecmis", "adresler"): globals()[k](a[1:])
+    elif k in ("gecmis", "adresler", "akislar"): globals()[k](a[1:])
     elif k == "denetle":
         with kilit(): sys.exit(1 if denetle() else 0)
     elif k in ("basla", "kaydet", "yayinla", "guncelle", "rapor"):

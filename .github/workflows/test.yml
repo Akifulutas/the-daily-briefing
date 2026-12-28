@@ -17,3 +17,12 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s testler
+      - name: Akislari dene (yalniz elle baslatilinca, hicbir yere yazmaz)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python3 araclar/brifing.py akislar
+          mkdir -p "$RUNNER_TEMP/t" && cd "$RUNNER_TEMP/t"
+          PYTHONPATH="$GITHUB_WORKSPACE/araclar" python3 -c "
+          import topla as T
+          T.hn(); R=T.hn_yorum(); print('HN YORUM', len(R)); [print(r['baslik'],'|',r['metin'][:200]) for r in R]
+          m,n=T.pdf_metni('https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-6.pdf#page=1'); print('PDF', n, (m or '')[:300])"
