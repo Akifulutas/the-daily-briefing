@@ -108,21 +108,21 @@
       "rozet": "siyaset",
       "mix": "en",
       "tr": [
-        "BM Güvenlik Konseyi, ABD'nin pazartesi Havana'daki deniz tersanesini vurmasının ardından salı acil toplandı.",
-        "Görevi perşembe bitecek Genel Sekreter António Guterres saldırıyı hukuk ihlali diye kınadı; ABD elçisi Mike Waltz bunun büyüyen askeri tehdide karşı yapıldığını savundu. Rusya, Çin ve Küba kınarken İngiltere destek vermedi; AB hava sahasını 4 Ocak'a dek kapattı, FAA ise uçuş yasağını salı 19.00 GMT'ye uzattı."
+        "ABD pazartesi sabahı dört F-35 uçağıyla Havana'daki deniz tersanesine 32 bomba attı; bir kişi yaralandı ve Küba ABD ile diplomatik ilişkilerini kesti.",
+        "BM Genel Sekreteri António Guterres saldırının uluslararası hukuku ihlal ettiğini açıkladı; BM Güvenlik Konseyi Rusya ve Çin'in talebiyle salı 15.00 GMT için acil toplandı. ABD'li bazı Kongre üyeleri brifingde yakın tehdit kanıtı görmediklerini söylerken Japonya gerilimin düşürülmesini istedi ve Küba'daki 40 vatandaşının güvende olduğunu bildirdi."
       ],
       "de": [
-        "Der UN-Sicherheitsrat tagte am Dienstag nach den US-Luftangriffen auf eine Werft in Havanna eilig.",
-        "Generalsekretär António Guterres (Amtszeit endet Donnerstag) verurteilte den Schlag als Völkerrechtsbruch; US-Botschafter Mike Waltz führte eine wachsende Bedrohung an. Russland, China und Kuba kritisierten die USA, Großbritannien verweigerte Unterstützung. Die EU sperrte Kubas Luftraum bis 4. Januar, die FAA verlängerte ihr Flugverbot bis 19.00 Uhr GMT."
+        "Die USA warfen am Montagmorgen mit vier F-35-Kampfjets 32 Bomben auf eine Marinewerft in Havanna; ein Mensch wurde verletzt, Kuba brach die diplomatischen Beziehungen ab.",
+        "UN-Generalsekretär António Guterres erklärte den Schlag zum Völkerrechtsbruch; auf Antrag Russlands und Chinas trat der Sicherheitsrat am Dienstag um 15.00 Uhr GMT zusammen. US-Abgeordnete sahen nach einer Unterrichtung keine unmittelbare Bedrohung, während Japan zur Deeskalation mahnte und 40 sichere Staatsbürger meldete."
       ],
       "en": [
-        "The UN Security Council held an emergency session Tuesday after US strikes hit a Havana naval shipyard Monday.",
-        "Outgoing UN chief António Guterres called the attack unlawful, while US envoy Mike Waltz cited a growing offensive threat. Russia, China, and Cuba condemned the strike; the UK withheld support. The EU banned flights through Cuban airspace until January 4, and the FAA extended its flight ban until 19:00 GMT Tuesday."
+        "Four US F-35 jets dropped 32 bombs on a Havana naval shipyard Monday morning, injuring one person and prompting Cuba to sever remaining diplomatic ties.",
+        "UN chief António Guterres said the strikes broke international law as the Security Council convened at 15:00 GMT Tuesday at Russia and China's request. US lawmakers briefed on the raid saw little proof of an imminent threat, while Japan urged restraint and confirmed 40 citizens safe."
       ],
       "kaynak": [
         [
           "The Guardian",
-          "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+          "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
         ],
         [
           "The Japan Times",
@@ -140,9 +140,17 @@
           {
             "tarih": "2026-12-28",
             "metin": [
-              "ABD Havana tersanesini vurdu",
+              "ABD 4 F-35 ile Havana tersanesini vurdu",
               "USA treffen Werft in Havanna",
-              "US strikes Havana shipyard"
+              "US F-35 jets strike Havana shipyard"
+            ]
+          },
+          {
+            "tarih": "2026-12-28",
+            "metin": [
+              "Küba ABD ile ilişkilerini kesti",
+              "Kuba bricht US-Beziehungen ab",
+              "Cuba severs US diplomatic ties"
             ]
           },
           {
@@ -152,17 +160,14 @@
               "UN-Sicherheitsrat tagt eilig",
               "UN Security Council meets"
             ]
-          },
-          {
-            "tarih": "2027-01-04",
-            "metin": [
-              "AB hava sahası yasağı bitiyor",
-              "EU-Luftraumsperre endet",
-              "EU airspace ban ends"
-            ]
           }
         ]
-      }
+      },
+      "hesap": [
+        "15.00",
+        "15:00",
+        "1500"
+      ]
     },
     {
       "id": "kriz-gemini-breach",
@@ -351,7 +356,7 @@
       ],
       "en": [
         "Update Claude Desktop today to version 20.3155.2 (stable), 20.9373.0 (latest), or 19.39161.8 (staggered) to remove the inactive device-check code.",
-        "Linux apt users should run 'sudo apt update && sudo apt upgrade'. Anthropic disabled the December 15 to 27 test affecting fewer than 10% of Free, Pro, Max, and Ultra accounts and says collected data is being deleted; Team, Enterprise, API, and terminal Claude Code were excluded."
+        "Linux apt users should run 'sudo apt update && sudo apt upgrade'. Anthropic ended its December 15 to 27 fraud trial impacting under 10% of consumer tiers across Free, Pro, Max, and Ultra and says it is erasing collected data; Team, Enterprise, API, and terminal Claude Code stayed outside scope."
       ],
       "kaynak": [
         [
@@ -594,8 +599,8 @@
       "onem": 1,
       "mix": "de",
       "tr": [
-        "Deutschlandticket'in aylık fiyatı 1 Ocak 2027'de 63 avrodan 66,80 avroya çıkıyor.",
-        "Yıl sonuna kadar mevcut tarife geçerli; aboneliğini sürdüreceksen yeni tutarı bütçene eklemen gerekiyor."
+        "Deutschlandticket'in aylık fiyatı 1 Ocak 2027'den itibaren 63 avrodan 66,80 avroya yükseliyor.",
+        "31 Aralık 2026 tarihine kadar mevcut tarife geçerli kalacak. Aboneliğini yeni yılda da sürdüreceksen aylık 3,80 avroluk farkı bütçene şimdiden eklemen gerekiyor."
       ],
       "de": [
         "Das Deutschland-Ticket steigt zum 1. Januar 2027 von 63 Euro auf 66,80 Euro pro Monat.",
@@ -934,6 +939,9 @@
           "ZDFheute",
           "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html"
         ]
+      ],
+      "hesap": [
+        "2027"
       ]
     },
     {
@@ -1173,7 +1181,7 @@
       "mix": "tr",
       "tr": [
         "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisinin soruşturma iznine yaptığı itirazı oybirliğiyle reddetti.",
-        "Böylece Hazine ve Maliye Bakanı Mehmet Şimşek'in 26 Kasım'da verdiği soruşturma izni kesinleşti; kararda Muhammet Erişen, Murat Yönaç, Mustafa Alper Taş ve Bilal Soysal da yer alıyor. Fon soruşturması sürerken 11 Kasım'da istifa eden Kavcıoğlu'nun yurt dışına çıkış yasağı bulunuyor."
+        "Böylece Hazine ve Maliye Bakanı Mehmet Şimşek'in 26 Kasım'da verdiği soruşturma izni kesinleşti; kararda Muhammet Erişen, Murat Yönaç, Mustafa Alper Taş ve Bilal Soysal da yer alıyor. Fon soruşturması sürerken 11 Kasım'da istifa eden Kavcıoğlu'na 19 Kasım'dan beri yurt dışına çıkış yasağı uygulanıyor."
       ],
       "de": [
         "Der Erste Senat des türkischen Staatsrats (Danıştay) wies einstimmig die Einsprüche des früheren Bankenaufsichtschefs Şahap Kavcıoğlu und vier weiterer BDDK-Manager gegen eine Ermittlungsgenehmigung ab.",
@@ -1388,21 +1396,21 @@
       "rozet": "siyaset",
       "mix": "de",
       "tr": [
-        "Sırbistan'da 27 Aralık'taki cumhurbaşkanlığı seçimini öğrenci listesinin adayı, 65 yaşındaki akademisyen Radomir Saičić yaklaşık yüzde 85 oyla kazandı.",
-        "Katılım eski cumhurbaşkanı Aleksandar Vučić'in boykot çağrısı ve kampanyanın iki hafta önce patlama nedeniyle durdurulması yüzünden yaklaşık üçte birde kaldı. Öğrenci hareketi ocak ayında kurulacak hükümetin başbakanlığı için iktisat profesörü Dejan Šoškić'i önerdi."
+        "Sırbistan'da 27 Aralık'taki cumhurbaşkanlığı seçiminde erken resmi sonuçlara göre öğrenci listesinin adayı, 65 yaşındaki kimyager Radomir Saičić oyların yüzde 84,7'sini alarak kazandı; Sosyalist Parti lideri Ivica Dačić yüzde 8,5'te kaldı.",
+        "Eski cumhurbaşkanı Aleksandar Vučić'in partisinin boykotu nedeniyle 6,4 milyon seçmenin yalnızca yaklaşık yüzde 33'ü sandığa gitti. Hareket başbakanlık için eski merkez bankası başkanı Dejan Šoškić'i aday gösterdi."
       ],
       "de": [
-        "Der 65-jährige Akademiker Radomir Saičić von der Studentenliste gewann die serbische Präsidentschaftswahl am 27. Dezember mit fast 85 Prozent der Stimmen.",
-        "Die Wahlbeteiligung lag nach einem Boykottaufruf von Ex-Präsident Aleksandar Vučić bei nur rund einem Drittel. Als Ministerpräsident für die im Januar geplante Regierung schlug die Studentenbewegung den Ökonomen Dejan Šoškić vor."
+        "Bei der serbischen Präsidentschaftswahl am 27. Dezember siegte laut ersten offiziellen Ergebnissen der 65-jährige Chemiker Radomir Saičić von der Studentenliste mit 84,7 Prozent; Ivica Dačić kam auf 8,5 Prozent.",
+        "Wegen des Boykotts von Aleksandar Vučićs Partei stimmten nur rund 33 Prozent der 6,4 Millionen Wahlberechtigten ab. Als Regierungschef schlug die Bewegung den früheren Notenbankchef Dejan Šoškić vor."
       ],
       "en": [
-        "Student List candidate Radomir Saičić, a 65-year-old academic, won Serbia's December 27 presidential election with nearly 85% of the vote.",
-        "Turnout fell to about one-third of eligible voters amid former president Aleksandar Vučić's boycott call and an earlier campaign pause. The student movement nominated economics professor Dejan Šoškić for prime minister ahead of government formation in January."
+        "Early official results confirm 65-year-old chemistry academic Radomir Saičić of the Students List won Serbia's presidential race with 84.7% of ballots, while Socialist leader Ivica Dačić got 8.5%.",
+        "Amid a boycott by Aleksandar Vučić's party, turnout stood near 33% of 6.4 million eligible voters. The movement named former central bank governor Dejan Šoškić as prime minister-designate."
       ],
       "kaynak": [
         [
-          "Friedrich Naumann Stiftung",
-          "https://www.freiheit.org/western-balkans/another-election-day-and-another-step-toward-democracy"
+          "ITV News",
+          "https://www.itv.com/news/2026-12-28/early-official-results-confirm-students-list-candidate-won-serbia-presidency"
         ]
       ]
     },
@@ -1537,6 +1545,11 @@
           "The Kyiv Independent",
           "https://kyivindependent.com/kyiv-halts-most-electric-public-transport-services-as-russian-strikes-strain-power-supply/"
         ]
+      ],
+      "hesap": [
+        "23.01",
+        "23:01",
+        "2301"
       ]
     },
     {
@@ -1666,16 +1679,16 @@
       "onem": 1,
       "mix": "tr",
       "tr": [
-        "Kullanıcı yorumlarında bu günlerde en yoğun eleştiri Anthropic ve diğer kapalı yapay zekâ şirketlerinin gizlilik, araştırma koşulları ve cihaz taraması konusundaki şeffaflık eksikliğine yöneliyor.",
-        "Geliştiriciler Claude Desktop'taki cihaz kontrolünün yanı sıra hibelerde fikri hak feragati maddelerini ve PlayStation gizlilik koşullarındaki yapay zekâ eğitimini sert biçimde eleştiriyor; bir kesim açık ağırlıklı veya yerel modellere yöneldiğini yazıyor. Google'ın Gemini 4 kod sızıntısında ise yorumcular sızan şeyin kaynak kod mu yoksa model ağırlıkları mı olduğunun açıklanmamasında birleşiyor."
+        "Hem geliştirici forumlarında hem de teknik videolarda bu hafta en yoğun tepki Anthropic'in gizlilik, cihaz kontrolü ve kullanım kısıtlamaları etrafındaki tutumuna odaklanıyor.",
+        "Tartışmalarda hibe başvurularındaki fikri hak feragati maddeleri, Claude Desktop'taki cihaz taraması ve aşırı retler eleştirilirken üç ayrı video başlığı ve açıklaması da reddedilen isteklerin uzamasını, şaşırtıcı kararları ve izleme sorusunu gündeme taşıyor. Bir kısım kullanıcı açık ağırlıklı veya yerel modellere yöneldiğini, bir kesim ise izleme tartışmalarını sıradan telemetriyle kıyaslıyor."
       ],
       "de": [
-        "In Nutzerkommentaren richtet sich die schärfste Kritik derzeit gegen mangelnde Transparenz bei Datenschutz, Forschungsbedingungen und Geräteprüfungen geschlossener KI-Anbieter, allen voran Anthropic.",
-        "Neben dem Claude-Desktop-Test kritisieren Kommentatoren Abtretungsklauseln in Förderbedingungen sowie verpflichtendes KI-Training in PlayStation-Richtlinien; einige wechseln laut eigenen Angaben zu lokalen oder Open-Weight-Modellen. Bei Google wird übereinstimmend bemängelt, dass unklar bleibt, ob nur Quellcode oder auch Gewichte von Gemini 4 entwendet wurden."
+        "In Entwicklerforen und drei aktuellen Technikvideos konzentriert sich die Kritik diese Woche stark auf Datenschutz, Geräteprüfungen und Nutzungshürden rund um Anthropic.",
+        "Während Diskussionen Klauseln in Forschungsförderungen, den Claude-Desktop-Test und häufige Ablehnungen monieren, greifen die Videotitel und Beschreibungen wachsende Verweigerungslisten, irritierende Entscheidungen und Überwachungsfragen auf. Einige Nutzer melden den Wechsel zu Open-Weight-Modellen, andere ordnen die Prüfung eher als gewöhnliche Telemetrie ein."
       ],
       "en": [
-        "User discussions heavily criticize closed AI providers, especially Anthropic, over transparency gaps around privacy, research terms, and hidden device checks.",
-        "Commenters also push back against research-submission waivers and PlayStation's mandatory AI-training privacy terms, with several reporting moves toward open-weight or local models. On Google's Gemini 4 breach, threads consistently fault the company for not clarifying whether weights were copied alongside code."
+        "Across developer forums and three separate tech videos this week, criticism converges on Anthropic over privacy, hidden device checks, and tightening refusal behavior.",
+        "Threads fault grant-term waivers, Claude Desktop telemetry, and frequent refusals, while video titles and descriptions highlight the growing refusal list, puzzling company moves, and spying concerns. Views diverge slightly: some commenters shift to open-weight or local models, whereas others compare the check to routine call-home telemetry."
       ],
       "kaynak": [
         [
@@ -1688,11 +1701,19 @@
         ],
         [
           "Tartışma 3",
-          "https://news.ycombinator.com/item?id=51104011"
+          "https://news.ycombinator.com/item?id=51104148"
         ],
         [
-          "Tartışma 4",
-          "https://news.ycombinator.com/item?id=51102198"
+          "Video 1",
+          "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+        ],
+        [
+          "Video 2",
+          "https://www.youtube.com/watch?v=1O_OzyG6AuQ"
+        ],
+        [
+          "Video 3",
+          "https://www.youtube.com/watch?v=xyTbhumsUNg"
         ]
       ]
     },
@@ -2184,19 +2205,23 @@
       ],
       "en": [
         "The UN General Assembly approved Guyanese diplomat Catherine Pollard as caretaker Secretary-General from January 1 to February 28, 2027 amid Security Council deadlock.",
-        "It is the first time since 1961 that 11 voting rounds failed to pick a permanent chief, making Pollard the first woman to lead the UN in its 81-year history."
+        "For the first time since 1961, 11 voting rounds produced no permanent successor, turning Pollard into the organization's first female chief in 81 years."
       ],
       "kaynak": [
         [
           "Al Jazeera",
           "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
         ]
+      ],
+      "hesap": [
+        "2027"
       ]
     },
     {
-      "id": "hafta-ios-2731",
-      "bolum": "hafta",
+      "id": "ay-ios-2731",
+      "bolum": "ay",
       "tarih": "2026-12-21",
+      "onem": 1,
       "rozet": "apple",
       "mix": "en",
       "tr": [
@@ -2215,6 +2240,188 @@
         [
           "Apple Support",
           "https://support.apple.com/en-us/150281"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-tr-bddk",
+      "bolum": "hafta",
+      "tarih": "2026-12-24",
+      "onem": 1,
+      "rozet": "ekonomi",
+      "mix": "tr",
+      "tr": [
+        "BDDK, 24 Aralık'ta kredi kartlarının kullanılmayan limitlerinin azaltılmasını öngören hükümleri yürürlükten kaldırdı ve bankalara gelir teyidi altyapısı için 1 Temmuz 2027'ye kadar süre tanıdı.",
+        "Basel III standartlarının 1 Nisan 2027'de yürürlüğe girmesi planlanıyor; bu dönemde 400 bin liraya kadar olan limitlerde yeni kart ve artış talepleri mevcut kurallarla değerlendirilecek."
+      ],
+      "de": [
+        "Die türkische Bankenaufsicht BDDK hob am 24. Dezember Vorschriften zur Kürzung ungenutzter Kreditkartenlimits auf und gab Banken bis 1. Juli 2027 Zeit für Einkommensprüfungen.",
+        "Die Basel-III-Standards sollen am 1. April 2027 in Kraft treten; bei Limits bis 400.000 Lira gelten für neue Anträge vorerst die bisherigen Regeln."
+      ],
+      "en": [
+        "Türkiye's banking regulator BDDK repealed rules requiring cuts to unused credit card limits on December 24 and gave banks until July 1, 2027 to build income-verification systems.",
+        "Basel III standards are scheduled to take effect April 1, 2027; requests for new cards or limit increases up to 400,000 lira keep existing procedures for now."
+      ],
+      "kaynak": [
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-tr-otopazar",
+      "bolum": "hafta",
+      "tarih": "2026-12-25",
+      "onem": 1,
+      "rozet": "otomotiv",
+      "mix": "tr",
+      "tr": [
+        "Ticaret Bakanlığı'nın 25 Aralık'ta Resmi Gazete'de yayımlanan yönetmeliğiyle ikinci el araç ticaretinde 6 aylık satış süresi şartı 4 aya indirildi ve 6 bin kilometre şartı kaldırıldı.",
+        "Sıfır tavsiye fiyatının üzerinde ilan yasağı ile 4 ay kısıtlaması birlikte 1 Temmuz 2027'ye kadar uzatıldı."
+      ],
+      "de": [
+        "Eine am 25. Dezember veröffentlichte Verordnung des türkischen Handelsministeriums senkte die Sperrfrist im Gebrauchtwagenhandel von sechs auf vier Monate und strich die 6.000-Kilometer-Regel.",
+        "Sowohl die Vier-Monats-Frist als auch das Verbot von Inseraten über dem Listenpreis wurden bis zum 1. Juli 2027 verlängert."
+      ],
+      "en": [
+        "A December 25 Trade Ministry regulation cut Türkiye's used-vehicle resale waiting rule from six months to four months and abolished the 6,000-kilometer threshold.",
+        "Both the four-month restriction and the ban on advertising above manufacturers' recommended retail prices were extended through July 1, 2027."
+      ],
+      "kaynak": [
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-eu-lng-ban",
+      "bolum": "hafta",
+      "tarih": "2026-12-27",
+      "onem": 1,
+      "rozet": "enerji",
+      "mix": "en",
+      "tr": [
+        "Avrupa Birliği'nin 1 Ocak'ta başlayacak deniz yoluyla Rus LNG yasağı öncesinde Yamal tesisinden çıkan iki Rus tankeri yılbaşı gecesine kadar Avrupa'ya ulaşmaya çalışıyor.",
+        "İngiltere de 1 Ocak'tan itibaren Rus LNG taşımacılığına sigorta ve denizcilik hizmeti yasağını sıkılaştırıyor; kıtadaki düşük gaz stokları kış fiyat riskini canlı tutuyor."
+      ],
+      "de": [
+        "Vor dem EU-Einfuhrverbot für russisches Flüssiggas auf dem Seeweg ab 1. Januar eilen zwei Tanker aus dem Yamal-Werk noch bis Silvester nach Europa.",
+        "Auch Großbritannien verschärft ab 1. Januar seine Versicherungs- und Dienstleistungsverbote für russisches LNG; niedrige Speicherstände halten das Preisrisiko hoch."
+      ],
+      "en": [
+        "Two LNG tankers leaving Russia's Yamal plant are racing to reach Europe before New Year's Eve ahead of the EU's January 1 seaborne Russian LNG ban.",
+        "The UK is also tightening insurance and maritime service restrictions on Russian LNG from January 1, keeping winter supply concerns alive amid unusually low gas storage."
+      ],
+      "kaynak": [
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995"
+        ]
+      ]
+    },
+    {
+      "id": "ay-guggenheim",
+      "bolum": "ay",
+      "tarih": "2026-12-11",
+      "onem": 1,
+      "rozet": "mimarlik",
+      "mix": "en",
+      "tr": [
+        "Frank Gehry'nin son büyük yapısı olan Guggenheim Abu Dabi, ilk duyurudan 20 yıl sonra 11 Aralık 2026'da Saadiyat Adası'nda halka açıldı.",
+        "Toplam 84.000 metrekarelik müze 88 metreye ulaşan on koniden oluşuyor; 85 ülkeden 1.000'den fazla esere ev sahipliği yapıyor ve proje maliyetinin yaklaşık 1 milyar dolar olduğu bildirildi."
+      ],
+      "de": [
+        "Frank Gehrys letzter Großbau, das Guggenheim Abu Dhabi, öffnete am 11. Dezember 2026 auf Saadiyat Island 20 Jahre nach der ersten Ankündigung.",
+        "Das 84.000 Quadratmeter große Museum mit zehn bis zu 88 Meter hohen Kegeln zeigt über 1.000 Werke aus 85 Ländern; die Kosten werden auf rund eine Milliarde Dollar beziffert."
+      ],
+      "en": [
+        "Guggenheim Abu Dhabi, Frank Gehry's final major building, opened to the public on Saadiyat Island on December 11, 2026, two decades after it was announced.",
+        "Spanning 84,000 square meters with ten cones rising up to 88 meters, the museum holds over 1,000 works from 85 countries at a reported cost near $1 billion."
+      ],
+      "kaynak": [
+        [
+          "ArchDaily",
+          "https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public"
+        ]
+      ]
+    },
+    {
+      "id": "ay-mistral-5",
+      "bolum": "ay",
+      "tarih": "2026-12-17",
+      "onem": 1,
+      "rozet": "aiolcum",
+      "mix": "en",
+      "tr": [
+        "Mistral AI, 17 Aralık'ta NVIDIA iş birliğiyle geliştirilen açık ağırlıklı Mistral 5 Nano (95B toplam, 7B etkin) ve Mistral 5 Flash (422B toplam, 24B etkin) ön izleme modellerini yayımladı.",
+        "Şirket paylaşımına göre Flash sürümü 1 milyon giriş belirteci için 0,21 dolar, çıkış için 0,60 dolardan fiyatlanıyor ve AA Intelligence Index v5.0.2'de 40,4 puanla listeleniyor."
+      ],
+      "de": [
+        "Mistral AI veröffentlichte am 17. Dezember mit NVIDIA entwickelte Open-Weight-Vorschauen von Mistral 5 Nano (95B Parameter, 7B aktiv) und Mistral 5 Flash (422B, 24B aktiv).",
+        "Laut Herstellerangaben kostet Flash 0,21 Dollar je Million Eingabetokens und 0,60 Dollar je Ausgabetokens; auf dem AA Intelligence Index v5.0.2 werden 40,4 Punkte genannt."
+      ],
+      "en": [
+        "On December 17, Mistral AI released open-weight previews of Mistral 5 Nano (95B total, 7B active) and Mistral 5 Flash (422B total, 24B active), co-trained with NVIDIA.",
+        "According to Mistral, Flash is priced at $0.21 per million input tokens and $0.60 output, and posts 40.4 on the AA Intelligence Index v5.0.2."
+      ],
+      "kaynak": [
+        [
+          "Mistral AI",
+          "https://mistral.ai/news/mistral-5/"
+        ]
+      ]
+    },
+    {
+      "id": "ay-ms-ai-safety",
+      "bolum": "ay",
+      "tarih": "2026-12-08",
+      "onem": 1,
+      "rozet": "aipolitika",
+      "mix": "en",
+      "tr": [
+        "Microsoft Başkanı Brad Smith, 8 Aralık'ta yayımlanan beyaz kitapta ABD Kongresi'nden 2027'nin ilk yarısında kapsamlı bir yapay zekâ güvenliği yasası çıkarmasını istedi.",
+        "Önerilen beş adımlık plan; en tehlikeli yeteneklere yasal sınır, ileri modeller için zorunlu devlet testleri, bulut sağlayıcılara müşteri tanıma (KYC) yükümlülüğü ve uluslararası eşgüdüm öngörüyor."
+      ],
+      "de": [
+        "Microsoft-Präsident Brad Smith forderte am 8. Dezember in einem Grundsatzpapier ein parteiübergreifendes KI-Sicherheitsgesetz des US-Kongresses in der ersten Hälfte 2027.",
+        "Der Fünf-Punkte-Plan verlangt gesetzliche Grenzen für Hochrisikofunktionen, verbindliche Staatstests für Spitzenmodelle, Kundenprüfungen (KYC) bei Cloud-Anbietern sowie internationale Zusammenarbeit."
+      ],
+      "en": [
+        "On December 8, Microsoft President Brad Smith urged the US Congress to pass bipartisan AI safety legislation in the first half of 2027.",
+        "Microsoft's five-step proposal calls for legal limits on dangerous capabilities, mandatory government evaluations for frontier models, cloud-provider KYC rules, incident resilience, and international coordination."
+      ],
+      "kaynak": [
+        [
+          "Microsoft Blog",
+          "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        ]
+      ]
+    },
+    {
+      "id": "ay-nvidia-open",
+      "bolum": "ay",
+      "tarih": "2026-12-01",
+      "onem": 1,
+      "rozet": "acikkaynak",
+      "mix": "en",
+      "tr": [
+        "NVIDIA, 1 Aralık'taki GTC Washington etkinliğinde 2027 başında çıkacak açık model ailesi Nemotron 4'ün yanı sıra GR00T 2 robotik modelini ve sağlık için CodonFM 5B'yi tanıttı.",
+        "Şirket ayrıca Microsoft ve ekosistem ortaklarının katkısıyla kurumsal güvenlik ve risk değerlendirmesi için yeni Model Risk Bench çerçevesini duyurdu."
+      ],
+      "de": [
+        "NVIDIA stellte am 1. Dezember auf der GTC Washington die Anfang 2027 startende offene Modellfamilie Nemotron 4 sowie GR00T 2 für Robotik und CodonFM 5B für digitale Biologie vor.",
+        "Zudem präsentierte das Unternehmen gemeinsam mit Microsoft und Partnern das Model Risk Bench zur Bewertung von Risiken in Unternehmensmodellen."
+      ],
+      "en": [
+        "At GTC Washington on December 1, NVIDIA unveiled its upcoming Nemotron 4 open model family due in early 2027, alongside GR00T 2 for robotics and CodonFM 5B for digital biology.",
+        "NVIDIA also introduced Model Risk Bench, built with Microsoft and ecosystem partners to help enterprises evaluate and mitigate model safety risks."
+      ],
+      "kaynak": [
+        [
+          "NVIDIA Newsroom",
+          "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
         ]
       ]
     },
@@ -2386,65 +2593,69 @@
       "rozet": "ekonomi",
       "mix": "tr",
       "tr": [
-        "TÜİK, Aralık 2026 Tüketici Fiyat Endeksi (TÜFE) bültenini 4 Ocak 2027 Pazartesi yayımlayacak.",
-        "Kasım ayında yıllık TÜFE yüzde 30,08, aylık artış yüzde 1,11 olmuştu; konut yüzde 39,82, ulaştırma yüzde 35,03, gıda yüzde 31,50 arttı."
+        "TÜİK, Aralık 2026 enflasyon verilerini 4 Ocak 2027 Pazartesi yayımlayacak; AA Finans'ın 20 ekonomistli anketinde aylık beklenti yüzde 0,75, yıllık tahmin yüzde 29,89 oldu.",
+        "Kasım ayında aylık TÜFE yüzde 1,11, yıllık TÜFE yüzde 30,08 ve 12 aylık ortalama yüzde 31,13 gerçekleşti; 2027 sonu enflasyon beklentisi yüzde 23,74 düzeyinde."
       ],
       "de": [
-        "Das Statistikamt TÜİK veröffentlicht am Montag, dem 4. Januar 2027, die Inflationsdaten für Dezember 2026.",
-        "Im November lag die Jahresinflation bei 30,08 Prozent (Wohnen 39,82, Verkehr 35,03, Lebensmittel 31,50 Prozent)."
+        "TÜİK veröffentlicht die türkischen Inflationsdaten für Dezember am Montag, 4. Januar 2027; 20 Ökonomen erwarten im Schnitt 0,75 Prozent monatlich und 29,89 Prozent im Jahresvergleich.",
+        "Im November lag der Verbraucherpreisindex monatlich bei 1,11, jährlich bei 30,08 und im Zwölfmonatsschnitt bei 31,13 Prozent; für Ende 2027 werden 23,74 Prozent erwartet."
       ],
       "en": [
-        "TÜİK releases Türkiye's December 2026 Consumer Price Index bulletin on Monday, January 4, 2027.",
-        "In November, annual CPI stood at 30.08% (1.11% monthly), led by housing at 39.82%, transport at 35.03%, and food at 31.50%."
+        "TÜİK releases Türkiye's December inflation report on Monday, January 4, 2027; a 20-economist AA Finans poll expects 0.75% monthly and 29.89% annual inflation.",
+        "November CPI ran 1.11% monthly, 30.08% annually, and 31.13% on a 12-month average, while the end-2027 expectation sits at 23.74%."
       ],
       "kaynak": [
         [
-          "TÜİK",
-          "https://veriportali.tuik.gov.tr/tr/press/58299"
+          "NTV",
+          "https://www.ntv.com.tr/ntvpara/galeri-aralik-ayi-enflasyon-verileri-ne-zaman-aciklanacak-gozler-6-aylik-enflasyon-farkina-cevrildi-1757828"
+        ],
+        [
+          "TRT Haber",
+          "https://www.trthaber.com/haber/gundem/kasim-enflasyonu-aciklandi-965288.html"
         ]
       ],
       "gorsel": {
         "tip": "cubuk",
         "baslik": [
-          "Türkiye yıllık TÜFE ve ana gruplar (Kasım 2026)",
-          "Verbraucherpreise Türkei (Nov. 2026, %)",
-          "Türkiye annual CPI breakdown (Nov 2026, %)"
+          "Türkiye enflasyon verileri ve beklenti (%)",
+          "Inflation Türkei und Prognose (%)",
+          "Türkiye inflation readings and forecast (%)"
         ],
         "birim": "%",
         "hane": 2,
         "satir": [
           {
             "ad": [
-              "Konut ve enerji",
-              "Wohnen/Energie",
-              "Housing/energy"
+              "12 aylık ort. TÜFE",
+              "12-Monats-VPI",
+              "12-month avg CPI"
             ],
-            "deger": 39.82,
+            "deger": 31.13,
             "vurgu": true
           },
           {
             "ad": [
-              "Ulaştırma",
-              "Verkehr",
-              "Transport"
-            ],
-            "deger": 35.03
-          },
-          {
-            "ad": [
-              "Gıda",
-              "Lebensmittel",
-              "Food"
-            ],
-            "deger": 31.5
-          },
-          {
-            "ad": [
-              "Genel TÜFE",
-              "Gesamt-VPI",
-              "Headline CPI"
+              "Kasım yıllık TÜFE",
+              "Nov. Jahres-VPI",
+              "Nov annual CPI"
             ],
             "deger": 30.08
+          },
+          {
+            "ad": [
+              "Aralık yıllık bek.",
+              "Dez. Prognose",
+              "Dec forecast"
+            ],
+            "deger": 29.89
+          },
+          {
+            "ad": [
+              "12 aylık ort. Yİ-ÜFE",
+              "12-Monats-PPI",
+              "12-month avg PPI"
+            ],
+            "deger": 27.89
           }
         ]
       }
@@ -2680,13 +2891,13 @@
       ],
       "puan": 8.6,
       "tr": [
-        "Hapis cezasından 34 gün önce Theranos kurucusu Elizabeth Holmes, şüpheci bir belgesel ekibini her adımını kaydetmeye davet eder."
+        "Hapis cezası öncesinde Theranos kurucusu Elizabeth Holmes, şüpheci bir belgesel ekibini her adımını kaydetmeye davet eder."
       ],
       "de": [
-        "34 Tage vor Haftantritt lädt Elizabeth Holmes ein skeptisches Kamerateam ein, ihren Alltag drei Jahre lang zu begleiten."
+        "Vor Haftantritt lädt Elizabeth Holmes ein skeptisches Kamerateam ein, ihren Alltag zu begleiten."
       ],
       "en": [
-        "Thirty-four days before entering prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life."
+        "Before entering prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life."
       ],
       "kaynak": [
         [
@@ -2990,6 +3201,12 @@
       "tr": "Mistral AI, CNRS, INRIA ve CERN gibi kurumlarla açık bilim araçları ve simülasyon modelleri geliştirecek Mistral Discovery araştırma ekibini kurdu. Şirkete göre Mistral 5 Flash ve Nano kendi testlerinde IMO 2026'da yüksek sonuçlar verdi.",
       "de": "Mistral AI startete mit Mistral Discovery ein Forschungsteam für offene Wissenschaftsmodelle in Kooperation mit CNRS, INRIA und CERN. Laut eigenen Angaben erzielten Mistral 5 Flash und Nano starke Ergebnisse bei Mathematik-Tests.",
       "en": "Mistral AI launched Mistral Discovery, an open science research team collaborating with CNRS, INRIA, and CERN on physics simulations and open reasoning tools. Mistral reports strong internal math benchmark results for Mistral 5 Flash and Nano."
+    },
+    {
+      "url": "https://x.ai/build/changelog",
+      "tr": "SpaceXSI (xAI), 28 Aralık'ta iç içe alt ajan izleme ve çekme isteği durum simgeleri ekleyen Grok Build 2.0.30 sürümünü yayımladı. 23 Aralık'taki Desktop 3.36 ise Windows'ta Computer Use ve Türkçe dahil beş yeni dil getirdi.",
+      "de": "SpaceXSI (xAI) veröffentlichte am 28. Dezember Grok Build 2.0.30 mit Live-Ansicht für verschachtelte Unteragenten und PR-Statussymbolen. Desktop 3.36 vom 23. Dezember brachte Computer Use unter Windows sowie Türkisch.",
+      "en": "SpaceXSI (xAI) shipped Grok Build 2.0.30 on December 28 with live nested-subagent views and PR status icons. Desktop 3.36 on December 23 added Windows Computer Use and five new languages including Turkish."
     }
   ],
   "hn": [
@@ -3054,6 +3271,50 @@
     {
       "olay": "The latest AI news we announced in December 2026",
       "neden": "Aylık duyuru özeti; Google'ın güncel güvenlik olayı Gemini 4 ihlal maddesinde işlendi."
+    },
+    {
+      "olay": "6 ways to stick to your 2027 resolutions with Search",
+      "neden": "Tüketici arama ipuçları; yeni teknik özellik veya model duyurusu içermiyor."
+    },
+    {
+      "olay": "Arda Güler, Globe Soccer'da Maradona ve sezonun en iyi golü ödüllerini aldı",
+      "neden": "Bireysel spor ödülü töreni; geniş kitleyi etkileyen politika veya ekonomi kararı değil."
+    },
+    {
+      "olay": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+      "neden": "Tek kente özel yıllık yılbaşı trafik ve güvenlik duyurusu."
+    },
+    {
+      "olay": "Maçkolik Mynet'i satın alıyor",
+      "neden": "İki medya şirketi arasındaki satın alma; genel tüketici fiyatlarını veya hakları değiştirmiyor."
+    },
+    {
+      "olay": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+      "neden": "Bölgesel altyapı arızası ve yerel müdahale haberi."
+    },
+    {
+      "olay": "Erhaltungszucht - Seltener Prinz-Alfred-Hirsch im Kölner Zoo geboren",
+      "neden": "Hayvanat bahçesinde nadir geyik doğumu; güncel karar veya güvenlik etkisi yok."
+    },
+    {
+      "olay": "Nissan, ABD'de 197 bin aracını geri çağırıyor",
+      "neden": "Yalnız ABD pazarını kapsayan araç geri çağırma duyurusu."
+    },
+    {
+      "olay": "Sağlık Bakanlığı KPSS-2026/3 kadro dağılımı açıklandı mı? Sağlık Bakanlığı tercihleri ne zaman başlayacak?",
+      "neden": "Sınav ve tercih takvimi sorgulama haberi; yalnız belirli aday grubuna yönelik."
+    },
+    {
+      "olay": "Kadıköy'de ağaç bir kişiyi yaraladı",
+      "neden": "Tekil kaza haberi; geniş kamu güvenliği veya düzenleme değişikliği içermiyor."
+    },
+    {
+      "olay": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+      "neden": "Rutin günlük hava tahmini; olağanüstü afet uyarısı içermiyor."
+    },
+    {
+      "olay": "Dışişleri Bakanı Fidan, Suudi Arabistan Dışişleri Bakanı Bin Ferhan ile telefonda konuştu",
+      "neden": "Rutin diplomatik telefon görüşmesi; yeni anlaşma veya yaptırım kararı açıklanmadı."
     }
   ]
 }
