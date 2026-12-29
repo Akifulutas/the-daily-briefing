@@ -1,30 +1,36 @@
 {
-"imza": "bb0d1f1dce947295",
-"zaman": "2026-12-29T19:12",
+"imza": "e2a34c4aa707a82c",
+"zaman": "2026-12-29T19:18",
 "sonuc": [
 [
 "kriz-cuba",
-"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-"YOK",
-"I condemn these strikes as a violation of international law"
-],
-[
-"kriz-cuba",
-"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+"https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
 "VAR",
-"acted to protect the American homeland from a growing offensive military threat"
+"carried out by four F-35 fighter jets"
 ],
 [
 "kriz-cuba",
-"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-"YOK",
-"banned their airlines from Cuban airspace until 4 January"
+"https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+"VAR",
+"32 bombs had been dropped in the attack"
 ],
 [
 "kriz-cuba",
-"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-"YOK",
-"extended a ban on commercial flights over Cuba until 1900 GMT"
+"https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+"VAR",
+"One person had been injured in the strike"
+],
+[
+"kriz-cuba",
+"https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+"VAR",
+"bluntly declared the strikes to be in violation of international law"
+],
+[
+"kriz-cuba",
+"https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+"VAR",
+"emergency UN security council meeting will take place on Tuesday at 3pm GMT"
 ],
 [
 "kriz-cuba",
@@ -203,8 +209,8 @@
 [
 "eylem-sonicwall-sma1000",
 "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-"YOK",
-"Tracked as CVE-2026-152654, the vulnerability affects the management console"
+"VAR",
+"the vulnerability affects the management console"
 ],
 [
 "eylem-sonicwall-sma1000",
@@ -259,6 +265,12 @@
 "https://www.bahn.de/faq/deutschlandticket-neuer-preis",
 "VAR",
 "Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro pro Monat"
+],
+[
+"hayat-d-ticket",
+"",
+"SAYI",
+"380"
 ],
 [
 "hayat-altersvorsorge",
@@ -556,9 +568,9 @@
 ],
 [
 "eu-serbia-election",
-"https://www.freiheit.org/western-balkans/another-election-day-and-another-step-toward-democracy",
-"OLU",
-"HTTP Error 404: Not Found"
+"https://www.itv.com/news/2026-12-28/early-official-results-confirm-students-list-candidate-won-serbia-presidency",
+"ACILAMADI",
+"The read operation timed out"
 ],
 [
 "eu-meta-glasses",
@@ -682,15 +694,27 @@
 ],
 [
 "kullanici-yorumlari",
-"https://news.ycombinator.com/item?id=51104011",
+"https://news.ycombinator.com/item?id=51104148",
 "VAR",
-"Does that mean weights"
+"need a lawyer present when talking to Claude"
 ],
 [
 "kullanici-yorumlari",
-"https://news.ycombinator.com/item?id=51102198",
+"https://www.youtube.com/watch?v=aPqG5OIbiJo",
 "VAR",
-"developing and training artificial intelligence and machine learning models"
+"the growing list of things they refuse to do"
+],
+[
+"kullanici-yorumlari",
+"https://www.youtube.com/watch?v=1O_OzyG6AuQ",
+"VAR",
+"Anthropic is being weird again"
+],
+[
+"kullanici-yorumlari",
+"https://www.youtube.com/watch?v=xyTbhumsUNg",
+"VAR",
+"ANTHROPIC IS SPYING"
 ],
 [
 "ai-leaderboard-aa",
@@ -933,22 +957,172 @@
 "2027"
 ],
 [
-"hafta-ios-2731",
+"ay-ios-2731",
 "https://support.apple.com/en-us/150281",
 "VAR",
 "Released December 21, 2026"
 ],
 [
-"hafta-ios-2731",
+"ay-ios-2731",
 "https://support.apple.com/en-us/150281",
 "VAR",
 "CVE-2026-145459: Maddie Stone"
 ],
 [
-"hafta-ios-2731",
+"ay-ios-2731",
 "https://support.apple.com/en-us/150281",
 "VAR",
 "may have been exploited in an extremely sophisticated attack"
+],
+[
+"hafta-tr-bddk",
+"https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+"VAR",
+"kullanılmayan limitlerinin azaltılmasını öngören hükümleri yürürlükten kaldırdı"
+],
+[
+"hafta-tr-bddk",
+"https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+"VAR",
+"1 Temmuz 2027'ye kadar süre tanındı"
+],
+[
+"hafta-tr-bddk",
+"https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+"VAR",
+"Basel III standartlarının 1 Nisan 2027'de yürürlüğe"
+],
+[
+"hafta-tr-bddk",
+"https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+"VAR",
+"400 bin liraya kadar olan limitlerde"
+],
+[
+"hafta-tr-otopazar",
+"https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795",
+"VAR",
+"6 aylık süreyi 4 aya indirdi"
+],
+[
+"hafta-tr-otopazar",
+"https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795",
+"VAR",
+"6 bin kilometre şartı kaldırılırken"
+],
+[
+"hafta-tr-otopazar",
+"https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795",
+"VAR",
+"1 Temmuz 2027'ye kadar uzatıldı"
+],
+[
+"hafta-eu-lng-ban",
+"https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995",
+"VAR",
+"AB kısıtlamalarının 1 Ocak'ta yürürlüğe girmesinden önce"
+],
+[
+"hafta-eu-lng-ban",
+"https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995",
+"YOK",
+"Rusya'nın Arktik bölgesindeki Yamal LNG tesisinden ayrılan iki gemi"
+],
+[
+"hafta-eu-lng-ban",
+"https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995",
+"VAR",
+"sigorta ve denizcilik hizmetleri sağlama yasağını sıkılaştıracak"
+],
+[
+"ay-guggenheim",
+"https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public",
+"YOK",
+"opened to the public on December 11, 2026, on Saadiyat Island"
+],
+[
+"ay-guggenheim",
+"https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public",
+"VAR",
+"spans 84,000 square meters in total"
+],
+[
+"ay-guggenheim",
+"https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public",
+"VAR",
+"ten sculptural cones rising as high as 88 meters"
+],
+[
+"ay-guggenheim",
+"https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public",
+"VAR",
+"holds more than 1,000 works from 85 countries"
+],
+[
+"ay-guggenheim",
+"https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public",
+"VAR",
+"around $1 billion on the project"
+],
+[
+"ay-mistral-5",
+"https://mistral.ai/news/mistral-5/",
+"VAR",
+"Mistral 5 Nano delivers frontier-class intelligence"
+],
+[
+"ay-mistral-5",
+"https://mistral.ai/news/mistral-5/",
+"VAR",
+"at 95B parameters (7B active)"
+],
+[
+"ay-mistral-5",
+"https://mistral.ai/news/mistral-5/",
+"VAR",
+"422B (24B active)"
+],
+[
+"ay-mistral-5",
+"https://mistral.ai/news/mistral-5/",
+"VAR",
+"Mistral 5 Flash is priced at $0.21 input / M"
+],
+[
+"ay-ms-ai-safety",
+"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+"VAR",
+"comprehensive and ambitious AI safety legislation"
+],
+[
+"ay-ms-ai-safety",
+"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+"VAR",
+"We propose five steps:"
+],
+[
+"ay-ms-ai-safety",
+"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+"VAR",
+"Adopt safety regulation, including government evaluations"
+],
+[
+"ay-nvidia-open",
+"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+"YOK",
+"NVIDIA Nemotron 4 Super will be the first to debut"
+],
+[
+"ay-nvidia-open",
+"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+"VAR",
+"GR00T 2 — an open frontier world action model"
+],
+[
+"ay-nvidia-open",
+"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+"VAR",
+"NVIDIA CodonFM 5B open model"
 ],
 [
 "ay-eu-india",
@@ -1012,75 +1186,39 @@
 ],
 [
 "takvim-tuik-cpi",
-"https://veriportali.tuik.gov.tr/tr/press/58299",
-"YOK",
-"bir sonraki haber bülteninin yayımlanma tarihi: 04 Ocak 2027"
+"https://www.ntv.com.tr/ntvpara/galeri-aralik-ayi-enflasyon-verileri-ne-zaman-aciklanacak-gozler-6-aylik-enflasyon-farkina-cevrildi-1757828",
+"VAR",
+"Aralık ayı enflasyon verileri, 4 Ocak 2027 Pazartesi günü"
 ],
 [
 "takvim-tuik-cpi",
-"https://veriportali.tuik.gov.tr/tr/press/58299",
-"YOK",
-"yıllık %30,08 arttı, aylık %1,11 arttı"
+"https://www.ntv.com.tr/ntvpara/galeri-aralik-ayi-enflasyon-verileri-ne-zaman-aciklanacak-gozler-6-aylik-enflasyon-farkina-cevrildi-1757828",
+"VAR",
+"aylık enflasyon beklentilerinin ortalaması yüzde 0,75 oldu"
 ],
 [
 "takvim-tuik-cpi",
-"https://veriportali.tuik.gov.tr/tr/press/58299",
-"YOK",
-"gıda ve alkolsüz içeceklerde %31,50 artış"
+"https://www.ntv.com.tr/ntvpara/galeri-aralik-ayi-enflasyon-verileri-ne-zaman-aciklanacak-gozler-6-aylik-enflasyon-farkina-cevrildi-1757828",
+"VAR",
+"yıllık enflasyonun aralıkta yüzde 29,89'a ineceği öngörülüyor"
 ],
 [
 "takvim-tuik-cpi",
-"https://veriportali.tuik.gov.tr/tr/press/58299",
-"YOK",
-"konut, su, elektrik, gaz ve diğer yakıtlarda %39,82"
+"https://www.ntv.com.tr/ntvpara/galeri-aralik-ayi-enflasyon-verileri-ne-zaman-aciklanacak-gozler-6-aylik-enflasyon-farkina-cevrildi-1757828",
+"VAR",
+"2027 sonu enflasyon beklentilerinin ortalaması aralık ayı itibarıyla yüzde 23,74"
 ],
 [
 "takvim-tuik-cpi",
-"",
-"SAYI",
-"111"
+"https://www.trthaber.com/haber/gundem/kasim-enflasyonu-aciklandi-965288.html",
+"VAR",
+"kasımda aylık bazda yüzde 1,11, yıllık bazda yüzde 30,08 oldu"
 ],
 [
 "takvim-tuik-cpi",
-"",
-"SAYI",
-"2026"
-],
-[
-"takvim-tuik-cpi",
-"",
-"SAYI",
-"2027"
-],
-[
-"takvim-tuik-cpi",
-"",
-"SAYI",
-"3008"
-],
-[
-"takvim-tuik-cpi",
-"",
-"SAYI",
-"315"
-],
-[
-"takvim-tuik-cpi",
-"",
-"SAYI",
-"3150"
-],
-[
-"takvim-tuik-cpi",
-"",
-"SAYI",
-"3503"
-],
-[
-"takvim-tuik-cpi",
-"",
-"SAYI",
-"3982"
+"https://www.trthaber.com/haber/gundem/kasim-enflasyonu-aciklandi-965288.html",
+"VAR",
+"tüketici fiyatları yüzde 31,13, yurt içi üretici fiyatları yüzde 27,89 yükseldi"
 ],
 [
 "gh-agent-sprite-forge",
@@ -1135,12 +1273,6 @@
 "https://www.justwatch.com/de/Film/you-can-see-everything",
 "VAR",
 "You Can See Everything"
-],
-[
-"film-you-can-see-everything",
-"",
-"SAYI",
-"34"
 ],
 [
 "film-dune-part-two",
