@@ -1,6 +1,6 @@
 {
-"imza": "f33cc8c76dd7bf47",
-"zaman": "2026-12-29T07:13",
+"imza": "409c03fbcf81e08e",
+"zaman": "2026-12-29T07:16",
 "sonuc": [
 [
 "cuba-us-strikes",
@@ -17,8 +17,14 @@
 [
 "cuba-us-strikes",
 "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-"YOK",
-"oppose the arbitrary use of force by US against Cuba"
+"VAR",
+"condemning strikes as a violation of international law"
+],
+[
+"cuba-us-strikes",
+"https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+"VAR",
+"1959 Cuban Revolution"
 ],
 [
 "cuba-us-strikes",
@@ -63,16 +69,10 @@
 "It seems that the explosion happened from above"
 ],
 [
-"leverkusen-hauseinsturz",
-"",
-"SAYI",
-"0700"
-],
-[
 "ukraine-putin-finland",
 "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
-"YOK",
-"Putin had apologised to Finland for what had happened"
+"VAR",
+"Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland"
 ],
 [
 "ukraine-putin-finland",
@@ -83,14 +83,44 @@
 [
 "ukraine-putin-finland",
 "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
-"YOK",
-"killed four people as they travelled in two cars"
+"VAR",
+"Russian president says missile crossed Finland due to"
 ],
 [
 "ukraine-putin-finland",
 "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
-"YOK",
-"Russian drone killed three people in Sumy region"
+"VAR",
+"Ukraine strikes Russian anti-aircraft facility and drone port"
+],
+[
+"ukraine-putin-finland",
+"https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+"VAR",
+"next truce is scheduled for 31 December"
+],
+[
+"ukraine-putin-finland",
+"https://www.aa.com.tr/en/world/putin-admits-russian-missile-was-shot-down-over-finland-in-call-with-finnish-president/4174084",
+"VAR",
+"cruise missile shot down over Finland last week was Russian"
+],
+[
+"ukraine-putin-finland",
+"https://www.aa.com.tr/en/world/putin-admits-russian-missile-was-shot-down-over-finland-in-call-with-finnish-president/4174084",
+"VAR",
+"blaming a technical fault for the airspace violation"
+],
+[
+"ukraine-putin-finland",
+"https://www.aa.com.tr/en/world/putin-admits-russian-missile-was-shot-down-over-finland-in-call-with-finnish-president/4174084",
+"VAR",
+"decide on further action nationally and in coordination with its European Union"
+],
+[
+"ukraine-putin-finland",
+"https://www.aa.com.tr/en/world/putin-admits-russian-missile-was-shot-down-over-finland-in-call-with-finnish-president/4174084",
+"VAR",
+"summoned Russia's ambassador for the second time in days"
 ],
 [
 "hormuz-iran-usv",
@@ -237,12 +267,6 @@
 "Yüzde 27,83'lük artıştan"
 ],
 [
-"eylem-tr-pasaport-zam",
-"",
-"SAYI",
-"31"
-],
-[
 "hayat-de-2027-changes",
 "https://www.zdfheute.de/ratgeber/2027-stromsteuer-medikamente-altersvorsorge-mindestlohn-spritpreisdeckel-aenderungen-100.html",
 "VAR",
@@ -301,6 +325,18 @@
 "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272",
 "VAR",
 "jederzeit Gebühren einzuführen"
+],
+[
+"hayat-meta-muse-abmahnung",
+"https://www.sat1regional.de/artikel/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab",
+"VAR",
+"Verbraucherzentrale Niedersachsen hat die Meta Platforms Ireland Limited"
+],
+[
+"hayat-meta-muse-abmahnung",
+"https://www.sat1regional.de/artikel/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab",
+"VAR",
+"fehle auf der Website muse.ai ein gesetzeskonformes Impressum"
 ],
 [
 "hayat-lufthansa-ufo-no",
@@ -515,8 +551,14 @@
 [
 "avrupa-ab-rrf-final",
 "https://www.eunews.it/en/2026/12/28/the-nrrp-programme-comes-to-an-end-italy-receives-the-final-e28-4-billion-instalment/",
-"YOK",
-"Romania, the Commission disbursed €4.2 billion, while for Slovakia"
+"VAR",
+"the Commission disbursed €4.2 billion"
+],
+[
+"avrupa-ab-rrf-final",
+"https://www.eunews.it/en/2026/12/28/the-nrrp-programme-comes-to-an-end-italy-receives-the-final-e28-4-billion-instalment/",
+"VAR",
+"payment amounted to approximately €647 million"
 ],
 [
 "avrupa-yunanistan-maske",
@@ -577,12 +619,6 @@
 "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
 "VAR",
 "passed it by a vote of 331 to zero"
-],
-[
-"dunya-abd-cip-yasasi",
-"",
-"SAYI",
-"21"
 ],
 [
 "dunya-megaspeed-singapur",
@@ -845,8 +881,8 @@
 [
 "tek-cxmt-pentagon-1260h",
 "https://www.thestar.com.my/business/business-news/2026/12/29/us-removes-cxmt-from-pentagon039s-list-of-chinese-military-companies-notice-shows",
-"YOK",
-"removal of CXMT is without prejudice"
+"VAR",
+"reserves the right to relist the company in the future"
 ],
 [
 "tek-coinbase-exploit",
@@ -945,6 +981,18 @@
 "clinical trial is now being organized in collaboration with the Geneva University Hospitals"
 ],
 [
+"tek-unige-bagirsak-testi",
+"https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+"VAR",
+"Date: December 26, 2026"
+],
+[
+"tek-unige-bagirsak-testi",
+"https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+"YOK",
+"Cell Host, 2025; 33 (8): 1446"
+],
+[
 "tek-ari-sterol-yem",
 "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
 "VAR",
@@ -977,8 +1025,8 @@
 [
 "kisa-tr-istanbul-yilbasi",
 "https://www.sozcu.com.tr/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-bu-araclar-8-ilceye-giremeyecek-p394508",
-"YOK",
-"52.239 personelle etkin ve yoğun denetimler gerçekleştirecektir"
+"VAR",
+"Kent genelinde 52 bin 239 güvenlik personeli görev alacak"
 ],
 [
 "kisa-tr-istanbul-yilbasi",
@@ -1043,8 +1091,14 @@
 [
 "ay-sachsen-anhalt-siegmund",
 "https://www.zdfheute.de/politik/deutschland/siegmund-afd-sachsen-anhalt-regierungserklaerung-100.html",
-"YOK",
-"Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD)"
+"VAR",
+"Im Magdeburger Landtag will AfD-Ministerpräsident Siegmund"
+],
+[
+"ay-sachsen-anhalt-siegmund",
+"https://www.zdfheute.de/politik/deutschland/siegmund-afd-sachsen-anhalt-regierungserklaerung-100.html",
+"VAR",
+"Eine eigene Mehrheit hat er nicht, für ein Projekt aber schon Unterstützung"
 ],
 [
 "ay-sachsen-anhalt-siegmund",
@@ -1054,9 +1108,39 @@
 ],
 [
 "ay-eu-india-fta",
-"https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en",
-"ACILAMADI",
-"HTTP Error 429: Too Many Requests"
+"https://www.zeebiz.com/economy-infra/news-india-eu-fta-signed-deal-to-cover-2-billion-people-liberalise-over-99-of-indian-exports-407219",
+"YOK",
+"signed in Brussels on December 16, 2026"
+],
+[
+"ay-eu-india-fta",
+"https://www.zeebiz.com/economy-infra/news-india-eu-fta-signed-deal-to-cover-2-billion-people-liberalise-over-99-of-indian-exports-407219",
+"VAR",
+"more than 99 per cent of Indian exports to the EU"
+],
+[
+"ay-eu-india-fta",
+"https://www.zeebiz.com/economy-infra/news-india-eu-fta-signed-deal-to-cover-2-billion-people-liberalise-over-99-of-indian-exports-407219",
+"VAR",
+"annual savings of around 4 billion euros in duties"
+],
+[
+"ay-eu-india-fta",
+"https://en.foodwebsite.com/eu-and-india-sign-landmark-free-trade-agreement-slashing-processed-food-duties-while-shielding-indian-dairy/",
+"VAR",
+"96.6% of EU goods exports bound for India"
+],
+[
+"ay-eu-india-fta",
+"https://en.foodwebsite.com/eu-and-india-sign-landmark-free-trade-agreement-slashing-processed-food-duties-while-shielding-indian-dairy/",
+"VAR",
+"slashing India's steep wine duties from roughly 150% down to 20%"
+],
+[
+"ay-eu-india-fta",
+"https://en.foodwebsite.com/eu-and-india-sign-landmark-free-trade-agreement-slashing-processed-food-duties-while-shielding-indian-dairy/",
+"VAR",
+"spirits to 40%"
 ],
 [
 "ay-ford-cologne-2028",
@@ -1090,21 +1174,21 @@
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/oberstdorf/",
 "VAR",
-"Vom 28. Dezember bis zum 06. Januar"
+"Die große Schattenbergschanze in der WM-Skisprung Arena in Oberstdorf"
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/oberstdorf/",
 "VAR",
-"Auftakt der Vierschanzentournee auf der großen Schattenbergschanze in Oberstdorf"
+"Qualifikation Damen 15.15 Uhr"
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/oberstdorf/",
 "VAR",
-"Rekordpreisgeld in Höhe von fast 700.000 Euro"
+"Auftaktspringen in Oberstdorf"
 ],
 [
 "takvim-ukrayna-esir-takasi",
@@ -1138,33 +1222,57 @@
 ],
 [
 "takvim-abd-120-kongre",
-"https://www.dailypress.senate.gov/",
+"https://www.senate.gov/legislative/2027_schedule.htm",
 "VAR",
-"12:00 noon on Sunday January 3, 2027; when the 120th Congress will convene"
+"120th Congress, 1st Session"
+],
+[
+"takvim-abd-120-kongre",
+"https://www.senate.gov/legislative/2027_schedule.htm",
+"VAR",
+"The tentative schedule for 2027 has been announced."
+],
+[
+"takvim-abd-120-kongre",
+"https://www.senate.gov/legislative/2027_schedule.htm",
+"VAR",
+"Jan 03 Convene"
 ],
 [
 "takvim-quadrantids",
-"https://www.amsmeteors.org/",
-"YOK",
-"Peak Jan 3–4"
+"https://www.amsmeteors.org/calendar/",
+"VAR",
+"Active through December 28, 2026 to January 12, 2027"
 ],
 [
 "takvim-quadrantids",
-"https://www.amsmeteors.org/",
-"YOK",
-"Active until January 12"
+"https://www.amsmeteors.org/calendar/",
+"VAR",
+"Predictions for 2027 show a peak near 3:30 UT on January 4th."
 ],
 [
 "takvim-quadrantids",
-"https://www.amsmeteors.org/",
+"https://www.amsmeteors.org/calendar/",
+"VAR",
+"The average hourly rate one can expect under dark skies is 25."
+],
+[
+"takvim-quadrantids",
+"https://www.amsmeteors.org/calendar/",
+"VAR",
+"short length of maximum activity (6 hours)"
+],
+[
+"takvim-quadrantids",
+"https://www.amsmeteors.org/calendar/",
 "YOK",
-"Waning crescent, 15% illuminated"
+"The Moon will be 15% illuminated"
 ],
 [
 "takvim-quadrantids",
 "",
 "SAYI",
-"120"
+"0430"
 ],
 [
 "gh-agent-reach",
@@ -1225,12 +1333,6 @@
 "https://www.justwatch.com/de/Film/you-can-see-everything",
 "VAR",
 "You Can See Everything"
-],
-[
-"film-you-can-see-everything",
-"",
-"SAYI",
-"34"
 ],
 [
 "film-dune-part-two",
