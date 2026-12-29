@@ -732,10 +732,6 @@
         [
           "Cumhuriyet",
           "https://www.cumhuriyet.com.tr/turkiye/kpss-yerlestirme-sonuclari-aciklandi-1-milyon-519-bin-adaydan-yalnizca-3-bin-778-i-yerlesebildi-2568733"
-        ],
-        [
-          "Sözcü",
-          "https://www.sozcu.com.tr/kpss-2026-2-yerlestirme-sonuclari-aciklandi-p394388"
         ]
       ]
     },
@@ -1453,6 +1449,48 @@
         "The Pentagon is removing Chinese DRAM maker CXMT from its Section 1260H list of Chinese military companies, according to a Federal Register notice filed Dec. 28 and slated for publication Dec. 29.",
         "The move cites the August Hesai appeals court ruling on notice-and-response procedure rather than clearing CXMT, explicitly preserving the option to relist it. A separate statutory federal procurement ban on CXMT chips still takes effect Dec. 23, 2027; CXMT's Shanghai shares rose 1.1% Tuesday."
       ],
+      "gorsel": {
+        "tip": "zaman",
+        "baslik": [
+          "CXMT kısıtlama takvimi",
+          "CXMT-Zeitplan",
+          "CXMT regulatory timeline"
+        ],
+        "olay": [
+          {
+            "tarih": "2026-06-10",
+            "metin": [
+              "1260H listesine alındı",
+              "Auf 1260H-Liste gesetzt",
+              "Added to 1260H list"
+            ]
+          },
+          {
+            "tarih": "2026-08-18",
+            "metin": [
+              "Hesai temyiz kararı",
+              "Hesai-Berufungsurteil",
+              "Hesai appeals ruling"
+            ]
+          },
+          {
+            "tarih": "2026-12-28",
+            "metin": [
+              "Listeden çıkarma bildirimi",
+              "Streichung eingereicht",
+              "Delisting notice filed"
+            ]
+          },
+          {
+            "tarih": "2027-12-23",
+            "metin": [
+              "Federal alım yasağı başlar",
+              "Bundesbeschaffungsverbot",
+              "Federal procurement ban"
+            ]
+          }
+        ]
+      },
       "kaynak": [
         [
           "VLSI Korea",
@@ -1507,6 +1545,40 @@
         "Security firm Lava reported on Dec. 26 that attackers exploited a zero-day vulnerability to breach Ansible Galaxy's production infrastructure on Dec. 7, keeping the official registry offline.",
         "The Ansible team confirmed the incident on Dec. 28 pending investigation. Teams that pulled collections directly or through mirrors since Dec. 7 should verify SHA-256 checksums and signing manifests against trusted copies, even when versions were pinned."
       ],
+      "gorsel": {
+        "tip": "zaman",
+        "baslik": [
+          "Ansible Galaxy ihlal akışı",
+          "Ansible-Galaxy-Vorfall",
+          "Ansible Galaxy breach timeline"
+        ],
+        "olay": [
+          {
+            "tarih": "2026-12-07",
+            "metin": [
+              "Saldırının gerçekleştiği tarih",
+              "Angriff fand statt",
+              "Initial breach date"
+            ]
+          },
+          {
+            "tarih": "2026-12-26",
+            "metin": [
+              "Lava tespit etti, site kapandı",
+              "Lava meldet, Dienst offline",
+              "Reported, registry offline"
+            ]
+          },
+          {
+            "tarih": "2026-12-28",
+            "metin": [
+              "Ansible ekibi doğruladı",
+              "Ansible-Team bestätigt",
+              "Ansible team confirmed"
+            ]
+          }
+        ]
+      },
       "kaynak": [
         [
           "Lava Security",
@@ -2753,7 +2825,22 @@
       "en": "The University of Arizona is keeping NetID-authenticated systems including email and UAWiFi offline as a precaution while investigating a Dec. 24 cybersecurity incident."
     }
   ],
-  "manset": [],
+  "manset": [
+    {
+      "url": "https://www.evrensel.net/haber/6015838/ticaret-bakanligindan-avm-lere-cuma-namazi-genelgesi",
+      "yer": "turkiye",
+      "tr": "Ticaret Bakanlığı, cuma namazı vaktinde dükkânını kısa süreli kapatmak isteyen esnafın engellendiği şikâyetleri üzerine AVM yönetimlerine genelge göndererek aykırı uygulamalara idari para cezası uygulanacağını duyurdu.",
+      "de": "Das türkische Handelsministerium wies Einkaufszentren per Rundschreiben an, kurzzeitige Ladenschließungen während des Freitagsgebets nicht zu behindern, und drohte Bußgelder bei Verstößen an.",
+      "en": "Türkiye's Trade Ministry issued a circular warning shopping mall operators that blocking shopkeepers from briefly closing for Friday prayers carries administrative fines."
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086",
+      "yer": "turkiye",
+      "tr": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan ile telefon görüşmesinde bölgedeki son gelişmeleri ele aldı.",
+      "de": "Der türkische Außenminister Hakan Fidan besprach am Telefon mit seinem saudischen Amtskollegen Faisal bin Farhan die jüngsten Entwicklungen in der Region.",
+      "en": "Turkish Foreign Minister Hakan Fidan discussed recent regional developments by phone with Saudi Foreign Minister Faisal bin Farhan."
+    }
+  ],
   "disarida": [
     {
       "olay": "Türkiye Kupası son 16 turu: Maç programı belli oldu",
@@ -2802,6 +2889,54 @@
     {
       "olay": "İstanbul'da kontrollü yıkım: Esenyurt'ta bina E-5'e devrildi, can kaybı yok",
       "neden": "kisa-tr-esenyurt-yikim maddesinde işlendi."
+    },
+    {
+      "olay": "ZDF denkt über Fortsetzung von \"Wetten, dass...\" nach",
+      "neden": "Televizyon programı/magazin gündemi."
+    },
+    {
+      "olay": "Niederlage im Halbfinale: Zverev verliert gegen Djokovic",
+      "neden": "Rutin tenis maçı sonucu."
+    },
+    {
+      "olay": "\"Gehört Heiligem Vater nicht\": Papst Leo XIV. hat neuen tierischen Mitbewohner",
+      "neden": "Magazin içeriği."
+    },
+    {
+      "olay": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
+      "neden": "Spor ödülü haberi."
+    },
+    {
+      "olay": "Altın güne nasıl başladı? İşte 29 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+      "neden": "Altın fiyatı piyasa tablosunda otomatik yayımlanır."
+    },
+    {
+      "olay": "Angeschlagene Freitag stark bei Tournee-Premiere",
+      "neden": "Vierschanzentournee takvim maddesinde yer alıyor."
+    },
+    {
+      "olay": "Trumps riskantes Spiel um Kuba",
+      "neden": "cuba-us-strikes maddesinde işlendi."
+    },
+    {
+      "olay": "„Hier ergibt sich niemand“, ruft Kubas Präsident – Demokraten bestellen Rubio in US-Senat ein",
+      "neden": "cuba-us-strikes maddesinde işlendi."
+    },
+    {
+      "olay": "Botschaft in Berlin: „Hände weg von Kuba“ - Hunderte bei Protest vor US-Botschaft",
+      "neden": "cuba-us-strikes maddesindeki protestoların parçası."
+    },
+    {
+      "olay": "Akkuyu'da ilk elektrik için tarih verildi: Elektrik ucuzlayacak mı, faturalara nasıl yansıyacak?",
+      "neden": "sozcu.com.tr alan adı 5 haber sınırına ulaştığı için bu sayıda dışarıda bırakıldı."
+    },
+    {
+      "olay": "Osman Kavala: İnsan hayatıyla oynamak bu kadar kolay olmamalı",
+      "neden": "Kaynak sayfası bu oturumda açılamadı."
+    },
+    {
+      "olay": "Deutsche Bahn: Warum Fahrgästen zwei Jahre Geduldsprobe drohen",
+      "neden": "Kaynak sayfası bu oturumda açılamadı."
     }
   ]
 }
