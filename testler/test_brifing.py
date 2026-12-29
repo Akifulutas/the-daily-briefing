@@ -191,9 +191,25 @@ class Denetim(unittest.TestCase):
         s.assertFalse(N.gecerli("Kaynak sayfası bu oturumda açılamadı.")); s.assertFalse(N.gecerli("sozcu.com.tr alan adı 5 haber sınırına ulaştığı için dışarıda")); s.assertFalse(N.gecerli("yok"))
         s.assertTrue(N.gecerli("spiegel.de ve zeit.de açılamadı, başka yayın yok")); s.assertTrue(N.gecerli("Rutin tenis maçı sonucu, etkisi yok"))
         I, _ = sayi(); o = dict(baslik="Bundestag soll Kanzler offen waehlen", basliklar=["Bundestag soll Kanzler offen waehlen"], url=["https://z.example/1"], yayin=6)
-        with mock.patch.object(N, "ASGARI", {}):
+        with mock.patch.object(N, "ASGARI", {}), mock.patch.object(N, "KISA_AZ", 0):
             s.assertEqual([k for k, *_ in N.eksikler(I, [o])], ["olay"]); I["disarida"] = [dict(olay=o["baslik"], neden="Kaynak sayfası bu oturumda açılamadı.")]; s.assertEqual(len(N.eksikler(I, [o])), 1)
             I["disarida"][0]["neden"] = "Yalnız öneri, oylama tarihi bile yok"; s.assertEqual(N.eksikler(I, [o]), [])
+
+    def test_kisa_haber_siniri_aday_kadar(s):
+        I, _ = sayi(); B1 = ["Vulkan Etna bricht erneut aus", "Regierung Spanien Feijoo beauftragt", "Schneesturm legt Flughafen Oslo lahm"]
+        O = [dict(baslik=b, basliklar=[b], url=[f"https://z{i}.example/1"], yayin=3, masa="DUNYA") for i, b in enumerate(B1)]
+        with mock.patch.object(N, "ASGARI", {}):
+            E = {k: (a, L) for k, a, L in N.eksikler(I, O)}; s.assertIn("en az 3", E["kisa"][0]); s.assertEqual(len(E["kisa"][1]), 3); s.assertEqual(N.eksikler(I, []), [])
+
+    def test_hic_acilmayan_haber_yayindan_cikar(s):
+        I, _ = sayi(12); k = [h["id"] for h in I["haberler"]]; D = [[i, f"https://a{n}.example/haber", "VAR", "x"] for n, i in enumerate(k)]; D[5] = [k[5], "https://a5.example/haber", "ACILAMADI", "403"]
+        s.assertEqual([h["id"] for h in N.acilmayan(I, D)], [k[5]]); s.assertEqual(N.acilmayan(I, []), [])
+        s.assertEqual(N.acilmayan(I, [[i, u, "ACILAMADI", "x"] for i, u, *_ in D]), [])          # ag arizasinda haber silinmez
+        eski = os.getcwd()
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(B, "goster", return_value=b""), mock.patch.object(B, "_dogru", return_value=D):
+            os.chdir(t)
+            try: s.assertEqual([h["id"] for h in B._dogrulanmayani_cikar(dict(I, ozet=[], sayilar=[]))["haberler"]], [i for i in k if i != k[5]]); s.assertEqual(len(B._dogrulanmayani_cikar(dict(I, ozet=[], sayilar=[dict(haber=k[5])]))["haberler"]), 12)
+            finally: os.chdir(eski)
 
     def test_gecici_kapanan_site_dogrulamayi_silmez(s):
         O = [("h1", "u1", "ACILAMADI", "403"), ("h2", "u2", "ACILAMADI", "403"), ("h3", "u3", "VAR", "z")]

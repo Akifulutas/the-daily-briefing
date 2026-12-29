@@ -551,6 +551,15 @@ Sayı saatinde çıktı ama ajan 60 dakikanın 19'unu kullandı; `aachen`, `kari
 | 12 YouTube kanalından 10'u 503 verdi | Üç deneme; açılmayan kanalın son 7 günü önceki toplamadan kalır |
 | Testler yalnız 28 Aralık'ta geçiyordu | Test tarihi sabitlendi |
 
+**7.3, 29 Aralık akşam sayısından:** boş bölüm kalmadı ama kısa haber hiç yoktu ve üç haber yalnız GitHub'ın açamadığı `nacionale.com`'a dayanıyordu.
+
+| Kural | Yer |
+| --- | --- |
+| Kısa haber ve `manset` birlikte en az 12; aday azsa sınır iner | `KISA_AZ`, `kisa_adaylar()` |
+| `ai` 6, `teknoloji` 8, `degisen` 3, `aachen` ve `kariyer` 2, `hafta` 6, `ay` 7 | `ASGARI` |
+| Para, hak, sağlık ve siyaset haberi tek yayına dayanıyorsa ikinci kaynak adresiyle istenir | `tek_kaynakli()` |
+| Hiçbir kaynağı açılmayan haber `EKSIK` sayılır, düzeltilmezse yayında çıkarılır; sitelerin üçte biri birden kapalıysa arıza sayılır ve kural çalışmaz | `acilmayan()`, `_dogrulanmayani_cikar()` |
+
 ## 10. Yeni Bir Yapay Zekâya Bu Repoyu Verirken Okuma Sırası
 
 1. `AGENTS.md` — günlük haber görevi ile sistem geliştirme görevini ayıran kural.

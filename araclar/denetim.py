@@ -43,7 +43,7 @@ def ek_haber(I):
             for a in ("lab", "hn", "manset") for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x)]
 
 
-RESMI = re.compile(r"(?:^|\.)(?:bund|bundesregierung|bundestag|bundesrat|bundesbank|bundesanzeiger|bafin|destatis|arbeitsagentur|deutsche-rentenversicherung|gkv-spitzenverband|rki|dwd|verbraucherzentrale(?:-nrw|\.nrw)?|vzbv|zoll|finanztip|test|aachen|staedteregion-aachen|aseag|avv|vrs|bahn|rwth-aachen|fh-aachen|studierendenwerk-aachen)\.(?:de|nrw)$|\.nrw$|\.gov\.tr$|\.bund\.de$|europa\.eu$|\.gov$")
+RESMI = re.compile(r"(?:^|\.)(?:bund|bundesregierung|bundestag|bundesrat|bundesbank|bundesanzeiger|bafin|destatis|arbeitsagentur|deutsche-rentenversicherung|gkv-spitzenverband|rki|dwd|verbraucherzentrale(?:-nrw|\.nrw)?|vzbv|zoll|finanztip|test|bmas|bundesgesundheitsministerium|dbinfrago|aachen|staedteregion-aachen|aseag|avv|vrs|bahn|rwth-aachen|fh-aachen|studierendenwerk-aachen)\.(?:de|nrw)$|\.nrw$|\.gov\.tr$|\.bund\.de$|europa\.eu$|\.gov$")
 def imza(I, K):
     """Taslagin parmak izi. Kaniti olmayan kimlikler sayilmaz: K bir defaultdict'tir, yalniz okumak bile bos anahtar ekler."""
     return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"] + ek_haber(I)] + sorted((k, v) for k, v in K.items() if v), ensure_ascii=False).encode()).hexdigest()[:16]
@@ -86,7 +86,7 @@ def gorsel_metin(g):
 
 # ------------------------------------------------------------ dogrula (ag gerekir)
 # 24-28 Aralik 2026'daki 29 dogrulamada GitHub'a bir kez bile acilmayan siteler (en az 4 deneme). Tek kaynak olamazlar.
-ACILMAZ = set("ekonomim.com dunya.com consilium.europa.eu medyascope.tv dezeen.com apnews.com gazeteoksijen.com arabnews.com timesofisrael.com nacionale.com michiganmedicine.org fh-aachen.de bmv.de vitrincar.com fromtheroad.ford.com".split())
+ACILMAZ = set("ekonomim.com dunya.com consilium.europa.eu medyascope.tv dezeen.com apnews.com gazeteoksijen.com arabnews.com timesofisrael.com nacionale.com cnbce.com itv.com michiganmedicine.org fh-aachen.de bmv.de vitrincar.com fromtheroad.ford.com".split())
 def acilmaz(u): return _alan(u) in ACILMAZ
 
 
@@ -109,7 +109,8 @@ def adaylar():
 
 
 # ------------------------------------------------------------ eksik bolum: 'yayinla' bunlar kapanmadan isi bitmis saymaz
-ASGARI = dict(almanya=6, turkiye=6, aachen=1, kariyer=1, degisen=1, hafta=5, ay=6)       # ulkeler kriz, hayat ve radar ile birlikte, okurun gordugu gibi sayilir
+KISA_AZ = 12          # kisa haber ve manset satiri; o gun o kadar aday yoksa sinir aday sayisina iner
+ASGARI = dict(ai=6, teknoloji=8, almanya=6, turkiye=6, aachen=2, kariyer=2, degisen=3, hafta=6, ay=7)       # ulkeler kriz, hayat ve radar ile birlikte, okurun gordugu gibi sayilir
 BAHANE = re.compile(r"açılamadı|açılmıyor|doğrulanamadı|bulunamadı|erişilemedi|erişilebilen|sınırı|vakit|zaman (?:yok|kalmadı|yetmedi)|kota", re.I)
 def gecerli(neden):
     """Gerekce haberin kendisiyle ilgili olmali; 'acilamadi' ancak denenen en az iki site yazilirsa sayilir"""
@@ -117,8 +118,38 @@ def gecerli(neden):
     return len(neden.split()) >= 4 and (not BAHANE.search(neden) or len(set(re.findall(r"\b[\w-]+(?:\.[\w-]+)*\.[a-z]{2,4}\b", neden.lower()))) >= 2)
 
 
-def eksikler(I, olaylar=None):
-    """[(anahtar, aciklama, olaylar)]: bos veya zayif bolum ve gerekcesiz disarida birakilan buyuk olay. Icerik yoksa I['bos'] = {"aachen": "neden"} yeter."""
+def acilmayan(I, D):
+    """Kaynaklarinin hicbiri GitHub'da acilmamis, yani alintisi hic gorulmemis haberler. Sitelerin cogu birden kapaliysa ariza GitHub'dadir: bos doner."""
+    ad = {x[1] for x in D or [] if x[1]}; kapali = {x[1] for x in D or [] if x[2] == "ACILAMADI"}
+    if not kapali or len(kapali) > .3 * len(ad) and len(kapali) > 3: return []
+    R = defaultdict(list)
+    for x in D: R[x[0]].append(x[2])
+    return [h for h in I["haberler"] if h["bolum"] not in ("ekran", "github") and R[h["id"]] and all(d == "ACILAMADI" for d in R[h["id"]] if d != "SAYI")]
+
+
+def kisa_adaylar(I, olaylar):
+    """En az uc yayinin yazdigi, sayida olmayan olaylar: masalara dengeli, en yaygin basta"""
+    ok = kapsama(I["haberler"] + S.manset_haber(I, {}), " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); R = []; gor = []; say = Counter()
+    for o in sorted(olaylar or [], key=lambda o: -o["yayin"]):
+        k = T.kok(o["baslik"]); m = S.MASA.get(o.get("masa"), 0)
+        if o["yayin"] < 3 or say[m] >= 9 or S.ATLA.search(o["baslik"]) or T.SPOR.search(o["baslik"]) or any(len(k & g) >= 3 for g in gor) or ok(o): continue
+        say[m] += 1; gor.append(k); R.append(o)
+    return R
+
+
+def tek_kaynakli(I):
+    """Para, hak, saglik ve siyaset haberi tek yayina dayaniyor ve toplanan veride ayni olayi yazan baska yayin var: [(haber, adresler)]"""
+    R = []; bz = agirlik(adaylar())
+    for h in I["haberler"]:
+        if not (h["bolum"] == "hayat" or h["bolum"] in S.SIRA_ULKE and h.get("rozet") in ("hukuk", "siyaset", "odeme", "saglik", "iddia")): continue
+        if len({sahip(u) for _, u in h["kaynak"]}) > 1 or any(RESMI.search(urlsplit(u).netloc) for _, u in h["kaynak"]): continue
+        b = baska_kaynak(h, 3, bz)
+        if b: R.append((h, b))
+    return R
+
+
+def eksikler(I, olaylar=None, D=None):
+    """[(anahtar, aciklama, olaylar)]: bos veya zayif bolum ve gerekcesiz disarida birakilan buyuk olay. Icerik yoksa I['bos'] = {"aachen": "neden"} yeter. D: dogrulama satirlari."""
     L = I["haberler"]; bos = I.get("bos") if isinstance(I.get("bos"), dict) else {}; say = Counter(S.yeri(h) for h in L if h["bolum"] != "kisa"); R = []
     for b, az in ASGARI.items():
         if b == "degisen" and not oku("onceki.json", {}).get("haberler"): continue
@@ -127,15 +158,24 @@ def eksikler(I, olaylar=None):
     H = L + S.manset_haber(I, {}); ok = kapsama(H, " ".join(x["olay"] for x in dis if x not in zayif)); O = []
     for o in olaylar or []:
         if o["yayin"] >= (3 if any(x["olay"][:40] == o["baslik"][:40] for x in zayif) else 5) and not S.ATLA.search(o["baslik"]) and not T.SPOR.search(o["baslik"]) and not ok(o): O.append(o)
+    kh = sum(h["bolum"] == "kisa" for h in L) + len(S.manset_haber(I, {})); ka = kisa_adaylar(I, olaylar); az = min(KISA_AZ, kh + len(ka))
+    if kh < az and not gecerli(bos.get("kisa")): R.append(("kisa", f"{kh} kisa haber, en az {az}", ka))
+    a = acilmayan(I, D)
+    if a: R.append(("dogrulanmadi", f"{len(a)} haberin hicbir kaynagi acilmiyor; duzelmezse yayinda cikarilir", a))
+    t = [x for x in tek_kaynakli(I) if x[0] not in a]
+    if t and not gecerli(bos.get("kaynak")): R.append(("kaynak", f"{len(t)} para, hak, saglik veya siyaset haberi tek yayina dayaniyor", t))
     if O: R.append(("olay", f"{len(O)} buyuk olay ne sayida ne de gecerli gerekceyle 'disarida' alaninda", O))
     return R
 
 
-def baska_kaynak(h, n=4):
-    """Aday listesinden ayni olayi yazan baska alanlardaki sayfalar"""
-    k = T.kok(" ".join(sum((h.get(d, []) for d in S.DILLER), []))); var = {_alan(u) for _, u in h["kaynak"]}; R = {}
-    for puan, p in agirlik(adaylar())(k):
-        if puan >= 1.6 and "news.google." not in p[7] and _alan(p[7]) not in var and not acilmaz(p[7]): R.setdefault(_alan(p[7]), p[7])
+def baska_kaynak(h, n=4, bz=None):
+    """Aday listesinden ayni olayi yazan baska alanlardaki sayfalar. Ortak sozcukler tek bir dilde toplanmali: uc dile dagilan rastlanti ayni olay degildir."""
+    dil = [T.kok(" ".join(h.get(d, []))) for d in S.DILLER]
+    def ayni(p):
+        a = T.kok(p[6]); o = max(({w for w in a & t if not w.isdigit()} for t in dil), key=len); return len(o) >= 3 and len(o) >= .3 * len(a) or len(o) >= 2 and len(o) >= .4 * len(a)
+    k = T.kok(" ".join(sum((h.get(d, []) for d in S.DILLER), []))); var = {_alan(u) for _, u in h["kaynak"]}; R = {}; L = (bz or agirlik(adaylar()))(k)
+    for puan, p in L:
+        if puan >= max(1.6, .6 * L[0][0]) and "news.google." not in p[7] and _alan(p[7]) not in var and not acilmaz(p[7]) and ayni(p): R.setdefault(_alan(p[7]), p[7])
     return list(R.values())[:n]
 
 

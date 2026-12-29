@@ -320,7 +320,7 @@ def denetle(sessiz=False):
     yeni = [x for x in E if x.startswith("HATA") or x not in es]; ayni = [x for x in E if x not in yeni]
     print("\n".join(yeni) or ("TEMIZ" if not E else "Yeni ileti yok"))
     if ayni: print(f"Oncekiyle ayni {sum(x.startswith('UYARI') for x in ayni)} uyari ve {sum(x.startswith('BILGI') for x in ayni)} bilgi: " + ", ".join(dict.fromkeys(x.split()[1].rstrip(":") for x in ayni if x.startswith("UYARI"))) + " (metinleri denetim_gecmisi.txt sonunda)")
-    ek = N.eksikler(I, N.oku("olaylar.json"))
+    ek = _eksik(I)
     if ek: print("\nEKSIK, 'yayinla' bunlari ister: " + "; ".join(f"{k} ({a})" for k, a, _ in ek) + "\n  Adaylar hazir: python3 araclar/brifing.py iskelet eksik")
     print(f"\n{oz}\n{h} hata, {sum(x.startswith('UYARI') for x in E)} uyari | {_sure()}"); return h
 
@@ -395,7 +395,7 @@ def yayinla():
     if y: print("YAYIN VAR:", y, "- ikinci kez yayinlanmadi."); sys.exit(10)
     if _ek() and (_siradaki() - simdi()).total_seconds() < 600: raise SystemExit("YAYINLANMADI: siradaki sayiya 10 dakikadan az kaldi, ek sayi onun onune gecmesin. 'rapor' calistir.")
     if kalan() > 90 and not _ek():
-        saat = f"{hedef():%H:%M}"; ad, _ = uret(saat); shutil.copy(ad, "hazir.html"); ek = N.eksikler(N.oku("icerik.json"), N.oku("olaylar.json")) if kalan() > EKSIK_PAY else []; yaz_durum(h, "hazir", saat=saat, eksik=[k for k, *_ in ek])
+        saat = f"{hedef():%H:%M}"; ad, _ = uret(saat); shutil.copy(ad, "hazir.html"); ek = _eksik(N.oku("icerik.json")) if kalan() > EKSIK_PAY else []; yaz_durum(h, "hazir", saat=saat, eksik=[k for k, *_ in ek])
         if gonder(f"Hazir: {dilim()} {saat}"):
             if not ek: print(f"HAZIR: sayi sirada. GitHub {saat}'de yayina alacak. Bekleme, raporu yaz ve bitir."); return
             print(f"\nEKSIK: is bitmedi, {kalan() / 60:.0f} dk var. Bu hali yedek olarak siraya kondu, kaybolmaz. Asagidakileri tamamla ve 'yayinla' komutunu yeniden calistir; HAZIR yazana kadar gorev surer."); eksik_yaz(ek); sys.exit(4)
@@ -404,6 +404,16 @@ def yayinla():
     if not _bas(ad, saat): sys.exit(10)
     yaz_durum(h, "bitti"); gonder(f"Taslak: {dilim()} bitti")
     print(f"YAYINLANDI: {ad}\nCanli sayfayi sayfa acma araciyla ac ve saatin {saat} oldugunu gor: https://akifulutas.github.io/the-daily-briefing/")
+
+
+def _dogru(I, K):
+    """Bu metnin GitHub dogrulama satirlari; metin sonradan degistiyse bos"""
+    try: d = json.loads(goster("taslak", "taslak/dogrulama.json") or b"{}")
+    except (ValueError, OSError): return []
+    return d.get("sonuc", []) if d.get("imza") == N.imza(I, K) else []
+
+
+def _eksik(I): return N.eksikler(I, N.oku("olaylar.json"), _dogru(I, N.kanitlar()))
 
 
 def eksik_yaz(ek):
@@ -416,9 +426,21 @@ def eksik_yaz(ek):
         elif b == "olay":
             for o in O[:10]: print(f"- [{o['yayin']} yayin] {o['baslik'][:110]}\n    " + "\n    ".join([u for u in dict.fromkeys(o["url"]) if not N.acilmaz(u) and "news.google." not in u][:4]))
             print("  Her biri: haber, 'manset' satiri veya 'disarida' (haberin kendisiyle ilgili neden). 'Sayfa acilamadi' ancak denedigin iki site adiyla gecerlidir.")
-        elif b in ("almanya", "turkiye"):
-            m = ("DE", "NRW", "HAK") if b == "almanya" else ("TR",)
+        elif b == "kisa":
+            for o in O[:24]: print(f"- [{o['yayin']} yayin] {o['baslik'][:110]} | {next((u for u in o['url'] if not N.acilmaz(u) and 'news.google.' not in u), o['adres'])}")
+            print('  Sayfayi ac, olani bir iki cumleyle anlat: "manset" satiri {"url", "yer", "tr", "de", "en"}. Onemsizse atla, sayiya ulasana kadar en yaygin ve ise yarar olanlari sec.')
+        elif b == "dogrulanmadi":
+            for h in O: print(f"- {h['id']}: su an {', '.join(N._alan(u) for _, u in h['kaynak'])}\n    " + ("\n    ".join(N.baska_kaynak(h, 3)) or "aday yok: arama araciyla acilan bir yayin bul"))
+            print("  Ayni olayi yazan yayini ac, kaynagi ve kanit satirini degistir. Bulamazsan haberi cikar.")
+        elif b == "kaynak":
+            for h, u in O[:12]: print(f"- {h['id']}\n    " + "\n    ".join(u))
+            print("  Sayfa gercekten ayni olayi anlatiyorsa ikinci kaynak ve kanit satiri olarak ekle; sayilar farkliysa ikisini de yaz.")
+        elif b in ("almanya", "turkiye", "ai", "teknoloji"):
+            m = dict(almanya=("DE", "NRW", "HAK"), turkiye=("TR",), ai=("AI",), teknoloji=("TEK", "GUV", "BILIM", "MUH", "MIM"))[b]
             for o in [o for o in N.oku("olaylar.json", []) if o.get("masa") in m and not S.ATLA.search(o["baslik"]) and not T.SPOR.search(o["baslik"]) and not ok(o)][:9]: print(f"- [{o['yayin']} yayin] {o['baslik'][:110]} | {next((u for u in o['url'] if not N.acilmaz(u)), o['adres'])}")
+            if b in ("ai", "teknoloji"):
+                yz = {str(x.get("id")) for x in I.get("hn", [])}
+                for x in [x for x in N.oku("hn.json", []) if bool(T.AIKONU.search(x["baslik"])) == (b == "ai") and str(x["id"]) not in yz and not ok(dict(basliklar=[x["baslik"]], url=[x["url"]]))][:6]: print(f"- [HN {x['puan']} puan] {x['baslik'][:110]} | {x['url']}")
         else:
             gun = datetime.fromisoformat(I["tarih"]).date(); once = lambda n: str(gun - timedelta(days=n)); G = []
             if os.path.exists("olay_gunlugu.tsv"):
@@ -533,6 +555,14 @@ def _yedek(d):
     h = goster("taslak", "taslak/hazir.html").decode("utf8", "replace"); return h if d.get("dilim") == dilim() and f'name="sayi" content="{dilim()[:10]}T{hedef():%H:%M}"' in h else None
 
 
+def _dogrulanmayani_cikar(I):
+    """Alintisi hicbir sitede gorulemeyen haber yayina girmez. Ust haber, ozet ve gunun sayilarina bagli haber yerinde kalir: sayfa bozulmasin."""
+    b = goster("taslak", "taslak/kanit.tsv"); open("kanit.tsv", "wb").write(b); bagli = {o.get("haber") for a in ("ozet", "sayilar") for o in I.get(a, [])}
+    kotu = {h["id"] for h in N.acilmayan(I, _dogru(I, N.kanitlar())) if h["bolum"] != "kriz"} - bagli
+    if kotu: print("dogrulanamadigi icin cikarildi:", ", ".join(sorted(kotu)))
+    return dict(I, haberler=[h for h in I["haberler"] if h["id"] not in kotu])
+
+
 def saatinde():
     """Actions: yayin saatini bekler. Son dakikalarda piyasayi tazeler, sayfayi yeniden kurar ve saatinde yazar.
     Sayi hazirsa tam sayi, ajan yarida kaldiysa dogrulanmis maddelerle kisa sayi cikar."""
@@ -551,6 +581,9 @@ def saatinde():
             if yedek: html, I, tam = yedek, None, True; print("Duzeltme bitmedi; siraya konmus son tam sayi kullaniliyor.")
             if not tam and I:
                 open("kanit.tsv", "wb").write(goster("taslak", "taslak/kanit.tsv")); I = _kisa_sayi(I, N.kanitlar(), P)
+            if I and tam and not yedek:
+                try: I = _dogrulanmayani_cikar(I)
+                except Exception as e: print("dogrulama ayiklamasi yapilamadi:", e)
             if I:
                 try: html = S.uret(I, P, saat, ara=not tam)
                 except Exception as e: print("yeniden kurulamadi:", e)
@@ -638,7 +671,7 @@ def iskelet(bolum="", adet="0"):
         print('\n# Maddeye "onceki": "yukaridaki kimlik" yaz. Listede olmayan konu bu bolume girmez.')
         return
     elif bolum == "eksik":
-        I = N.oku("icerik.json"); ek = N.eksikler(I, N.oku("olaylar.json")) if I else []
+        I = N.oku("icerik.json"); ek = _eksik(I) if I else []
         eksik_yaz(ek) if ek else print("Eksik bolum yok."); return
     elif bolum == "gorsel":
         I = N.oku("icerik.json") or {}; n = 0; ay = "|".join(S.AY["tr"])
