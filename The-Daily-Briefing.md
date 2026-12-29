@@ -1,4 +1,4 @@
-# The Daily Briefing · 7.1
+# The Daily Briefing · 7.2
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -16,8 +16,10 @@ Sayı **tam 08:00 ve 20:00'de** yayına girer. Bunu GitHub yapar; sen sayıyı e
    Kotan biterse bir şey yapman gerekmez: diğer hesap 20 dakika kayıt görmezse kaldığın yerden sürdürür. Saat gelir de sayı bitmemişse GitHub yalnız doğrulanmış maddelerle kısa sayı yayımlar, tam sayı bitince onun yerine geçer.
    Ağın açıksa sayfayı `python3 araclar/brifing.py oku ADRES1 ADRES2 …` ile aç: metin ekrana gelir, kanıt ifadesini oradan kopyala. Her on haberde bir `python3 araclar/brifing.py kanit` çalıştır: kaydedilmiş sayfalarda bulunmayan ifade ve sayıları GitHub'ı beklemeden gösterir.
 4. `python3 araclar/brifing.py denetle`. GitHub, yazdığın her kaynağı ayrıca açar ve kanıt ifadesini, metindeki ve grafikteki sayıları sayfada arar. Bütün HATA satırlarını düzelt ve yeniden çalıştır. UYARI satırlarını tek tek değerlendir. Denetimi geçmek için kaynağı değil haberi düzelt.
-5. `python3 araclar/brifing.py yayinla`. Saat gelmediyse `HAZIR` yazar: sayı sıradadır, yayın saatini bekleme, raporu yaz ve bitir. Saat geçtiyse hemen yayımlar.
-   Yayına 8 dakikadan çok varken bir bölüm eksik veya kısa uyarısı aldıysa önce onu tamamla, sonra `yayinla` komutunu yeniden çalıştır. Bir kaynak açılmadıysa bölümü atlama: aynı bilgi hazır dosyalarda veya `iskelet` çıktısında var mı bak, yoksa başka sayfadan bul. Eksik bölüm yayını durdurmaz, yalnız uyarı verir: adet tutturmak için haber, sayı, proje veya film uydurma; doğrulanmış içerik azsa az yaz. HATA yalnız yanlış veya kanıtsız içerik ve bozuk biçim içindir; düzeltemediğin maddeyi çıkar, sayıyı yine yayımla. Raporda kısa kalan her bölümü gerçek nedeniyle yaz.
+5. `python3 araclar/brifing.py yayinla`. Çıktıya uy:
+   - `HAZIR`: sayı sıradadır. Yayın saatini bekleme, raporu yaz ve bitir. Saat geçtiyse komut hemen yayımlar.
+   - `EKSIK`: **görev bitmedi.** Sayının bu hâli yedek olarak sıradadır, kaybolmaz. Komut eksik bölümleri ve hazır adayları adresleriyle yazar: sayfaları aç, maddeleri ekle, `yayinla` komutunu yeniden çalıştır. `HAZIR` görene kadar rapor yazma. Yayına 12 dakikadan az kalınca eksik aranmaz.
+   Bir bölümde gerçekten haber yoksa uydurma, `bos` alanına nedenini yaz: `"bos": {"aachen": "Bugün yalnız trafik kazası haberleri var"}`. Bir kaynak açılmadıysa bölümü atlama: aynı bilgi hazır dosyalarda veya `iskelet` çıktısında var mı bak, yoksa başka sayfadan bul. Eksik bölüm yayını durdurmaz ama görevi bitirmez: adet tutturmak için haber, sayı, proje veya film uydurma; doğrulanmış içerik azsa az yaz. HATA yalnız yanlış veya kanıtsız içerik ve bozuk biçim içindir; düzeltemediğin maddeyi çıkar, sayıyı yine yayımla. Raporda kısa kalan her bölümü gerçek nedeniyle yaz.
 
 Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldekini denetle ve yayınla.
 
@@ -32,15 +34,15 @@ Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldek
 | 36–40 | `iskelet degisen`, `iskelet aachen`, `iskelet kariyer`; sonra `degisen`, `aachen`, `kariyer`, `firsat`. Vakit yoksa her birine 1–2 madde. |
 | 40–45 | `iskelet github`, `iskelet ekran`, `iskelet kisa`: kalıp dolu gelir, yalnız cümleleri yaz. |
 | 45 | `iskelet gorsel`, `sayilar`. |
-| 45–50 | `denetle`, düzelt, `yayinla`. |
+| 45–50 | `denetle`, düzelt, `yayinla`; `EKSIK` yazarsa tamamla ve yeniden `yayinla`. |
 
-Geç başladıysan aynı sırayla ilerle ve adetleri azalt; `github` ve `ekran` yine de yazılır, çünkü kalıpları hazırdır ve birkaç dakika sürer.
+Erken bittiyse kalan süre boşa gitmesin: yazım 20 dakikada bittiyse kalan süreyi zayıf bölümlere ayır. Geç başladıysan aynı sırayla ilerle ve adetleri azalt; `github` ve `ekran` yine de yazılır, çünkü kalıpları hazırdır ve birkaç dakika sürer.
 
 Emeğin yaklaşık yarısını taramaya ve sayfa açmaya, üçte birini senteze ve yazıya, kalanını denetime ayır. Bağımsız sayfaları aynı adımda paralel aç.
 
 ## Her sayı tek başına tamdır
 
-Tek istisna `degisen` bölümüdür: `iskelet degisen` önceki sayının konularını listeler, sen her konunun bugünkü sayfasını açıp yeni gelişmeyi yazarsın. Bunun dışında önceki sayıları, arşivi veya canlı sayfayı okuma ve onlardan hiçbir metin, sayı ya da bağlantı alma. Bir olay dün de verilmiş olabilir; bugün hâlâ önemliyse son durumuyla yeniden yaz. Yalnız bu sayıyı okuyan biri şu üç soruyu yanıtlayabilmeli:
+Tek istisna `degisen` bölümüdür: `iskelet degisen` önceki sayının konularını ve o sayıdan sonra çıkan başlıkları listeler, sen sayfayı açıp yeni gelişmeyi yazarsın. Bunun dışında önceki sayıları, arşivi veya canlı sayfayı okuma ve onlardan hiçbir metin, sayı ya da bağlantı alma. Bir olay dün de verilmiş olabilir; bugün hâlâ önemliyse son durumuyla yeniden yaz. Yalnız bu sayıyı okuyan biri şu üç soruyu yanıtlayabilmeli:
 
 - Son 24 saatte ne oldu ve bugün ne yapmalıyım?
 - Bu hafta neler değişti?
@@ -63,13 +65,13 @@ NRW'de yaşayan, evli, Almanya ve Türkiye çifte vatandaşı üniversite öğre
 `basla` şu dosyaları getirir. Bu sırayla ve belirtilen kapsamda oku:
 
 1. `topla_out.txt`: sorunlu akışlar ve masa tablosu. “BU MASAYI ELLE TAMAMLA” yazan masayı arama aracıyla doldur. KESIK, akışın 24 saati kapsamadığı anlamına gelir; o yayının sessizliği haber yok demek değildir.
-2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim hatırlatır. `~` satırı aynı olayın başka dildeki kümesini gösterir: tek kararda birleştir, ama önce iki sayfanın aynı olayı anlattığını gör.
+2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim hatırlatır. Gerekçe haberin kendisiyle ilgili olur (“yalnız öneri, karar yok”). “Sayfa açılamadı” veya “alan adı sınırı doldu” gerekçe değildir: aynı olayı yazan başka yayını aç, `iskelet eksik` adreslerini verir. `~` satırı aynı olayın başka dildeki kümesini gösterir: tek kararda birleştir, ama önce iki sayfanın aynı olayı anlattığını gör.
 3. `ai_lablar.txt`: 18 yapay zekâ şirketinin kendi sayfalarındaki son duyurular (OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Mistral, Microsoft, NVIDIA, Qwen, Kimi ve diğerleri). “elle bak” yazan lab için arama yap.
 4. `hn.txt`: Hacker News'in son 36 saatte en çok konuşulan 40 başlığı, puan ve yorum sayısıyla. En az üçünü haber yap, birkaçını da `hn` satırında bir iki cümleyle anlat.
 5. `basliklar.txt`: tek yayında kalan başlıklar. Resmî kurum, NRW, tüketici, mühendislik, mimarlık, bilim ve güvenlik haberlerinin çoğu buradadır. Tamamını oku.
    Sondaki “KALAN olaylar” iki veya daha çok yayının yazdığı ama `olaylar.txt`'ye sığmayan olaylardır.
    GitHub Trending ve JustWatch listesi de hazır gelir; dosyayı açma, `python3 araclar/brifing.py iskelet github` ve `iskelet ekran` kullan.
-6. `hafta_ay.txt`: son 7 ve 35 günün olay listesi ve kurum kararları. Bu dosya yalnız keşif içindir; içindeki hiçbir satır kanıt sayılmaz.
+6. `hafta_ay.txt`: son 7 ve 35 günün olay listesi (en yaygın olay en üstte) ve kurum kararları. Bu dosya yalnız keşif içindir; içindeki hiçbir satır kanıt sayılmaz.
 7. `adaylar.tsv`: açma. Seçtiğin numaraların adresini tek seferde al: `python3 araclar/brifing.py adresler 12 45 99`.
 
 Hazır veri birkaç saat eski olabilir (`basla` yaşını yazar). `python3 araclar/brifing.py taze` ondan sonra çıkan başlıkları listeler; yayından 20 dakika önce bir kez daha çalıştır, belirleyici bir gelişme varsa ekle. Akış açılmıyorsa komut bunu söyler, o zaman son saatleri arama aracıyla tara.
@@ -274,7 +276,8 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
   "hn": [{"id": "hn.txt'deki id", "url": "açtığın sayfa", "tr": "Bir iki cümle.", "de": "…", "en": "…"}],
   "manset": [{"url": "denetle listesindeki adres", "yer": "turkiye", "tr": "Tek cümle.", "de": "…", "en": "…"}],
   "dosya": [{"id": "secim-2027", "ad": ["Seçim 2027", "Wahl 2027", "Election 2027"], "sonra": "kriz"}],
-  "disarida": [{"olay": "olaylar.txt'deki başlık", "neden": "tek cümle"}]
+  "disarida": [{"olay": "olaylar.txt'deki başlık", "neden": "tek cümle"}],
+  "bos": {"kariyer": "yalnız gerçekten haber yoksa: neden"}
 }
 ```
 

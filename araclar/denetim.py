@@ -2,7 +2,7 @@
   dogrula  Kaynaklari acar; kanit ifadesi ve sayilar sayfada var mi bakar. Ag gerekir (GitHub Actions veya kendi bilgisayarin).
   denetle  Agsiz calisir: yapi, kaynak dengesi, kapsama, tazelik, gorsel kurallari + dogrulama sonuclari.
 """
-import hashlib, json, os, re
+import hashlib, json, os, re, time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
@@ -90,16 +90,53 @@ ACILMAZ = set("ekonomim.com dunya.com consilium.europa.eu medyascope.tv dezeen.c
 def acilmaz(u): return _alan(u) in ACILMAZ
 
 
+def agirlik(A):
+    """Seyrek sozcuk cok, her yerde gecen az agirlik tasir. A: adaylar.tsv satirlari -> benzer(kume, satir)"""
+    kk = [(p, T.kok(p[6])) for p in A]; df = Counter(w for _, k in kk for w in k); tav = max(12, len(kk) // 60)
+    def benzer(k, ad=None):
+        """ad verilirse (metindeki ozel adlar) seyrek bir ozel adin ortak olmasi yeter ve sarttir"""
+        R = []
+        for p, a in kk:
+            o = {w for w in a & k if not w.isdigit()}; nadir = [w for w in o if df[w] <= tav]
+            if (ad & set(nadir) and len(o) >= 2) if ad is not None else len(o) >= 2 and nadir: R.append((sum(1 / (1 + df[w] / 20) for w in o), p))
+        return sorted(R, key=lambda x: -x[0])
+    return benzer
+
+
+def adaylar():
+    if not os.path.exists("adaylar.tsv"): return []
+    with open("adaylar.tsv", encoding="utf8") as f: return [p for p in (l.rstrip("\n").split("\t") for l in f) if len(p) >= 8]
+
+
+# ------------------------------------------------------------ eksik bolum: 'yayinla' bunlar kapanmadan isi bitmis saymaz
+ASGARI = dict(almanya=6, turkiye=6, aachen=1, kariyer=1, degisen=1, hafta=5, ay=6)       # ulkeler kriz, hayat ve radar ile birlikte, okurun gordugu gibi sayilir
+BAHANE = re.compile(r"açılamadı|açılmıyor|doğrulanamadı|bulunamadı|erişilemedi|erişilebilen|sınırı|vakit|zaman (?:yok|kalmadı|yetmedi)|kota", re.I)
+def gecerli(neden):
+    """Gerekce haberin kendisiyle ilgili olmali; 'acilamadi' ancak denenen en az iki site yazilirsa sayilir"""
+    neden = str(neden or "")
+    return len(neden.split()) >= 4 and (not BAHANE.search(neden) or len(set(re.findall(r"\b[\w-]+(?:\.[\w-]+)*\.[a-z]{2,4}\b", neden.lower()))) >= 2)
+
+
+def eksikler(I, olaylar=None):
+    """[(anahtar, aciklama, olaylar)]: bos veya zayif bolum ve gerekcesiz disarida birakilan buyuk olay. Icerik yoksa I['bos'] = {"aachen": "neden"} yeter."""
+    L = I["haberler"]; bos = I.get("bos") if isinstance(I.get("bos"), dict) else {}; say = Counter(S.yeri(h) for h in L if h["bolum"] != "kisa"); R = []
+    for b, az in ASGARI.items():
+        if b == "degisen" and not oku("onceki.json", {}).get("haberler"): continue
+        if say[b] < az and not gecerli(bos.get(b)): R.append((b, f"{say[b]} madde, en az {az}", []))
+    dis = [x for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay")]; zayif = [x for x in dis if not gecerli(x.get("neden")) and BAHANE.search(str(x.get("neden")))]
+    H = L + S.manset_haber(I, {}); ok = kapsama(H, " ".join(x["olay"] for x in dis if x not in zayif)); O = []
+    for o in olaylar or []:
+        if o["yayin"] >= (3 if any(x["olay"][:40] == o["baslik"][:40] for x in zayif) else 5) and not S.ATLA.search(o["baslik"]) and not T.SPOR.search(o["baslik"]) and not ok(o): O.append(o)
+    if O: R.append(("olay", f"{len(O)} buyuk olay ne sayida ne de gecerli gerekceyle 'disarida' alaninda", O))
+    return R
+
+
 def baska_kaynak(h, n=4):
     """Aday listesinden ayni olayi yazan baska alanlardaki sayfalar"""
-    if not os.path.exists("adaylar.tsv"): return []
-    k = T.kok(" ".join(sum((h.get(d, []) for d in S.DILLER), []))); var = {_alan(u) for _, u in h["kaynak"]}; R = []
-    for l in open("adaylar.tsv", encoding="utf8"):
-        p = l.rstrip("\n").split("\t")
-        if len(p) < 8 or "news.google." in p[7] or _alan(p[7]) in var or acilmaz(p[7]): continue
-        o = len(T.kok(p[6]) & k)
-        if o >= 3: R.append((-o, _alan(p[7]), p[7]))
-    return list({a: u for _, a, u in sorted(R, reverse=True)}.values())[::-1][:n]
+    k = T.kok(" ".join(sum((h.get(d, []) for d in S.DILLER), []))); var = {_alan(u) for _, u in h["kaynak"]}; R = {}
+    for puan, p in agirlik(adaylar())(k):
+        if puan >= 1.6 and "news.google." not in p[7] and _alan(p[7]) not in var and not acilmaz(p[7]): R.setdefault(_alan(p[7]), p[7])
+    return list(R.values())[:n]
 
 
 def dogrula(I, K, yerel=False, video=None):
@@ -111,8 +148,11 @@ def dogrula(I, K, yerel=False, video=None):
         if u in VD: return u, VD[u]["baslik"] + " " + VD[u]["metin"], VD[u]["baslik"], T.when(VD[u]["tarih"])
         if yerel: return u, None, "kaydedilmemis", None
         if T.pdfmi(u): m, t = T.pdf_metni(u); return u, m and T.duz(m), t, None
-        try: b = T.get(u, 25)
-        except Exception as e: return u, None, str(e)[:60], None
+        for son in (0, 1):       # gecici hata (403, 503, sertifika) icin ikinci deneme; 404 ve 410 kesindir
+            try: b = T.get(u, 25); break
+            except Exception as e:
+                if son or acilmaz(u) or re.search(r"Error (404|410)", str(e)): return u, None, str(e)[:60], None
+                time.sleep(2)
         d = re.search(r'"datePublished"\s*:\s*"([^"]+)', b); m = re.search(r'"dateModified"\s*:\s*"([^"]+)', b); t = re.search(r"(?s)<title[^>]*>(.*?)</title>", b)
         dv = T.duvar(T.duz(t[1]) if t else "", T.duz(b))
         if dv: return u, None, "giris veya robot duvari: " + dv, None
@@ -140,6 +180,14 @@ def dogrula(I, K, yerel=False, video=None):
             for x in sorted(sayilar(hep)):
                 if len(x) > 1 and x not in ks and x.lstrip("0") not in ks and x.rstrip("0") not in ks: O.append((n, "", "SAYI", x))
     return O
+
+
+def birlestir(O, eski):
+    """Ayni sayida az once sayfada gorulen ifade, site sonraki denemede acilmazsa kaybolmaz. eski: onceki dogrulamanin satirlari"""
+    var = defaultdict(set)
+    for _, u, d, i in eski:
+        if d == "VAR": var[u].add(i)
+    return [x for x in O if not (x[2] == "ACILAMADI" and var[x[1]])] + [(n, u, "VAR", i) for n, u, d, _ in O if d == "ACILAMADI" for i in sorted(var[u])]
 
 
 # ------------------------------------------------------------ denetle (agsiz)

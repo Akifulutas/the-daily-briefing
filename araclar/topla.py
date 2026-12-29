@@ -582,21 +582,27 @@ def hn_yorum():
     with T(4) as e:return [x for x in e.map(bir,R) if x]
 def youtube():
     def bir(k):
-        try:b=get("https://www.youtube.com/feeds/videos.xml?channel_id="+k,12)
-        except Exception as e:return k+" "+str(e)[:40]
+        for i in range(3):      # YouTube akisi ara sira 503 verir
+            try:b=get("https://www.youtube.com/feeds/videos.xml?channel_id="+k,12);break
+            except Exception as e:
+                if i==2:return k+" "+str(e)[:40]
+                time.sleep(3+4*i)
         R=[]
         for x in re.findall(r"(?s)<entry>.*?</entry>",b):
             d=when(tag(x,"published"));v=re.search(r"<yt:videoId>([\w-]{11})<",x);m=re.search(r"(?s)<media:description>(.*?)</media:description>",x)
             if not(d and v and d>NOW-H(days=7)):continue
             # baglanti, reklam ve etiket satirlari gorus tasimaz
             s=" ".join(" ".join(z for z in html.unescape(m[1] if m else "").split("\n") if not re.search(r"https?://|www\.|#\w|sponsor|discount|coupon|indirim|newsletter|patreon|instagram|@\w|\d+% off",z,re.I)).split());s=" ".join(re.sub(r"~{3,}|\b\d{1,2}(?::\d\d){1,2}\b"," ",s).split())
-            R.append(dict(kanal=tag(x,"name"),baslik=tag(x,"title"),metin=s[:1200],izlenme=int((re.search(r'views="(\d+)',x) or [0,0])[1]),tarih=d.isoformat(),url="https://www.youtube.com/watch?v="+v[1]))
+            R.append(dict(kanal=tag(x,"name"),baslik=tag(x,"title"),metin=s[:1200],izlenme=int((re.search(r'views="(\d+)',x) or [0,0])[1]),tarih=d.isoformat(),url="https://www.youtube.com/watch?v="+v[1],kid=k))
         return R[:5]
     with T(6) as e:S=list(e.map(bir,YT))
     L=[x for r in S if isinstance(r,list) for x in r];print("YOUTUBE",len(L),"video,",sum(isinstance(r,list) for r in S),"kanal acildi",*[r for r in S if isinstance(r,str)],sep=" ")
     H_=hn_yorum();print("HN YORUM",len(H_),"tartisma")
+    # acilmayan kanalin son 7 gundeki videolari onceki toplamadan kalir
+    E=ekran_oku();yok={r.split()[0] for r in S if isinstance(r,str)};ES=[v for v in E.get("yorum") or [] if v.get("kid") in yok and when(v["tarih"])>NOW-H(days=7)];L+=ES
+    if ES:print("YOUTUBE onceki toplamadan",len(ES),"video")
     if not L and not H_:return
-    E=ekran_oku();E["yorum"]=H_+sorted(L,key=lambda x:-x["izlenme"]);json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
+    E["yorum"]=H_+sorted(L,key=lambda x:-x["izlenme"]);json.dump(E,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
 def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin
 # Yalniz basliklar.txt'den (ajanin okudugu liste) dusen konular; adaylar.tsv'de dururlar. Resmi kurum (K) ve NRW satirlari hic elenmez.
@@ -650,6 +656,15 @@ def viki():
                         except ValueError:pass
             except Exception as e:hata.append(kay+" "+str(e)[:40])
     return O,hata
+def gunluk_sec(G,bas,son,gunluk,n):
+    """Gunluk olay kaydindan donemin en yaygin olaylari: her gunden en cok 'gunluk' satir, ayni olay bir kez, en yaygin basta. bas ve son dahil."""
+    R=[];gor=[];say={}
+    for p in sorted((p for p in G if len(p)>2 and bas<=p[0]<=son and not SPOR.search(p[2])),key=lambda p:(-int(p[1]),p[0])):
+        k=kok(p[2])
+        if say.get(p[0],0)>=gunluk or any(len(k&g)>=3 for g in gor):continue
+        say[p[0]]=say.get(p[0],0)+1;gor.append(k);R.append(p)
+        if len(R)>=n:break
+    return R
 def ufuk(KUR):
     O,hata=viki();bug=D.now(B).date();haf=bug-H(days=7);one=("business","international","politics","science","health")
     G=[l.rstrip("\n").split("\t") for l in open("olay_gunlugu.tsv",encoding="utf8")]
@@ -658,10 +673,10 @@ def ufuk(KUR):
         w=lambda *a:print(*a,file=f)
         w("# KESIF LISTESI. Buradaki hicbir satir kanit degildir: sectigin olayin birincil kaynagini ac ve dogrula.")
         w(f"## 1. SON 7 GUN ({haf} - {bug})")
-        for p in sorted((p for p in G if p[0]>=str(haf)),key=lambda p:(p[0],-int(p[1])),reverse=True)[:60]:w(p[0],f"[{p[1]} yayin]",p[2])
+        for p in gunluk_sec(G,str(haf),str(bug),12,60):w(p[0],f"[{p[1]} yayin]",p[2])
         for g,k,kat,t in sorted((o for o in O if o[0]>=haf),reverse=True,key=lambda o:(o[0],o[1])):w(g,k,(kat+" |") if kat else "|",t)
         w("## 2. SON 35 GUN (guvenlik ve kaza satirlari ayiklandi)")
-        for p in sorted((p for p in G if p[0]<str(haf) and int(p[1])>=6),key=lambda p:p[0],reverse=True)[:50]:w(p[0],f"[{p[1]} yayin]",p[2])
+        for p in gunluk_sec([p for p in G if int(p[1])>=6],"2000",str(haf-H(days=1)),6,50):w(p[0],f"[{p[1]} yayin]",p[2])
         for g,k,kat,t in sorted((o for o in O if o[0]<haf and (not o[2] or o[2].lower().startswith(one))),reverse=True,key=lambda o:(o[0],o[1])):w(g,k,(kat+" |") if kat else "|",t[:190])
         w("## 3. KURUM KARARLARI, SON 35 GUN")
         for r in sorted((r for r in KUR if ONEM.search(r[5])),reverse=True)[:60]:w(r[0].astimezone(B).date(),r[2],"|",r[5][:150],"|",r[6])

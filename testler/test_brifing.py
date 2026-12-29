@@ -11,8 +11,13 @@ os.environ.update(BRIFING_CALISMA=os.path.join(GECICI.name, "calisma"), BRIFING_
                   GIT_CONFIG_GLOBAL="/dev/null", GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@example.invalid", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@example.invalid")
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 import brifing as B, denetim as N, topla as T, uret as S
+N.time = mock.Mock(); T.time = mock.Mock(wraps=T.time, sleep=lambda n: None)        # yeniden denemeler testte beklemesin
 
 GUN = "2026-12-28"
+class Gun(datetime):        # testler yazildigi gunden sonra da gecsin
+    @classmethod
+    def now(c, tz=None): return datetime.fromisoformat(f"{GUN}T19:00").replace(tzinfo=tz)
+N.datetime = Gun
 def saat(s): return lambda: datetime.fromisoformat(f"{GUN}T{s}").replace(tzinfo=T.B)
 def sessiz(f, *a, **k):
     c = io.StringIO()
@@ -77,6 +82,7 @@ class Hat(unittest.TestCase):
         s.dizin = os.getcwd(); os.makedirs(B.CAL); os.chdir(B.CAL)
         s.yama = [mock.patch.object(T, "ag", lambda: False), mock.patch.object(T, "get", sayfa), mock.patch.object(B, "_bekci_ac", lambda: None), mock.patch.object(B, "_veri_bekle", lambda: None), mock.patch.object(B, "simdi", saat("19:00"))]
         for y in s.yama: y.start()
+        y = mock.patch.object(N, "ASGARI", {}); y.start(); s.addCleanup(y.stop)
 
     def tearDown(s):
         for y in reversed(s.yama): y.stop()
@@ -146,6 +152,25 @@ class Hat(unittest.TestCase):
         with ertesi("07:30"): sessiz(B.basla, "B"); _, c = sessiz(B.iskelet, "degisen")
         s.assertIn("h0: Kurul", c)
 
+    def test_eksik_bolumle_is_bitmez_oteki_hesap_tamamlar(s):
+        sessiz(B.basla, "A"); I, K = sayi(); s.yaz(I, K); c = io.StringIO()
+        with mock.patch.object(N, "ASGARI", dict(aachen=1)), mock.patch.object(B, "_sonuc", lambda I, K: N.dogrula(I, K)):
+            with open("adaylar.tsv", "w", encoding="utf8") as f: f.write("7\tNRW\tAachener-Zeitung\tAZ\tH\t28.12 10:00\tNeue Buslinie in Aachen\thttps://www.aachener-zeitung.de/lokales/region-aachen/x/1.html\t\n")
+            with contextlib.redirect_stdout(c), s.assertRaises(SystemExit) as x: B.yayinla()
+            s.assertEqual(x.exception.code, 4); s.assertIn("EKSIK: is bitmedi", c.getvalue()); s.assertIn("Neue Buslinie", c.getvalue()); s.assertNotIn("HAZIR: sayi", c.getvalue())
+            d = json.loads(s.uzak("show", "taslak:taslak/durum.json")); s.assertEqual((d["asama"], d["eksik"]), ("hazir", ["aachen"]))
+            with s.assertRaises(SystemExit) as x: sessiz(B.basla, "B")       # A az once birakti: henuz devralinmaz
+            s.assertEqual(x.exception.code, 10)
+            with mock.patch.object(B, "simdi", saat("19:25")):
+                _, c = sessiz(B.basla, "B"); s.assertIn("DEVAM", c); s.assertIn("aachen", c); I["bos"] = dict(aachen="Bugün bölgede kayda değer karar yok"); s.yaz(I, K); _, c = sessiz(B.yayinla); s.assertIn("HAZIR", c)
+        s.assertIn("tam sayi", s.yayin())
+
+    def test_eksigi_devralan_yarida_kalirsa_yedek_cikar(s):
+        sessiz(B.basla, "A"); I, K = sayi(); s.yaz(I, K)
+        with mock.patch.object(N, "ASGARI", dict(aachen=1)), mock.patch.object(B, "_sonuc", lambda I, K: N.dogrula(I, K)), s.assertRaises(SystemExit): sessiz(B.yayinla)
+        with mock.patch.object(B, "simdi", saat("19:25")): sessiz(B.basla, "B")
+        s.assertEqual(json.loads(s.uzak("show", "taslak:taslak/durum.json"))["asama"], "yazim"); s.assertIn("tam sayi", s.yayin()); s.assertNotIn("(ara)", s.uzak("log", "-1", "--format=%s", "gh-pages"))
+
     def test_ikinci_hesap_bekler(s):
         sessiz(B.basla, "A")
         with s.assertRaises(SystemExit) as x: sessiz(B.basla, "B")
@@ -161,6 +186,18 @@ class Denetim(unittest.TestCase):
         I, _ = sayi(3); I["hn"] = [dict(id="1", url="https://a1.example/haber", tr="x", de="x", en="x")]; K = defaultdict(list, {"h0": [("https://a0.example/haber", "council approved")]}); ilk = N.imza(I, K)
         with mock.patch.object(T, "get", sayfa): N.dogrula(I, K)
         s.assertGreater(len(K), 1); s.assertEqual(ilk, N.imza(I, K))
+
+    def test_gerekce_bahane_olamaz(s):
+        s.assertFalse(N.gecerli("Kaynak sayfası bu oturumda açılamadı.")); s.assertFalse(N.gecerli("sozcu.com.tr alan adı 5 haber sınırına ulaştığı için dışarıda")); s.assertFalse(N.gecerli("yok"))
+        s.assertTrue(N.gecerli("spiegel.de ve zeit.de açılamadı, başka yayın yok")); s.assertTrue(N.gecerli("Rutin tenis maçı sonucu, etkisi yok"))
+        I, _ = sayi(); o = dict(baslik="Bundestag soll Kanzler offen waehlen", basliklar=["Bundestag soll Kanzler offen waehlen"], url=["https://z.example/1"], yayin=6)
+        with mock.patch.object(N, "ASGARI", {}):
+            s.assertEqual([k for k, *_ in N.eksikler(I, [o])], ["olay"]); I["disarida"] = [dict(olay=o["baslik"], neden="Kaynak sayfası bu oturumda açılamadı.")]; s.assertEqual(len(N.eksikler(I, [o])), 1)
+            I["disarida"][0]["neden"] = "Yalnız öneri, oylama tarihi bile yok"; s.assertEqual(N.eksikler(I, [o]), [])
+
+    def test_gecici_kapanan_site_dogrulamayi_silmez(s):
+        O = [("h1", "u1", "ACILAMADI", "403"), ("h2", "u2", "ACILAMADI", "403"), ("h3", "u3", "VAR", "z")]
+        s.assertEqual(N.birlestir(O, [["h1", "u1", "VAR", "a"], ["h1", "u1", "VAR", "b"], ["h2", "u2", "YOK", "c"]]), [O[1], O[2], ("h1", "u1", "VAR", "a"), ("h1", "u1", "VAR", "b")])
 
     def test_ayni_grup_tek_kaynak(s):
         for a, b, tek in (("https://www.tagesschau.de/a", "https://www1.wdr.de/b", 1), ("https://www.aa.com.tr/a", "https://aa.com.tr/b", 1), ("https://www.bbc.com/a", "https://feeds.bbci.co.uk/b", 1), ("https://www.spiegel.de/a", "https://taz.de/b", 0)):
@@ -295,6 +332,19 @@ class YeniBolumler(unittest.TestCase):
             s.assertEqual(T.get("https://e.com/a"), "iyi ğ"); s.assertNotIn("-k", c.call_args[0][0])
         with mock.patch.object(T.U, "urlopen", side_effect=T.urllib.error.HTTPError("u", 403, "yasak", {}, None)), mock.patch.object(T.subprocess, "run") as c:
             s.assertRaises(T.urllib.error.HTTPError, T.get, "https://e.com/a"); c.assert_not_called()
+
+    def test_kapali_youtube_kanalinin_eski_videolari_kalir(s):
+        with tempfile.TemporaryDirectory() as g, mock.patch.object(T, "YT", ["UCa"]), mock.patch.object(T, "hn_yorum", lambda: []), mock.patch.object(T.time, "sleep", lambda n: None), mock.patch.object(T, "get", mock.Mock(side_effect=OSError("503"))):
+            es = os.getcwd(); os.chdir(g)
+            try:
+                v = lambda gun, k: dict(kid=k, url=str(gun), izlenme=1, tarih=(T.NOW - timedelta(days=gun)).isoformat())
+                with open("ekran.json", "w", encoding="utf8") as f: json.dump(dict(yorum=[v(1, "UCa"), v(9, "UCa"), v(2, "UCb")]), f)
+                sessiz(T.youtube); s.assertEqual([x["url"] for x in T.ekran_oku()["yorum"]], ["1"])
+            finally: os.chdir(es)
+
+    def test_hafta_listesi_butun_gunlerden_en_yaygini_secer(s):
+        G = [["2026-12-28", "4", f"Bugün olay numara {w} haberi", "u"] for w in "abc def ghi jkl".split()] + [["2026-12-24", "14", "Dutch court halts Meta glasses", "u"], ["2026-12-25", "9", "Dutch court orders Meta glasses stop", "u"], ["2026-12-10", "20", "Eski büyük gelişme", "u"]]
+        R = T.gunluk_sec(G, "2026-12-21", "2026-12-28", 1, 60); s.assertEqual([(p[0], p[1]) for p in R], [("2026-12-24", "14"), ("2026-12-28", "4")])
 
     def test_atom(s):
         import xml.etree.ElementTree as ET

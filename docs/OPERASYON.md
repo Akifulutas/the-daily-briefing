@@ -22,13 +22,14 @@ Repo herkese açık olduğu için `taslak` dalındaki taslak da herkese açıkt�
 ## Saatinde yayın nasıl çalışır?
 
 1. Ajan `basla` dediği anda `taslak` dalına bir kayıt düşer. Bu kayıt iki iş başlatır: `Haber verisi topla` son haberleri getirir, `Saatinde yayinla` saati bekler. Böylece GitHub'ın zamanlanmış işlerinin gecikmesi yayını etkilemez.
-2. Ajan bitirince `yayinla` sayıyı sıraya koyar (`HAZIR`). Ajan orada durur, kota beklemeye gitmez.
+2. Ajan bitirince `yayinla` sayıyı sıraya koyar (`HAZIR`). Ajan orada durur, kota beklemeye gitmez. Bölümler eksikse sayı yine yedek olarak sıraya girer ama komut `EKSIK` yazar ve hazır adayları verir; ajan tamamlayıp yeniden `yayinla` der.
 3. Yayından 5 dakika önce GitHub piyasa verisini yeniden çeker ve sayfayı yeniden kurar. Kapalı borsada değerin altında kapanış günü yazar. Bir değer aniden %8'den çok oynarsa eskisi kalır.
 4. Saatten 45 saniye önce `gh-pages` dalına yazar; GitHub Pages'in kurulumu yaklaşık bu kadar sürer.
 
 | Durum | Ne olur |
 | --- | --- |
 | A zamanında bitirdi | Tam sayı 08:00 veya 20:00'de çıkar. B gelince `HAZIR` veya `YAYIN VAR` görür, hemen durur. |
+| A eksik bıraktı | Eksik hâli sıradadır. 20 dakika kayıt gelmezse ve yayına 15 dakikadan çok varsa B yalnız eksik bölümleri tamamlar. B de yarıda kalırsa sıradaki sayı çıkar. |
 | A hiç başlamadı | B ilk kontrolünde (07:10) işi alır. |
 | A yarıda kaldı | Dosyalar iki dakikada bir yedeklidir. 20 dakika kayıt gelmezse B sonraki kontrolünde kaldığı yerden sürdürür. |
 | Saat geldi, sayı bitmedi | En az 10 doğrulanmış madde varsa kısa sayı çıkar (üstte “kısa sayı” yazar). Tam sayı bitince yerine geçer; kısa sayı arşive girmez. |

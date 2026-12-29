@@ -166,7 +166,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 | `kaydet [ASAMA]` | `0` | JSON geçerliyse `taslak` dalına `[skip ci]` olmadan yazar; `dogrula.yml` veya `yayin.yml` tetiklenebilir |
 | `denetle` | `0` temiz, `1` HATA var | `tazele()` → `_sonuc(bekle=8 dk)` (imza eşleşmiyorsa `kaydet("denetim")` yapıp her 20 sn'de `taslak/dogrulama.json` bekler) → `denetim.denetle()` |
 | `uret` | `0` | Yalnız yerelde `Briefing-YYYY-AA-GG-SSDD.html` üretir |
-| `yayinla` | `0`, `10`, `1` | Önce `denetle()`; HATA varsa durur. Yayına >90 sn varsa `hazir.html` üretir, `asama="hazir"` ile `taslak` dalına koyar (8 dk'dan çok varsa eksik bölümler için hatırlatır). ≤90 sn ise hemen `gh-pages`'e basar (`asama="bitti"`) |
+| `yayinla` | `0`, `10`, `1`, `4` eksik bölüm var | Önce `denetle()`; HATA varsa durur. Yayına >90 sn varsa `hazir.html` üretir, `asama="hazir"` ile `taslak` dalına koyar (8 dk'dan çok varsa eksik bölümler için hatırlatır). ≤90 sn ise hemen `gh-pages`'e basar (`asama="bitti"`) |
 | `guncelle` | `0`, `1` | Mevcut dilimde yayımlanmış tam sayıyı aynı saatle yeniden yazar (`yeniden=True`) |
 | `iskelet github\|ekran\|kisa [adet]` | `0` | `github.json`, `ekran.json` veya işlenmemiş ≥3 yayınlı `olaylar.json` olaylarından hazır JSON + `kanit.tsv` satırı üretir. `TUR` sözlüğü 19 JustWatch Almanca türünü `(tr, de, en)` üçlüsüne çevirir |
 | `ornek [tip ...]` | `0` | `sablon/ornekler.json` içindeki örnekleri listeler veya seçilen türün JSON'unu basar |
@@ -536,6 +536,20 @@ Kaynak: Horizon, MinerU ve Agent-Reach incelemeleri (28 Aralık 2026) ve 28 Aral
 - **Komutlar:** `akislar` (salt okunur kaynak denemesi; `test.yml` elle başlatılınca GitHub'da çalışır), `gecmis` (son 35 günün başlıkları, kanıt değildir).
 
 **Alınmayanlar:** hızlı dizin ve filtre çipleri (`TASARIM.md` bölüm menüsünü yasaklar), MinerU ve OCR (ağır bağımlılık; dijital PDF için `pdftotext` yeter), video altyazısı (YouTube GitHub sunucularını engelliyor), GDELT ve Reddit (engelli), hesap veya anahtar isteyen kanallar, dış bildirim (hedef ve anahtar gerekir), sayfa metnini önceden indirip `veri` dalına koymak (dal herkese açık, telif). **Zaman isteyen:** 14 sayılık gölge karşılaştırma ve 200 çiftlik olay eşleştirme ölçümü.
+
+### 9.6 Sürüm 7.2: 29 Aralık sabah sayısından çıkanlar
+
+Sayı saatinde çıktı ama ajan 60 dakikanın 19'unu kullandı; `aachen`, `kariyer` ve `degisen` boş, `hafta` 3, `ay` 4 maddeydi. 81 haberin hepsi ilk taslakta vardı, sonraki turlarda yalnız HATA satırları düzeltildi.
+
+| Bulgu | Düzeltme |
+| --- | --- |
+| `yayinla` eksik sayıda da `HAZIR` yazıyordu | `denetim.eksikler()`: `ASGARI` altındaki bölüm ve 5+ yayınlı atlanan olay varsa `EKSIK`, çıkış 4. Sayı yedek olarak yine sırada. `durum.json` içinde `eksik` listesi |
+| Ajan bırakırsa kimse tamamlamıyordu | `eksik_kaldi()`: 20 dk kayıt yoksa ve 15 dk'dan çok varsa öteki hesap `DEVAM` alır |
+| “Sayfa açılamadı”, “alan adı sınırı” gerekçe sayılıyordu | `gecerli()`: haberle ilgili neden veya denenen iki site gerekir |
+| `hafta_ay.txt` son 7 günde yalnız bugünü, en az yaygından başlayarak gösteriyordu | `gunluk_sec()`: günde en çok 12, en yaygın üstte, aynı olay bir kez |
+| Site son denemede kapanınca önceki doğrulama siliniyordu | `birlestir()` ve ikinci deneme |
+| 12 YouTube kanalından 10'u 503 verdi | Üç deneme; açılmayan kanalın son 7 günü önceki toplamadan kalır |
+| Testler yalnız 28 Aralık'ta geçiyordu | Test tarihi sabitlendi |
 
 ## 10. Yeni Bir Yapay Zekâya Bu Repoyu Verirken Okuma Sırası
 
