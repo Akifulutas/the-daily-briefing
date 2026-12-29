@@ -3203,6 +3203,8 @@
       "en": "Mistral AI launched Mistral Discovery, an open science research team collaborating with CNRS, INRIA, and CERN on physics simulations and open reasoning tools. Mistral reports strong internal math benchmark results for Mistral 5 Flash and Nano."
     },
     {
+      "lab": "xAI",
+      "tarih": "2026-12-28",
       "url": "https://x.ai/build/changelog",
       "tr": "SpaceXSI (xAI), 28 Aralık'ta iç içe alt ajan izleme ve çekme isteği durum simgeleri ekleyen Grok Build 2.0.30 sürümünü yayımladı. 23 Aralık'taki Desktop 3.36 ise Windows'ta Computer Use ve Türkçe dahil beş yeni dil getirdi.",
       "de": "SpaceXSI (xAI) veröffentlichte am 28. Dezember Grok Build 2.0.30 mit Live-Ansicht für verschachtelte Unteragenten und PR-Statussymbolen. Desktop 3.36 vom 23. Dezember brachte Computer Use unter Windows sowie Türkisch.",
