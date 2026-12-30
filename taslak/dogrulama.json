@@ -1,6 +1,6 @@
 {
-"imza": "c14d466625167ab9",
-"zaman": "2026-12-30T19:15",
+"imza": "bec9cea17acfd3a5",
+"zaman": "2026-12-30T19:17",
 "sonuc": [
 [
 "kriz-s400",
@@ -107,20 +107,26 @@
 [
 "kriz-leverkusen",
 "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-"YOK",
-"nach über 50 Stunden offiziell ihren Einsatz"
+"VAR",
+"Gegen ihn wurde nun ein Haftbefehl erlassen"
 ],
 [
 "kriz-leverkusen",
 "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-"YOK",
-"56-Jähriger im Verdacht"
+"VAR",
+"Amtsgericht Köln am Mittwochnachmittag"
 ],
 [
 "kriz-leverkusen",
 "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-"YOK",
-"Trauergottesdienst zum Gedenken an die Opfer"
+"VAR",
+"im Koma liegt"
+],
+[
+"kriz-leverkusen",
+"https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
+"VAR",
+"achtfacher Mord, zweifacher versuchter Mord"
 ],
 [
 "kriz-leverkusen",
@@ -143,8 +149,8 @@
 [
 "kriz-ukraine",
 "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964",
-"YOK",
-"350 of their military personnel"
+"VAR",
+"350 Ukrainian personnel were returning home"
 ],
 [
 "kriz-ukraine",
@@ -633,12 +639,6 @@
 "von 603 € auf 633 € im Monat"
 ],
 [
-"hayat-de-mindestlohn",
-"",
-"SAYI",
-"2023"
-],
-[
 "almanya-suedbaden",
 "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html",
 "VAR",
@@ -833,12 +833,6 @@
 [
 "turkiye-tuik-issizlik",
 "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasimda-issizlik-oranini-yuzde-9-3-olarak-acikladi-2569201",
-"YOK",
-"3,0"
-],
-[
-"turkiye-tuik-issizlik",
-"https://www.cumhuriyet.com.tr/ekonomi/tuik-kasimda-issizlik-oranini-yuzde-9-3-olarak-acikladi-2569201",
 "VAR",
 "0,2 puan azalarak yüzde 31,4"
 ],
@@ -893,8 +887,8 @@
 [
 "turkiye-ahmet-ozer",
 "https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
-"YOK",
-"görevden uzaklaştırılma süresini iki ay daha uzattı"
+"VAR",
+"iki ay daha uzattı"
 ],
 [
 "turkiye-ahmet-ozer",
@@ -1763,8 +1757,8 @@
 [
 "hafta-finland-kh101",
 "https://www.independent.co.uk/bulletin/news/finland-anti-drone-radar-system-russia-b3109478.html",
-"YOK",
-"anti-drone radar system from Dutch supplier Robin Radar"
+"VAR",
+"Dutch supplier Robin Radar"
 ],
 [
 "hafta-finland-kh101",
@@ -2105,14 +2099,14 @@
 [
 "tek-confusedtcp",
 "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-"YOK",
-"Linux v7.4 (released 2026-12-20)"
+"VAR",
+"Fixed in v7.4 (2026-12-20) with commit 10d1066aa67c"
 ],
 [
 "tek-confusedtcp",
 "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-"YOK",
-"7.3.11 and 6.18.71"
+"VAR",
+"7.3.11, 6.18.71"
 ],
 [
 "tek-confusedtcp",
@@ -2130,13 +2124,7 @@
 "tek-sbcl-27",
 "https://sbcl.org/news.html#2.7.0",
 "VAR",
-"2.7.0"
-],
-[
-"tek-sbcl-27",
-"https://sbcl.org/news.html#2.7.0",
-"YOK",
-"released December 29, 2026"
+"New in version 2.7.0, 2026-12-29"
 ],
 [
 "tek-sbcl-27",
@@ -2147,8 +2135,8 @@
 [
 "tek-sbcl-27",
 "https://sbcl.org/news.html#2.7.0",
-"YOK",
-"alien callbacks on riscv"
+"VAR",
+"alien callbacks are now supported on riscv"
 ],
 [
 "tek-sbcl-27",
@@ -2166,7 +2154,7 @@
 "tek-krebs-review",
 "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
 "VAR",
-"17th birthday"
+"17th anniversary"
 ],
 [
 "tek-krebs-review",
@@ -2177,8 +2165,8 @@
 [
 "tek-krebs-review",
 "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-"YOK",
-"153 million driver licenses"
+"VAR",
+"153 million drivers licenses"
 ],
 [
 "tek-krebs-review",
@@ -2189,8 +2177,8 @@
 [
 "tek-krebs-review",
 "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-"YOK",
-"1,000 security patches"
+"VAR",
+"nearly 1,000 patches for each month"
 ],
 [
 "almanya-galeria-2027",
@@ -2206,15 +2194,15 @@
 ],
 [
 "almanya-galeria-2027",
-"https://www.landtag-bw.de/de/aktuelles/dpa-nachrichten/galeria-insolvenzverfahren-soll-zum-januar-2027-starten-673906",
-"YOK",
+"https://www.deutschlandfunk.de/galeria-insolvenzverfahren-soll-zum-1-januar-starten-100.html",
+"VAR",
 "Amtsgericht Düsseldorf"
 ],
 [
 "almanya-galeria-2027",
-"https://www.landtag-bw.de/de/aktuelles/dpa-nachrichten/galeria-insolvenzverfahren-soll-zum-januar-2027-starten-673906",
-"YOK",
-"vierte Insolvenz innerhalb von rund sechs Jahren"
+"https://www.deutschlandfunk.de/galeria-insolvenzverfahren-soll-zum-1-januar-starten-100.html",
+"VAR",
+"vierten Mal in sechs Jahren"
 ],
 [
 "aachen-ostviertel",
@@ -2308,9 +2296,27 @@
 ],
 [
 "ay-imf-senegal",
-"https://www.imf.org/en/news/articles/2026/12/22/pr26426-imf-executive-board-approves-us-2-billion-ecf-arrangement-for-senegal",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+"VAR",
+"$2 billion loan"
+],
+[
+"ay-imf-senegal",
+"https://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+"VAR",
+"three years"
+],
+[
+"ay-imf-senegal",
+"https://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+"VAR",
+"$366 million"
+],
+[
+"ay-imf-senegal",
+"https://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+"VAR",
+"117.3 percent of GDP in 2024"
 ],
 [
 "ay-van-quake",
@@ -2351,8 +2357,14 @@
 [
 "ay-ikfz-license",
 "https://drivegermany.de/en/digital-driving-license-germany/",
-"YOK",
-"German national ID card (Personalausweis)"
+"VAR",
+"German national ID card"
+],
+[
+"ay-ikfz-license",
+"https://drivegermany.de/en/digital-driving-license-germany/",
+"VAR",
+"Personalausweis"
 ],
 [
 "ay-ikfz-license",
@@ -2375,8 +2387,8 @@
 [
 "kisa-fidan-fehmi",
 "https://www.haberturk.com/dunya/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-3939036",
-"YOK",
-"Nebil Fehmi ile telefonda konuştu"
+"VAR",
+"Arap Birliği Genel Sekreteri Fehmi ile telefonda konuştu"
 ],
 [
 "kisa-fidan-fehmi",
@@ -2495,8 +2507,8 @@
 [
 "kisa-ibb-sariboga",
 "https://t24.com.tr/gundem/etkin-pismanlik-ifadesini-reddetmisti-ibb-davasinda-is-insani-seyhmus-saribogaya-tahliye,1366900",
-"YOK",
-"Şeyhmus Sarıboğa'nın tahliyesine"
+"VAR",
+"tahliyesine ve hakkında yurt dışına çıkış yasağı"
 ],
 [
 "kisa-ibb-sariboga",
