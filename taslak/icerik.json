@@ -3037,16 +3037,16 @@
       "rozet": "acikkaynak",
       "mix": "en",
       "tr": [
-        "SimeronAI, Qwen3.5-4B tabanlı 2,6 GB boyutundaki Marlin-4B modelini Apache-2.0 lisansıyla açık kaynak olarak yayımladı.",
-        "Apple M4 Max üzerinde saniyede 114,9 token üreten model, kendi testinde altı sınavda yüzde 66,0 ortalama bildirdi. Ancak MATH-500 puanı temel modellerin gerisinde kaldı ve bağımsız değerlendirme paylaşılmadı."
+        "SimeronAI, Qwen3.5-4B tabanlı 2,6 GB boyutundaki Marlin-4B modelini Apache-2.0 lisansıyla açık kaynak yayımladı.",
+        "Geliştirici testlerine göre model M4 Max çipli Mac bilgisayarda saniyede 114,9 token hızına ve altı sınavda yüzde 66,0 ortalamaya ulaşıyor; ancak MATH-500 puanı temel modellerin gerisinde ve bağımsız doğrulama yok."
       ],
       "de": [
         "SimeronAI veröffentlichte Marlin-4B, ein 2,6 GB großes Modell auf Qwen3.5-4B-Basis unter der Apache-2.0-Lizenz.",
         "Auf einem Apple M4 Max erreicht es laut Entwicklerangaben 114,9 Token pro Sekunde und im Schnitt 66,0 Prozent über sechs Tests. In MATH-500 liegt es hinter Vergleichsmodellen; unabhängige Prüfungen fehlen."
       ],
       "en": [
-        "SimeronAI released Marlin-4B as an open Apache-2.0 looped model, packing 2.6 GB in four-bit form atop Qwen3.5-4B.",
-        "In developer benchmarks, it ran at 114.9 tokens per second on an Apple M4 Max and averaged 66.0% across six tests, though it lagged baselines on MATH-500 without outside verification."
+        "SimeronAI published Marlin-4B under Apache-2.0, offering a compact 2.6 GB looped model derived from Qwen3.5-4B.",
+        "Company benchmarks claim 114.9 tok/s speeds on Apple M4 Max hardware plus a 66.0% mean across six exams, though MATH-500 lagged larger baselines with no third-party check."
       ],
       "kaynak": [
         [
