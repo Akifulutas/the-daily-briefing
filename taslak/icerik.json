@@ -114,16 +114,16 @@
       "rozet": "siyaset",
       "mix": "en",
       "tr": [
-        "BM Güvenlik Konseyi, ABD'nin pazartesi günü Havana'daki deniz tersanesini vurmasının ardından Küba, Rusya ve Çin'in talebiyle salı günü acil toplandı.",
-        "Görev süresi perşembe günü dolacak BM Genel Sekreteri António Guterres, on yıllık döneminin son Konsey konuşmasında saldırıyı uluslararası hukuk ihlali olarak nitelendirdi. Küba elçisi ABD'yi hedef alan silah geliştirdiklerini reddetti; Slovakya dışındaki tüm AB ülkeleri itidal çağrısı yaptı. ABD Başkanı Donald Trump ise salı günü Küba ile son derece iyi görüşmeler yürüttüklerini söyledi; Senato Dış İlişkiler Komisyonu'nun gelecek başkanı Dışişleri Bakanı Marco Rubio'yu 27 Ocak'ta ifadeye çağırdı."
+        "BM Güvenlik Konseyi pazartesi günkü ABD saldırılarının ardından toplandı; Genel Sekreter António Guterres saldırıları uluslararası hukuk ihlali saydı.",
+        "Rusya ve Çin'in desteklediği oturumda neredeyse tüm AB ülkeleri (Slovakya hariç) Washington'a itiraz etti; Demokratlar Dışişleri Bakanı Marco Rubio'yu 27 Ocak'ta ifadeye çağırdı. Başkan Trump ise Küba ile görüşmeleri övdü; Havana Washington ile bağları kopardı."
       ],
       "de": [
-        "Der UN-Sicherheitsrat trat am Dienstag auf Antrag Kubas, Russlands und Chinas nach dem US-Luftangriff auf eine Marinewerft in Havanna zu einer Dringlichkeitssitzung zusammen.",
-        "UN-Generalsekretär António Guterres, dessen Amtszeit am Donnerstag endet, wertete den Schlag in seinem letzten Ratsauftritt nach zehn Jahren als Bruch des Völkerrechts. Kubas Botschafter wies Vorwürfe über Angriffswaffen zurück, während alle EU-Staaten außer der Slowakei zur Deeskalation aufriefen. US-Präsident Donald Trump sprach am Dienstag von sehr guten Gesprächen mit Kuba; der künftige Vorsitzende des Senatsausschusses für Äußeres lud Außenminister Marco Rubio für den 27. Januar vor."
+        "Nach den US-Luftangriffen auf Havanna trat der UN-Sicherheitsrat zusammen; Generalsekretär António Guterres wertete den Einsatz als Völkerrechtsbruch.",
+        "Fast alle EU-Staaten außer der Slowakei kritisierten Washington, während US-Demokraten Außenminister Marco Rubio für den 27. Januar vorluden. Präsident Trump lobte dennoch Gespräche mit Kuba; Havanna kappte die diplomatischen Beziehungen."
       ],
       "en": [
-        "The UN Security Council held an emergency meeting on Tuesday at the request of Cuba, Russia, and China after Monday's U.S. strike on a Havana naval shipyard.",
-        "Outgoing UN Secretary-General António Guterres, whose term ends Thursday, called the attack a breach of international law in his final Council appearance after ten years. Cuba's envoy denied possessing offensive weapons against Washington, and all EU states except Slovakia urged de-escalation. President Donald Trump hailed extremely good talks with Cuba on Tuesday, while the incoming Senate Foreign Relations chair summoned Secretary of State Marco Rubio to testify on January 27."
+        "The UN Security Council convened after Monday's US airstrikes on Havana; Secretary-General António Guterres called them a breach of international law.",
+        "Every EU state except Slovakia criticized Washington, and Democrats summoned Secretary of State Marco Rubio for a January 27 hearing. President Trump praised talks with Cuba as Havana severed diplomatic ties."
       ],
       "kaynak": [
         [
@@ -204,6 +204,10 @@
         [
           "FinanzNachrichten (dts)",
           "https://www.finanznachrichten.de/nachrichten-2026-12/70487286-mittlerweile-sieben-tote-nach-hauseinsturz-in-leverkusen-003.htm"
+        ],
+        [
+          "The Star (Reuters)",
+          "https://www.thestar.com.my/news/world/2026/12/29/german-police-suspect-deliberate-blast-after-deadly-building-collapse"
         ]
       ],
       "gorsel": {
@@ -282,8 +286,8 @@
         "Kiev'de bir sosyal hizmetler binası isabet aldı; salı günü Zaporijya'daki saldırılarda en az 5 kişi öldü, Krıvıy Rih'teki kesintide 223 madenci yer altında mahsur kaldı. Ukrayna Devlet Başkanı Volodımır Zelenski Moskova'nın yaklaşık 70 füze hazırladığını öne sürdü. İki taraf çarşamba ve perşembe günleri Belarus'ta 700'e 700 esir takası planlıyor; bu aydaki toplam takas 3.400'ü aşacak."
       ],
       "de": [
-        "Kurz vor Beginn einer von den USA vermittelten 48-stündigen Neujahrswaffenruhe griff Russland am frühen Mittwoch Kiew mit Raketen und Drohnen an.",
-        "In Kiew wurde ein Sozialgebäude getroffen; am Dienstag starben in Saporischschja mindestens 5 Menschen, und in Krywyj Rih saßen nach einem Stromausfall 223 Bergleute unter Tage fest. Präsident Wolodymyr Selenskyj warnte vor rund 70 einsatzbereiten russischen Raketen. Für Mittwoch und Donnerstag ist ein Gefangenenaustausch von je 700 Personen geplant, womit im Dezember mehr als 3.400 Menschen getauscht werden."
+        "Vor einer geplanten 48-stündigen Neujahrs-Waffenruhe erschütterten russische Luftangriffe Kiew und töteten anderswo mindestens fünf Menschen.",
+        "Die Pause soll am Mittwoch um 21:01 UTC beginnen; laut Behörden waren nach Treffern 223 Bergleute ohne Strom eingeschlossen. Präsident Selenskyj warnte vor rund 70 russischen Raketen und riet zu Wasservorräten; am Mittwoch und Donnerstag läuft ein Gefangenenaustausch (700 gegen 700)."
       ],
       "en": [
         "Russia struck Kyiv with ballistic missiles and drones early Wednesday, hours before a U.S.-brokered 48-hour New Year ceasefire was set to begin at 21:01 GMT.",
@@ -301,83 +305,6 @@
       ]
     },
     {
-      "id": "kriz-hormuz",
-      "bolum": "kriz",
-      "yer": "dunya",
-      "rozet": "uyari",
-      "mix": "en",
-      "tr": [
-        "Birleşik Krallık Deniz Ticareti Operasyonları (UKMTO), Hürmüz Boğazı'na giren bir tankerin tanımlanamayan bir mühimmatla vurulduğunu duyurdu.",
-        "279-26 numaralı uyarıya göre mürettebat güvende ve çevresel sızıntı bildirilmedi. Öte yandan İran Devrim Muhafızları Deniz Kuvvetleri çarşamba günü boğazın doğusunda ve batısında iki tankerin patlayıp yandığını öne sürdü; ancak gemilerin adı, patlama nedeni ve kayıp bilgisi verilmediği için bu iddia bağımsız olarak doğrulanmadı."
-      ],
-      "de": [
-        "Die britische Seeschifffahrtsbehörde UKMTO meldete, dass ein Tanker bei der Einfahrt in die Straße von Hormus von einem unbekannten Geschoss getroffen wurde.",
-        "Laut Warnmeldung 279-26 ist die Besatzung unverletzt, Umweltschäden wurden nicht festgestellt. Die Marine der iranischen Revolutionsgarden behauptete am Mittwoch zudem, im Osten und Westen der Meerenge seien zwei Tanker in Brand geraten; da weder Schiffsnamen noch Ursachen oder Opfer genannt wurden, ist diese Angabe nicht unabhängig bestätigt."
-      ],
-      "en": [
-        "The UK Maritime Trade Operations (UKMTO) reported that a tanker transiting into the Strait of Hormuz was struck by an unidentified projectile.",
-        "Under incident alert 279-26, all crew were safe with no environmental impact reported. Separately, Iran's Revolutionary Guard Navy claimed Wednesday that two tankers exploded and caught fire in the eastern and western strait, though it gave no vessel names, causes, or casualty figures and the claim remains unverified."
-      ],
-      "kaynak": [
-        [
-          "Gulf News",
-          "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
-        ],
-        [
-          "Anadolu Ajansı",
-          "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197"
-        ]
-      ],
-      "gorsel": {
-        "tip": "harita",
-        "derece": 14,
-        "ulke": [
-          "Iran",
-          "Oman"
-        ],
-        "nokta": [
-          {
-            "ad": [
-              "Hürmüz Boğazı",
-              "Straße von Hormus",
-              "Strait of Hormuz"
-            ],
-            "enlem": 26.6,
-            "boylam": 56.3
-          },
-          {
-            "ad": [
-              "Musandam",
-              "Musandam",
-              "Musandam"
-            ],
-            "enlem": 26.2,
-            "boylam": 56.3
-          },
-          {
-            "ad": [
-              "İran",
-              "Iran",
-              "Iran"
-            ],
-            "enlem": 30.5,
-            "boylam": 55.5,
-            "yazi": true
-          },
-          {
-            "ad": [
-              "Umman",
-              "Oman",
-              "Oman"
-            ],
-            "enlem": 22.0,
-            "boylam": 57.5,
-            "yazi": true
-          }
-        ]
-      }
-    },
-    {
       "id": "eylem-tankrabatt",
       "bolum": "eylem",
       "tarih": "2026-12-31",
@@ -385,16 +312,16 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "Almanya'da aracın varsa deponu bugün veya yarın öğlene kadar doldur; akaryakıt birliği 1 Ocak'ta belirgin fiyat artışı bekliyor.",
-        "Geçici enerji vergisi indirimi (yaklaşık 17 sent), biyoyakıt kotasının yüzde 12'den yüzde 17,5'e çıkması (8 ila 11 sent) ve CO2 artışı (yaklaşık 1 sent) toplamda 26 ila 29 sentlik maliyet yükü getiriyor. Birlik Super E10 için yaklaşık 2,00 avro, dizel için 2,05 avrodan yaklaşık 2,30 avroya çıkış öngörüyor; saat 12 kuralı kalkıyor, yeni tavan fiyat ise ancak 5 Ocak'ta hesaplanıp 6 Ocak öğlen devreye girecek."
+        "Benzin istasyonları birliği, 1 Ocak 2027'de Almanya'da akaryakıt fiyatlarının litre başına 26 ila 29 sent artmasını bekliyor.",
+        "Super E10 yaklaşık 2 avroya, dizel 2,05'ten 2,30 avroya çıkabilir; öğlen indirim kuralı kalkıyor ve yeni fiyat verisi ilk kez 5 Ocak'ta yayımlanacak. İhlaller 100.000 avroya kadar cezalandırılacak."
       ],
       "de": [
-        "Wer in Deutschland tanken muss, sollte heute oder morgen vor 12 Uhr volltanken; der Tankstellen-Interessenverband erwartet ab dem 1. Januar einen deutlichen Preissprung.",
-        "Das Ende des Tankrabatts (knapp 17 Cent), die höhere Treibhausgasquote von 12 auf 17,5 Prozent (8 bis 11 Cent) und rund 1 Cent CO2-Aufschlag summieren sich laut Verband auf 26 bis 29 Cent je Liter. Super E10 könnte bei etwa 2,00 Euro liegen, Diesel von 2,05 auf rund 2,30 Euro steigen; die 12-Uhr-Regel entfällt, der Preisdeckel greift erst ab 6. Januar mittags."
+        "Der Tankstellenverband erwartet ab 1. Januar 2027 in Deutschland rund 26 bis 29 Cent höhere Spritpreise je Liter.",
+        "Super E10 dürfte um 2 Euro kosten, Diesel von 2,05 auf 2,30 Euro steigen; die 12-Uhr-Regel entfällt und der erste Preisreport erscheint am 5. Januar. Verstöße kosten bis zu 100.000 Euro."
       ],
       "en": [
-        "Drivers in Germany should fill up today or before noon tomorrow as the fuel station association warns of a sharp price jump starting January 1.",
-        "The expiring tax cut (nearly 17 cents), a biofuel quota hike from 12% to 17.5% (8 to 11 cents), and about 1 cent in higher carbon fees add 26 to 29 cents per liter in costs. Super E10 may reach about €2.00 and diesel roughly €2.30 from €2.05; the noon price rule ends January 1, while the new cap publishes January 5 and starts January 6 at noon."
+        "Germany's fuel station association expects pump prices to jump 26 to 29 cents per liter on January 1, 2027.",
+        "Super E10 could hit about €2 and diesel rise from €2.05 to €2.30; the noon rule ends and the first price report drops January 5. Violations carry fines up to €100,000."
       ],
       "etki": [
         "6 Ocak'a kadar tavan fiyat boşluğu var; ihlal eden istasyonlara 100.000 avroya kadar ceza uygulanabilir.",
@@ -440,37 +367,6 @@
       ]
     },
     {
-      "id": "eylem-claude-desktop",
-      "bolum": "eylem",
-      "tarih": "2026-12-30",
-      "rozet": "guvenlik",
-      "mix": "en",
-      "onem": 1,
-      "tr": [
-        "Claude Desktop kullanıyorsan pasif test kodunu kaldırmak için uygulamayı stable kanalda 20.3155.2, latest kanalda 20.9373.0 veya staggered kanalda 19.39161.8 sürümüne güncelle.",
-        "Anthropic, 15 ila 27 Aralık'ta Free, Pro, Max ve Ultra hesapların yüzde 10'undan azında çalışan dolandırıcılık önleme testini kapattı ve toplanan verileri siliyor. Linux'ta apt ile kuranlar 'sudo apt update && sudo apt upgrade' çalıştırmalı; Team, Enterprise ve API hesapları kapsama dahil değildi."
-      ],
-      "de": [
-        "Nutzer von Claude Desktop sollten die App auf Version 20.3155.2 (stable), 20.9373.0 (latest) oder 19.39161.8 (staggered) aktualisieren, um den inaktiven Testcode zu entfernen.",
-        "Anthropic beendete einen vom 15. bis 27. Dezember bei weniger als 10 Prozent der Free-, Pro-, Max- und Ultra-Konten gelaufenen Betrugsschutztest und löscht die Daten. Unter Linux per apt hilft „sudo apt update && sudo apt upgrade“; Team-, Enterprise- und API-Konten waren nicht betroffen."
-      ],
-      "en": [
-        "Update Claude Desktop to 20.3155.2 (stable), 20.9373.0 (latest), or 19.39161.8 (staggered) to remove the inactive device-check test code.",
-        "Anthropic shut down a fraud-prevention test that ran December 15 to 27 on fewer than 10% of Free, Pro, Max, and Ultra accounts and is deleting collected data. Linux apt users should run 'sudo apt update && sudo apt upgrade'; Team, Enterprise, and API plans were excluded."
-      ],
-      "etki": [
-        "Sohbetlerin ve belgelerin okunmadığını bildiren Anthropic, mobil uygulama güncellemelerini de hazırlıyor.",
-        "Chats und Dokumente wurden laut Anthropic nicht gelesen; App-Updates für iOS und Android folgen.",
-        "Anthropic says chats and documents were not read; mobile updates for iOS and Android are pending."
-      ],
-      "kaynak": [
-        [
-          "Claude Help Center",
-          "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-        ]
-      ]
-    },
-    {
       "id": "eylem-kpss-saglik",
       "bolum": "eylem",
       "tarih": "2027-01-07",
@@ -489,9 +385,9 @@
         "According to the Official Gazette notice, hiring covers central and provincial units through central placement. Mailed or hand-delivered forms are invalid, so candidates must apply online with their ID number and password."
       ],
       "etki": [
-        "Haberin başlığında 29.051 yazsa da metin ve Resmî Gazete sayısı 29.061'dir.",
-        "Trotz eines Tippfehlers in der Schlagzeile (29.051) gilt die Zahl 29.061 aus dem Amtsblatt.",
-        "Despite a headline typo reading 29,051, the notice text specifies 29,061 openings."
+        "Tercihler 7 Ocak 2027'de kapanıyor; başvurunu ÖSYM sistemi üzerinden tamamla.",
+        "Die Bewerbung schließt am 7. Januar 2027 im ÖSYM-Portal.",
+        "Applications close January 7, 2027 on the ÖSYM portal."
       ],
       "kaynak": [
         [
@@ -538,16 +434,16 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "Almanya'da 1 Ocak 2027'de ulaşım, sağlık, posta ve maaş tabanlarında çok sayıda tarife değişiyor.",
-        "Deutschlandticket 63 avrodan 66,80 avroya, standart mektup 0,95 avrodan 1,15 avroya çıkıyor; reçeteli ilaç katkı payı en az 7,50 ila en çok 15 avroya yükselirken diş protezi desteği yüzde 60'tan yüzde 50'ye iniyor. Asgari ücret saatte 14,60 avroya, Minijob sınırı 603 avrodan 633 avroya yükseliyor; elektrik vergisi kilovatsaat başına 2,05 sentten 0,1 sente düşüyor ve Riester yerini yıllık en fazla 540 avro destekli Altersvorsorgedepot'a bırakıyor."
+        "Almanya'da 1 Ocak 2027'de ulaşım, posta, sağlık ve ücret eşiklerinde yeni tarifeler başlıyor.",
+        "Deutschlandticket 63'ten 66,80 avroya, mektup 0,95'ten 1,15 avroya çıkıyor; ilaç katkı payı 7,50 ila 15 avroya yükseliyor. Asgari ücret 14,60 avroya, Minijob sınırı 603'ten 633 avroya çıkıyor; elektrik vergisi 2,05'ten 0,1 sente iniyor."
       ],
       "de": [
-        "In Deutschland ändern sich am 1. Januar 2027 zahlreiche Preise, Beiträge und Grenzwerte in Verkehr, Gesundheit, Post und Arbeit.",
-        "Das Deutschlandticket steigt von 63 auf 66,80 Euro, der Standardbrief von 0,95 auf 1,15 Euro; Medikamentenzuzahlungen klettern auf 7,50 bis 15 Euro, der Zahnersatz-Festzuschuss sinkt ohne Bonusheft von 60 auf 50 Prozent. Der Mindestlohn steigt auf 14,60 Euro, die Minijob-Grenze von 603 auf 633 Euro, die Stromsteuer fällt von 2,05 auf 0,1 Cent je Kilowattstunde, und das Altersvorsorgedepot löst Riester mit bis zu 540 Euro Grundzulage ab."
+        "Ab 1. Januar 2027 gelten in Deutschland neue Preise, Zuzahlungen und Lohngrenzen.",
+        "Das Deutschlandticket steigt von 63 auf 66,80 Euro, der Standardbrief von 0,95 auf 1,15 Euro; Medikamentenzuzahlungen klettern auf 7,50 bis 15 Euro. Mindestlohn (14,60 Euro) und Minijob-Grenze (603 auf 633 Euro) steigen, die Stromsteuer fällt von 2,05 auf 0,1 Cent."
       ],
       "en": [
-        "Germany updates dozens of prices, health copays, tax rates, and wage thresholds on January 1, 2027.",
-        "The Deutschlandticket rises from €63 to €66.80 and a standard letter from €0.95 to €1.15, while prescription copays jump to €7.50 to €15 and dental subsidies without bonus booklets drop from 60% to 50%. The minimum wage climbs to €14.60, the Minijob cap from €603 to €633, electricity tax drops from 2.05 to 0.1 cents per kWh, and the Altersvorsorgedepot replaces Riester with up to €540 in annual base grants."
+        "Germany resets key prices, health copays, taxes, and wage caps on January 1, 2027.",
+        "The Deutschlandticket rises from €63 to €66.80, letters from €0.95 to €1.15, and prescription copays reach €7.50 to €15. Minimum wage climbs to €14.60, the Minijob cap from €603 to €633, and electricity tax drops from 2.05 to 0.1 cents."
       ],
       "etki": [
         "Düzenli reçeteli ilaç ve mektup ihtiyacın varsa yılbaşı öncesi halletmek daha ucuz.",
@@ -558,6 +454,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/ratgeber/2027-stromsteuer-medikamente-altersvorsorge-mindestlohn-spritpreisdeckel-aenderungen-100.html"
+        ],
+        [
+          "Deutsche Bahn",
+          "https://www.bahn.de/faq/deutschlandticket-aenderungen"
         ]
       ],
       "gorsel": {
@@ -633,6 +533,10 @@
         [
           "Evrensel",
           "https://www.evrensel.net/haber/6016146/resmi-gazete-de-yayimlandi-1-ocak-ta-bes-rayli-sistem-hatti-ucretsiz-olacak"
+        ],
+        [
+          "Habertürk (DHA)",
+          "https://www.haberturk.com/gundem/son-dakika-marmaray-baskentray-ve-izban-1-ocak-ta-ucretsiz-3938811"
         ]
       ]
     },
@@ -658,6 +562,10 @@
         [
           "BirGün",
           "https://www.birgun.net/haber/yurt-disindan-elektronik-cihaz-getirecekler-icin-tarife-belli-oldu-bandrol-ucreti-ne-kadar-754787"
+        ],
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/yurt-disindan-getirilen-televizyon-ve-elektronik-cihazlarin-2027-bandrol-ucretleri-belli-oldu-p394778"
         ]
       ]
     },
@@ -683,6 +591,10 @@
         [
           "Bloomberg HT",
           "https://www.bloomberght.com/akaryakita-otomatik-otv-artisi-yapilmamasi-planlaniyor-3799139"
+        ],
+        [
+          "Diken",
+          "https://www.diken.com.tr/akaryakita-otomatik-otv-artisi-gelmeyebilir/"
         ]
       ]
     },
@@ -692,16 +604,16 @@
       "rozet": "siyaset",
       "mix": "de",
       "tr": [
-        "SPD Meclis Grup Yönetimi'nin Federal Meclis'teki başbakanlık seçiminin gizli yerine açık veya isimli yapılması önerisi CDU/CSU, Sol Parti ve Freie Wähler tarafından reddedildi.",
-        "SPD'li Dirk Wiese şeffaflık ve iç tüzük değişikliği gerekçesi sunarken CDU/CSU'lu Günter Krings bunun serbest vekil yetkisine aykırı olduğunu savundu. Tartışma, Friedrich Merz'in Mayıs 2025 ilk turunda 316 gerekirken 310 oyda kalması ve Saksonya-Anhalt'ta AfD'li Ulrich Siegmund'un gizli oyla seçilmesinin ardından büyüdü."
+        "SPD Meclis Grup Yönetimi'nin Federal Meclis'teki başbakanlık seçiminin gizli yerine açık yapılması önerisi CDU/CSU, Sol Parti ve Freie Wähler tarafından reddedildi.",
+        "SPD'li Dirk Wiese şeffaflık gerekçesi sunarken CDU/CSU'lu Günter Krings serbest vekil yetkisini savundu. Tartışma, Friedrich Merz'in Mayıs 2025 ilk turunda 621 oydan 310'unu alarak 316 eşiğini kaçırması sonrası büyüdü."
       ],
       "de": [
-        "Der Vorstoß aus der SPD-Fraktionsführung für eine offene oder namentliche statt geheime Kanzlerwahl im Bundestag stößt bei Union, Linken und Freien Wählern auf Ablehnung.",
-        "SPD-Geschäftsführer Dirk Wiese beruft sich auf Transparenz und eine änderbare Geschäftsordnung, während Unionsfraktionsvize Günter Krings das freie Mandat gefährdet sieht. Auslöser waren Friedrich Merz' verfehlte Mehrheit im ersten Wahlgang 2025 (310 von 621 Stimmen bei 316 nötigen) sowie die geheime Wahl von AfD-Politiker Ulrich Siegmund in Sachsen-Anhalt."
+        "Union, Linke und Freie Wähler lehnen den SPD-Vorstoß für eine offene statt geheime Kanzlerwahl im Bundestag ab.",
+        "SPD-Manager Dirk Wiese nennt Transparenz, Unionsfraktionsvize Günter Krings verteidigt das freie Mandat. Auslöser war Merz' verfehlte Mehrheit 2025 (310 von 621 Stimmen bei 316 nötigen)."
       ],
       "en": [
-        "CDU/CSU, the Left Party, and the Free Voters rejected an SPD proposal to replace the Bundestag's secret ballot for chancellor with an open or roll-call vote.",
-        "SPD whip Dirk Wiese argued voters deserve transparency through a rules change, while CDU/CSU deputy head Günter Krings said secret voting protects the constitutional free mandate. The debate follows Friedrich Merz's failed first ballot in May 2025 (310 of 621 votes vs. 316 needed) and the secret election of AfD's Ulrich Siegmund in Saxony-Anhalt."
+        "CDU/CSU, the Left, and Free Voters rejected an SPD push to end the Bundestag's secret ballot for chancellor.",
+        "SPD whip Dirk Wiese cited transparency, while CDU/CSU's Günter Krings defended the free mandate. Debate grew after Friedrich Merz got 310 of 621 votes in May 2025, short of 316."
       ],
       "kaynak": [
         [
@@ -731,6 +643,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html"
+        ],
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016086/almanya-da-bsw-nin-baris-cumhurbaskani-adayi-savas-orgutu-nato-nun-eski-komutani"
         ]
       ]
     },
@@ -978,21 +894,25 @@
       "rozet": "hukuk",
       "mix": "tr",
       "tr": [
-        "Danıştay Birinci Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında verilen soruşturma iznine itirazları 28 Aralık'ta oybirliğiyle reddederek izni kesinleştirdi.",
-        "Hazine ve Maliye Bakanı Mehmet Şimşek'in 25 Kasım 2026'da verdiği izin dokuz ayrı maddeyi kapsıyor. Fon soruşturması sürecinde 11 Kasım'da görevinden ayrılan Kavcıoğlu hakkında yurt dışına çıkış yasağı bulunuyor."
+        "Danıştay Birinci Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında verilen soruşturma iznine itirazları oybirliğiyle reddederek izni kesinleştirdi.",
+        "Hazine ve Maliye Bakanı Mehmet Şimşek izni 26 Kasım'da vermişti. Fon soruşturması sürecinde 11 Kasım'da görevinden affını isteyen Kavcıoğlu hakkında yurt dışına çıkış yasağı bulunuyor."
       ],
       "de": [
-        "Die Erste Kammer des türkischen Staatsrats wies am 28. Dezember einstimmig Einsprüche zurück und bestätigte damit die Ermittlungserlaubnis gegen den früheren BDDK-Chef Şahap Kavcıoğlu und vier weitere Behördenmanager.",
-        "Die von Finanzminister Mehmet Şimşek am 25. November 2026 erteilte Genehmigung umfasst neun Vorwurfspunkte. Kavcıoğlu war im Zuge der Fondsaffäre am 11. November zurückgetreten und unterliegt einer Ausreisesperre."
+        "Die Erste Kammer des Staatsrats wies Einsprüche einstimmig zurück und bestätigte die Ermittlungserlaubnis gegen den früheren BDDK-Chef Şahap Kavcıoğlu und vier Behördenmanager.",
+        "Finanzminister Mehmet Şimşek hatte die Genehmigung am 26. November erteilt. Gegen Kavcıoğlu, der am 11. November zurücktrat, besteht eine Ausreisesperre."
       ],
       "en": [
-        "Turkey's Council of State unanimously rejected appeals on December 28, finalizing an investigation permit for former banking regulator (BDDK) chief Şahap Kavcıoğlu and four agency officials.",
-        "Issued November 25, 2026 by Finance Minister Mehmet Şimşek, the authorization covers nine separate allegations. Kavcıoğlu resigned on November 11 amid the investment fund probe and remains under a travel ban."
+        "Turkey's Council of State unanimously rejected appeals, finalizing an investigation permit for former banking regulator (BDDK) chief Şahap Kavcıoğlu and four agency officials.",
+        "Finance Minister Mehmet Şimşek issued the permit on November 26. Kavcıoğlu, who stepped down on November 11 amid the fund probe, remains under a travel ban."
       ],
       "kaynak": [
         [
-          "Kısa Dalga (Serbestiyet)",
-          "https://kisadalga.net/haber/gundem/danistay-itirazi-reddetti-sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-142665"
+          "Sözcü (ANKA)",
+          "https://www.sozcu.com.tr/sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-p394683"
+        ],
+        [
+          "Diken",
+          "https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/"
         ]
       ]
     },
@@ -1030,8 +950,8 @@
         "Kalan 34 fonun 12'si 31 Aralık'ta son aşamaya geçiyor. Ayrıca 1 Ocak 2027'den itibaren repo ve Borsa Para Piyasası işlemlerinde Takasbank merkezi karşı taraf olacak ve ek teminat alınacak; serbest fonlar BIST 100 dışı hisse uyumunu 31 Ocak 2027'ye kadar tamamlamak zorunda."
       ],
       "de": [
-        "Die türkische Kapitalmarktaufsicht SPK schloss die Liquidation von 97 der 131 betroffenen Investmentfonds ab und gibt 29 von 69 ausgesetzten Fonds wieder für den Handel frei.",
-        "Zwölf der verbleibenden 34 Fonds gehen am 31. Dezember in die letzte Phase. Ab dem 1. Januar 2027 fungiert Takasbank bei Repo- und Geldmarktgeschäften als zentrale Gegenpartei mit Zusatzsicherheiten; Hedgefonds müssen Grenzen für Aktien außerhalb des BIST 100 bis zum 31. Januar 2027 einhalten."
+        "Die Aufsicht SPK schloss die Liquidation von 97 der 131 Fonds ab und gibt 29 von 69 ausgesetzten Fonds wieder frei.",
+        "Zwölf der übrigen 34 Fonds erreichen am 31. Dezember die letzte Phase. Ab 1. Januar 2027 übernimmt Takasbank die zentrale Abwicklung für Repo-Geschäfte; Hedgefonds müssen Grenzen bis 31. Januar erfüllen."
       ],
       "en": [
         "Turkey's Capital Markets Board (SPK) completed liquidation for 97 of 131 investment funds and cleared 29 of 69 halted funds to resume trading.",
@@ -1041,6 +961,10 @@
         [
           "Evrensel",
           "https://www.evrensel.net/haber/6016133/spk-97-fonun-tasfiyesi-tamamlandi-29-fon-yeniden-isleme-acilacak"
+        ],
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/spk-131-fonun-97-sinde-tasfiye-tamamlandi-3799192"
         ]
       ]
     },
@@ -1065,6 +989,10 @@
         [
           "Evrensel (DHA)",
           "https://www.evrensel.net/haber/6016087/yurtdisina-cikarken-yakalanmisti-arif-kocabiyik-hakkinda-tahliye-karari"
+        ],
+        [
+          "Sözcü (DHA)",
+          "https://www.sozcu.com.tr/tir-dorsesinin-altinda-yakalanmisti-arif-kocabiyik-a-tahliye-p394684"
         ]
       ]
     },
@@ -1089,6 +1017,10 @@
         [
           "BirGün (AA)",
           "https://www.birgun.net/haber/konya-da-coken-6-katli-bina-3-kisi-daha-gozaltina-alindi-754736"
+        ],
+        [
+          "Cumhuriyet (DHA)",
+          "https://www.cumhuriyet.com.tr/turkiye/3-kisi-olmustu-konya-da-talha-sitesinin-cokmesine-iliskin-3-kisi-daha-gozaltina-alindi-2569027"
         ]
       ]
     },
@@ -1113,6 +1045,10 @@
         [
           "Evrensel (ANKA)",
           "https://www.evrensel.net/haber/6016108/ibb-tutuklulari-murat-ongun-ve-huseyin-koksal-hakkinda-yeni-iddianame"
+        ],
+        [
+          "NTV",
+          "https://www.ntv.com.tr/turkiye/murat-ongun-ve-huseyin-koksal-hakkinda-yeni-iddianame-33-yil-hapis-cezasi-talebi-1757822"
         ]
       ]
     },
@@ -1287,6 +1223,10 @@
         [
           "The Japan Times (Reuters)",
           "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
         ]
       ]
     },
@@ -1304,8 +1244,8 @@
         "In seiner 69-seitigen Entscheidung vom Dienstag sah Richter J. Paul Oetken beim Abo Truth API (100.000 Dollar monatlich, bei drei Jahren Laufzeit 60.000 Dollar) mögliche Verstöße gegen den ersten und fünften Verfassungszusatz. Eine einstweilige Verfügung folgt erst nach weiteren Schriftsätzen."
       ],
       "en": [
-        "A federal judge in New York ruled Tuesday that selling Wall Street early access to President Donald Trump's Truth Social posts likely violates the Constitution.",
-        "In a 69-page opinion, Judge J. Paul Oetken found the $100,000-per-month Truth API ($60,000 with a three-year commitment) likely breaches First and Fifth Amendment rights in a suit by The Intercept and Freedom of the Press Foundation. Briefing continues before any injunction is issued."
+        "A federal judge ruled President Trump's plan to sell Wall Street early access to Truth Social posts likely violates the Constitution.",
+        "The 69-page opinion flagged First and Fifth Amendment concerns over $100,000 monthly API fees ($60,000 discounted for initial subscribers)."
       ],
       "kaynak": [
         [
@@ -1397,8 +1337,8 @@
         "Yeni Demokrat çoğunluğun ilk büyük sınavlarından biri olacak oturumda bağımsız güvenlik denetimleri, siber riskler ve veri merkezlerinin elektrik ile su tüketimi gündeme gelecek. Trump ise Çin'e gelişmiş çip ihracatını kısıtlayan Kongre tasarısını imzalamadan yasalaşmaya bırakacağını açıkladı."
       ],
       "de": [
-        "Der künftige Vorsitzende des Energie- und Handelsausschusses im US-Repräsentantenhaus, Frank Pallone, lud Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai und Dario Amodei für den 9. Februar 2027 zur KI-Anhörung vor.",
-        "Im ersten großen Test der neuen demokratischen Mehrheit stehen unabhängige Sicherheitsprüfungen, Cyberrisiken sowie Strom- und Wasserbedarf von Rechenzentren im Fokus. Zugleich kündigte Trump an, verschärfte Exportkontrollen für KI-Chips nach China ohne eigene Unterschrift in Kraft treten zu lassen."
+        "US-Ausschussvorsitzender Frank Pallone lud Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai und Dario Amodei für den 9. Februar 2027 zur KI-Anhörung.",
+        "Im Fokus stehen Sicherheitsprüfungen, Cyberrisiken sowie Strom- und Wasserbedarf von Rechenzentren. Trump will Chip-Exportgrenzen nach China ohne eigene Unterschrift passieren lassen."
       ],
       "en": [
         "Incoming House Energy and Commerce chair Frank Pallone summoned Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai, and Dario Amodei to testify on AI on February 9, 2027.",
@@ -1409,6 +1349,9 @@
           "The Guardian",
           "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
         ]
+      ],
+      "hesap": [
+        "2027"
       ]
     },
     {
@@ -1564,8 +1507,8 @@
       ],
       "kaynak": [
         [
-          "MLQ.ai",
-          "https://mlq.ai/news/wakefield-ai-agents-find-26-year-old-glibc-bug-cve-2026-136270-giving-linux-root-without-a-password/"
+          "Wakefield",
+          "https://wakefield.co/research/glibc-local-privilege-escalation"
         ]
       ]
     },
@@ -1770,6 +1713,9 @@
           "BleepingComputer",
           "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
         ]
+      ],
+      "hesap": [
+        "25"
       ]
     },
     {
@@ -1779,42 +1725,21 @@
       "rozet": "acikkaynak",
       "mix": "en",
       "tr": [
-        "Araştırmacı Sebastian Garcia, 1988 Morris Solucanı'nın altı orijinal kaynak kodu yedeğini 38 yıl sonra arşiv bantlarından kurtarıp 40C3'te yayımladı.",
-        "60.000 bilgisayarlık simülasyon, internetin çökmesine ünlü 7'de 1 yeniden bulaşma hatasının değil, kapatılmak üzere işaretlenen kopyaların yaklaşık 23 dakika daha saldırmayı sürdürmesinin yol açtığını gösterdi."
+        "40C3 konferansında araştırmacı eldraco, 1988 Morris Solucanı'nın 38 yıldır kayıp olan orijinal kaynak kodunun kurtarılmasını sundu.",
+        "Program açıklamasına göre bu çalışmaya kadar hiçbir güvenlik araştırmacısı solucanın özgün kaynak kodunu inceleyememişti."
       ],
       "de": [
-        "Nach 38 Jahren barg der Forscher Sebastian Garcia sechs originale Backup-Schnappschüsse des Morris-Wurms von 1988 und stellte sie auf dem 40C3 vor.",
-        "Simulationen zeigen, dass nicht die bekannte 1-zu-7-Regel den Ausfall auslöste, sondern zum Beenden markierte Kopien, die noch rund 23 Minuten weiterliefen."
+        "Auf dem 40C3 stellte der Forscher eldraco die Bergung des seit 38 Jahren verschollenen Originalquellcodes des Morris-Wurms von 1988 vor.",
+        "Laut Programmankündigung hatte bis zu dieser Entdeckung kein Forscher den ursprünglichen Code gesehen."
       ],
       "en": [
-        "After 38 years, researcher Sebastian Garcia recovered six original 1988 backup snapshots of the Morris Worm and released them following a 40C3 talk.",
-        "Simulations of the 60,000-host 1988 internet indicate hosts collapsed not from the famous 1-in-7 reinfection bug, but because doomed copies kept attacking for about 23 minutes."
+        "At 40C3, researcher eldraco presented the recovery of the original 1988 Morris Worm source code after 38 years.",
+        "According to the official talk description, no researcher had previously examined the worm's original source code."
       ],
       "kaynak": [
         [
-          "MLQ.ai",
-          "https://mlq.ai/news/researcher-recovers-original-1988-morris-worm-source-code-after-38-years/"
-        ]
-      ]
-    },
-    {
-      "id": "kisa-netanyahu-residence",
-      "bolum": "kisa",
-      "yer": "dunya",
-      "mix": "en",
-      "tr": [
-        "İsrail'de eski Başbakan Binyamin Netanyahu, özel konutundaki güvenlik çalışmaları bitene kadar Kudüs'teki başbakanlık konutundan ayrılmayacağını bildirerek halefi Gadi Eisenkot'un 10 Ocak'ta taşınmasını erteledi."
-      ],
-      "de": [
-        "Israels Ex-Regierungschef Benjamin Netanjahu verlässt die Dienstresidenz in Jerusalem nicht vor Abschluss von Sicherheitsarbeiten an seinem Privathaus und verzögert so den Einzug von Nachfolger Gadi Eisenkot über den 10. Januar hinaus."
-      ],
-      "en": [
-        "Former Israeli Prime Minister Benjamin Netanyahu told successor Gadi Eisenkot he will stay in Jerusalem's state residence past January 10 until Shin Bet security upgrades at his private home finish."
-      ],
-      "kaynak": [
-        [
-          "Gulf News",
-          "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+          "40C3 Schedule",
+          "https://events.ccc.de/congress/2026/hub/en/schedule/mode:calendar/day:2/"
         ]
       ]
     },
@@ -1928,12 +1853,12 @@
       "rozet": "siyaset",
       "mix": "en",
       "tr": [
-        "Finlandiya hava kuvvetlerinin orta kesimlerde düşürdüğü patlayıcılı füzenin büyük olasılıkla Rus Kh-101 seyir füzesi olduğu açıklandı.",
-        "Doğrulanırsa olay, Ukrayna savaşı boyunca İskandinav ve Baltık bölgesinde bir Rus seyir füzesinin ilk kez düşürülmesi olacak. NATO Genel Sekreteri Mark Rutte doğu kanadı savunmasını güçlendirmeyi sürdüreceklerini belirtti; Finlandiya Cumhurbaşkanı Alexander Stubb kasıtlı saldırı kanıtı görmediğini söyledi."
+        "Finlandiya hava kuvvetlerinin 23 Aralık'ta orta kesimlerde düşürdüğü patlayıcılı füzenin büyük olasılıkla Rus Kh-101 seyir füzesi olduğu açıklandı.",
+        "Doğrulanırsa olay, Ukrayna savaşı boyunca İskandinav ve Baltık bölgesinde bir Rus seyir füzesinin ilk kez düşürülmesi olacak. NATO Genel Sekreteri Mark Rutte doğu kanadındaki savunmayı güçlendirmeyi sürdüreceklerini belirtti."
       ],
       "de": [
-        "Ein von der finnischen Luftwaffe über Mittelfinnland abgeschossenes Objekt war laut Präsident Alexander Stubb mutmaßlich ein russischer Kh-101-Marschflugkörper.",
-        "Bei Bestätigung wäre es der erste Abschuss eines russischen Marschflugkörpers in Nordeuropa seit Kriegsbeginn. Nato-Chef Mark Rutte kündigte an, die Verteidigung an der Ostflanke weiter zu stärken."
+        "Ein am 23. Dezember von der finnischen Luftwaffe über Mittelfinnland abgeschossenes Objekt war laut Präsident Alexander Stubb mutmaßlich ein russischer Kh-101-Marschflugkörper.",
+        "Bei Bestätigung wäre es der erste Abschuss eines russischen Marschflugkörpers in Nordeuropa seit Kriegsbeginn. Nato-Chef Mark Rutte kündigte weitere Stärkung der Ostflanke an."
       ],
       "en": [
         "Finland said a missile shot down by its jets over central Finland on December 23 was likely a Russian Kh-101 cruise missile.",
@@ -2012,24 +1937,6 @@
           },
           {
             "ad": [
-              "Meyve suyu",
-              "Fruchtsäfte",
-              "Fruit juices"
-            ],
-            "once": 55,
-            "simdi": 0
-          },
-          {
-            "ad": [
-              "Zeytinyağı",
-              "Olivenöl",
-              "Olive oil"
-            ],
-            "once": 45,
-            "simdi": 0
-          },
-          {
-            "ad": [
               "İşlenmiş gıda",
               "Verarb. Lebensmittel",
               "Processed food"
@@ -2048,7 +1955,7 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "Almanya'da İkinci Dünya Savaşı sonrası ilk kez aşırı sağcı AfD'den bir siyasetçi, Ulrich Siegmund, Saksonya-Anhalt eyalet başbakanı seçildi.",
+        "Almanya'da 1945 sonrası ilk kez aşırı sağcı AfD'den bir siyasetçi, Ulrich Siegmund, Saksonya-Anhalt eyalet başbakanı seçildi.",
         "Eylül seçiminde 83 sandalyenin 39'unu kazanan AfD'nin adayı, ikinci tur gizli oylamada diğer partilerden gelen oylarla salt çoğunluğa ulaştı. Şansölye Friedrich Merz kararı derin bir dönüm noktası olarak niteledi."
       ],
       "de": [
@@ -2106,7 +2013,10 @@
             "deger": 5
           }
         ]
-      }
+      },
+      "hesap": [
+        "15"
+      ]
     },
     {
       "id": "ay-tr-minwage",
@@ -2192,11 +2102,11 @@
       "mix": "en",
       "tr": [
         "UNICEF, 2027'de insani yardıma doğrudan ihtiyaç duyacak 203 milyon çocuk arasından 73 milyonuna ulaşmak için 7,63 milyar dolar yardım çağrısı yaptı.",
-        "OECD ülkelerinin insani yardımları 2025'te yüzde 35,8 gerilerken 2026 çağrısının yalnız yüzde 44,9'u ekim sonuna dek karşılanabildi. En büyük kalemler Sudan (1.150,7 milyon dolar), Afganistan (723,9 milyon) ve Filistin (699,8 milyon)."
+        "OECD ülkelerinin insani yardımları 2025'te yüzde 35,8 gerilerken 2026 çağrısının yalnız yüzde 44,9'u 31 Ekim'e dek karşılanabildi. En büyük kalemler Sudan (1.150,7 milyon dolar), Afganistan (723,9 milyon) ve Filistin (699,8 milyon)."
       ],
       "de": [
         "UNICEF rief für 2027 zu 7,63 Milliarden Dollar auf, um 73 Millionen von weltweit 203 Millionen hilfsbedürftigen Kindern zu versorgen.",
-        "Die OECD-Hilfen sanken 2025 um 35,8 Prozent, und vom Bedarf 2026 waren Ende Oktober erst 44,9 Prozent gedeckt. Größte Posten sind Sudan (1.150,7 Mio. Dollar), Afghanistan (723,9 Mio.) und Palästina (699,8 Mio.)."
+        "Die OECD-Hilfen sanken 2025 um 35,8 Prozent, und vom Bedarf 2026 waren am 31. Oktober erst 44,9 Prozent gedeckt. Größte Posten sind Sudan (1.150,7 Mio. Dollar), Afghanistan (723,9 Mio.) und Palästina (699,8 Mio.)."
       ],
       "en": [
         "UNICEF appealed for $7.63 billion to reach 73 million children in 2027, estimating 203 million children will directly need humanitarian aid.",
@@ -2212,7 +2122,8 @@
         "449,8",
         "449.8",
         "448,0",
-        "448.0"
+        "448.0",
+        "448"
       ],
       "kaynak": [
         [
@@ -2308,7 +2219,7 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "75. Dört Tepe Kayakla Atlama Turnuvası 1 Ocak'ta Garmisch-Partenkirchen, 3 Ocak'ta Innsbruck ve 6 Ocak'ta Bischofshofen ayaklarıyla sürüyor. Bu yıl ilk kez kadınlar etabı da aynı tarihler civarında düzenleniyor."
+        "75. Dört Tepe Kayakla Atlama Turnuvası 28 Aralık ile 6 Ocak arasında Oberstdorf, Garmisch-Partenkirchen, Innsbruck ve Bischofshofen'de sürüyor; bu yıl ilk kez kadınlar etabı da koşuluyor."
       ],
       "de": [
         "Die 75. Vierschanzentournee der Herren geht am 1. Januar in Garmisch-Partenkirchen, am 3. Januar in Innsbruck und am 6. Januar in Bischofshofen weiter. Erstmals findet parallel eine Damen-Tournee statt."
@@ -2318,8 +2229,8 @@
       ],
       "kaynak": [
         [
-          "Vierschanzentournee",
-          "https://www.vierschanzentournee.com/"
+          "Berkutschi",
+          "https://berkutschi.com/de/front/news/12274-vierschanzentournee-2026-27-die-vier-schanzen-im-portrat-oberstdorf-garmisch-partenkirchen-innsbruck-bischofshofen"
         ]
       ]
     },
@@ -2331,18 +2242,18 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "120. ABD Kongresi 3 Ocak 2027'de yemin ederek göreve başlıyor. Demokratlar Senato'da 56'ya 44, Temsilciler Meclisi'nde 260'a 175 sandalye çoğunluğunu devralacak."
+        "119. ABD Kongresi 3 Ocak 2027'de sona eriyor ve 120. ABD Kongresi aynı gün görevine başlıyor; yeni yasama dönemi 3 Ocak 2029'a kadar sürecek."
       ],
       "de": [
-        "Der 120. US-Kongress tritt am 3. Januar 2027 zusammen. Die Demokraten übernehmen mit 56 zu 44 Sitzen im Senat und 260 zu 175 im Repräsentantenhaus beide Kammern."
+        "Der 119. US-Kongress endet am 3. Januar 2027; am selben Tag beginnt die Sitzungsperiode des 120. Kongresses bis zum 3. Januar 2029."
       ],
       "en": [
-        "The 120th U.S. Congress convenes on January 3, 2027, with Democrats taking control of both chambers: 56 to 44 in the Senate and 260 to 175 in the House."
+        "The 119th U.S. Congress concludes on January 3, 2027, giving way to the 120th Congress, which runs through January 3, 2029."
       ],
       "kaynak": [
         [
-          "Britannica",
-          "https://www.britannica.com/question/Are-we-in-the-120th-U-S-Congress"
+          "U.S. Senate",
+          "https://www.senate.gov/senators/Class_III.htm"
         ]
       ]
     },
@@ -2367,28 +2278,10 @@
           "Time and Date",
           "https://www.timeanddate.com/news/astronomy/quadrantid-meteor-shower-2027"
         ]
-      ]
-    },
-    {
-      "id": "takvim-tuik-enflasyon",
-      "bolum": "takvim",
-      "tarih": "2027-01-04",
-      "rozet": "ekonomi",
-      "mix": "tr",
-      "tr": [
-        "TÜİK, Aralık 2026 Tüketici Fiyat Endeksi bültenini 4 Ocak 2027 Pazartesi günü yayımlayacak. Veri, yıllık enflasyon kapanışının yanı sıra kira ve maaş hesaplarını da netleştirecek."
       ],
-      "de": [
-        "Das Statistikamt TÜİK veröffentlicht am Montag, dem 4. Januar 2027, die türkischen Verbraucherpreise für Dezember 2026. Die Zahl bestimmt den Jahresabschluss der Inflation sowie Anpassungsgrößen."
-      ],
-      "en": [
-        "Turkey's statistical agency TÜİK releases December 2026 CPI inflation data on Monday, January 4, 2027, setting the year-end benchmark for pricing and wage adjustments."
-      ],
-      "kaynak": [
-        [
-          "TÜİK",
-          "https://veriportali.tuik.gov.tr/en/press/58299"
-        ]
+      "hesap": [
+        "04:30",
+        "0430"
       ]
     },
     {
@@ -2645,13 +2538,13 @@
       ],
       "puan": 8.6,
       "tr": [
-        "Hapse girmesine 34 gün kalan Theranos kurucusu Elizabeth Holmes, kuşkucu bir film ekibini her adımını kaydetmeye davet eder ve süreç üç yıllık gerilimli bir gözleme dönüşür."
+        "Hapse girmesine kısa süre kalan Theranos kurucusu Elizabeth Holmes, kuşkucu bir film ekibini her adımını kaydetmeye davet eder ve süreç üç yıllık gerilimli bir gözleme dönüşür."
       ],
       "de": [
-        "34 Tage vor ihrer Haftstrafe lädt Theranos-Gründerin Elizabeth Holmes ein skeptisches Kamerateam ein, das sie drei Jahre lang begleitet."
+        "Kurz vor ihrem Haftantritt lädt Theranos-Gründerin Elizabeth Holmes ein skeptisches Kamerateam ein, das sie drei Jahre lang begleitet."
       ],
       "en": [
-        "With 34 days left before prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life, sparking a tense three-year journey."
+        "Shortly before entering prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life over three tense years."
       ],
       "kaynak": [
         [
@@ -2888,7 +2781,7 @@
         "Birçoklarının emekliliği düşündüğü yaşta John Nolan, sakin kasabasını bırakıp Los Angeles'ta polis olma hayalini yirmili yaşlardaki adaylarla birlikte dener."
       ],
       "de": [
-        "In einem Alter, in dem andere an Ruhestand denken, wechselt John Nolan nach Los Angeles und startet zwischen jungen Anwärtern seine Polizeikarriere."
+        "Statt sich auf den Ruhestand vorzubereiten, zieht ein Familienvater aus der Kleinstadt nach Los Angeles und startet neben jungen Anwärtern seine Polizeiausbildung."
       ],
       "en": [
         "At an age when many consider slowing down, John Nolan leaves small-town life for Los Angeles to join the police academy alongside recruits in their twenties."
@@ -2929,6 +2822,386 @@
           "https://www.justwatch.com/de/Serie/lazarus"
         ]
       ]
+    },
+    {
+      "id": "degisen-claude-desktop",
+      "bolum": "degisen",
+      "onceki": "eylem-claude-desktop",
+      "rozet": "guvenlik",
+      "mix": "tr",
+      "tr": [
+        "Anthropic, Claude güncellemesindeki 'Umber Finch' testinin gereğinden fazla cihaz verisi toplayabildiğini kabul ederek özelliği kapattı ve verileri sileceğini duyurdu.",
+        "Şirket, 15 ila 27 Aralık arasında kullanıcıların yüzde 10'undan azına ulaşan kodun sohbetleri okumadığını belirtti ve kararlı kanalda 20.3155.2 sürümüne geçilmesini önerdi. Çalışan Addy Osmani şeffaflık eksikliği nedeniyle özür diledi."
+      ],
+      "de": [
+        "Anthropic räumte ein, dass der 'Umber Finch'-Test in Claude zu viele Gerätedaten erfassen konnte, deaktivierte ihn und kündigte die Löschung aller Daten an.",
+        "Weniger als 10 Prozent der Konten waren zwischen dem 15. und 27. Dezember betroffen; laut Unternehmen wurden keine Chats gelesen. Nutzer sollten im stabilen Kanal auf Version 20.3155.2 aktualisieren."
+      ],
+      "en": [
+        "Anthropic admitted its 'Umber Finch' Claude test could gather more device data than needed, disabled it globally, and pledged to delete collected data.",
+        "Affecting fewer than 10% of accounts between December 15 and 27, the code did not read conversations, Anthropic said, advising users to update to stable version 20.3155.2. Staffer Addy Osmani apologized."
+      ],
+      "kaynak": [
+        [
+          "TRT Haber (Independent)",
+          "https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html"
+        ],
+        [
+          "Claude Support",
+          "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        ]
+      ]
+    },
+    {
+      "id": "degisen-hormuz",
+      "bolum": "degisen",
+      "onceki": "degisen-hormuz",
+      "rozet": "gelisiyor",
+      "mix": "tr",
+      "tr": [
+        "İran Devrim Muhafızları, salı günü Hürmüz Boğazı'nda iki petrol tankerinde patlama ve yangın çıktığını öne sürdü.",
+        "Tankerlerden birinin Umman'ın Musandam Yarımadası açıklarında olduğu iddia edilirken gemi adları veya neden açıklanmadı. Ayrı bir olayda başka bir tankere kimliği belirsiz mermi isabet ettiği, mürettebatın güvende olduğu bildirildi."
+      ],
+      "de": [
+        "Irans Revolutionsgarden behaupteten am Dienstag, in der Straße von Hormus seien zwei Öltanker nach Explosionen in Brand geraten.",
+        "Eines der Schiffe habe nahe der omanischen Halbinsel Musandam gelegen; Schiffsnamen oder Ursachen wurden nicht genannt. In einem separaten Vorfall traf ein unbekanntes Geschoss einen Tanker, die Besatzung blieb unverletzt."
+      ],
+      "en": [
+        "Iran's Revolutionary Guard Navy claimed two oil tankers suffered explosions and caught fire in the Strait of Hormuz on Tuesday.",
+        "One vessel was reportedly near Oman's Musandam Peninsula, though no names or causes were released. Separately, an unknown projectile struck another tanker, with all crew reported safe."
+      ],
+      "kaynak": [
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197"
+        ],
+        [
+          "Gulf News",
+          "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+        ]
+      ],
+      "gorsel": {
+        "tip": "harita",
+        "nokta": [
+          {
+            "ad": [
+              "Hürmüz Boğazı",
+              "Straße von Hormus",
+              "Strait of Hormuz"
+            ],
+            "lat": 26.56,
+            "lon": 56.25,
+            "vurgu": true
+          },
+          {
+            "ad": [
+              "Musandam",
+              "Musandam",
+              "Musandam"
+            ],
+            "lat": 26.19,
+            "lon": 56.24
+          }
+        ]
+      }
+    },
+    {
+      "id": "degisen-gaza",
+      "bolum": "degisen",
+      "onceki": "kriz-gaza",
+      "rozet": "uyari",
+      "mix": "tr",
+      "tr": [
+        "Gazze Sağlık Bakanlığı, Ekim 2025'teki ateşkese rağmen savaşta hayatını kaybedenlerin toplam sayısının 75.000'e ulaştığını açıkladı.",
+        "Ateşkesten bu yana en az 1.849 Filistinli ölürken yeni İsrail Başbakanı Gadi Eisenkot'un 10 Aralık'ta göreve gelmesinden sonra en az 85 kişi yaşamını yitirdi. Bakanlık bu sayıya soğuk ve yetersiz beslenmenin dahil olmadığını belirtti."
+      ],
+      "de": [
+        "Laut Gesundheitsministerium in Gaza erreichte die Gesamtzahl der Kriegstoten trotz der Waffenruhe seit Oktober 2025 nun 75.000.",
+        "Seit dem Waffenstillstand starben mindestens 1.849 Palästinenser, davon mindestens 85 seit Amtsantritt von Israels neuem Premier Gadi Eisenkot am 10. Dezember. Todesfälle durch Kälte oder Mangelernährung sind darin nicht enthalten."
+      ],
+      "en": [
+        "Gaza's Health Ministry announced the war's overall death toll has reached 75,000 despite the October 2025 ceasefire.",
+        "At least 1,849 Palestinians have been killed since the truce began, including at least 85 since Israeli premier Gadi Eisenkot took office on December 10. Cold and malnutrition deaths are excluded."
+      ],
+      "kaynak": [
+        [
+          "Hürriyet Daily News (AFP)",
+          "https://www.hurriyetdailynews.com/gaza-death-toll-hits-75-000-as-palesitnians-face-another-year-of-uncertainty-231150"
+        ]
+      ]
+    },
+    {
+      "id": "ai-meta-wang",
+      "bolum": "ai",
+      "rozet": "aipolitika",
+      "mix": "en",
+      "tr": [
+        "Meta yapay zekâ başkanı Alexandr Wang, sızdırılan 45 dakikalık ses kaydındaki ifadeleri nedeniyle salı günü özür diledi.",
+        "New York Times'a göre Wang özel bir toplantıda insanları aptal olarak niteledi ve hakaret içeren bir ifade kullandı. 2025'te yaklaşık 14 milyar dolarlık Scale AI anlaşmasıyla Meta'ya katılan yönetici, sözlerinin bağlamından koparıldığını savundu."
+      ],
+      "de": [
+        "Metas KI-Chef Alexandr Wang entschuldigte sich am Dienstag für Äußerungen in einem geleakten 45-minütigen Tonmitschnitt.",
+        "Laut New York Times bezeichnete er Menschen bei einem privaten Treffen als dumm und nutzte eine Beleidigung. Wang, der 2025 über einen rund 14 Milliarden Dollar schweren Scale-AI-Deal zu Meta kam, sprach von aus dem Kontext gerissenen Zitaten."
+      ],
+      "en": [
+        "Meta AI chief Alexandr Wang apologized Tuesday after a leaked 45-minute recording captured him calling humans stupid and using an ableist slur.",
+        "The New York Times reported the remarks came at a private retreat with startup founders last summer. Wang, who joined Meta via a $14 billion Scale AI deal in 2025, called his language dumb and wrong while claiming excerpts lacked context."
+      ],
+      "kaynak": [
+        [
+          "Dawan Africa",
+          "https://www.dawan.africa/news/meta-ai-chief-apologises-over-leaked-retreat-slur"
+        ]
+      ]
+    },
+    {
+      "id": "ai-openai-gpt-ada",
+      "bolum": "ai",
+      "rozet": "aiolcum",
+      "mix": "en",
+      "tr": [
+        "OpenAI, Voyager programı kapsamında kod yazıp 3B araçları yöneten GPT-Ada modelinin animasyon önizlemesini paylaştı.",
+        "Model, su altı akıntılarını 9 milyon hücrede, yağmur damlasını 0,14 milimetre çözünürlükte ve yıldırım ışığını 12 milyondan fazla ışık yolunda simüle ediyor. Sahne öğeleri ayrı ayrı düzenlenebiliyor; genel erişim tarihi ve fiyat açıklanmadı."
+      ],
+      "de": [
+        "OpenAI stellte im Voyager-Programm eine Vorschau auf GPT-Ada vor, das Code schreibt und 3D-Werkzeuge für editierbare Animationen steuert.",
+        "Das Modell simuliert Unterwasserströmungen in 9 Millionen Gitterzellen, Regentropfen bei 0,14 Millimetern Auflösung und Blitze mit über 12 Millionen Lichtpfaden. Szenenelemente lassen sich einzeln ändern; Startdatum und Preis fehlen."
+      ],
+      "en": [
+        "OpenAI previewed GPT-Ada inside its Voyager program, a model that writes code and operates 3D tools to produce editable animated films.",
+        "Demonstrations simulate underwater currents across 9 million grid cells, raindrops at 0.14 millimeters, and lightning over 12 million light paths. Scenes remain independently editable, though no public launch date or price was given."
+      ],
+      "kaynak": [
+        [
+          "OpenAI",
+          "https://openai.com/index/animating-worlds/"
+        ]
+      ]
+    },
+    {
+      "id": "ai-anthropic-golden-lib",
+      "bolum": "ai",
+      "rozet": "bilim",
+      "mix": "en",
+      "tr": [
+        "Anthropic ve matematikçi David Jordan, kuantum topolojiyi Lean dilinde biçimselleştiren 'golden library' araç setini 23 Aralık 2026'da yayımladı.",
+        "Claude modelleriyle hazırlanan arşiv 421 ana sonucu, 356.248 Lean dosyasını ve yaklaşık 77 milyon satır kodu kapsıyor. Tek başına kobordizm hipotezini ifade etmek için 15.661 satır Lean kodu yazılması gerekti."
+      ],
+      "de": [
+        "Anthropic und Mathematiker David Jordan stellten am 23. Dezember 2026 eine 'golden library' zur Formalisierung der Quantentopologie in Lean vor.",
+        "Das mit Claude aufgebaute Archiv umfasst 421 Kernresultate, 356.248 Lean-Dateien und rund 77 Millionen Codezeilen. Allein die Formulierung der Kobordismushypothese erforderte 15.661 Zeilen Lean."
+      ],
+      "en": [
+        "Anthropic and mathematician David Jordan published a 'golden library' toolkit on December 23, 2026 for formalizing quantum topology in Lean.",
+        "Built with Claude models, the repository spans 421 pinnacles across 356,248 Lean files and about 77 million lines of code. Stating the cobordism hypothesis alone required 15,661 lines of Lean."
+      ],
+      "kaynak": [
+        [
+          "Anthropic",
+          "https://www.anthropic.com/research/tools-for-a-golden-library"
+        ]
+      ]
+    },
+    {
+      "id": "ai-marlin-4b",
+      "bolum": "ai",
+      "rozet": "acikkaynak",
+      "mix": "en",
+      "tr": [
+        "SimeronAI, Qwen3.5-4B tabanlı 2,6 GB boyutundaki Marlin-4B modelini Apache-2.0 lisansıyla açık kaynak olarak yayımladı.",
+        "Apple M4 Max üzerinde saniyede 114,9 token üreten model, kendi testinde altı sınavda yüzde 66,0 ortalama bildirdi. Ancak MATH-500 puanı temel modellerin gerisinde kaldı ve bağımsız değerlendirme paylaşılmadı."
+      ],
+      "de": [
+        "SimeronAI veröffentlichte Marlin-4B, ein 2,6 GB großes Modell auf Qwen3.5-4B-Basis unter der Apache-2.0-Lizenz.",
+        "Auf einem Apple M4 Max erreicht es laut Entwicklerangaben 114,9 Token pro Sekunde und im Schnitt 66,0 Prozent über sechs Tests. In MATH-500 liegt es hinter Vergleichsmodellen; unabhängige Prüfungen fehlen."
+      ],
+      "en": [
+        "SimeronAI open-sourced Marlin-4B, a 2.6 GB four-bit looped model built on Qwen3.5-4B under the Apache-2.0 license.",
+        "Author tests report 114.9 tokens per second on an Apple M4 Max and a 66.0% six-exam average. It trails baselines on MATH-500, and no independent evaluation is attached."
+      ],
+      "kaynak": [
+        [
+          "Emergent",
+          "https://emergent.sh/news/simeronai-open-sources-marlin-4b-looped-model"
+        ]
+      ]
+    },
+    {
+      "id": "teknoloji-spacex-lunarlink",
+      "bolum": "teknoloji",
+      "rozet": "uzay",
+      "mix": "en",
+      "tr": [
+        "SpaceX, Ay çevresinde 605 uydudan oluşacak Lunarlink iletişim ağı için ABD Federal İletişim Komisyonu'na lisans başvurusu yaptı.",
+        "Planlanan ağın 288 uydusu Ay yörüngesinde yüzeye hizmet verecek, en fazla 317 uydu ise Dünya ile Ay arasındaki bölgede araç iletişimini sağlayacak. Şirket başvuruda mevcut FCC kurallarından sınırlı muafiyetler de talep etti."
+      ],
+      "de": [
+        "SpaceX beantragte bei der US-Behörde FCC die Lizenz für Lunarlink, ein geplantes Kommunikationsnetz aus 605 Satelliten rund um den Mond.",
+        "288 Satelliten sollen im Mondorbit die Oberfläche anbinden, bis zu 317 weitere den Raum zwischen Erde und Mond abdecken. Für Teile der Architektur erbittet das Unternehmen Ausnahmen von geltenden FCC-Regeln."
+      ],
+      "en": [
+        "SpaceX applied to the FCC for a license to build Lunarlink, a 605-satellite communications network serving the Moon.",
+        "Plans place 288 satellites in lunar orbit and up to 317 in cislunar space for spacecraft traveling between Earth and Moon. The filing also seeks limited waivers from current FCC rules."
+      ],
+      "kaynak": [
+        [
+          "Gizmodo",
+          "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318"
+        ]
+      ]
+    },
+    {
+      "id": "teknoloji-public-domain-2027",
+      "bolum": "teknoloji",
+      "rozet": "kultur",
+      "mix": "en",
+      "tr": [
+        "1 Ocak 2027'de ABD'de 1931 yapımı filmler ve kitaplar, Avrupa'nın büyük bölümünde ise 1956'da ölen yaratıcıların eserleri kamu malına geçiyor.",
+        "ABD'de Tod Browning'in Drakula'sı, James Whale'in Frankenstein'ı ve Charlie Chaplin'in Şehir Işıkları serbest kalıyor. Telif süresi ölüm sonrası 70 yıl olan ülkelerde Bertolt Brecht, A. A. Milne ve Jackson Pollock eserleri de özgürleşiyor."
+      ],
+      "de": [
+        "Am 1. Januar 2027 werden in den USA Werke von 1931 sowie in weiten Teilen Europas Arbeiten von 1956 verstorbenen Urhebern gemeinfrei.",
+        "In den USA fallen etwa Tod Brownings Dracula, Frankenstein und Chaplins Lichter der Großstadt aus dem Urheberrecht. In 70-Jahre-Ländern betrifft dies unter anderem Bertolt Brecht, A. A. Milne und Jackson Pollock."
+      ],
+      "en": [
+        "On January 1, 2027, 1931 works enter the US public domain alongside creators who died in 1956 in life-plus-70 countries.",
+        "Notable US additions include Tod Browning's Dracula, Frankenstein, and Charlie Chaplin's City Lights. Works by Bertolt Brecht, A. A. Milne, and Jackson Pollock enter the public domain across most of Europe."
+      ],
+      "kaynak": [
+        [
+          "Public Domain Review",
+          "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-de-arms-record",
+      "bolum": "hafta",
+      "tarih": "2026-12-28",
+      "rozet": "siyaset",
+      "mix": "en",
+      "tr": [
+        "Almanya, 2026'da 3 Aralık itibarıyla 20,71 milyar avroluk rekor silah ihracatına onay verdi.",
+        "Önceki rekor 2024'te 13,4 milyar avroydu; yeni toplam yaklaşık yüzde 55 daha yüksek. Ukrayna 6,23 milyar avroyla ilk sırada yer alırken ABD (1,6 milyar) ve Hollanda (1,33 milyar) izledi; İsrail 976 milyon avroyla altıncı sıraya girdi."
+      ],
+      "de": [
+        "Deutschland genehmigte 2026 bis zum 3. Dezember Rüstungsexporte im Rekordwert von 20,71 Milliarden Euro.",
+        "Das übertrifft den bisherigen Höchstwert von 13,4 Milliarden Euro aus dem Jahr 2024 um rund 55 Prozent. Größter Empfänger ist die Ukraine mit 6,23 Milliarden, gefolgt von den USA (1,6 Mrd.) und den Niederlanden (1,33 Mrd.); Israel liegt mit 976 Millionen auf Rang sechs."
+      ],
+      "en": [
+        "Germany approved a record €20.71 billion in arms exports in 2026 through December 3, beating 2024's €13.4 billion high by roughly 55%.",
+        "Ukraine topped recipients at €6.23 billion, ahead of the United States (€1.6 billion) and the Netherlands (€1.33 billion). Israel ranked sixth with €976 million in licenses."
+      ],
+      "kaynak": [
+        [
+          "Blue News (dpa)",
+          "https://www.bluewin.ch/en/news/germany-exports-more-than-20-billion-euros-worth-of-military-equipment-li.3729823"
+        ],
+        [
+          "Türkiye Today",
+          "https://www.turkiyetoday.com/region/germany-sets-record-with-221b-arms-export-approvals-in-2026-3235405"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-sg-megaspeed",
+      "bolum": "hafta",
+      "tarih": "2026-12-28",
+      "rozet": "hukuk",
+      "mix": "en",
+      "tr": [
+        "Singapur polisi, Nvidia yapay zekâ çiplerini içeren 576 sunucunun yasa dışı transferi iddiasıyla Megaspeed International hakkında iki ceza davası açtı.",
+        "Sunucuların değerinin 161,8 milyon dolar olduğu belirtildi. Dava 22 Şubat'a ertelendi; Singapur soruşturmasının ABD ihracat kontrolleri değil yerel dolandırıcılık ve transfer yasaları kapsamında sürdüğü bildirildi."
+      ],
+      "de": [
+        "Singapur erhob zwei Strafanzeigen gegen Megaspeed International wegen des mutmaßlich illegalen Transfers von 576 Servern mit Nvidia-KI-Chips.",
+        "Der Wert der Server liegt bei 161,8 Millionen US-Dollar; das Verfahren wurde auf den 22. Februar vertagt. Die Ermittlungen betreffen demnach lokale Betrugs- und Transferdelikte, nicht US-Exportkontrollen."
+      ],
+      "en": [
+        "Singapore charged Megaspeed International on two counts over the alleged illegal transfer of 576 servers holding advanced Nvidia AI chips.",
+        "The servers were valued at $161.8 million, and proceedings were adjourned to February 22. Authorities said the charges stem from local fraud laws rather than US export-control violations."
+      ],
+      "kaynak": [
+        [
+          "CBC News (AP)",
+          "https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-van-muradiye",
+      "bolum": "hafta",
+      "tarih": "2026-12-27",
+      "rozet": "afet",
+      "mix": "tr",
+      "tr": [
+        "Van'ın 20 ve 21 Aralık'ta 5,7 ve 5,4 büyüklüğündeki depremlerle sarsılan Muradiye ilçesi afet bölgesi ilan edildi.",
+        "Tarım ve Orman Bakanı İbrahim Yumaklı, 1.617 bağımsız bölümde ağır hasar saptandığını açıkladı. Sevk edilen bin konteynerden 318'inin 34 mahallede kurulumu tamamlandı; 7.688 kişiye psikososyal destek verildi."
+      ],
+      "de": [
+        "Der Landkreis Muradiye in der Provinz Van wurde nach Erdbeben der Stärken 5,7 und 5,4 am 20. und 21. Dezember zum Katastrophengebiet erklärt.",
+        "Laut Landwirtschaftsminister İbrahim Yumaklı erlitten 1.617 Einheiten schwere Schäden. In 34 Ortsteilen wurden 318 Wohncontainer aufgestellt, 7.688 Menschen erhielten psychosoziale Betreuung."
+      ],
+      "en": [
+        "Turkey declared Van's Muradiye district a disaster zone following magnitude 5.7 and 5.4 earthquakes on December 20 and 21.",
+        "Agriculture Minister İbrahim Yumaklı said 1,617 independent units sustained heavy damage. Workers have installed 318 containers across 34 neighborhoods and provided psychosocial support to 7,688 residents."
+      ],
+      "kaynak": [
+        [
+          "NTV (AA)",
+          "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469"
+        ]
+      ]
+    },
+    {
+      "id": "ay-ford-cologne",
+      "bolum": "ay",
+      "tarih": "2026-12-01",
+      "rozet": "ekonomi",
+      "mix": "de",
+      "tr": [
+        "Ford, Haziran 2028'de Köln-Niehl fabrikasında araç üretimini sonlandırarak en az 2.300 çalışanı işten çıkaracağını duyurdu.",
+        "2 milyar doları aşan elektrikli araç yatırımına rağmen talep düşük kaldı; üretim Fransa ve İspanya'ya kaydırılıyor. Köln'de yönetim, parça ve geliştirme birimlerinde yaklaşık 5.000 iş korunacak."
+      ],
+      "de": [
+        "Ford kündigte an, die Fahrzeugproduktion im Werk Köln-Niehl im Juni 2028 zu beenden und mindestens 2.300 Stellen zu streichen.",
+        "Trotz über 2 Milliarden Dollar Umbaukosten blieb die Nachfrage zu gering; neue Modelle gehen nach Frankreich und Spanien. Rund 5.000 Arbeitsplätze in Verwaltung, Teilen und Entwicklung bleiben in Köln."
+      ],
+      "en": [
+        "Ford announced it will end vehicle assembly at its Cologne-Niehl plant in June 2028, cutting at least 2,300 jobs.",
+        "A $2 billion EV overhaul failed to fill capacity amid weak demand, shifting future output to France and Spain. About 5,000 roles in administration, parts, and development stay in Cologne."
+      ],
+      "kaynak": [
+        [
+          "EU Insider",
+          "https://euinsider.eu/news/ford-cologne-closure-german-car-industry-2026"
+        ]
+      ]
+    },
+    {
+      "id": "ay-de-ikfz",
+      "bolum": "ay",
+      "tarih": "2026-12-16",
+      "rozet": "bilgi",
+      "mix": "de",
+      "tr": [
+        "Almanya'da dijital ehliyet 16 Aralık 2026 itibarıyla resmi i-Kfz uygulamasında gönüllü ve ücretsiz olarak kullanıma açıldı.",
+        "Aktivasyon şimdilik yalnızca Alman kimlik kartıyla (Personalausweis) yapılabiliyor; oturma izni ve AB eID kartı henüz desteklenmiyor. Uygulama yalnızca Almanya içinde geçerli, başlangıçta fotoğraf içermediği için kimlik taşımak gerekiyor."
+      ],
+      "de": [
+        "Seit dem 16. Dezember 2026 steht der digitale Führerschein freiwillig und kostenlos in der offiziellen i-Kfz-App bereit.",
+        "Die Aktivierung gelingt derzeit nur mit deutschem Personalausweis; Aufenthaltstitel und EU-eID werden noch nicht unterstützt. Der Nachweis gilt nur im Inland und erfordert mangels Foto weiterhin einen Ausweis."
+      ],
+      "en": [
+        "Germany launched its voluntary, free digital driving license inside the official i-Kfz app on December 16, 2026.",
+        "Activation currently requires a German national ID card; residence permits and EU eID cards are not yet supported. It is valid only inside Germany and requires carrying ID until photos are added."
+      ],
+      "kaynak": [
+        [
+          "DriveGermany",
+          "https://drivegermany.de/en/digital-driving-license-germany/"
+        ]
+      ]
     }
   ],
   "lab": [
@@ -2945,8 +3218,101 @@
       "en": "Google summarized 60 major 2026 launches month by month, spanning Gemma 4, eighth-generation TPUs, the Gemini 4 series, Pixel 11, and year-end releases Helium and Titanium."
     }
   ],
-  "hn": [],
-  "manset": [],
+  "hn": [
+    {
+      "id": "51101836",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "tr": "Texas State Üniversitesi gökbilimcisi Donald Olson, 1945'te ABD ordusunun hem Los Alamos üzerinde hem de USS New York gemisinden Venüs gezegenini düşman sanıp ateş etmeye çalıştığını belgeledi.",
+      "de": "Der Astronom Donald Olson dokumentierte zwei Vorfälle aus dem Jahr 1945, bei denen das US-Militär die hell leuchtende Venus irrtümlich für ein feindliches Objekt hielt und beschoss.",
+      "en": "Texas State astronomer Donald Olson documented two 1945 incidents in which the US military scrambled fighters and fired ship guns at the planet Venus, mistaking it for an enemy threat."
+    }
+  ],
+  "manset": [
+    {
+      "url": "https://sendika.org/2026/12/antalyada-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-759218/",
+      "yer": "turkiye",
+      "tr": "Antalya Kepez'de arazi çalışması sırasında delinen NATO jet yakıtı boru hattından sızıntı mahalleye ulaştı; biri 4 yaşında çocuk 3 kişi hastaneye kaldırıldı.",
+      "de": "In Antalya wurde bei Erdarbeiten eine NATO-Kerosinpipeline beschädigt; drei Anwohner, darunter ein vierjähriges Kind, kamen ins Krankenhaus.",
+      "en": "Excavation work punctured a NATO jet-fuel pipeline in Antalya's Kepez district, sending fuel into streets and hospitalizing three residents including a child."
+    },
+    {
+      "url": "https://www.cumhuriyet.com.tr/ekonomi/aa-finans-anketinde-yil-sonu-enflasyon-beklentisi-yuzde-29-89-a-yukseldi-2569020",
+      "yer": "turkiye",
+      "tr": "AA Finans anketinde ekonomistlerin 2026 yıl sonu enflasyon tahmini yıl boyunca yüzde 23,73'ten yüzde 29,89'a çıktı; aralık ayı beklentisi yüzde 0,75 oldu.",
+      "de": "In der AA-Finans-Umfrage stieg die türkische Jahresend-Inflationserwartung 2026 von 23,73 auf 29,89 Prozent; für Dezember werden 0,75 Prozent erwartet.",
+      "en": "AA Finans's survey showed economists raised Turkey's 2026 year-end inflation forecast from 23.73% to 29.89%, expecting 0.75% monthly inflation in December."
+    },
+    {
+      "url": "https://www.birgun.net/haber/rusvet-iddiasi-8-beyin-cerrahi-ve-1-medikal-sirket-yetkilisi-tutuklandi-754757",
+      "yer": "turkiye",
+      "tr": "Isparta merkezli 6 ildeki rüşvet ve dolandırıcılık operasyonunda gözaltına alınan 21 şüpheliden 8 beyin cerrahı ve 1 medikal şirket yetkilisi tutuklandı.",
+      "de": "Nach einer Bestechungs- und Betrugsermittlung in sechs türkischen Provinzen wurden acht Neurochirurgen und ein Medizintechnik-Vertreter in Haft genommen.",
+      "en": "A bribery and fraud probe across six Turkish provinces ended with eight neurosurgeons and one medical-company executive ordered detained pending trial."
+    },
+    {
+      "url": "https://www.haberturk.com/gundem/depo-gorunumlu-imalathane-32-gozalti-3938823",
+      "yer": "turkiye",
+      "tr": "Adana'da inşaat deposu görünümündeki kaçak sigara imalathanesine düzenlenen baskında 1'i Çin, 31'i İran uyruklu 32 şüpheli gözaltına alındı.",
+      "de": "Bei einer Razzia gegen eine getarnte Zigarettenfabrik in Adana nahm die Gendarmerie 32 Verdächtige fest, davon 31 aus dem Iran und einer aus China.",
+      "en": "Turkish gendarmerie raided an illicit cigarette factory disguised as a warehouse in Adana, detaining 31 Iranian and one Chinese national."
+    },
+    {
+      "url": "https://www.haberturk.com/gundem/tunceli-ovacik-ta-okullara-kar-tatili-3938840",
+      "yer": "turkiye",
+      "tr": "Tunceli'de yoğun kar yağışı nedeniyle 30 Aralık'ta Ovacık'ta tüm okullar, Pülümür ve Nazımiye'de ise taşımalı eğitim bir gün tatil edildi.",
+      "de": "Wegen starken Schneefalls blieben am 30. Dezember alle Schulen in Ovacık (Tunceli) sowie der Schülertransport in Pülümür und Nazımiye geschlossen.",
+      "en": "Heavy snow closed all schools in Tunceli's Ovacık district and suspended bussed schooling in Pülümür and Nazımiye for December 30."
+    },
+    {
+      "url": "https://www.cumhuriyet.com.tr/turkiye/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiri-5-supheli-adliyeye-sevk-edildi-2568843",
+      "yer": "turkiye",
+      "tr": "Rapçi Sagopa Kajmer'in eski menajerinin Sarıyer'deki evine yapılan silahlı saldırıda 5 şüpheli adliyeye sevk edildi; rapçinin avukatı bağlantıyı reddetti.",
+      "de": "Nach Schüssen auf das Haus des früheren Managers des Rappers Sagopa Kajmer in Istanbul wurden fünf Verdächtige vorgeführt; der Anwalt wies jede Beteiligung zurück.",
+      "en": "Five suspects were referred to court over a shooting at rapper Sagopa Kajmer's ex-manager's home in Istanbul; the rapper's lawyer denied any link."
+    },
+    {
+      "url": "https://www.bluewin.ch/en/news/nato-prepares-for-possible-russian-nuclear-weapons-in-space-li.3734285",
+      "yer": "dunya",
+      "tr": "NATO Genel Sekreteri Mark Rutte, Rusya'nın uzayda nükleer silah konuşlandırma ihtimaline karşı ittifakın hazırlık yaptığını açıkladı.",
+      "de": "Nato-Generalsekretär Mark Rutte erklärte, das Bündnis bereite sich auf einen möglichen Einsatz russischer Atomwaffen im Weltraum vor.",
+      "en": "NATO Secretary-General Mark Rutte said the alliance is preparing for the possible deployment of Russian nuclear weapons in space."
+    },
+    {
+      "url": "https://www.zdfheute.de/politik/deutschland/umwelt-negativpreis-energiepolitik-bundesregierung-100.html",
+      "yer": "almanya",
+      "tr": "Doğa koruma örgütü NABU, fosil enerji yatırımlarını eleştirerek 2026 'Yılın Dinozoru' ödülünü Ekonomi Bakanı Katherina Reiche şahsında hükümete verdi.",
+      "de": "Der Nabu verlieh seinen Negativpreis 'Dinosaurier des Jahres' an die Energiepolitik der Bundesregierung, stellvertretend an Wirtschaftsministerin Katherina Reiche.",
+      "en": "Conservation group NABU gave its 'Dinosaur of the Year' anti-award to Germany's energy policy, symbolically targeting Economy Minister Katherina Reiche."
+    },
+    {
+      "url": "https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html",
+      "yer": "turkiye",
+      "tr": "Ticaret Bakanı Ömer Bolat, AB'nin 'Made in EU' politikası ve Sanayi Hızlandırma Yasası konusunda iş dünyası örgütleriyle istişare toplantısı yaptı.",
+      "de": "Handelsminister Ömer Bolat beriet mit türkischen Wirtschaftsverbänden über die EU-Strategie 'Made in EU' und mögliche Folgen für die Zollunion.",
+      "en": "Trade Minister Ömer Bolat met Turkish business leaders to assess the EU's 'Made in EU' industrial policy and protect customs-union supply chains."
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
+      "yer": "avrupa",
+      "tr": "Vatikan, beyaz Chow Chow cinsi altı aylık yavru köpek Max'in bağışlandığını ve Papa 14. Leo'nun konut ekibince bakıldığını doğruladı.",
+      "de": "Der Vatikan bestätigte, dass der sechs Monate alte Chow-Chow-Welpe Max geschenkt wurde und im Haushalt von Papst Leo XIV. versorgt wird.",
+      "en": "The Vatican confirmed a six-month-old white Chow Chow puppy named Max was gifted and is being cared for by Pope Leo XIV's household."
+    },
+    {
+      "url": "https://cottbus.de/pressemitteilung/cottbus-chosebuz-verurteilt-diebstahl-der-synagogen-tafel/",
+      "yer": "almanya",
+      "tr": "Cottbus yönetimi, 1938'de yakılan eski sinagogun yerindeki anma plakasının Noel tatilinde çalınmasını kınadı; olay hakkında soruşturma yürütülüyor.",
+      "de": "Die Stadt Cottbus verurteilte den mutmaßlichen Diebstahl der Gedenktafel für die 1938 zerstörte Synagoge als schändlichen Angriff auf die Erinnerungskultur.",
+      "en": "Cottbus officials condemned the suspected theft over Christmas of a memorial plaque marking the city's synagogue destroyed during the 1938 pogrom."
+    },
+    {
+      "url": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027",
+      "yer": "avrupa",
+      "tr": "Viyana Filarmoni'nin 1 Ocak 2027 Yeni Yıl Konseri'ni ilk kez şef Tugan Sokhiev yönetecek; konser 150'den fazla ülkede yayınlanacak.",
+      "de": "Das Neujahrskonzert 2027 der Wiener Philharmoniker am 1. Januar steht erstmals unter Leitung von Tugan Sokhiev und wird in über 150 Länder übertragen.",
+      "en": "Conductor Tugan Sokhiev leads the Vienna Philharmonic New Year's Concert for the first time on January 1, 2027, broadcast to over 150 countries."
+    }
+  ],
   "disarida": [
     {
       "olay": "ATAK'tan GÖKBEY'e milli güç",
@@ -2963,6 +3329,17 @@
     {
       "olay": "NBA All-Star oylaması: Alperen Şengün yedinci sırada",
       "neden": "Toplumsal veya ekonomik etkisi sınırlı spor oylaması güncellemesi."
+    },
+    {
+      "olay": "Erhaltungszucht - Seltener Prinz-Alfred-Hirsch im Kölner Zoo geboren",
+      "neden": "Köln Hayvanat Bahçesi'ndeki geyik doğumu sevimli bir yerel kültür haberi; okurun hayatını veya gündemi etkilemiyor."
+    },
+    {
+      "olay": "Kadıköy'de ağaç bir kişiyi yaraladı",
+      "neden": "Şantiyedeki tekil iş kazası yerel asayiş niteliğinde; daha geniş bir karar veya düzenleme içermiyor."
     }
-  ]
+  ],
+  "bos": {
+    "aachen": "Geri kalan Aachen başlıkları ücretli Aachener Zeitung duvarının arkasında ya da küçük yerel hava ve işletme haberleri."
+  }
 }
