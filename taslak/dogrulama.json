@@ -1,13 +1,7 @@
 {
-"imza": "bc95f8ada22f6213",
-"zaman": "2026-12-30T07:11",
+"imza": "3b757cbc3532f448",
+"zaman": "2026-12-30T07:15",
 "sonuc": [
-[
-"kriz-cuba",
-"https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
-"YOK",
-"Beantragt hatten das Treffen Kuba sowie Russland und China."
-],
 [
 "kriz-cuba",
 "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
@@ -57,12 +51,6 @@
 "President Donald Trump on Tuesday hailed “extremely good talks” with Cuba"
 ],
 [
-"kriz-cuba",
-"https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
-"YOK",
-"Monday's bombardment by U.S. jets of a naval shipyard"
-],
-[
 "kriz-leverkusen",
 "https://www.finanznachrichten.de/nachrichten-2026-12/70487286-mittlerweile-sieben-tote-nach-hauseinsturz-in-leverkusen-003.htm",
 "VAR",
@@ -85,6 +73,18 @@
 "https://www.finanznachrichten.de/nachrichten-2026-12/70487286-mittlerweile-sieben-tote-nach-hauseinsturz-in-leverkusen-003.htm",
 "VAR",
 "Herbeiführens einer Sprengstoffexplosion mit Todesfolge"
+],
+[
+"kriz-leverkusen",
+"https://www.thestar.com.my/news/world/2026/12/29/german-police-suspect-deliberate-blast-after-deadly-building-collapse",
+"YOK",
+"investigating a 56-year-old resident of the building on suspicion"
+],
+[
+"kriz-leverkusen",
+"https://www.thestar.com.my/news/world/2026/12/29/german-police-suspect-deliberate-blast-after-deadly-building-collapse",
+"YOK",
+"killing four people and leaving four missing"
 ],
 [
 "kriz-gemini-breach",
@@ -143,12 +143,6 @@
 [
 "kriz-ukraine",
 "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
-"YOK",
-"killing at least five people"
-],
-[
-"kriz-ukraine",
-"https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
 "VAR",
 "223 miners were also left trapped underground without power"
 ],
@@ -175,42 +169,6 @@
 "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
 "VAR",
 "store at least three days of water per person"
-],
-[
-"kriz-hormuz",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"tanker was struck by an unknown projectile"
-],
-[
-"kriz-hormuz",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"incident alert 279-26"
-],
-[
-"kriz-hormuz",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"All crew members were reported safe, with no environmental impact"
-],
-[
-"kriz-hormuz",
-"https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197",
-"VAR",
-"two tankers suffered explosions and caught fire"
-],
-[
-"kriz-hormuz",
-"https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197",
-"VAR",
-"One tanker was near Oman's Musandam Peninsula in the eastern strait"
-],
-[
-"kriz-hormuz",
-"https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197",
-"VAR",
-"did not identify the vessels, explain the cause of the explosions"
 ],
 [
 "eylem-tankrabatt",
@@ -277,42 +235,6 @@
 "https://www.produktwarnung.eu/2026/12/29/rueckruf-wegen-listerien-monolith-ruft-heringsfilets-nach-matjesart-zurueck/10107229",
 "VAR",
 "der Kaufpreis wird erstattet, auch ohne Kassenbon"
-],
-[
-"eylem-claude-desktop",
-"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-"VAR",
-"fewer than 10% of Free, Pro, Max, and Ultra accounts"
-],
-[
-"eylem-claude-desktop",
-"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-"VAR",
-"December 15 to 27"
-],
-[
-"eylem-claude-desktop",
-"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-"VAR",
-"Version 20.3155.2 on the “stable” release channel"
-],
-[
-"eylem-claude-desktop",
-"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-"VAR",
-"20.9373.0 or higher"
-],
-[
-"eylem-claude-desktop",
-"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-"VAR",
-"19.39161.8 or higher"
-],
-[
-"eylem-claude-desktop",
-"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-"VAR",
-"sudo apt update && sudo apt upgrade"
 ],
 [
 "eylem-kpss-saglik",
@@ -417,6 +339,18 @@
 "maximale Grundzulage von 540 Euro jährlich möglich"
 ],
 [
+"hayat-de-2027",
+"https://www.bahn.de/faq/deutschlandticket-aenderungen",
+"VAR",
+"Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro"
+],
+[
+"hayat-de-2027",
+"https://www.bahn.de/faq/deutschlandticket-aenderungen",
+"VAR",
+"ergänzende Tarifbedingungen ein"
+],
+[
 "hayat-tr-free-rail",
 "https://www.evrensel.net/haber/6016146/resmi-gazete-de-yayimlandi-1-ocak-ta-bes-rayli-sistem-hatti-ucretsiz-olacak",
 "VAR",
@@ -427,6 +361,18 @@
 "https://www.evrensel.net/haber/6016146/resmi-gazete-de-yayimlandi-1-ocak-ta-bes-rayli-sistem-hatti-ucretsiz-olacak",
 "VAR",
 "Başkentray Marmaray İZBAN Sirkeci-Kazlıçeşme Raylı Sistem Hattı Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı"
+],
+[
+"hayat-tr-free-rail",
+"https://www.haberturk.com/gundem/son-dakika-marmaray-baskentray-ve-izban-1-ocak-ta-ucretsiz-3938811",
+"YOK",
+"1 Ocak 2027 Cuma günü Başkentray, Marmaray, İZBAN"
+],
+[
+"hayat-tr-free-rail",
+"https://www.haberturk.com/gundem/son-dakika-marmaray-baskentray-ve-izban-1-ocak-ta-ucretsiz-3938811",
+"VAR",
+"ücretsiz hizmet verecek"
 ],
 [
 "hayat-tr-bandrol",
@@ -453,6 +399,18 @@
 "bandrol ücretlerinde herhangi bir artışa gidilmedi"
 ],
 [
+"hayat-tr-bandrol",
+"https://www.sozcu.com.tr/yurt-disindan-getirilen-televizyon-ve-elektronik-cihazlarin-2027-bandrol-ucretleri-belli-oldu-p394778",
+"VAR",
+"12171 sayılı Cumhurbaşkanı Kararı, 29 Aralık 2026 tarihinde alındı"
+],
+[
+"hayat-tr-bandrol",
+"https://www.sozcu.com.tr/yurt-disindan-getirilen-televizyon-ve-elektronik-cihazlarin-2027-bandrol-ucretleri-belli-oldu-p394778",
+"VAR",
+"2019 tarihli ve 1841 sayılı Cumhurbaşkanı Kararı'nda"
+],
+[
 "hayat-tr-otv",
 "https://www.bloomberght.com/akaryakita-otomatik-otv-artisi-yapilmamasi-planlaniyor-3799139",
 "VAR",
@@ -471,22 +429,40 @@
 "benzinin litre fiyatı 77,41 lira, motorin ise 89,29 lira"
 ],
 [
-"almanya-kanzlerwahl",
-"https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+"hayat-tr-otv",
+"https://www.diken.com.tr/akaryakita-otomatik-otv-artisi-gelmeyebilir/",
 "VAR",
-"Dirk Wiese, hatte vorgeschlagen, die Kanzlerwahl im Bundestag künftig nicht mehr geheim"
+"özel tüketim vergisini (ÖTV) artırmamayı planlıyor"
+],
+[
+"hayat-tr-otv",
+"https://www.diken.com.tr/akaryakita-otomatik-otv-artisi-gelmeyebilir/",
+"VAR",
+"yaklaşık 2 lira artması öngörülüyor"
 ],
 [
 "almanya-kanzlerwahl",
 "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
 "VAR",
-"Günter Krings, lehnt einen Vorstoß aus der SPD-Fraktion ab"
+"die Kanzlerwahl im Bundestag künftig nicht mehr geheim"
 ],
 [
 "almanya-kanzlerwahl",
 "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
 "VAR",
-"310 von 621 abgegebenen Stimmen und damit sechs weniger als die nötige Mehrheit von 316"
+"lehnt einen Vorstoß aus der SPD-Fraktion ab"
+],
+[
+"almanya-kanzlerwahl",
+"https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+"VAR",
+"310 von 621 abgegebenen Stimmen"
+],
+[
+"almanya-kanzlerwahl",
+"https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+"VAR",
+"nötige Mehrheit von 316"
 ],
 [
 "almanya-kujat",
@@ -511,6 +487,18 @@
 "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html",
 "VAR",
 "Generalinspekteur war Kujat von 2000 bis 2002"
+],
+[
+"almanya-kujat",
+"https://www.evrensel.net/haber/6016086/almanya-da-bsw-nin-baris-cumhurbaskani-adayi-savas-orgutu-nato-nun-eski-komutani",
+"VAR",
+"eski Almanya Genelkurmay Başkanı"
+],
+[
+"almanya-kujat",
+"https://www.evrensel.net/haber/6016086/almanya-da-bsw-nin-baris-cumhurbaskani-adayi-savas-orgutu-nato-nun-eski-komutani",
+"VAR",
+"2000-2002 yılları arasında Almanya Genelkurmay Başkanlığı"
 ],
 [
 "almanya-nrw-poll",
@@ -648,7 +636,7 @@
 "kariyer-iab-ukraine",
 "https://iab.de/presseinfo/arbeitsmarktintegration-ukrainischer-gefluechteter-verlaeuft-deutlich-schneller-als-bei-frueheren-fluchtkohorten/",
 "VAR",
-"Rund dreieinhalb Jahre nach dem Zuzug sind rund 50 Prozent der ukrainischen Geflüchteten beschäftigt"
+"rund 50 Prozent der ukrainischen Geflüchteten beschäftigt"
 ],
 [
 "kariyer-iab-ukraine",
@@ -666,31 +654,49 @@
 "kariyer-iab-ukraine",
 "https://iab.de/presseinfo/arbeitsmarktintegration-ukrainischer-gefluechteter-verlaeuft-deutlich-schneller-als-bei-frueheren-fluchtkohorten/",
 "VAR",
-"Rund 40 Prozent der Beschäftigten sind nach fast drei Jahren zusätzlich auf das Bürgergeld angewiesen"
+"Rund 40 Prozent der Beschäftigten"
+],
+[
+"kariyer-iab-ukraine",
+"https://iab.de/presseinfo/arbeitsmarktintegration-ukrainischer-gefluechteter-verlaeuft-deutlich-schneller-als-bei-frueheren-fluchtkohorten/",
+"VAR",
+"zusätzlich auf das Bürgergeld angewiesen"
 ],
 [
 "turkiye-kavcioglu",
-"https://kisadalga.net/haber/gundem/danistay-itirazi-reddetti-sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-142665",
-"YOK",
-"Danıştay Birinci Dairesi, Hazine ve Maliye Bakanı'nın 25 Kasım 2026'da"
+"https://www.sozcu.com.tr/sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-p394683",
+"VAR",
+"Danıştay 1. Dairesi, tüm başvuruları reddederek 5 isim hakkındaki"
 ],
 [
 "turkiye-kavcioglu",
-"https://kisadalga.net/haber/gundem/danistay-itirazi-reddetti-sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-142665",
-"YOK",
-"28 Aralık'ta oybirliğiyle kesinleşti"
+"https://www.sozcu.com.tr/sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-p394683",
+"VAR",
+"Mehmet Şimşek de bu rapor doğrultusunda"
 ],
 [
 "turkiye-kavcioglu",
-"https://kisadalga.net/haber/gundem/danistay-itirazi-reddetti-sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-142665",
-"YOK",
-"beş yöneticiye dokuz ayrı maddede isnat edilen eylemlerin tamamını"
+"https://www.sozcu.com.tr/sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-p394683",
+"VAR",
+"soruşturma izinlerini oy birliğiyle kesinleştirdi"
 ],
 [
 "turkiye-kavcioglu",
-"https://kisadalga.net/haber/gundem/danistay-itirazi-reddetti-sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-142665",
+"https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/",
 "YOK",
-"11 Kasım'da görevinden ayrılma kararı almıştı"
+"11 Kasım'da Cumhurbaşkanı Tayyip Erdoğan'dan 'affını istemiş'"
+],
+[
+"turkiye-kavcioglu",
+"https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/",
+"VAR",
+"yurt dışına çıkışını yasaklamıştı"
+],
+[
+"turkiye-kavcioglu",
+"https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/",
+"VAR",
+"Hazine ve Maliye Bakanı Mehmet Şimşek 26 Kasım'da"
 ],
 [
 "turkiye-src-kurye",
@@ -729,6 +735,18 @@
 "31 Ocak 2027'ye kadar ilgili sınırlamalara uygun hâle getirmeleri gerekecek"
 ],
 [
+"turkiye-spk-funds",
+"https://www.bloomberght.com/spk-131-fonun-97-sinde-tasfiye-tamamlandi-3799192",
+"VAR",
+"131 fonun 97'sinde sürecin tamamlandığını açıkladı"
+],
+[
+"turkiye-spk-funds",
+"https://www.bloomberght.com/spk-131-fonun-97-sinde-tasfiye-tamamlandi-3799192",
+"VAR",
+"69 fondan 29'unun yeniden işleme açılmasına karar verildiğini"
+],
+[
 "turkiye-kocabiyik",
 "https://www.evrensel.net/haber/6016087/yurtdisina-cikarken-yakalanmisti-arif-kocabiyik-hakkinda-tahliye-karari",
 "VAR",
@@ -747,22 +765,46 @@
 "11 Kasım'da bozma kararı verdi"
 ],
 [
-"turkiye-konya",
-"https://www.birgun.net/haber/konya-da-coken-6-katli-bina-3-kisi-daha-gozaltina-alindi-754736",
+"turkiye-kocabiyik",
+"https://www.sozcu.com.tr/tir-dorsesinin-altinda-yakalanmisti-arif-kocabiyik-a-tahliye-p394684",
 "VAR",
-"3 kişinin yaşamını yitirmesine, 10 kişinin yaralanmasına neden olan binanın çökmesiyle ilgili 3 şüpheli daha"
+"yurt dışına çıkış yasağı şeklinde adli kontrol"
+],
+[
+"turkiye-kocabiyik",
+"https://www.sozcu.com.tr/tir-dorsesinin-altinda-yakalanmisti-arif-kocabiyik-a-tahliye-p394684",
+"VAR",
+"Yargıtay, 11 Kasım'da bozma kararı verdi"
 ],
 [
 "turkiye-konya",
 "https://www.birgun.net/haber/konya-da-coken-6-katli-bina-3-kisi-daha-gozaltina-alindi-754736",
 "VAR",
-"6 şüpheliden 1'i sevk edildiği adliyede çıkarıldığı sulh ceza hakimliğince tutuklanmış"
+"3 kişinin yaşamını yitirmesine, 10 kişinin yaralanmasına"
+],
+[
+"turkiye-konya",
+"https://www.birgun.net/haber/konya-da-coken-6-katli-bina-3-kisi-daha-gozaltina-alindi-754736",
+"VAR",
+"6 şüpheliden 1'i sevk edildiği adliyede"
 ],
 [
 "turkiye-konya",
 "https://www.birgun.net/haber/konya-da-coken-6-katli-bina-3-kisi-daha-gozaltina-alindi-754736",
 "VAR",
 "21 Aralık'ta gece kısmen çökmesi"
+],
+[
+"turkiye-konya",
+"https://www.cumhuriyet.com.tr/turkiye/3-kisi-olmustu-konya-da-talha-sitesinin-cokmesine-iliskin-3-kisi-daha-gozaltina-alindi-2569027",
+"VAR",
+"şantiye şefi Ramazan Ç., bina yapıldığı dönemdeki fenni mesul"
+],
+[
+"turkiye-konya",
+"https://www.cumhuriyet.com.tr/turkiye/3-kisi-olmustu-konya-da-talha-sitesinin-cokmesine-iliskin-3-kisi-daha-gozaltina-alindi-2569027",
+"VAR",
+"3 kişi öldü, 10 kişi yaralandı"
 ],
 [
 "turkiye-ongun",
@@ -781,6 +823,18 @@
 "https://www.evrensel.net/haber/6016108/ibb-tutuklulari-murat-ongun-ve-huseyin-koksal-hakkinda-yeni-iddianame",
 "VAR",
 "Ongun ve Köksal suçlamaları reddetti"
+],
+[
+"turkiye-ongun",
+"https://www.ntv.com.tr/turkiye/murat-ongun-ve-huseyin-koksal-hakkinda-yeni-iddianame-33-yil-hapis-cezasi-talebi-1757822",
+"VAR",
+"2'şer yıl 6'şar aydan 7'şer yıla kadar hapsi istendi"
+],
+[
+"turkiye-ongun",
+"https://www.ntv.com.tr/turkiye/murat-ongun-ve-huseyin-koksal-hakkinda-yeni-iddianame-33-yil-hapis-cezasi-talebi-1757822",
+"VAR",
+"26'şar yıl 3'er aydan az olmamak üzere hapisle"
 ],
 [
 "avrupa-spain-feijoo",
@@ -903,6 +957,18 @@
 "The South Korean government will be held responsible"
 ],
 [
+"dunya-skorea-hormuz",
+"https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+"VAR",
+"voted 215 to 14, with five abstentions"
+],
+[
+"dunya-skorea-hormuz",
+"https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+"VAR",
+"December 31, 2027, and widen its operational area"
+],
+[
 "dunya-trump-truth-api",
 "https://www.courthousenews.com/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-likely-unconstitutional/",
 "VAR",
@@ -1013,20 +1079,8 @@
 [
 "ai-benchmark-chart",
 "https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"Anthropic Claude Opus 5.6 Max, Default Fallback"
-],
-[
-"ai-benchmark-chart",
-"https://artificialanalysis.ai/leaderboards/models",
 "VAR",
 "65 $11.54 27.2"
-],
-[
-"ai-benchmark-chart",
-"https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"OpenAI GPT-6.2 Sol Max"
 ],
 [
 "ai-benchmark-chart",
@@ -1037,44 +1091,50 @@
 [
 "ai-benchmark-chart",
 "https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"Meta Muse Ember 1.1 Max"
-],
-[
-"ai-benchmark-chart",
-"https://artificialanalysis.ai/leaderboards/models",
 "VAR",
 "37 $0.0932 6.7"
 ],
 [
 "ai-benchmark-chart",
 "https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"OpenAI GPT-6.3 Astra Max"
+"VAR",
+"Claude Opus 5.6"
 ],
 [
 "ai-benchmark-chart",
 "https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"Google Gemini 4 Neon Xhigh"
+"VAR",
+"GPT-6.2 Sol"
 ],
 [
 "ai-benchmark-chart",
 "https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"Google Gemini Helium Xhigh"
+"VAR",
+"Muse Ember 1.1"
 ],
 [
 "ai-benchmark-chart",
 "https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"DeepSeek DeepSeek V4.1 Flash 1214 Max"
+"VAR",
+"GPT-6.3 Astra"
 ],
 [
 "ai-benchmark-chart",
 "https://artificialanalysis.ai/leaderboards/models",
-"YOK",
-"Mistral Mistral 5 Flash Max"
+"VAR",
+"Gemini 4 Neon"
+],
+[
+"ai-benchmark-chart",
+"https://artificialanalysis.ai/leaderboards/models",
+"VAR",
+"DeepSeek V4.1 Flash"
+],
+[
+"ai-benchmark-chart",
+"https://artificialanalysis.ai/leaderboards/models",
+"VAR",
+"Mistral 5 Flash"
 ],
 [
 "kullanici-yorumlari",
@@ -1102,9 +1162,27 @@
 ],
 [
 "teknoloji-glibc-cve",
-"https://mlq.ai/news/wakefield-ai-agents-find-26-year-old-glibc-bug-cve-2026-136270-giving-linux-root-without-a-password/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://wakefield.co/research/glibc-local-privilege-escalation",
+"VAR",
+"A 26-year-old glibc bug gives you root without a password"
+],
+[
+"teknoloji-glibc-cve",
+"https://wakefield.co/research/glibc-local-privilege-escalation",
+"VAR",
+"The fix was released on December 8, 2026"
+],
+[
+"teknoloji-glibc-cve",
+"https://wakefield.co/research/glibc-local-privilege-escalation",
+"VAR",
+"OUTPUT_CHARSET arrived in glibc in August 1999"
+],
+[
+"teknoloji-glibc-cve",
+"https://wakefield.co/research/glibc-local-privilege-escalation",
+"VAR",
+"Alpine and other musl-based systems"
 ],
 [
 "teknoloji-confusedtcp",
@@ -1158,7 +1236,7 @@
 "teknoloji-iss",
 "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
 "VAR",
-"Anil Menon and CSA astronaut Joshua Kutryk's final spacewalk spanned six hours and 27 minutes"
+"final spacewalk spanned six hours and 27 minutes"
 ],
 [
 "teknoloji-iss",
@@ -1258,21 +1336,15 @@
 ],
 [
 "radar-morris-worm",
-"https://mlq.ai/news/researcher-recovers-original-1988-morris-worm-source-code-after-38-years/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://events.ccc.de/congress/2026/hub/en/schedule/mode:calendar/day:2/",
+"VAR",
+"Hunting for the Worm: The Recovery of the Morris Worm's Original Source Code"
 ],
 [
-"kisa-netanyahu-residence",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+"radar-morris-worm",
+"https://events.ccc.de/congress/2026/hub/en/schedule/mode:calendar/day:2/",
 "VAR",
-"Benjamin Netanyahu is refusing to vacate a state-provided residence in Jerusalem"
-],
-[
-"kisa-netanyahu-residence",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"agreed to leave the government-provided accommodation by January 10"
+"no researcher has ever seen its original source code"
 ],
 [
 "hafta-serbia-saicic",
@@ -1361,12 +1433,6 @@
 [
 "hafta-finland-missile",
 "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-"YOK",
-"continue to strengthen its defences along the eastern flank"
-],
-[
-"hafta-finland-missile",
-"https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
 "VAR",
 "shot down the object shortly before noon on Wednesday"
 ],
@@ -1397,26 +1463,8 @@
 [
 "ay-eu-india-fta",
 "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en",
-"YOK",
-"Spirits 150 40 Wines 150 20"
-],
-[
-"ay-eu-india-fta",
-"https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en",
 "VAR",
 "last updated on 16 December 2026"
-],
-[
-"ay-eu-india-fta",
-"",
-"SAYI",
-"45"
-],
-[
-"ay-eu-india-fta",
-"",
-"SAYI",
-"55"
 ],
 [
 "ay-saxony-anhalt",
@@ -1429,18 +1477,6 @@
 "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
 "VAR",
 "won 39 out of 83 seats"
-],
-[
-"ay-saxony-anhalt",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"YOK",
-"CDU 15 (-25)"
-],
-[
-"ay-saxony-anhalt",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"YOK",
-"BSW 5 (+5) The Left 8 (-4) Greens 8 (+2) SPD 8 (-1)"
 ],
 [
 "ay-saxony-anhalt",
@@ -1576,27 +1612,27 @@
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
-"YOK",
-"Garmisch-Partenkirchen 01.01.2027"
+"https://berkutschi.com/de/front/news/12274-vierschanzentournee-2026-27-die-vier-schanzen-im-portrat-oberstdorf-garmisch-partenkirchen-innsbruck-bischofshofen",
+"VAR",
+"vom 28. Dezember bis zum 6. Januar"
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
-"YOK",
-"Innsbruck 03.01.2027"
-],
-[
-"takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
-"YOK",
-"Bischofshofen 06.01.2027"
+"https://berkutschi.com/de/front/news/12274-vierschanzentournee-2026-27-die-vier-schanzen-im-portrat-oberstdorf-garmisch-partenkirchen-innsbruck-bischofshofen",
+"VAR",
+"erstmals auch die Skispringerinnen um den Goldenen Adler"
 ],
 [
 "takvim-120th-congress",
-"https://www.britannica.com/question/Are-we-in-the-120th-U-S-Congress",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.senate.gov/senators/Class_III.htm",
+"VAR",
+"to the end of the 119th Congress on January 3, 2027"
+],
+[
+"takvim-120th-congress",
+"https://www.senate.gov/senators/Class_III.htm",
+"VAR",
+"to the end of the 120th Congress on January 3, 2029"
 ],
 [
 "takvim-quadrantids",
@@ -1615,24 +1651,6 @@
 "",
 "SAYI",
 "0430"
-],
-[
-"takvim-tuik-enflasyon",
-"https://veriportali.tuik.gov.tr/en/press/58299",
-"YOK",
-"bir sonraki haber bülteninin yayımlanma tarihi: 04 Ocak 2027"
-],
-[
-"takvim-tuik-enflasyon",
-"",
-"SAYI",
-"2026"
-],
-[
-"takvim-tuik-enflasyon",
-"",
-"SAYI",
-"2027"
 ],
 [
 "takvim-ces-2027",
@@ -1695,12 +1713,6 @@
 "You Can See Everything"
 ],
 [
-"film-you-can-see-everything",
-"",
-"SAYI",
-"34"
-],
-[
 "film-dune-part-two",
 "https://www.justwatch.com/de/Film/Dune-Part-Two",
 "VAR",
@@ -1753,6 +1765,336 @@
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
+],
+[
+"degisen-claude-desktop",
+"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+"VAR",
+"fewer than 10% of Free, Pro, Max, and Ultra accounts"
+],
+[
+"degisen-claude-desktop",
+"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+"VAR",
+"December 15 to 27"
+],
+[
+"degisen-claude-desktop",
+"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+"VAR",
+"Version 20.3155.2"
+],
+[
+"degisen-claude-desktop",
+"https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html",
+"VAR",
+"Umber Finch"
+],
+[
+"degisen-claude-desktop",
+"https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html",
+"VAR",
+"yüzde 10'una ulaştığını açıkladı"
+],
+[
+"degisen-claude-desktop",
+"https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html",
+"VAR",
+"toplanan verileri sileceğini bildirdi"
+],
+[
+"degisen-hormuz",
+"https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197",
+"VAR",
+"two tankers suffered explosions and caught fire"
+],
+[
+"degisen-hormuz",
+"https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197",
+"VAR",
+"One tanker was near Oman's Musandam Peninsula"
+],
+[
+"degisen-hormuz",
+"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+"VAR",
+"tanker was struck by an unknown projectile"
+],
+[
+"degisen-hormuz",
+"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+"VAR",
+"All crew members were reported safe"
+],
+[
+"degisen-hormuz",
+"",
+"SAYI",
+"2619"
+],
+[
+"degisen-hormuz",
+"",
+"SAYI",
+"2656"
+],
+[
+"degisen-hormuz",
+"",
+"SAYI",
+"5624"
+],
+[
+"degisen-hormuz",
+"",
+"SAYI",
+"5625"
+],
+[
+"degisen-gaza",
+"https://www.hurriyetdailynews.com/gaza-death-toll-hits-75-000-as-palesitnians-face-another-year-of-uncertainty-231150",
+"VAR",
+"overall toll from the war “now stands at 75,000.”"
+],
+[
+"degisen-gaza",
+"https://www.hurriyetdailynews.com/gaza-death-toll-hits-75-000-as-palesitnians-face-another-year-of-uncertainty-231150",
+"VAR",
+"At least 1,849 Palestinians have been killed since October"
+],
+[
+"degisen-gaza",
+"https://www.hurriyetdailynews.com/gaza-death-toll-hits-75-000-as-palesitnians-face-another-year-of-uncertainty-231150",
+"VAR",
+"at least 85 have died since new Israeli premier"
+],
+[
+"ai-meta-wang",
+"https://www.dawan.africa/news/meta-ai-chief-apologises-over-leaked-retreat-slur",
+"VAR",
+"I apologize for language I used at a private event last summer"
+],
+[
+"ai-meta-wang",
+"https://www.dawan.africa/news/meta-ai-chief-apologises-over-leaked-retreat-slur",
+"VAR",
+"45-minute recording of Wang speaking to a room of startup founders"
+],
+[
+"ai-meta-wang",
+"https://www.dawan.africa/news/meta-ai-chief-apologises-over-leaked-retreat-slur",
+"VAR",
+"deal worth about $14 billion with Scale AI"
+],
+[
+"ai-openai-gpt-ada",
+"https://openai.com/index/animating-worlds/",
+"VAR",
+"One of the first models in the program is GPT‑Ada"
+],
+[
+"ai-openai-gpt-ada",
+"https://openai.com/index/animating-worlds/",
+"VAR",
+"simulated underwater currents across 9 million grid cells"
+],
+[
+"ai-openai-gpt-ada",
+"https://openai.com/index/animating-worlds/",
+"VAR",
+"more than 12 million simulated light paths"
+],
+[
+"ai-openai-gpt-ada",
+"https://openai.com/index/animating-worlds/",
+"VAR",
+"resolution of 0.14 millimeters"
+],
+[
+"ai-anthropic-golden-lib",
+"https://www.anthropic.com/research/tools-for-a-golden-library",
+"VAR",
+"Published Dec 23, 2026"
+],
+[
+"ai-anthropic-golden-lib",
+"https://www.anthropic.com/research/tools-for-a-golden-library",
+"VAR",
+"15,661 lines of Lean code to be written"
+],
+[
+"ai-anthropic-golden-lib",
+"https://www.anthropic.com/research/tools-for-a-golden-library",
+"VAR",
+"421 pinnacles"
+],
+[
+"ai-anthropic-golden-lib",
+"https://www.anthropic.com/research/tools-for-a-golden-library",
+"VAR",
+"356,248 Lean files, and about 77 million lines of Lean"
+],
+[
+"ai-marlin-4b",
+"https://emergent.sh/news/simeronai-open-sources-marlin-4b-looped-model",
+"VAR",
+"2.6 GB four-bit model on Qwen3.5-4B"
+],
+[
+"ai-marlin-4b",
+"https://emergent.sh/news/simeronai-open-sources-marlin-4b-looped-model",
+"VAR",
+"114.9 tokens per second on an Apple M4 Max"
+],
+[
+"ai-marlin-4b",
+"https://emergent.sh/news/simeronai-open-sources-marlin-4b-looped-model",
+"VAR",
+"66.0% six-exam average"
+],
+[
+"ai-marlin-4b",
+"https://emergent.sh/news/simeronai-open-sources-marlin-4b-looped-model",
+"VAR",
+"all code ship under the Apache-2.0 license"
+],
+[
+"teknoloji-spacex-lunarlink",
+"https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"teknoloji-public-domain-2027",
+"https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+"VAR",
+"films and books (incl. artworks featured) published in 1931"
+],
+[
+"teknoloji-public-domain-2027",
+"https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+"VAR",
+"people who died in 1956"
+],
+[
+"teknoloji-public-domain-2027",
+"https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+"VAR",
+"Dracula directed by Tod Browning"
+],
+[
+"hafta-de-arms-record",
+"https://www.bluewin.ch/en/news/germany-exports-more-than-20-billion-euros-worth-of-military-equipment-li.3729823",
+"VAR",
+"20.71 billion euros through December 3, 2026"
+],
+[
+"hafta-de-arms-record",
+"https://www.bluewin.ch/en/news/germany-exports-more-than-20-billion-euros-worth-of-military-equipment-li.3729823",
+"VAR",
+"previous record of 13.4 billion euros, set in 2024"
+],
+[
+"hafta-de-arms-record",
+"https://www.bluewin.ch/en/news/germany-exports-more-than-20-billion-euros-worth-of-military-equipment-li.3729823",
+"VAR",
+"Ukraine, which is under attack by Russia, with an export volume of 6.23 billion"
+],
+[
+"hafta-de-arms-record",
+"https://www.bluewin.ch/en/news/germany-exports-more-than-20-billion-euros-worth-of-military-equipment-li.3729823",
+"VAR",
+"licenses totaling 976 million euros"
+],
+[
+"hafta-de-arms-record",
+"https://www.turkiyetoday.com/region/germany-sets-record-with-221b-arms-export-approvals-in-2026-3235405",
+"VAR",
+"55% increase from the previous annual high"
+],
+[
+"hafta-de-arms-record",
+"https://www.turkiyetoday.com/region/germany-sets-record-with-221b-arms-export-approvals-in-2026-3235405",
+"VAR",
+"United States with €1.6 billion"
+],
+[
+"hafta-sg-megaspeed",
+"https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583",
+"VAR",
+"transfer of 576 servers containing Nvidia's advanced chips"
+],
+[
+"hafta-sg-megaspeed",
+"https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583",
+"VAR",
+"The servers were worth $161.8 million US"
+],
+[
+"hafta-sg-megaspeed",
+"https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583",
+"VAR",
+"adjourned to Feb. 22"
+],
+[
+"hafta-van-muradiye",
+"https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+"VAR",
+"5,7 ve 5,4 büyüklüğündeki depremlerle"
+],
+[
+"hafta-van-muradiye",
+"https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+"VAR",
+"bin 617 bağımsız bölümde ağır hasar"
+],
+[
+"hafta-van-muradiye",
+"https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+"VAR",
+"34 mahallemizde 318 konteynerin kurulumu tamamlandı"
+],
+[
+"ay-ford-cologne",
+"https://euinsider.eu/news/ford-cologne-closure-german-car-industry-2026",
+"VAR",
+"end vehicle production at its Cologne-Niehl plant in June 2028"
+],
+[
+"ay-ford-cologne",
+"https://euinsider.eu/news/ford-cologne-closure-german-car-industry-2026",
+"VAR",
+"cutting at least 2,300 jobs"
+],
+[
+"ay-ford-cologne",
+"https://euinsider.eu/news/ford-cologne-closure-german-car-industry-2026",
+"VAR",
+"About 5,000 jobs stay in Cologne"
+],
+[
+"ay-de-ikfz",
+"https://drivegermany.de/en/digital-driving-license-germany/",
+"VAR",
+"official i-Kfz app from December 16, 2026"
+],
+[
+"ay-de-ikfz",
+"https://drivegermany.de/en/digital-driving-license-germany/",
+"VAR",
+"activation only works with a German national ID card"
+],
+[
+"ay-de-ikfz",
+"https://drivegermany.de/en/digital-driving-license-germany/",
+"VAR",
+"Valid only inside Germany"
+],
+[
+"manset:vatican-confirms-chow-chow-puppy-is-part",
+"",
+"SAYI",
+"14"
 ]
 ]
 }
