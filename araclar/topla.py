@@ -32,10 +32,8 @@ DE 72 K Bundesrat Bundesrat https://www.bundesrat.de/SiteGlobals/Functions/RSSFe
 DE 72 K Bundesregierung Bundesregierung https://www.bundesregierung.de/service/rss/breg-de/1151244/feed.xml
 DE 72 K BMAS BMAS https://www.bmas.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/RSSNewsfeed.xml
 DE 48 K BGBl BGBl https://www.recht.bund.de/rss/feeds/rss_bgbl-1.xml
-HAK 72 K Lebensmittelwarnung Lebensmittelwarnung https://www.lebensmittelwarnung.de/___LMW-Redaktion/RSSNewsfeed/Functions/RssFeeds/rssnewsfeed_Alle_DE.xml?nn=314268
 HAK 72 U Test Stiftung-Warentest https://www.test.de/rss/alles/
 HAK 72 K vzbv vzbv https://www.vzbv.de/rss.xml
-HAK 72 U Produktwarnung Produktwarnung https://www.produktwarnung.eu/feed
 HAK 24 U Caschy Caschys-Blog https://stadt-bremerhaven.de/feed/
 NRW 24 D ARD WDR https://www1.wdr.de/uebersicht-100.feed
 NRW 24 D ARD WDR-Rheinland https://www1.wdr.de/nachrichten/rheinland/uebersicht-rheinland-100.feed

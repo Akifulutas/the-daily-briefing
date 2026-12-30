@@ -187,6 +187,12 @@ class Denetim(unittest.TestCase):
         with mock.patch.object(T, "get", sayfa): N.dogrula(I, K)
         s.assertGreater(len(K), 1); s.assertEqual(ilk, N.imza(I, K))
 
+    def test_urun_geri_cagirmasi_girmez(s):
+        g = lambda t: S.geri_cagirma(dict(tr=[t], de=[""]))
+        s.assertTrue(g("Seko marka ringa filetosunu aldıysan tüketme ve mağazaya iade et.")); s.assertTrue(S.geri_cagirma(dict(tr=["Balığı tüketme"], de=["Rückruf wegen Listerien"])))
+        s.assertFalse(g("Nissan, ABD'de 197 bin aracını geri çağırıyor.")); s.assertFalse(g("Ankara, Paris büyükelçisini geri çağırdı.")); s.assertFalse(g("iPhone kullanıyorsan iOS 27.3.1 sürümüne güncelle."))
+        I, _ = sayi(); h = I["haberler"][0]; h["tr"] = ["Bu peyniri aldıysan tüketme, üretici ürünü geri çağırdı."]; s.assertIn("geri cagirmasi sayiya girmez", s.denet(h))
+
     def test_gerekce_bahane_olamaz(s):
         s.assertFalse(N.gecerli("Kaynak sayfası bu oturumda açılamadı.")); s.assertFalse(N.gecerli("sozcu.com.tr alan adı 5 haber sınırına ulaştığı için dışarıda")); s.assertFalse(N.gecerli("yok"))
         s.assertTrue(N.gecerli("spiegel.de ve zeit.de açılamadı, başka yayın yok")); s.assertTrue(N.gecerli("Rutin tenis maçı sonucu, etkisi yok"))

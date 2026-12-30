@@ -13,7 +13,7 @@ DILLER = ("tr", "de", "en")
 
 # anahtar: (Turkce, Almanca, Ingilizce); sayfadaki sira bu siradir
 BOLUM = {
-    "eylem": ("Bugün yapman gerekenler", "Heute zu erledigen", "To do today"),       # son tarih, zam oncesi, geri cagirma; tarih = son gun
+    "eylem": ("Bugün yapman gerekenler", "Heute zu erledigen", "To do today"),       # son tarih, zam oncesi, guvenlik guncellemesi; tarih = son gun
     "degisen": ("Dünden bugüne ne değişti?", "Was hat sich seit gestern geändert?", "What changed since yesterday?"),
     "teknoloji": ("Teknoloji ve AI", "Technik und KI", "Technology and AI"),       # en iyi modeller, AI haberleri, teknoloji ve bilim
     "github": ("GitHub'da yükselenler", "Im Trend auf GitHub", "Trending on GitHub"),
@@ -605,7 +605,12 @@ def hn_satirlari(I, P):
 
 
 # Yalniz konu eler; "canli", "liveblog", "son dakika" gibi bicim etiketleri buyuk olaylarda da bulunur, elenmez. Kisa sozcukler \b ister: "Inflation" icinde NFL vardir.
-ATLA = re.compile(r"yaralı|yaralan|cinayet|öldürdü|ölü bulun|\bkaza(sı|da)?\b|göçük|cenaze|tutuklan|gözaltı|\bburç(lar)?\b|Horoskop|horoscope|altın fiyat|Goldpreis|gram altın|\bTOTO\b|\bLotto\b|çekiliş|\bUnfall\b|\bMesser|tödlich verletzt|\btransferi\b|\bTransfermarkt|Trabzonspor|Galatasaray|Fenerbahçe|Beşiktaş|Bundesliga|Premier League|\bNFL\b|\bNBA\b|boşanma|\bmagazin\b|\bPromis?\b|\bRoyals\b|Borsa İstanbul güne|güne (yükseliş|düşüş)|hava durumu|Wetter:|stocks (open|close)|\bDax (startet|schließt)|benzine zam|kaç TL|kaç lira|ne kadar oldu|\bDarts\b|Aktuelles zum|çöktü mü|cansız beden|göçmen operasyon|yakalandı|\bLeiche|aus dem? \w+ Stock", re.I)
+ATLA = re.compile(r"yaralı|yaralan|cinayet|öldürdü|ölü bulun|\bkaza(sı|da)?\b|göçük|cenaze|tutuklan|gözaltı|\bburç(lar)?\b|Horoskop|horoscope|altın fiyat|Goldpreis|gram altın|\bTOTO\b|\bLotto\b|çekiliş|\bUnfall\b|\bMesser|tödlich verletzt|\btransferi\b|\bTransfermarkt|Trabzonspor|Galatasaray|Fenerbahçe|Beşiktaş|Bundesliga|Premier League|\bNFL\b|\bNBA\b|boşanma|\bmagazin\b|\bPromis?\b|\bRoyals\b|Borsa İstanbul güne|güne (yükseliş|düşüş)|hava durumu|Wetter:|stocks (open|close)|\bDax (startet|schließt)|benzine zam|kaç TL|kaç lira|ne kadar oldu|\bDarts\b|Aktuelles zum|çöktü mü|cansız beden|göçmen operasyon|yakalandı|\bLeiche|aus dem? \w+ Stock|Rückruf|zurückgerufen|geri çağır|\brecalls?\b", re.I)
+# Kullanici karari (30 Aralik 2026): market ve magaza urunu geri cagirmalari sayiya girmez. Arac geri cagirmalari ve "elcisini geri cagirdi" haberleri bunun disindadir.
+GERI = re.compile(r"geri çağ[ır]|Rückruf|zurückgerufen|\brecall(?:s|ed)?\b|mağazaya iade|markete iade", re.I)
+GERI_DISI = re.compile(r"\baraç|\barac|otomobil|Fahrzeug|\bAutos?\b|büyükelçi|elçi|Botschafter|asker|milletvekil", re.I)
+def geri_cagirma(h):
+    t = " ".join(h.get("tr", []) + h.get("de", [])); return bool(GERI.search(t)) and not GERI_DISI.search(t)
 MASA = {"DUNYA": 0, "EKO": 0, "DE": 1, "NRW": 1, "TR": 2, "AI": 3, "TEK": 3, "TEKNO": 3, "BILIM": 3, "MUH": 3, "HAK": 1}
 def mansetler(I, P):
     """En az uc yayinin verdigi ama sayida islenmeyen olaylar: yalniz denetim ve iskelet icin. Ajan sayfayi acip cumlesini yazmadikca hicbiri sayfaya girmez."""

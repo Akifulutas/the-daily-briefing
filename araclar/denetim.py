@@ -264,6 +264,7 @@ def denetle(I, P, K, D=None, olaylar=None):
     def madde(h):
         n = h["id"]; b = h["bolum"]; src = h["kaynak"]; hepsi = " ".join(sum((h.get(d, []) for d in S.DILLER), []))
         if b not in BL: e(f"HATA {n}: bolum taninmiyor: {b}"); return
+        if S.geri_cagirma(h): e(f"HATA {n}: urun geri cagirmasi sayiya girmez; maddeyi cikar")
         if h.get("rozet") and h["rozet"] not in S.ROZET: e(f"HATA {n}: rozet taninmiyor: {h['rozet']}")
         if len({len(h.get(d, [])) for d in S.DILLER}) > 1 or not all(h.get(d) and all(h[d]) for d in S.DILLER): e(f"HATA {n}: uc dilden biri eksik"); return
         if h.get("mix", "tr") not in S.DILLER: e(f"HATA {n}: mix dili gecersiz")

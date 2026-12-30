@@ -48,7 +48,7 @@ RSS okuyucusu için: [`feed.xml`](https://akifulutas.github.io/the-daily-briefin
 
 ## Doğruluk nasıl korunuyor?
 
-1. **Geniş tarama.** Saatte bir **170 akış satırı** (169 benzersiz akış, 142 yayın veya kurum), 18 yapay zekâ lab'i (29 uç nokta) ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar işaretlenir. Art arda açılmayan kaynak raporlanır.
+1. **Geniş tarama.** Saatte bir **168 akış satırı** (167 benzersiz akış, 140 yayın veya kurum), 18 yapay zekâ lab'i (29 uç nokta) ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar işaretlenir. Art arda açılmayan kaynak raporlanır.
 2. **Önce kanıt.** Haberden önce kaynak sayfa açılır ve dayanak ifade kaydedilir.
 3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar. PDF kaynakta ilgili sayfaya bakar, giriş duvarına takılan sayfayı doğrulanmış saymaz. Üç dildeki sayılar birbiriyle karşılaştırılır.
 4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa denetim uyarır.

@@ -53,7 +53,7 @@ Tek istisna `degisen` bölümüdür: `iskelet degisen` önceki sayının konular
 
 NRW'de yaşayan, evli, Almanya ve Türkiye çifte vatandaşı üniversite öğrencisi. Bilgisayar mühendisliği ve mimarlıkla ilgileniyor. Bunu yalnız seçim için kullan; dosyada, aramada veya commit metninde açıklama. Şehir, gelir, cihaz, yatırım, sağlık veya hak sahipliği varsayma.
 
-- Hayat: Berlin ve NRW siyaseti, yasalar, tüketici ve dijital haklar, BAföG, Kindergeld, Wohngeld, GKV, kira, enerji, telekom, vergi, öğrenci işi, burs, RWTH ve FH Aachen, staj. Aldi, Lidl, REWE, dm fiyatları ve geri çağırmalar. Deutschlandticket, DB, grev, StVO, yakıt, Avrupa ile Türkiye arası yolculuk.
+- Hayat: Berlin ve NRW siyaseti, yasalar, tüketici ve dijital haklar, BAföG, Kindergeld, Wohngeld, GKV, kira, enerji, telekom, vergi, öğrenci işi, burs, RWTH ve FH Aachen, staj. Aldi, Lidl, REWE, dm fiyatları. Deutschlandticket, DB, grev, StVO, yakıt, Avrupa ile Türkiye arası yolculuk.
 - Para: UCITS ETF, MSCI World, FTSE All-World, Nasdaq-100, Altersvorsorgedepot, ECB, Fed, TCMB, EUR/TRY, altın, Almanya ve Türkiye bankacılığı, CRS, MASAK.
 - Teknoloji: Apple cihazları ve geliştirici araçları, AI modelleri, ajanlar, yerel AI, Hacker News gündemi, WhatsApp/RCS, açık kaynak, gizlilik, güvenlik.
 - Mühendislik ve mimarlık: STM32, RISC-V, KiCad, Python, MATLAB, güç elektroniği, FEM/CAD, BIM, yapı, çip, otomotiv, Tesla, robotik, SpaceX, bilim.
@@ -118,7 +118,7 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | --- | --- | --- |
 | `kriz` | Günün belirleyici gelişmeleri; ilki sayfanın en üstünde büyük durur. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin başına yerleşir. | 4–7 |
 | `hayat` | Günlük hayat haberleri. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin içine karışır (çoğu `almanya`). Hak, alışveriş, ulaşım, uyarı. Son cümlede somut etki veya yapılacak iş. | 6–10 |
-| `eylem` | “Bugün yapman gerekenler”, sayfanın ilk bölümü. Son başvuru, zam veya kural değişikliği öncesi yapılacak iş, geri çağrılan ürün, güvenlik güncellemesi. `tarih` zorunlu: işin son günü (hemen yapılacaksa bugün), en çok 31 gün sonrası. İlk cümle yapılacak işi, ikincisi kimin için ve yapılmazsa ne olacağını söyler. | 3–6 |
+| `eylem` | “Bugün yapman gerekenler”, sayfanın ilk bölümü. Son başvuru, zam veya kural değişikliği öncesi yapılacak iş, güvenlik güncellemesi. Market veya mağaza ürünü geri çağırması yazma: hiçbir bölüme girmez (kullanıcı kararı). `tarih` zorunlu: işin son günü (hemen yapılacaksa bugün), en çok 31 gün sonrası. İlk cümle yapılacak işi, ikincisi kimin için ve yapılmazsa ne olacağını söyler. | 3–6 |
 | `degisen` | “Dünden bugüne ne değişti?”: önceki sayıdaki büyük haberlerin yeni durumu. `iskelet degisen` konuları verir. İlk cümle yeni gelişme, ikincisi dünkü durum. Yeni gelişme yoksa yazma. | 3–5 |
 | `almanya` | Almanya ve NRW | 5–8 |
 | `aachen` | “Aachen ve çevresi”: şehir ve StädteRegion, yol ve tren kesintisi, etkinlik, yerel karar | 2–5 |

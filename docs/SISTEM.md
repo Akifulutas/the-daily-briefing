@@ -187,7 +187,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 | Masa | Akış sayısı | Kapsam / Özel kaynaklar |
 | --- | --- | --- |
 | `DE` | 18 | Tagesschau, DLF, ZDF, Spiegel, Zeit, FAZ, SZ, taz, Welt, ntv, LTO, Netzpolitik, Volksverpetzer, Bundestag, Bundesrat, Bundesregierung, BMAS, BGBl |
-| `HAK` | 5 | Lebensmittelwarnung, Stiftung Warentest, vzbv, Produktwarnung, Caschys Blog |
+| `HAK` | 3 | Stiftung Warentest, vzbv, Caschys Blog |
 | `NRW` | 8 | WDR (3 akış), Tagesschau NRW, Aachener Zeitung, KSTA, RP, General-Anzeiger |
 | `DUNYA` | 16 | BBC, Guardian, NYT, NPR, AlJazeera, France24, DW, SCMP, JapanTimes, KyivIndependent, Euractiv, EUobserver, PoliticoEU, EU Komisyon, UN News, GDACS |
 | `TR` | 19 | AA (3 akış), TRT Haber, NTV, Habertürk, Cumhuriyet, Sözcü, Evrensel, Diken, Medyascope, DW-TR, BBC-TR, Euronews-TR, BloombergHT, Ekonomim, Dünya, Teyit, `ResmiGazete (@rg)` |
@@ -558,6 +558,7 @@ Sayı saatinde çıktı ama ajan 60 dakikanın 19'unu kullandı; `aachen`, `kari
 | Kısa haber ve `manset` birlikte en az 12; aday azsa sınır iner | `KISA_AZ`, `kisa_adaylar()` |
 | `ai` 6, `teknoloji` 8, `degisen` 3, `aachen` ve `kariyer` 2, `hafta` 6, `ay` 7 | `ASGARI` |
 | Para, hak, sağlık ve siyaset haberi tek yayına dayanıyorsa ikinci kaynak adresiyle istenir | `tek_kaynakli()` |
+| Market ve mağaza ürünü geri çağırması hiçbir bölüme girmez (kullanıcı kararı, 30 Aralık); araç geri çağırmaları bunun dışındadır | `geri_cagirma()`, `ATLA`; iki uyarı akışı kaldırıldı |
 | Hiçbir kaynağı açılmayan haber `EKSIK` sayılır, düzeltilmezse yayında çıkarılır; sitelerin üçte biri birden kapalıysa arıza sayılır ve kural çalışmaz | `acilmayan()`, `_dogrulanmayani_cikar()` |
 
 ## 10. Yeni Bir Yapay Zekâya Bu Repoyu Verirken Okuma Sırası
