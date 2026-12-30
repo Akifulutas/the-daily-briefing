@@ -226,19 +226,16 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "Almanya'nın Leverkusen kentinde çöken apartmanın enkazından son kayıp da çıkarıldı; yedi yaşında bir kız çocuğunun da aralarında olduğu sekiz kişi yaşamını yitirdi.",
-        "İtfaiye 50 saati aşan arama kurtarma çalışmasını çarşamba öğleden sonra sonlandırarak alanı polise devretti. Ağır yaralı halde yapay komada bulunan 56 yaşındaki bina sakini hakkında patlayıcıyla ölüme sebebiyet şüphesiyle soruşturma sürüyor. Savcılık olası bir ilişki suçunu da araştırırken masumiyet karinesini vurguluyor; kentte 4 Ocak pazartesi akşamı anma töreni düzenlenecek."
+        "Almanya'nın Leverkusen kentinde çöken apartmanda tüm kayıplar çıkarıldı; yedi yaşında bir kız çocuğunun da aralarında olduğu sekiz kişi yaşamını yitirdi.",
+        "Köln Sulh Mahkemesi, ağır yaralı halde komada bulunan 56 yaşındaki bina sakini hakkında sekiz kez cinayet, iki kez cinayete teşebbüs ve patlayıcıyla ölüme sebebiyet şüphesiyle tutuklama kararı çıkardı. Durumu nedeniyle karar henüz tebliğ edilemedi; savcılık olası bir ilişki suçunu da araştırıyor ve masumiyet karinesini vurguluyor."
       ],
       "de": [
-        "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen wurde auch der letzte Vermisste tot geborgen; insgesamt starben acht Menschen, darunter ein siebenjähriges Mädchen.",
-        "Die Feuerwehr beendete ihren Einsatz nach über 50 Stunden am Mittwochnachmittag und übergab den Unglücksort an die Polizei. Gegen einen 56-jährigen Bewohner, der im künstlichen Koma liegt, wird wegen Verdachts auf Herbeiführen einer Sprengstoffexplosion mit Todesfolge ermittelt. Die Staatsanwaltschaft prüft auch eine mögliche Beziehungstat und betont die Unschuldsvermutung; am 4. Januar findet ein Trauergottesdienst statt."
+        "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen wurden alle Vermissten tot geborgen; insgesamt starben acht Menschen, darunter ein siebenjähriges Mädchen.",
+        "Das Amtsgericht Köln erließ am Mittwochnachmittag Haftbefehl gegen einen im Koma liegenden 56-jährigen Bewohner, unter anderem wegen achtfachen Mordes, zweifachen versuchten Mordes und Herbeiführens einer Sprengstoffexplosion mit Todesfolge. Wegen seines Zustands ist die Verkündung offen; die Staatsanwaltschaft prüft eine mögliche Beziehungstat und betont die Unschuldsvermutung."
       ],
       "en": [
-        "Rescuers recovered the last missing person dead from a collapsed apartment building in Leverkusen, bringing the toll to eight, including a seven-year-old girl.",
-        "Firefighters ended search operations after more than 50 hours on Wednesday afternoon and handed the site to police. Investigators suspect a 56-year-old resident, currently in an induced coma, of causing an explosion resulting in death. Prosecutors are examining personal motives while stressing the presumption of innocence, and a memorial service is planned for Monday, January 4."
-      ],
-      "hesap": [
-        "4"
+        "All missing residents have been recovered dead from the collapsed apartment building in Leverkusen, bringing the toll to eight, including a seven-year-old girl.",
+        "Cologne's district court issued an arrest warrant Wednesday afternoon against a 56-year-old resident in a coma on suspicion of eight counts of murder, two attempted murders, and causing a fatal explosion. Because of his condition, the warrant has not yet been served; prosecutors cite the presumption of innocence."
       ],
       "kaynak": [
         [
@@ -831,9 +828,9 @@
         "satir": [
           {
             "ad": [
-              "2023",
-              "2023",
-              "2023"
+              "Eki 2022",
+              "Okt 2022",
+              "Oct 2022"
             ],
             "deger": 12.0
           },
@@ -3136,7 +3133,7 @@
       "mix": "de",
       "tr": [
         "Almanya'daki mağaza zinciri Galeria'nın iflas süreci, Düsseldorf Sulh Mahkemesi'nin onayıyla 1 Ocak 2027'de resmen başlıyor.",
-        "Altı yılda dördüncü iflasını yaşayan şirkette yaklaşık 12.000 çalışan bulunuyor; ekim–aralık dönemindeki iflas parası desteğinin ardından ocak maaşları yeniden Galeria tarafından ödenecek. Birden fazla yatırımcı teklifi incelenirken şube kapanış kararlarının ocakta netleşmesi bekleniyor."
+        "Altı yılda dördüncü iflasını yaşayan şirkette yaklaşık 12.000 çalışan bulunuyor; ekim ile aralık arasındaki iflas parası desteğinin ardından ocak maaşları yeniden Galeria tarafından ödenecek. Birden fazla yatırımcı teklifi incelenirken şube kararlarının ocakta netleşmesi bekleniyor."
       ],
       "de": [
         "Das Insolvenzverfahren der Warenhauskette Galeria wird mit Bestätigung des Amtsgerichts Düsseldorf regulär am 1. Januar 2027 eröffnet.",
@@ -3148,8 +3145,12 @@
       ],
       "kaynak": [
         [
-          "Landtag BW (dpa)",
+          "Landtag BW",
           "https://www.landtag-bw.de/de/aktuelles/dpa-nachrichten/galeria-insolvenzverfahren-soll-zum-januar-2027-starten-673906"
+        ],
+        [
+          "Deutschlandfunk",
+          "https://www.deutschlandfunk.de/galeria-insolvenzverfahren-soll-zum-1-januar-starten-100.html"
         ]
       ]
     },
@@ -3275,21 +3276,21 @@
       "tarih": "2026-12-21",
       "mix": "en",
       "tr": [
-        "Uluslararası Para Fonu (IMF) İcra Kurulu, 21 Aralık'ta Senegal için 36 aylık ve yaklaşık 2,0 milyar dolarlık yeni kredi programını onayladı.",
-        "Kararla bütçe finansmanı için 365,6 milyon dolarlık ilk dilimin hemen aktarılmasına imkan doğdu. Program, 2024'te ortaya çıkan gizli kamu borcunun ardından borç sürdürülebilirliğini ve kamu maliyesini yeniden kurmayı amaçlıyor."
+        "Uluslararası Para Fonu (IMF), 21 Aralık'ta Senegal için üç yıllık ve 2 milyar dolarlık yeni kredi programını onayladı.",
+        "Kararla 366 milyon dolarlık ilk dilimin hemen aktarılmasına imkan doğdu; Cumhurbaşkanı Bassirou Diomaye Faye yardımı savunurken muhalefet programa tepki gösterdi. 2024'te kamu borcunun GSYH'nin yüzde 117,3'üne ulaştığı tespit edilmişti."
       ],
       "de": [
-        "Der Exekutivrat des Internationalen Währungsfonds (IWF) hat am 21. Dezember ein 36-monatiges Kreditprogramm über rund 2,0 Milliarden Dollar für den Senegal gebilligt.",
-        "Damit wird eine Sofortauszahlung von etwa 365,6 Millionen Dollar für den Haushalt frei. Nach der Entdeckung versteckter Staatsschulden 2024 soll das Programm die Tragfähigkeit der Finanzen wiederherstellen."
+        "Der Internationale Währungsfonds (IWF) hat am 21. Dezember ein dreijähriges Kreditprogramm über zwei Milliarden Dollar für den Senegal gebilligt.",
+        "Eine Sofortauszahlung von 366 Millionen Dollar wurde freigegeben; Präsident Bassirou Diomaye Faye begrüßte das Paket gegen Widerstand der Opposition. Nach Neubewertung lag die Staatsverschuldung 2024 bei 117,3 Prozent des BIP."
       ],
       "en": [
-        "The IMF Executive Board approved a 36-month Extended Credit Facility of about $2.0 billion for Senegal on December 21.",
-        "The decision unlocks an immediate $365.6 million disbursement for budget support as Dakar works to restore debt sustainability following hidden-debt disclosures in 2024."
+        "The IMF approved a three-year $2 billion bailout loan for Senegal on December 21, unlocking an immediate disbursement of $366 million.",
+        "President Bassirou Diomaye Faye welcomed the support despite opposition backlash after overriding parliament on the budget; revised IMF estimates placed Senegal's 2024 public debt at 117.3 percent of GDP."
       ],
       "kaynak": [
         [
-          "IMF",
-          "https://www.imf.org/en/news/articles/2026/12/22/pr26426-imf-executive-board-approves-us-2-billion-ecf-arrangement-for-senegal"
+          "Africanews",
+          "https://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/"
         ]
       ]
     },
@@ -3349,7 +3350,7 @@
       "yer": "turkiye",
       "mix": "tr",
       "tr": [
-        "Hazine ve Maliye Bakanlığı, Ocak–Aralık 2027 döneminde piyasa yapıcı olarak görev yapacak 11 bankayı belirledi; listede Akbank, Denizbank, HSBC, QNB, TEB, Garanti, Halkbank, İş Bankası, VakıfBank, Yapı Kredi ve Ziraat yer aldı."
+        "Hazine ve Maliye Bakanlığı, Ocak ile Aralık 2027 arası dönemde piyasa yapıcı olarak görev yapacak 11 bankayı belirledi; listede Akbank, Denizbank, HSBC, QNB, TEB, Garanti, Halkbank, İş Bankası, VakıfBank, Yapı Kredi ve Ziraat yer aldı."
       ],
       "de": [
         "Das türkische Finanzministerium hat für 2027 elf Primärhändler-Banken benannt, darunter Ziraat, İş Bankası, Garanti, Akbank, Halkbank, VakıfBank, Yapı Kredi, Denizbank, HSBC, QNB und TEB."
