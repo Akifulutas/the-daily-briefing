@@ -1,6 +1,6 @@
 {
-"imza": "3b757cbc3532f448",
-"zaman": "2026-12-30T07:15",
+"imza": "caa1f23691bb51af",
+"zaman": "2026-12-30T07:17",
 "sonuc": [
 [
 "kriz-cuba",
@@ -76,15 +76,15 @@
 ],
 [
 "kriz-leverkusen",
-"https://www.thestar.com.my/news/world/2026/12/29/german-police-suspect-deliberate-blast-after-deadly-building-collapse",
-"YOK",
-"investigating a 56-year-old resident of the building on suspicion"
+"https://www.bluewin.ch/en/news/house-collapse-in-leverkusen-what-we-know-and-what-we-don-t-li.3729953",
+"VAR",
+"emergency call at 3:33 a.m."
 ],
 [
 "kriz-leverkusen",
-"https://www.thestar.com.my/news/world/2026/12/29/german-police-suspect-deliberate-blast-after-deadly-building-collapse",
-"YOK",
-"killing four people and leaving four missing"
+"https://www.bluewin.ch/en/news/house-collapse-in-leverkusen-what-we-know-and-what-we-don-t-li.3729953",
+"VAR",
+"city of Leverkusen set up a crisis management team"
 ],
 [
 "kriz-gemini-breach",
@@ -365,14 +365,14 @@
 [
 "hayat-tr-free-rail",
 "https://www.haberturk.com/gundem/son-dakika-marmaray-baskentray-ve-izban-1-ocak-ta-ucretsiz-3938811",
-"YOK",
-"1 Ocak 2027 Cuma günü Başkentray, Marmaray, İZBAN"
+"VAR",
+"ücretsiz hizmet verecek"
 ],
 [
 "hayat-tr-free-rail",
 "https://www.haberturk.com/gundem/son-dakika-marmaray-baskentray-ve-izban-1-ocak-ta-ucretsiz-3938811",
-"VAR",
-"ücretsiz hizmet verecek"
+"YOK",
+"Gayrettepe-İstanbul Havalimanı Metrosu seferleri ücretsiz olacak"
 ],
 [
 "hayat-tr-bandrol",
@@ -465,6 +465,18 @@
 "nötige Mehrheit von 316"
 ],
 [
+"almanya-kanzlerwahl",
+"https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-106.html",
+"VAR",
+"Geheimhaltung bei der Kanzlerwahl im Bundestag abzuschaffen"
+],
+[
+"almanya-kanzlerwahl",
+"https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-106.html",
+"VAR",
+"verfassungsrechtlich garantierten freien Mandats"
+],
+[
 "almanya-kujat",
 "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html",
 "VAR",
@@ -529,6 +541,18 @@
 "https://dawum.de/Nordrhein-Westfalen/Forsa/2026-12-29/",
 "VAR",
 "CDU und Grüne"
+],
+[
+"almanya-nrw-poll",
+"https://www.wahlrecht.de/umfragen/landtage/nrw.htm",
+"VAR",
+"29.12.2026"
+],
+[
+"almanya-nrw-poll",
+"https://www.wahlrecht.de/umfragen/landtage/nrw.htm",
+"VAR",
+"28 % 15 % 18 % 3 % 7 % 23 % 6 %"
 ],
 [
 "almanya-galeria",
@@ -683,20 +707,20 @@
 [
 "turkiye-kavcioglu",
 "https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/",
-"YOK",
-"11 Kasım'da Cumhurbaşkanı Tayyip Erdoğan'dan 'affını istemiş'"
+"VAR",
+"soruşturma iznini oybirliğiyle kesinleştirdi"
 ],
 [
 "turkiye-kavcioglu",
 "https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/",
 "VAR",
-"yurt dışına çıkışını yasaklamıştı"
+"Hazine ve Maliye Bakanı Mehmet Şimşek"
 ],
 [
 "turkiye-kavcioglu",
 "https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/",
 "VAR",
-"Hazine ve Maliye Bakanı Mehmet Şimşek 26 Kasım'da"
+"11 Kasım"
 ],
 [
 "turkiye-src-kurye",
@@ -993,6 +1017,18 @@
 "First and Fifth Amendments have likely been violated"
 ],
 [
+"dunya-trump-truth-api",
+"https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+"VAR",
+"likely violating the Constitution by letting Wall Street firms pay"
+],
+[
+"dunya-trump-truth-api",
+"https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+"VAR",
+"$100,000 a month to receive market-moving posts"
+],
+[
 "dunya-dprk-crypto",
 "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
 "VAR",
@@ -1051,6 +1087,18 @@
 "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
 "VAR",
 "minimum of $5.8 billion to be paid in all"
+],
+[
+"dunya-jj-settlement",
+"https://www.trthaber.com/haber/dunya/johnson-johnsonin-talk-davalarinda-55-milyar-dolarlik-uzlasma-sureci-ilerliyor-968356.html",
+"VAR",
+"yaklaşık 76 bin yumurtalık kanseri kaynaklı talebi kapsayan"
+],
+[
+"dunya-jj-settlement",
+"https://www.trthaber.com/haber/dunya/johnson-johnsonin-talk-davalarinda-55-milyar-dolarlik-uzlasma-sureci-ilerliyor-968356.html",
+"VAR",
+"ilk 3 milyar dolarlık ödemeyi 2027'nin ilk çeyreğinde yapacağı"
 ],
 [
 "ai-congress-hearing",
@@ -1827,30 +1875,6 @@
 "All crew members were reported safe"
 ],
 [
-"degisen-hormuz",
-"",
-"SAYI",
-"2619"
-],
-[
-"degisen-hormuz",
-"",
-"SAYI",
-"2656"
-],
-[
-"degisen-hormuz",
-"",
-"SAYI",
-"5624"
-],
-[
-"degisen-hormuz",
-"",
-"SAYI",
-"5625"
-],
-[
 "degisen-gaza",
 "https://www.hurriyetdailynews.com/gaza-death-toll-hits-75-000-as-palesitnians-face-another-year-of-uncertainty-231150",
 "VAR",
@@ -1960,9 +1984,27 @@
 ],
 [
 "teknoloji-spacex-lunarlink",
-"https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval",
+"VAR",
+"constellation of 605 satellites that will enable communications"
+],
+[
+"teknoloji-spacex-lunarlink",
+"https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval",
+"VAR",
+"288 satellites will orbit the Moon"
+],
+[
+"teknoloji-spacex-lunarlink",
+"https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval",
+"VAR",
+"remaining 317 will operate in cislunar space"
+],
+[
+"teknoloji-spacex-lunarlink",
+"https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval",
+"VAR",
+"application submitted to the FCC on Monday"
 ],
 [
 "teknoloji-public-domain-2027",
@@ -2089,12 +2131,6 @@
 "https://drivegermany.de/en/digital-driving-license-germany/",
 "VAR",
 "Valid only inside Germany"
-],
-[
-"manset:vatican-confirms-chow-chow-puppy-is-part",
-"",
-"SAYI",
-"14"
 ]
 ]
 }
