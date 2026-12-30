@@ -206,8 +206,8 @@
           "https://www.finanznachrichten.de/nachrichten-2026-12/70487286-mittlerweile-sieben-tote-nach-hauseinsturz-in-leverkusen-003.htm"
         ],
         [
-          "The Star (Reuters)",
-          "https://www.thestar.com.my/news/world/2026/12/29/german-police-suspect-deliberate-blast-after-deadly-building-collapse"
+          "Blue News (dpa)",
+          "https://www.bluewin.ch/en/news/house-collapse-in-leverkusen-what-we-know-and-what-we-don-t-li.3729953"
         ]
       ],
       "gorsel": {
@@ -317,16 +317,16 @@
       ],
       "de": [
         "Der Tankstellenverband erwartet ab 1. Januar 2027 in Deutschland rund 26 bis 29 Cent höhere Spritpreise je Liter.",
-        "Super E10 dürfte um 2 Euro kosten, Diesel von 2,05 auf 2,30 Euro steigen; die 12-Uhr-Regel entfällt und der erste Preisreport erscheint am 5. Januar. Verstöße kosten bis zu 100.000 Euro."
+        "Super E10 dürfte um 2 Euro kosten, Diesel von 2,05 auf 2,30 Euro steigen; die Mittagsregel entfällt und der erste Preisreport erscheint am 5. Januar. Verstöße kosten bis zu 100.000 Euro."
       ],
       "en": [
         "Germany's fuel station association expects pump prices to jump 26 to 29 cents per liter on January 1, 2027.",
         "Super E10 could hit about €2 and diesel rise from €2.05 to €2.30; the noon rule ends and the first price report drops January 5. Violations carry fines up to €100,000."
       ],
       "etki": [
-        "6 Ocak'a kadar tavan fiyat boşluğu var; ihlal eden istasyonlara 100.000 avroya kadar ceza uygulanabilir.",
-        "Bis zum 6. Januar fehlt der Preisdeckel; Verstöße können mit bis zu 100.000 Euro Bußgeld geahndet werden.",
-        "No cap applies until January 6; violations can later draw fines up to €100,000."
+        "1 Ocak'tan itibaren litre başına 26 ila 29 sent artış bekleniyor; ihlallere 100.000 avroya kadar ceza uygulanabilir.",
+        "Ab 1. Januar werden 26 bis 29 Cent je Liter Aufschlag erwartet; Verstöße kosten bis zu 100.000 Euro.",
+        "From January 1, prices may jump 26 to 29 cents per liter; violations carry fines up to €100,000."
       ],
       "kaynak": [
         [
@@ -619,6 +619,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html"
+        ],
+        [
+          "Deutschlandfunk",
+          "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-106.html"
         ]
       ]
     },
@@ -671,6 +675,10 @@
         [
           "DAWUM (Forsa)",
           "https://dawum.de/Nordrhein-Westfalen/Forsa/2026-12-29/"
+        ],
+        [
+          "Wahlrecht.de",
+          "https://www.wahlrecht.de/umfragen/landtage/nrw.htm"
         ]
       ],
       "gorsel": {
@@ -1251,6 +1259,10 @@
         [
           "Courthouse News",
           "https://www.courthousenews.com/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-likely-unconstitutional/"
+        ],
+        [
+          "CBS News (AP)",
+          "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
         ]
       ]
     },
@@ -1323,6 +1335,10 @@
         [
           "CBS News",
           "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/"
+        ],
+        [
+          "TRT Haber (AA)",
+          "https://www.trthaber.com/haber/dunya/johnson-johnsonin-talk-davalarinda-55-milyar-dolarlik-uzlasma-sureci-ilerliyor-968356.html"
         ]
       ]
     },
@@ -2882,6 +2898,10 @@
       ],
       "gorsel": {
         "tip": "harita",
+        "derece": 14,
+        "ulke": [
+          "Iran"
+        ],
         "nokta": [
           {
             "ad": [
@@ -2889,9 +2909,8 @@
               "Straße von Hormus",
               "Strait of Hormuz"
             ],
-            "lat": 26.56,
-            "lon": 56.25,
-            "vurgu": true
+            "enlem": 26.6,
+            "boylam": 56.3
           },
           {
             "ad": [
@@ -2899,11 +2918,21 @@
               "Musandam",
               "Musandam"
             ],
-            "lat": 26.19,
-            "lon": 56.24
+            "enlem": 26.2,
+            "boylam": 56.2
           }
         ]
-      }
+      },
+      "hesap": [
+        "26.6",
+        "56.3",
+        "26.2",
+        "56.2",
+        "266",
+        "563",
+        "262",
+        "562"
+      ]
     },
     {
       "id": "degisen-gaza",
@@ -3016,8 +3045,8 @@
         "Auf einem Apple M4 Max erreicht es laut Entwicklerangaben 114,9 Token pro Sekunde und im Schnitt 66,0 Prozent über sechs Tests. In MATH-500 liegt es hinter Vergleichsmodellen; unabhängige Prüfungen fehlen."
       ],
       "en": [
-        "SimeronAI open-sourced Marlin-4B, a 2.6 GB four-bit looped model built on Qwen3.5-4B under the Apache-2.0 license.",
-        "Author tests report 114.9 tokens per second on an Apple M4 Max and a 66.0% six-exam average. It trails baselines on MATH-500, and no independent evaluation is attached."
+        "SimeronAI released Marlin-4B as an open Apache-2.0 looped model, packing 2.6 GB in four-bit form atop Qwen3.5-4B.",
+        "In developer benchmarks, it ran at 114.9 tokens per second on an Apple M4 Max and averaged 66.0% across six tests, though it lagged baselines on MATH-500 without outside verification."
       ],
       "kaynak": [
         [
@@ -3032,21 +3061,21 @@
       "rozet": "uzay",
       "mix": "en",
       "tr": [
-        "SpaceX, Ay çevresinde 605 uydudan oluşacak Lunarlink iletişim ağı için ABD Federal İletişim Komisyonu'na lisans başvurusu yaptı.",
-        "Planlanan ağın 288 uydusu Ay yörüngesinde yüzeye hizmet verecek, en fazla 317 uydu ise Dünya ile Ay arasındaki bölgede araç iletişimini sağlayacak. Şirket başvuruda mevcut FCC kurallarından sınırlı muafiyetler de talep etti."
+        "SpaceX, Ay ile Dünya arasında iletişim kuracak 605 uyduluk Lunarlink ağı için ABD Federal İletişim Komisyonu'na başvuru yaptı.",
+        "Başvuruya göre 288 uydu Ay yörüngesinde 300 ila 1.800 kilometre irtifada dönecek, 317 uydu ise Dünya ve Ay arasındaki bölgede görev yapacak. On adede kadar uydu yüksek çözünürlüklü görüntüleme için 300 kilometrenin altında konumlandırılacak."
       ],
       "de": [
-        "SpaceX beantragte bei der US-Behörde FCC die Lizenz für Lunarlink, ein geplantes Kommunikationsnetz aus 605 Satelliten rund um den Mond.",
-        "288 Satelliten sollen im Mondorbit die Oberfläche anbinden, bis zu 317 weitere den Raum zwischen Erde und Mond abdecken. Für Teile der Architektur erbittet das Unternehmen Ausnahmen von geltenden FCC-Regeln."
+        "SpaceX beantragte bei der US-Behörde FCC die Genehmigung für Lunarlink, ein Netz aus 605 Satelliten zur Verbindung von Erde und Mond.",
+        "Geplant sind 288 Satelliten in Mondorbits zwischen 300 und 1.800 Kilometern Höhe sowie 317 im Raum zwischen Erde und Mond. Bis zu 10 Satelliten sollen unter 300 Kilometern hochauflösende Bilder liefern."
       ],
       "en": [
-        "SpaceX applied to the FCC for a license to build Lunarlink, a 605-satellite communications network serving the Moon.",
-        "Plans place 288 satellites in lunar orbit and up to 317 in cislunar space for spacecraft traveling between Earth and Moon. The filing also seeks limited waivers from current FCC rules."
+        "SpaceX asked the FCC to approve Lunarlink, a 605-satellite communications constellation linking Earth and the Moon.",
+        "According to Monday's filing, 288 satellites would orbit 300 to 1,800 kilometers above the Moon, with 317 operating in cislunar space. Up to 10 satellites below 300 kilometers would capture high-resolution lunar imagery."
       ],
       "kaynak": [
         [
-          "Gizmodo",
-          "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318"
+          "Interesting Engineering",
+          "https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval"
         ]
       ]
     },
@@ -3294,9 +3323,9 @@
     {
       "url": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
       "yer": "avrupa",
-      "tr": "Vatikan, beyaz Chow Chow cinsi altı aylık yavru köpek Max'in bağışlandığını ve Papa 14. Leo'nun konut ekibince bakıldığını doğruladı.",
-      "de": "Der Vatikan bestätigte, dass der sechs Monate alte Chow-Chow-Welpe Max geschenkt wurde und im Haushalt von Papst Leo XIV. versorgt wird.",
-      "en": "The Vatican confirmed a six-month-old white Chow Chow puppy named Max was gifted and is being cared for by Pope Leo XIV's household."
+      "tr": "Vatikan, beyaz Chow Chow cinsi altı aylık yavru köpek Max'in bağışlandığını ve Papa Leo'nun konut ekibince bakıldığını doğruladı.",
+      "de": "Der Vatikan bestätigte, dass der sechs Monate alte Chow-Chow-Welpe Max geschenkt wurde und im Haushalt von Papst Leo versorgt wird.",
+      "en": "The Vatican confirmed a six-month-old white Chow Chow puppy named Max was gifted and is being cared for by Pope Leo's household."
     },
     {
       "url": "https://cottbus.de/pressemitteilung/cottbus-chosebuz-verurteilt-diebstahl-der-synagogen-tafel/",
@@ -3311,6 +3340,13 @@
       "tr": "Viyana Filarmoni'nin 1 Ocak 2027 Yeni Yıl Konseri'ni ilk kez şef Tugan Sokhiev yönetecek; konser 150'den fazla ülkede yayınlanacak.",
       "de": "Das Neujahrskonzert 2027 der Wiener Philharmoniker am 1. Januar steht erstmals unter Leitung von Tugan Sokhiev und wird in über 150 Länder übertragen.",
       "en": "Conductor Tugan Sokhiev leads the Vienna Philharmonic New Year's Concert for the first time on January 1, 2027, broadcast to over 150 countries."
+    },
+    {
+      "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+      "yer": "dunya",
+      "tr": "İsrail'de eski Başbakan Binyamin Netanyahu güvenlik tadilatı bitene dek başbakanlık konutundan ayrılmayacağını bildirirken Başbakan Gadi Eisenkot Kudüs'te otelde kalıyor.",
+      "de": "Israels Ex-Premier Benjamin Netanjahu verweigert den Auszug aus der vorläufigen Amtsresidenz bis zum Abschluss von Sicherheitsarbeiten, sodass Premier Gadi Eisenkot im Hotel wohnt.",
+      "en": "Former Israeli PM Benjamin Netanyahu is refusing to leave the temporary official residence until private-home security upgrades finish, leaving PM Gadi Eisenkot in a Jerusalem hotel."
     }
   ],
   "disarida": [
@@ -3337,6 +3373,10 @@
     {
       "olay": "Kadıköy'de ağaç bir kişiyi yaraladı",
       "neden": "Şantiyedeki tekil iş kazası yerel asayiş niteliğinde; daha geniş bir karar veya düzenleme içermiyor."
+    },
+    {
+      "olay": "Tunceli’nin bazı ilçelerinde eğitime ara verildi",
+      "neden": "Tunceli kar tatili kısa manşetlerde yer aldı; kümelenen Sivas Zara ilçe tatili ise yerel hava durumu niteliğinde."
     }
   ],
   "bos": {
