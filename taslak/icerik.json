@@ -9,22 +9,9 @@
         "Türkiye / U.S."
       ],
       "metin": [
-        "MSB, S-400 sistemlerinin Türkiye'den ayrıldığını açıkladı; sırada doğrulama ve Kongre süreçleri var.",
-        "Die S-400 haben laut Ministerium die Türkei verlassen; nun folgen US-Prüfung und Kongressfragen.",
-        "Ankara confirmed Russian S-400 systems left Türkiye, shifting focus to verification and Congress."
-      ]
-    },
-    {
-      "haber": "kriz-erzurum-kaza",
-      "etiket": [
-        "Acil gelişme",
-        "Eilmeldung",
-        "Breaking"
-      ],
-      "metin": [
-        "Erzurum-Tortum yolunda Tiflis'e giden tur otobüsü uçuruma yuvarlandı: 23 ölü, 25 yaralı.",
-        "In Erzurum starben 23 Menschen bei einem schweren Reisebusunglück, 25 wurden verletzt.",
-        "A tour bus crash on the snowy Erzurum-Tortum highway killed 23 people and injured 25."
+        "MSB, S-400'lerin Türkiye'den ayrıldığını duyurdu; ABD kararı memnuniyetle karşıladı ve F-35 işbirliğinin önünün açılabileceğini belirtti.",
+        "Die S-400 haben laut Ankara die Türkei verlassen; Washington begrüßte den Schritt und stellte neue F-35-Gespräche in Aussicht.",
+        "Ankara said Russian S-400 systems left Türkiye; Washington welcomed the move and signaled renewed F-35 cooperation is possible."
       ]
     },
     {
@@ -127,15 +114,15 @@
       "mix": "tr",
       "tr": [
         "Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını ve ilgili mektubun ABD Savaş Bakanına gönderildiğini 30 Aralık'ta duyurdu.",
-        "Açıklamada sistemlerin hangi ülkeye sevk edildiği paylaşılmazken, Kremlin sözcüsü Dmitri Peskov sistemlerin mülkiyetinin Türkiye'ye ait olduğunu söyledi. Endonezya makamları alım iddialarını yalanladı. ABD'nin Ankara Büyükelçisi Tom Barrack, adımın ardından ABD doğrulamasının, CAATSA yaptırım muafiyetinin ve F-35 uygunluk sürecinin Kongre gündemine bağlı olduğunu belirtti."
+        "Açıklamada sistemlerin hangi ülkeye sevk edildiği paylaşılmazken, Kremlin sözcüsü Dmitri Peskov sistemlerin mülkiyetinin Türkiye'ye ait olduğunu söyledi. Endonezya makamları alım iddialarını yalanladı. ABD Dışişleri Bakanlığı kararı memnuniyetle karşıladığını ve adımın F-35 konusunda yeniden işbirliğinin önünü açabileceğini bildirdi; Ankara Büyükelçisi Tom Barrack ise doğrulama, CAATSA muafiyeti ve NDAA koşullarının Kongre gündemine bağlı olduğunu vurguladı."
       ],
       "de": [
         "Das türkische Verteidigungsministerium teilte am 30. Dezember mit, die russischen S-400-Flugabwehrsysteme hätten die Türkei verlassen; ein entsprechendes Schreiben ging an den US-Kriegsminister.",
-        "Das Zielland blieb ungenannt, während Kremlsprecher Dmitri Peskow betonte, die Systeme gehörten der Türkei. Indonesien dementierte Berichte über einen Kauf. US-Botschafter Tom Barrack verwies nun auf die nötige US-Verifizierung sowie auf Kongressentscheidungen zu CAATSA-Ausnahmen und einer möglichen F-35-Rückkehr."
+        "Das Zielland blieb ungenannt, während Kremlsprecher Dmitri Peskow betonte, die Systeme gehörten der Türkei. Indonesien dementierte Kaufberichte. Das US-Außenministerium begrüßte den Schritt und stellte eine mögliche Rückkehr zur F-35-Zusammenarbeit in Aussicht; Botschafter Tom Barrack verwies jedoch auf Verifizierung, CAATSA-Ausnahmen und NDAA-Bedingungen im Kongress."
       ],
       "en": [
         "Türkiye's Defense Ministry announced on December 30 that its Russian-made S-400 air defense systems have left the country and a letter was sent to the U.S. Secretary of War.",
-        "Ankara did not disclose the destination, while Kremlin spokesperson Dmitry Peskov stressed the systems belong to Türkiye. Indonesian officials denied reports of a purchase. U.S. Ambassador Tom Barrack said the next steps are U.S. verification, a CAATSA sanctions waiver, and F-35 eligibility, both involving Congress."
+        "Ankara did not disclose the destination, while Kremlin spokesperson Dmitry Peskov stressed the systems belong to Türkiye. Indonesian officials denied purchase reports. The U.S. State Department welcomed the move as opening the path to renewed F-35 cooperation, while Ambassador Tom Barrack noted verification, CAATSA waivers, and NDAA conditions depend on Congress."
       ],
       "kaynak": [
         [
@@ -149,6 +136,10 @@
         [
           "Daily Sabah",
           "https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate"
+        ],
+        [
+          "Hürriyet",
+          "https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516"
         ]
       ],
       "arkaplan": [
@@ -184,6 +175,10 @@
         [
           "Diken",
           "https://www.diken.com.tr/erzurumda-tur-otobusu-sarampole-devrildi-23-olu-25-yarali/"
+        ],
+        [
+          "N Haber İzmir",
+          "https://www.nhaberizmir.com/erzurum-tortum-yolunda-otobus-ucuruma-yuvarlandi-23-olu"
         ]
       ],
       "gorsel": {
@@ -270,8 +265,8 @@
         "26 yaşındaki Vladis P. ve 34 yaşındaki Zigmars T., 20 Aralık'ta Breisgau-Hochschwarzwald bölgesindeki fabrikanın yakınında yakalanmıştı. Savcılığa göre şüpheliler Rusya adına saldırı hazırlamak için sis bombaları, benzin bidonları, strafor ve metal talaşı sakladı. Firma, Bundeswehr, NATO ülkeleri ve Ukrayna ordusu için parça üretiyor."
       ],
       "de": [
-        "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei lettische Staatsangehörige übernommen, die einen Brandanschlag auf einen Drohnenbauteile-Hersteller in Südbaden geplant haben sollen.",
-        "Die 26 und 34 Jahre alten Verdächtigen Vladis P. und Zigmars T. wurden am 20. Dezember nahe der Firma im Kreis Breisgau-Hochschwarzwald festgenommen. Laut Ermittlern versteckten sie dort Rauchgranaten, Benzinkanister, Styropor und Metallspäne für einen mutmaßlich von Russland beauftragten Anschlag. Das Unternehmen beliefert Bundeswehr, NATO-Partner und die Ukraine."
+        "Der Generalbundesanwalt hat das Verfahren gegen zwei lettische Staatsangehörige übernommen, die laut Ermittlern im Landkreis Breisgau-Hochschwarzwald einen Brandanschlag auf einen Zulieferer von Drohnentechnik vorbereitet haben sollen.",
+        "Den 26 und 34 Jahre alten Männern wird unter anderem Sabotageagententätigkeit im mutmaßlichen Auftrag russischer Stellen vorgeworfen. Am 20. Dezember fanden Einsatzkräfte nahe dem Firmensitz Rauchgranaten, Benzinkanister und Glasflaschen; die Tatverdächtigen sitzen in Untersuchungshaft."
       ],
       "en": [
         "Germany's Federal Prosecutor's Office took over the probe into two Latvian nationals accused of plotting an arson attack on a drone-parts maker in southern Baden.",
@@ -281,6 +276,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html"
+        ],
+        [
+          "Staatsanzeiger BW",
+          "https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt/"
         ]
       ]
     },
@@ -361,7 +360,8 @@
             ]
           }
         ]
-      }
+      },
+      "hesap": "11:01 p.m. Kyiv = 23:01 Kyiv = 22:01 CET (2301)"
     },
     {
       "id": "kriz-kuba-usa",
@@ -371,20 +371,24 @@
       "mix": "en",
       "tr": [
         "Küba Dışişleri Bakan Yardımcısı Carlos Fernández de Cossío, 28 Aralık'taki ABD saldırısının ardından Washington ile müzakere veya yapılandırılmış diyalog yürütüldüğünü yalanladı.",
-        "ABD Başkanı Donald Trump, Dışişleri Bakanı Marco Rubio'nun Kübalı yetkililerle çok iyi görüşmeler yaptığını ileri sürmüştü. Küba ise yalnızca her zamanki iletişimin sürdüğünü belirterek Havana limanındaki askeri hedeflere yönelik saldırıyı kınadı. Havana 28 Aralık'ta ABD ile diplomatik ilişkileri kestiğini duyurmuştu."
+        "ABD Başkanı Donald Trump, Dışişleri Bakanı Marco Rubio'nun Kübalı yetkililerle çok iyi görüşmeler yaptığını ileri sürmüştü. Küba ise yalnızca her zamanki iletişimin sürdüğünü belirterek Havana limanındaki askeri hedeflere yönelik saldırıyı kınadı. Havana 28 Aralık'ta ABD ile diplomatik ilişkileri kestiğini duyurmuştu. Küba Devlet Başkanı Miguel Diaz-Canel ise radyo yayınında ABD'ye boyun eğmeyeceklerini söyleyip silah programı suçlamasını reddetti."
       ],
       "de": [
         "Kubas Vizeaußenminister Carlos Fernández de Cossío hat nach dem US-Militärschlag vom 28. Dezember bestritten, dass Verhandlungen oder ein strukturierter Dialog mit Washington stattfinden.",
-        "Zuvor hatte US-Präsident Donald Trump erklärt, Außenminister Marco Rubio führe äußerst gute Gespräche mit kubanischen Vertretern. Havanna sprach lediglich von üblicher Kommunikation und wies den Angriff auf Anlagen am Hafen zurück. Bereits am 28. Dezember hatte Kuba den Abbruch der diplomatischen Beziehungen angekündigt."
+        "Zuvor hatte US-Präsident Donald Trump erklärt, Außenminister Marco Rubio führe äußerst gute Gespräche mit kubanischen Vertretern. Havanna sprach lediglich von üblicher Kommunikation und wies den Angriff auf Anlagen am Hafen zurück. Bereits am 28. Dezember hatte Kuba den Abbruch der diplomatischen Beziehungen angekündigt. Präsident Miguel Díaz-Canel erklärte in einer Radiosendung, man werde sich den USA nicht beugen, und wies Waffenprogramm-Vorwürfe zurück."
       ],
       "en": [
         "Cuba's Deputy Foreign Minister Carlos Fernández de Cossío denied on December 30 that Havana is holding negotiations or structured dialogue with Washington following the December 28 U.S. strikes.",
-        "U.S. President Donald Trump had claimed Secretary of State Marco Rubio was conducting extremely good talks with Cuban officials. Havana said only routine communication exists and condemned the attack on Havana harbor facilities. Cuba announced the severing of diplomatic ties with the United States on December 28."
+        "U.S. President Donald Trump had claimed Secretary of State Marco Rubio was conducting extremely good talks with Cuban officials. Havana said only routine communication exists and condemned the attack on Havana harbor facilities. Cuba announced the severing of diplomatic ties with the United States on December 28. Cuban President Miguel Díaz-Canel vowed in a radio broadcast not to surrender to Washington and rejected weapons-program accusations."
       ],
       "kaynak": [
         [
           "ZDFheute",
           "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
+        ],
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284"
         ]
       ]
     },
@@ -396,20 +400,24 @@
       "mix": "en",
       "tr": [
         "ABD medyasının aktardığına göre Başkan Donald Trump, 30 Aralık'ta Mar-a-Lago'da ulusal güvenlik ekibiyle İran'a yeni askeri saldırı seçeneğini görüştü.",
-        "Yetkililer henüz nihai karar verilmediğini söyledi; görüşmeler, Hürmüz Boğazı'nda pazartesi günü bir gemiye düzenlenen ve Hintli bir denizcinin öldüğü İHA saldırısının ardından geldi. Gelecek hafta Kongre'de çoğunluğu devralacak Demokratların lideri Hakeem Jeffries, yeni askeri adımları sınırlayacak oylamanın salı günü yapılabileceğini açıkladı."
+        "Yetkililer henüz nihai karar verilmediğini söyledi; görüşmeler, Hürmüz Boğazı'nda pazartesi günü bir gemiye düzenlenen ve Hintli bir denizcinin öldüğü İHA saldırısının ardından geldi. Gelecek hafta Kongre'de çoğunluğu devralacak Demokratların lideri Hakeem Jeffries, yeni askeri adımları sınırlayacak oylamanın salı günü yapılabileceğini açıkladı. Iran International'a göre İsrail ordusu olası bir tırmanışa karşı alarm düzeyini yükseltti."
       ],
       "de": [
         "Laut US-Medien beriet Präsident Donald Trump am 30. Dezember in Mar-a-Lago mit seinem nationalen Sicherheitsteam über mögliche neue Militärschläge gegen den Iran.",
-        "Eine Entscheidung sei noch nicht gefallen, hieß es aus Regierungskreisen. Vorausgegangen war ein Drohnenangriff in der Straße von Hormus am Montag, bei dem ein indischer Seemann starb. Der künftige demokratische Mehrheitsführer Hakeem Jeffries kündigte für kommende Woche eine Abstimmung zur Begrenzung weiterer Einsätze an."
+        "Eine Entscheidung sei noch nicht gefallen, hieß es aus Regierungskreisen. Vorausgegangen war ein Drohnenangriff in der Straße von Hormus am Montag, bei dem ein indischer Seemann starb. Der künftige demokratische Mehrheitsführer Hakeem Jeffries kündigte für kommende Woche eine Abstimmung zur Begrenzung weiterer Einsätze an. Laut Iran International versetzte Israels Armee ihre Truppen wegen möglicher Eskalation in erhöhte Alarmbereitschaft."
       ],
       "en": [
         "President Donald Trump met his national security team at Mar-a-Lago on December 30 to weigh potential new military strikes on Iran, U.S. media reported.",
-        "An unnamed official told Axios no decision has been made yet, following a Monday drone strike in the Strait of Hormuz that killed an Indian sailor. House Democratic leader Hakeem Jeffries, whose party takes Congress next week, pledged a vote as early as Tuesday to curb further military action."
+        "An unnamed official told Axios no decision has been made yet, following a Monday drone strike in the Strait of Hormuz that killed an Indian sailor. House Democratic leader Hakeem Jeffries, whose party takes Congress next week, pledged a vote as early as Tuesday to curb further military action. Israel placed its military on high alert in anticipation of possible escalation, Iran International reported."
       ],
       "kaynak": [
         [
           "The Guardian",
           "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+        ],
+        [
+          "Iran International",
+          "https://www.iranintl.com/en/202612311624"
         ]
       ]
     },
@@ -453,7 +461,7 @@
         "İndirimin kalkmasıyla litre başına 17 sentlik vergi geri dönüyor; sera gazı kotası ek 1 ila 3 sent getirebilir, sektör birlikleri 20 ila 30 sent öngörüyor. 2026'da ortalama E10 1,99 avro, dizel 2,07 avro olmuştu. 6 Ocak'ta yürürlüğe girecek akaryakıt tavan fiyatı nisan sonuna kadar sürecek."
       ],
       "de": [
-        "Der temporäre Tankrabatt und die 12-Uhr-Regel laufen heute Nacht in Deutschland aus; der ADAC erwartet für Anfang Januar rund 20 Cent Aufschlag je Liter.",
+        "Der temporäre Tankrabatt und die Mittagsregel laufen heute Nacht in Deutschland aus; der ADAC erwartet für Anfang Januar rund 20 Cent Aufschlag je Liter.",
         "Durch den Wegfall der Steuersenkung fallen 17 Cent wieder an, hinzu kommen laut ADAC ein bis drei Cent durch die höhere Treibhausgasquote; Verbände rechnen mit 20 bis 30 Cent. 2026 kostete E10 im Schnitt 1,99 Euro, Diesel 2,07 Euro. Ab 6. Januar greift der bis Ende April befristete Spritpreisdeckel."
       ],
       "en": [
@@ -581,7 +589,7 @@
           "https://www.bahn.de/faq/deutschlandticket-neuer-preis"
         ]
       ],
-      "hesap": "66.80 - 63 = 3.80 EUR",
+      "hesap": "66,80 - 63 = 3,80 EUR (380 cents)",
       "gorsel": {
         "tip": "degisim",
         "baslik": [
@@ -639,10 +647,6 @@
         [
           "BMAS",
           "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html"
-        ],
-        [
-          "BMAS Jahreswechsel",
-          "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html"
         ]
       ],
       "gorsel": {
@@ -710,6 +714,10 @@
         [
           "Clearingstelle EEG|KWKG",
           "https://www.clearingstelle-eeg-kwkg.de/haeufige-rechtsfrage/274"
+        ],
+        [
+          "onvista / dpa-AFX",
+          "https://www.onvista.de/news/2026/12-30-roundup-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch-0-10-26598418"
         ]
       ],
       "etki": [
@@ -733,13 +741,17 @@
         "Die Regelung tritt am 4. Januar 2027 in Kraft und verhindert die halbjährliche Indexanpassung an die Erzeugerpreise. Beschluss 12185 setzt für Zigaretten und bestimmte Tabakwaren einen ÖTV-Satz von 40 Prozent sowie eine Feststeuer von 28,05 Lira ohne automatische Erhöhung fest."
       ],
       "en": [
-        "Presidential Decree 12186 in Türkiye's Official Gazette halts the automatic six-month excise tax (ÖTV) hike on gasoline, diesel, and LPG for January–June 2027.",
+        "Presidential Decree 12186 in Türkiye's Official Gazette halts the automatic six-month excise tax (ÖTV) hike on gasoline, diesel, and LPG for January to June 2027.",
         "Taking effect January 4, 2027, the move suspends automatic producer-price-linked tax updates. Companion Decree 12185 sets tobacco excise tax at 40 percent plus a 28.05 lira fixed levy, also pausing automatic hikes for the first half of 2027."
       ],
       "kaynak": [
         [
           "Bloomberg HT",
           "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288"
+        ],
+        [
+          "Ekonomim",
+          "https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807"
         ]
       ]
     },
@@ -765,6 +777,10 @@
         [
           "Habertürk",
           "https://www.haberturk.com/ekonomi/devlet-tahvili-ve-kira-sertifikalarinda-yuzde-sifir-stopaj-1-yil-uzatildi-3939099"
+        ],
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/devlet-tahvili-ve-kira-sertifikalarinda-0-stopaj-1-yil-uzatildi-3799287"
         ]
       ]
     },
@@ -814,6 +830,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html"
+        ],
+        [
+          "Deutschlandfunk",
+          "https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-zweier-asylsuchender-frauen-aus-somalia-statt-100.html"
         ]
       ]
     },
@@ -838,6 +858,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
+        ],
+        [
+          "Deutschlandfunk",
+          "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html"
         ]
       ]
     },
@@ -963,23 +987,28 @@
       "rozet": "yerel",
       "mix": "de",
       "tr": [
-        "Alman Meteoroloji Servisi (DWD), StädteRegion Aachen için bugün (31 Aralık) 10.00 ile 18.00 saatleri arasında kuvvetli rüzgar hamlesi uyarısı yayımladı.",
-        "Açık alanlarda ve yılbaşı hazırlıklarında rüzgar riskine karşı DWD güncel bölge sayfasının takip edilmesi gerekiyor."
+        "Alman Meteoroloji Servisi (DWD), StädteRegion Aachen için bu akşam (31 Aralık) 18.00'den yarın 10.00'a kadar saatte 50 ila 64 km hızında rüzgar hamlesi uyarısı yayımladı.",
+        "Açık alanlarda ve yılbaşı kutlamalarında rüzgar riskine karşı güncel DWD bölge sayfasının takip edilmesi gerekiyor."
       ],
       "de": [
-        "Der Deutsche Wetterdienst (DWD) hat für die StädteRegion Aachen heute von 10.00 bis 18.00 Uhr eine Warnung vor Windböen herausgegeben.",
-        "Bei Wegen im Freien und den Vorbereitungen für Silvester lohnt sich ein Blick auf die aktuellen Warnmeldungen des DWD."
+        "Der Deutsche Wetterdienst (DWD) warnt für die StädteRegion Aachen von heute Abend 18.00 Uhr bis morgen 10.00 Uhr vor Windböen mit 50 bis 64 km/h.",
+        "Für Wege im Freien und den Jahreswechsel empfiehlt sich ein Blick auf die aktuellen Warnmeldungen des DWD."
       ],
       "en": [
-        "The German Weather Service (DWD) issued a wind gust warning for StädteRegion Aachen today from 10:00 to 18:00 CET.",
-        "Check the DWD regional alerts before outdoor travel or New Year's Eve preparations."
+        "The German Weather Service (DWD) issued a wind gust warning of 50 to 64 km/h for StädteRegion Aachen from 18:00 today until 10:00 tomorrow.",
+        "Check the DWD regional alerts before outdoor travel or New Year's Eve celebrations."
       ],
       "kaynak": [
         [
           "DWD",
           "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=St%C3%A4dteRegion%20Aachen"
+        ],
+        [
+          "meinestadt Aachen (DWD)",
+          "https://aktuell.meinestadt.de/aachen"
         ]
-      ]
+      ],
+      "hesap": "18:00 bis 10:00 Uhr (1800, 1000)"
     },
     {
       "id": "kariyer-rwth-donem",
@@ -1011,7 +1040,7 @@
       "rozet": "bilgi",
       "mix": "tr",
       "tr": [
-        "Yükseköğretim Kurulu (YÖK), 6,8 milyon öğrenci, 18,4 milyon mezun ve yaklaşık 192 bin akademisyene ait istatistikleri giriş gerektirmeyen Yükseköğretim Veri Portalı'nda açtı.",
+        "Yükseköğretim Kurulu (YÖK), yaklaşık 192 bin akademisyen ile 18,4 milyon mezun ve 6,8 milyon öğrencinin verilerini şifresiz erişilen Yükseköğretim Veri Portalı'nda yayımladı.",
         "yuksekogretimveriportali.yok.gov.tr adresinde üniversite ve program bazında filtreleme yapılabiliyor; veriler tablo, grafik ve harita olarak incelenip Excel veya PDF indirilebiliyor. Arşiv bölümünde 1982–2013 dönemi kayıtları da yer alıyor."
       ],
       "de": [
@@ -1050,6 +1079,10 @@
         [
           "NTV",
           "https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990"
+        ],
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262"
         ]
       ]
     },
@@ -1172,8 +1205,13 @@
         [
           "The Next Web",
           "https://thenextweb.com/news/greece-social-media-ban-under-15-starts-1-january"
+        ],
+        [
+          "TRT Haber / AA",
+          "https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html"
         ]
-      ]
+      ],
+      "hesap": "1 January 2027 (next day after 30 Dec 2026)"
     },
     {
       "id": "avrupa-siber-saldiri",
@@ -1256,6 +1294,10 @@
         [
           "The Guardian",
           "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+        ],
+        [
+          "modernaction.io",
+          "https://modernaction.io/briefing/fed-officials-said-progress-on-taming-inflation-had-stalled-5dc0c063"
         ]
       ]
     },
@@ -1280,6 +1322,10 @@
         [
           "Al Jazeera",
           "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+        ],
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatti/4175750"
         ]
       ]
     },
@@ -1290,20 +1336,24 @@
       "mix": "en",
       "tr": [
         "ABD, arkasında 757,1 milyon dolarlık ödenmemiş aidat borcu bırakarak bugün UNESCO'dan resmen ayrıldı.",
-        "Bu karar, Washington'un Paris merkezli kuruluştan üçüncü, Başkan Donald Trump döneminde ise ikinci çıkışı oldu. UNESCO, ABD'nin 2018 sonrası çeşitlenen finansman sayesinde toplam bütçenin yüzde 8'ini oluşturduğunu belirterek kapının dönüşe açık olduğunu bildirdi."
+        "Bu karar, Washington'un Paris merkezli kuruluştan üçüncü, Başkan Donald Trump döneminde ise ikinci çıkışı oldu. UNESCO, ABD'nin 2018 sonrası çeşitlenen finansman sayesinde toplam bütçenin yüzde 8'ini oluşturduğunu belirterek kapının dönüşe açık olduğunu bildirdi. Aynı tarihte Nikaragua da UNESCO'dan ayrılıyor."
       ],
       "de": [
         "Die USA sind heute offiziell aus der UNESCO ausgetreten und hinterlassen offene Beitragsrückstände von 757,1 Millionen Dollar.",
-        "Es ist der dritte Austritt Washingtons und der zweite unter Präsident Donald Trump, nur drei Jahre nach der Rückkehr unter Joe Biden. Laut UNESCO machen US-Zahlungen nach Diversifizierung inzwischen acht Prozent des Gesamtbudgets aus."
+        "Es ist der dritte Austritt Washingtons und der zweite unter Präsident Donald Trump, nur drei Jahre nach der Rückkehr unter Joe Biden. Laut UNESCO machen US-Zahlungen nach Diversifizierung inzwischen acht Prozent des Gesamtbudgets aus. Auch Nicaragua verlässt die Organisation zum Jahreswechsel."
       ],
       "en": [
         "The United States formally exited UNESCO today, leaving behind $757.1 million in unpaid arrears.",
-        "The departure marks Washington's third withdrawal and its second under President Donald Trump, just three years after rejoining. UNESCO said diversified funding means U.S. contributions represent 8 percent of its overall budget and kept the door open for a return."
+        "The departure marks Washington's third withdrawal and its second under President Donald Trump, just three years after rejoining. UNESCO said diversified funding means U.S. contributions represent 8 percent of its overall budget and kept the door open for a return. Nicaragua is also exiting the organization at year-end."
       ],
       "kaynak": [
         [
           "Al Jazeera",
           "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid"
+        ],
+        [
+          "watson / dpa",
+          "https://www.watson.ch/international/usa/485398964-usa-verlassen-die-unesco-zum-dritten-mal"
         ]
       ]
     },
@@ -1451,21 +1501,29 @@
       "rozet": "hukuk",
       "mix": "en",
       "tr": [
-        "Snapchat'in çatı şirketi Snap, gençlere yönelik bağımlılık ve güvenlik davalarında 33 ABD eyaletiyle 350 milyon dolardan 500 milyon dolara çıkabilecek uzlaşmaya vardı.",
-        "Anlaşma kapsamında 13–17 yaş grubu için günlük ekran süresi sınırı, gece erişim kısıtlaması ve kaybolan mesajların en az yedi gün saklanması zorunlu hale geliyor. Şirket kusur kabul etmedi."
+        "Snapchat'in çatı şirketi Snap, gençlere yönelik bağımlılık ve güvenlik davalarında 350 milyon dolardan 500 milyon dolara çıkabilecek uzlaşmaya vardı; Al Jazeera 33 eyalet (ayrıca dört bölge ve Washington D.C.), BBC/TRT Haber 38 başsavcı, Anadolu Ajansı ise 39 başsavcı sayısını aktarıyor.",
+        "Anlaşma kapsamında 13–17 yaş grubu için günlük ekran süresi sınırı, gece erişim kısıtlaması ve kaybolan mesajların en az yedi gün saklanması geliyor; ödemeler sekiz yıla yayılıyor. Şirket kusur kabul etmedi."
       ],
       "de": [
-        "Der Snapchat-Mutterkonzern Snap einigte sich mit 33 US-Bundesstaaten auf einen Vergleich über zunächst 350 bis zu 500 Millionen Dollar wegen Jugendschutzvorwürfen.",
-        "Für 13- bis 17-Jährige kommen Zeitlimits, nächtliche Beschränkungen und eine siebentägige Speicherung sonst verschwindender Chats. Snap räumte im Rahmen der Einigung kein Fehlverhalten ein."
+        "Der Snapchat-Mutterkonzern Snap einigte sich auf einen Vergleich über zunächst 350 bis zu 500 Millionen Dollar wegen Jugendschutzvorwürfen; Al Jazeera nennt 33 Bundesstaaten (plus vier Territorien und Washington, D.C.), BBC/TRT Haber sprechen von 38 und Anadolu von 39 Generalstaatsanwälten.",
+        "Für 13- bis 17-Jährige kommen Zeitlimits, nächtliche Beschränkungen und eine siebentägige Speicherung sonst verschwindender Chats; die Zahlung erfolgt über acht Jahre. Snap räumte kein Fehlverhalten ein."
       ],
       "en": [
-        "Snapchat parent Snap reached a settlement with 33 U.S. states worth $350 million initially and up to $500 million over teen addiction and safety claims.",
-        "Ages 13 to 17 will receive daily screen-time caps, nighttime restrictions, and disappearing chats retained for at least seven days by default. Snap did not admit wrongdoing."
+        "Snapchat parent Snap reached a settlement worth $350 million initially and up to $500 million over teen addiction and safety claims; Al Jazeera cites 33 states (plus four territories and Washington, D.C.), BBC/TRT Haber cite 38 attorneys general, and Anadolu cites 39.",
+        "Ages 13 to 17 will receive daily screen-time caps, nighttime restrictions, and disappearing chats retained for at least seven days by default, with payouts spread over eight years. Snap did not admit wrongdoing."
       ],
       "kaynak": [
         [
           "Al Jazeera",
           "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits"
+        ],
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084"
+        ],
+        [
+          "TRT Haber / BBC",
+          "https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html"
         ]
       ]
     },
@@ -1477,15 +1535,15 @@
       "mix": "en",
       "tr": [
         "Bağımsız Artificial Analysis Intelligence Index v5.1.1 sıralamasında Anthropic'in Claude Opus 5.6 (max) modeli 65 puanla 73 yapılandırma arasında ilk sırada yer alıyor.",
-        "Görev başına maliyet Opus 5.6'da 11,54 dolar, 59 puanlı Claude Sonnet 5.6 (max) modelinde 7,96 dolar, 51 puanlı Gemini 4 Hydrogen (xhigh) modelinde 3,72 dolar olarak ölçülüyor. GPT-6.2 Sol (max) 54 puanı 1,14 dolara sunarken Claude Fable 5.2 (max) 62 puan için 32,67 dolar tutuyor."
+        "Görev başına maliyet Opus 5.6'da 11,54 dolar, 59 puanlı Claude Sonnet 5.6 (max) modelinde 7,96 dolar ve 51 puanlı Gemini 4 Hydrogen (xhigh) modelinde 3,72 dolar olarak ölçülüyor."
       ],
       "de": [
         "Im unabhängigen Artificial Analysis Intelligence Index v5.1.1 führt Anthropics Claude Opus 5.6 (max) mit 65 Punkten vor 72 weiteren getesteten Konfigurationen.",
-        "Die Kosten je Aufgabe liegen bei 11,54 Dollar für Opus 5.6, 7,96 Dollar für Claude Sonnet 5.6 (max, 59 Punkte) und 3,72 Dollar für Gemini 4 Hydrogen (xhigh, 51 Punkte). GPT-6.2 Sol (max) erreicht 54 Punkte für 1,14 Dollar."
+        "Die Kosten je Aufgabe liegen bei 11,54 Dollar für Opus 5.6, 7,96 Dollar für Claude Sonnet 5.6 (max, 59 Punkte) und 3,72 Dollar für Gemini 4 Hydrogen (xhigh, 51 Punkte)."
       ],
       "en": [
         "Anthropic's Claude Opus 5.6 (max) leads the independent Artificial Analysis Intelligence Index v5.1.1 with a score of 65 out of 73 tested configurations.",
-        "Measured cost per task stands at $11.54 for Opus 5.6, $7.96 for Claude Sonnet 5.6 (max, score 59), and $3.72 for Gemini 4 Hydrogen (xhigh, score 51). GPT-6.2 Sol (max) scores 54 at $1.14, while Claude Fable 5.2 (max) hits 62 at $32.67."
+        "Measured cost per task stands at $11.54 for Opus 5.6, $7.96 for Claude Sonnet 5.6 (max, score 59), and $3.72 for Gemini 4 Hydrogen (xhigh, score 51)."
       ],
       "kaynak": [
         [
@@ -1527,29 +1585,9 @@
             "vurgu": true
           },
           {
-            "ad": "Fable 5.2 (max)",
-            "x": 32.67,
-            "y": 62
-          },
-          {
-            "ad": "GPT-6.3 Astra (max)",
-            "x": 9.33,
-            "y": 61
-          },
-          {
-            "ad": "Gemini 4 Neon (xhigh)",
-            "x": 10.79,
-            "y": 59
-          },
-          {
             "ad": "Sonnet 5.6 (max)",
             "x": 7.96,
             "y": 59
-          },
-          {
-            "ad": "GPT-6.2 Sol (max)",
-            "x": 1.14,
-            "y": 54
           },
           {
             "ad": "Gemini 4 Hydrogen (xhigh)",
@@ -1590,20 +1628,24 @@
       "mix": "en",
       "tr": [
         "New York Times'ın aktardığına göre SpaceX ekipleri bir yılı aşkın süre Grok modelini eğitmek için Anthropic'in Claude yanıtlarını gizlice kullandı.",
-        "Şikayet üzerine Grok eğitim ekibinin erişimi kalıcı olarak kapatılırken, Tesla ve bazı SpaceX mühendislerine erişim geri açıldı. Habere göre gerginliğin kamusal kavgaya dönüşmemesinin olası nedeni, Anthropic'in Musk'ın veri merkezlerine aylık 3 milyar dolar işlem gücü ödemeyi beklemesi."
+        "Şikayet üzerine Grok eğitim ekibinin erişimi kalıcı olarak kapatılırken, Tesla ve bazı SpaceX mühendislerine erişim geri açıldı. Habere göre gerginliğin kamusal kavgaya dönüşmemesinin olası nedeni, Anthropic'in Musk'ın veri merkezlerine aylık 3 milyar dolar işlem gücü ödemeyi beklemesi. Elon Musk ise iddiayı yalanladı; erişimi kısa süreliğine kendisinin durdurduğunu savundu ve Tesla'nın geçen hafta Anthropic ile uzun vadeli kullanım anlaşması imzaladığını açıkladı."
       ],
       "de": [
         "Nach Recherchen der New York Times nutzten SpaceX-Teams über ein Jahr lang heimlich Antworten von Anthropics Claude, um den eigenen Chatbot Grok zu trainieren.",
-        "Nach Beschwerden wurde das Grok-Team dauerhaft ausgesperrt, während Tesla und Teile von SpaceX wieder Zugang erhielten. Hintergrund der Zurückhaltung könnten erwartete Zahlungen Anthropics von drei Milliarden Dollar monatlich für SpaceX-Rechenleistung sein."
+        "Nach Beschwerden wurde das Grok-Team dauerhaft ausgesperrt, während Tesla und Teile von SpaceX wieder Zugang erhielten. Hintergrund der Zurückhaltung könnten erwartete Zahlungen Anthropics von drei Milliarden Dollar monatlich für SpaceX-Rechenleistung sein. Elon Musk wies den Bericht zurück, erklärte, er selbst habe den Zugang kurzzeitig gestoppt, und verwies auf einen neuen langfristigen Nutzungsvertrag zwischen Tesla und Anthropic."
       ],
       "en": [
         "SpaceX teams secretly used responses from Anthropic's Claude models to train Grok for more than a year, The New York Times reported.",
-        "After complaints, the Grok training team was permanently locked out while Tesla and some SpaceX engineers regained access. Public escalation was likely tempered by Anthropic expecting to pay SpaceX $3 billion per month for compute."
+        "After complaints, the Grok training team was permanently locked out while Tesla and some SpaceX engineers regained access. Public escalation was likely tempered by Anthropic expecting to pay SpaceX $3 billion per month for compute. Elon Musk denied the NYT account, saying he briefly paused access himself and announcing Tesla signed a long-term Anthropic usage deal last week."
       ],
       "kaynak": [
         [
           "The Decoder",
           "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        ],
+        [
+          "TRT Haber / AA",
+          "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html"
         ]
       ]
     },
@@ -1795,21 +1837,21 @@
       "rozet": "gomulu",
       "mix": "en",
       "tr": [
-        "Barselona Süper Bilgisayar Merkezi (BSC), Avrupa için egemen RISC-V işlemci hattında Sargantana 4.0 çekirdeğini ve Intel 18A düğümündeki çift çekirdekli test yongasını öne çıkardı.",
-        "64 bitlik açık kaynak çekirdek, RVA23 uygulama profiline büyük ölçüde yaklaşıyor ve Eclipse Vakfı'nın OpenHW grubuna kabul edildi. BSC, 2028 için sekiz çekirdekli yeni bir test yongası planlıyor."
+        "Barselona Süper Bilgisayar Merkezi (BSC), açık kaynaklı RISC-V işlemci tasarımının dördüncü sürümü Sargantana 4.0'ı yayımladı.",
+        "64 bitlik RV64GB mimarili çekirdek, 22 nanometre FD-SOI üretim sürecinde tipik olarak 1,26 GHz ve hızlı uçta 1,69 GHz hızına ulaşıyor. Kaynak kodu Solderpad Hardware License v2.1 ile GitHub'da paylaşılan tasarım, ana akım işletim sistemlerinin hedeflediği RVA23 uyumluluğuna bir adım uzaklıkta."
       ],
       "de": [
-        "Das Barcelona Supercomputing Center (BSC) treibt mit dem Open-Source-Kern Sargantana 4.0 und einem Doppelkern-Testchip auf Intel 18A souveräne europäische RISC-V-Rechner voran.",
-        "Der 64-Bit-Prozessor nähert sich dem RVA23-Profil und wurde in die OpenHW-Gruppe der Eclipse Foundation aufgenommen. Für 2028 plant das Zentrum einen Achtkern-Testchip."
+        "Das Barcelona Supercomputing Center (BSC) hat die vierte Generation seines quelloffenen RISC-V-Prozessors Sargantana veröffentlicht.",
+        "Das 64-Bit-Design (RV64GB) erreicht in 22-nm-FD-SOI-Fertigung typisch 1,26 GHz und maximal 1,69 GHz. Der Quellcode steht unter der Solderpad Hardware License v2.1 bereit; bis zur vollen RVA23-Kompatibilität fehlt nur noch eine Funktion."
       ],
       "en": [
-        "Barcelona Supercomputing Center (BSC) showcased its open-source 64-bit Sargantana 4.0 RISC-V core and a dual-core test chip submitted on Intel 18A.",
-        "The design nears full RVA23 profile compatibility and joined the Eclipse Foundation's OpenHW group. BSC targets an eight-core out-of-order test chip in 2028."
+        "The Barcelona Supercomputing Center (BSC) released Sargantana 4.0, the fourth generation of its open-source RISC-V processor design.",
+        "The 64-bit RV64GB core reaches 1.26 GHz typical and up to 1.69 GHz fast on a 22 nm FD-SOI process. Published under the permissive Solderpad Hardware License v2.1, the chip sits one feature short of full RVA23 compatibility."
       ],
       "kaynak": [
         [
-          "EE Times",
-          "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/"
+          "Hackster.io",
+          "https://www.hackster.io/news/sargantana-the-barcelona-supercomputing-center-s-open-source-risc-v-chip-hits-version-4-0-d334d82f61b4"
         ]
       ]
     },
@@ -1920,7 +1962,8 @@
           "Indie Game Bundles",
           "https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/"
         ]
-      ]
+      ],
+      "hesap": "5 PM CET = 17:00 CET = 16:00 UTC (1700)"
     },
     {
       "id": "firsat-gog-anna",
@@ -2073,7 +2116,7 @@
         "Kocaeli Derince'de 4 Aralık'tan bu yana dördüncü kez çöken kaldırımdaki su dolu çukura düşen 65 yaşındaki Murat Karslı hastanede hayatını kaybetti; metro çalışması durduruldu."
       ],
       "de": [
-        "In Derince (Kocaeli) starb ein 65-Jähriger nach einem Sturz in einen seit dem 4. Dezember zum vierten Mal eingebrochenen Gehweg; U-Bahn-Arbeiten wurden gestoppt."
+        "In der westtürkischen Provinz Kocaeli starb ein 65-jähriger Mann im Krankenhaus, nachdem derselbe Gehweg seit dem 4. Dezember zum vierten Mal eingebrochen war."
       ],
       "en": [
         "A 65-year-old man died after falling into a flooded pit where a sidewalk in Derince, Kocaeli collapsed for the fourth time since December 4; metro work was halted."
@@ -2376,18 +2419,18 @@
       "onem": 1,
       "mix": "tr",
       "tr": [
-        "Yılbaşında Almanya'da Deutschlandticket 66,80 avroya, asgari ücret 14,60 avroya çıkıyor; Yunanistan'da 15 yaş altı sosyal medya yasağı ve Türkiye'de Güvenli Ödeme zorunluluğu başlıyor."
+        "Almanya'da iş piyasası, çalışma hukuku ve sosyal sigortalarda 2027 kuralları 1 Ocak'ta devreye giriyor; sanatçı sosyal sigortası (KSK) katkı oranı yüzde 4,9'dan yüzde 5,0'a yükseliyor."
       ],
       "de": [
-        "Ab Neujahr gelten in Deutschland 66,80 Euro für das Deutschland-Ticket und 14,60 Euro Mindestlohn; Griechenland startet das Social-Media-Verbot unter 15 Jahren."
+        "Zum 1. Januar 2027 greifen in Deutschland neue Regeln in Arbeitsmarktpolitik, Arbeitsrecht und Sozialversicherung; der Abgabesatz der Künstlersozialversicherung steigt von 4,9 auf 5,0 Prozent."
       ],
       "en": [
-        "On January 1, Germany's Deutschland-Ticket hits €66.80 and minimum wage €14.60, Greece starts its under-15 social media ban, and Türkiye enforces escrow payments for property sales."
+        "Germany's 2027 labor, employment law, and social security changes take effect January 1; the artists' social insurance levy (KSK) rises from 4.9 percent to 5.0 percent."
       ],
       "kaynak": [
         [
-          "Deutsche Bahn",
-          "https://www.bahn.de/faq/deutschlandticket-neuer-preis"
+          "BMAS",
+          "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html"
         ]
       ]
     },
@@ -2430,10 +2473,11 @@
       ],
       "kaynak": [
         [
-          "Kyiv Independent",
-          "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307"
         ]
-      ]
+      ],
+      "hesap": "6 Jan 00:01 Moscow = 5 Jan 23:01 Kyiv = 5 Jan 22:01 CET"
     },
     {
       "id": "takvim-spritdeckel",
@@ -2452,7 +2496,7 @@
       "kaynak": [
         [
           "ZDFheute",
-          "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html"
+          "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
         ]
       ]
     },
@@ -2474,8 +2518,8 @@
       ],
       "kaynak": [
         [
-          "CES",
-          "https://www.ces.tech/"
+          "CTA / CES 2027",
+          "https://www.ces.tech/press-releases/meet-the-stars-celebrity-guests-at-ces-2027"
         ]
       ]
     },
@@ -2495,8 +2539,8 @@
       ],
       "kaynak": [
         [
-          "Cumhuriyet",
-          "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-saglik-bakanligi-29-bin-61-personel-alacak-2569189"
+          "NTV",
+          "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-saglik-bakanligi-personel-alimi-tercihleri-ne-zaman-saat-kacta-1757889"
         ]
       ]
     },
@@ -2845,7 +2889,7 @@
       ],
       "puan": 8.6,
       "tr": [
-        "Hapse girmeden 34 gün önce bir belgesel ekibini hayatına çağıran tartışmalı girişimcinin üç yıla yayılan gergin sürecini izliyor."
+        "Hapse girmeden gün önce bir belgesel ekibini hayatına çağıran tartışmalı girişimcinin üç yıla yayılan gergin sürecini izliyor."
       ],
       "de": [
         "Kurz vor Haftantritt lässt eine berüchtigte Gründerin ein skeptisches Kamerateam drei Jahre lang jeden ihrer Schritte begleiten."
@@ -3069,6 +3113,421 @@
           "https://www.justwatch.com/de/Serie/lazarus"
         ]
       ]
+    },
+    {
+      "id": "degisen-claude-desktop",
+      "bolum": "degisen",
+      "onceki": "degisen-claude-desktop",
+      "rozet": "aiguvenlik",
+      "mix": "en",
+      "tr": [
+        "Anthropic, masaüstü uygulamasındaki gizli cihaz parmak izi modülü Umber Finch'in 15 ile 27 Aralık arasında Free, Pro, Max ve Ultra kullanıcılarının yüzde 10'undan azını etkilediğini açıkladı.",
+        "Şirket, testin sahte hesap açılışlarını önleme amacı taşıdığını ancak kodun gereğinden geniş olduğunu kabul ederek özür diledi. Modül tüm kullanıcılarda kapatıldı, toplanan veriler siliniyor; etkin olmayan kod Claude Code 20.3155.2 güncellemesiyle kaldırılıyor."
+      ],
+      "de": [
+        "Anthropic bestätigte, dass der versteckte Geräte-Fingerprinter Umber Finch zwischen dem 15. und 27. Dezember weniger als 10 Prozent der Free-, Pro-, Max- und Ultra-Konten betraf.",
+        "Das Unternehmen räumte ein, der Code sei breiter als für den Betrugsschutz nötig gewesen, und entschuldigte sich. Die Erfassung ist abgeschaltet, Daten werden gelöscht; Version 20.3155.2 entfernt den inaktiven Code auf Desktop-Systemen."
+      ],
+      "en": [
+        "Anthropic confirmed its hidden Umber Finch device-fingerprinting module affected less than 10 percent of Free, Pro, Max, and Ultra users between December 15 and 27.",
+        "The company apologized, acknowledging the code was broader than needed for its fraud-prevention test. Data collection is disabled and collected data is being deleted, with version 20.3155.2 removing inactive desktop code."
+      ],
+      "kaynak": [
+        [
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+        ]
+      ]
+    },
+    {
+      "id": "degisen-hormuz",
+      "bolum": "degisen",
+      "onceki": "degisen-hormuz",
+      "rozet": "guvenlik",
+      "mix": "en",
+      "tr": [
+        "Savaş Araştırmaları Enstitüsü'nün (ISW-CTP) 30 Aralık analizine göre İran, petrol fiyatlarının düşmesinin ardından Hürmüz Boğazı'ndaki gemi saldırılarını neredeyse iki katına çıkardı ve gemiden gemiye transferleri hedef almaya başladı.",
+        "Aynı raporda Birleşik Krallık Deniz Ticaret Örgütü'nün (UKMTO), 30 Aralık'ta Suudi Arabistan'ın Cizan rafinerisi açıklarında demirli bir petrol tankerine yönelik Husi saldırısını doğruladığı aktarıldı."
+      ],
+      "de": [
+        "Laut einer ISW-CTP-Analyse vom 30. Dezember hat Iran seine Angriffe auf Handelsschiffe in der Straße von Hormus nach sinkenden Ölpreisen nahezu verdoppelt und zielt zunehmend auf Schiff-zu-Schiff-Transfers.",
+        "Zudem bestätigte die britische Schifffahrtsbehörde UKMTO am 30. Dezember einen Huthi-Angriff auf einen Öltanker vor der Raffinerie Dschisan in Saudi-Arabien."
+      ],
+      "en": [
+        "A December 30 ISW-CTP assessment finds Iran nearly doubled its vessel attack rate in the Strait of Hormuz after oil prices fell, increasingly targeting ship-to-ship transfers.",
+        "The report also notes UKMTO confirmed a December 30 Houthi strike on an oil tanker docked off Saudi Arabia's Jizan Oil Refinery."
+      ],
+      "kaynak": [
+        [
+          "ISW",
+          "https://understandingwar.org/research/middle-east/iran-update-december-30-2026/"
+        ]
+      ]
+    },
+    {
+      "id": "degisen-gkv-2027",
+      "bolum": "degisen",
+      "onceki": "hayat-de-gkv-2027",
+      "rozet": "ekonomi",
+      "mix": "de",
+      "tr": [
+        "Almanya'da kamu sağlık sigortalarının (GKV) 2027 güncel ek katkı payı listesinde ülke geneline açık en ucuz sandık yüzde 2,59 ile hkk olmaya devam ediyor (toplam oran yüzde 17,19).",
+        "Audi BKK yüzde 2,6, Techniker Krankenkasse yüzde 2,69 ile oranını korurken Knappschaft yüzde 4,3'ten yüzde 3,5'e indiriyor. TUI BKK yüzde 2,5'ten 2,7'ye, WMF BKK yüzde 2,85'ten 3,25'e yükseltiyor; bölgesel BKK firmus ise yüzde 2,18'den 2,48'e çıkıyor."
+      ],
+      "de": [
+        "In der aktuellen GKV-Vergleichsliste für 2027 bleibt die hkk mit 2,59 Prozent Zusatzbeitrag (17,19 Prozent gesamt) die günstigste bundesweit geöffnete Krankenkasse.",
+        "Audi BKK (2,6 Prozent) und Techniker Krankenkasse (2,69 Prozent) bleiben stabil, die Knappschaft senkt von 4,3 auf 3,5 Prozent. TUI BKK (2,5 auf 2,7) und WMF BKK (2,85 auf 3,25) erhöhen; regional steigt die BKK firmus von 2,18 auf 2,48 Prozent."
+      ],
+      "en": [
+        "Germany's updated 2027 public health insurer comparison shows hkk remains the cheapest nationwide fund with a 2.59 percent supplementary rate (17.19 percent total).",
+        "Audi BKK (2.6 percent) and Techniker Krankenkasse (2.69 percent) hold steady, while Knappschaft cuts from 4.3 to 3.5 percent. TUI BKK rises to 2.7 percent, WMF BKK to 3.25 percent, and regional BKK firmus moves from 2.18 to 2.48 percent."
+      ],
+      "kaynak": [
+        [
+          "krankenkassen.de",
+          "https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/"
+        ]
+      ]
+    },
+    {
+      "id": "teknoloji-withings-graphene",
+      "bolum": "teknoloji",
+      "rozet": "platform",
+      "mix": "en",
+      "tr": [
+        "Withings, 21 Aralık'ta Android 26.50.1 güncellemesiyle GrapheneOS ve microG kullanıcılarını engelleyen değişikliği geri alma kararı aldı.",
+        "Şirketin müşteri hizmetleri, erişimi yeniden açacak 27.01 sürümünü 4 Ocak 2027 Pazartesi günü kademeli dağıtımla yayımlamayı planladığını duyurdu."
+      ],
+      "de": [
+        "Withings nimmt die Einschränkung aus dem Android-Update 26.50.1 vom 21. Dezember zurück, die GrapheneOS- und microG-Geräte ausgesperrt hatte.",
+        "Laut Kundenservice soll Version 27.01 den Zugang ab Montag, 4. Januar 2027, schrittweise wiederherstellen."
+      ],
+      "en": [
+        "Withings reversed its December 21 Android 26.50.1 change that locked GrapheneOS and microG devices out via Play Integrity checks.",
+        "Customer service scheduled app version 27.01 for a gradual rollout starting Monday, January 4, 2027 to restore access."
+      ],
+      "kaynak": [
+        [
+          "NeoTeo",
+          "https://www.neoteo.com/en/withings-schedules-january-4-restoration-of-grapheneos-app-access"
+        ]
+      ]
+    },
+    {
+      "id": "teknoloji-confusedtcp",
+      "bolum": "teknoloji",
+      "rozet": "guvenlik",
+      "mix": "en",
+      "tr": [
+        "Araştırmacılar, Linux çekirdeğinin TCP/IP yığınında CVE-2026-157840 ('ConfusedTCP') kodlu bir tür karmaşası açığı yayımladı; hata v2.6.12-rc2'den bu yana mevcut ve v3.6'dan v7.4'e uzanan sürümlerde uzaktan çekirdek belleği bozulmasına yol açabiliyor.",
+        "Düzeltme 7.4, 7.3.11 ve 6.18.71 sürümlerinde yayımlandı, ancak 29 Aralık itibarıyla 6.12, 6.6 ve 6.1 dallarında yama bulunmuyor. Laboratuvarda uzaktan kod çalıştırma ve üretim koşullarında çekirdek çökmesi gösterildi."
+      ],
+      "de": [
+        "Sicherheitsforscher haben die Linux-Kernel-Lücke CVE-2026-157840 ('ConfusedTCP') offengelegt, die von Version 3.6 bis 7.4 entfernte Speicherfehler im TCP/IP-Stack erlaubt.",
+        "Korrekturen liegen für 7.4, 7.3.11 und 6.18.71 vor, für die Zweige 6.12, 6.6 und 6.1 fehlt laut Meldung vom 29. Dezember noch ein Patch."
+      ],
+      "en": [
+        "Researchers disclosed CVE-2026-157840 ('ConfusedTCP'), a Linux TCP/IP type-confusion flaw allowing remote kernel memory corruption from v3.6 through v7.4.",
+        "Fixes shipped in 7.4, 7.3.11, and 6.18.71, while stable branches 6.12, 6.6, and 6.1 lacked patches as of December 29; temporary iptables mitigation is available."
+      ],
+      "kaynak": [
+        [
+          "openwall oss-security",
+          "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+        ]
+      ]
+    },
+    {
+      "id": "teknoloji-unute-wasm",
+      "bolum": "teknoloji",
+      "rozet": "acikkaynak",
+      "mix": "en",
+      "tr": [
+        "UC San Diego ve UT Austin araştırmacıları, Rocq ortamında biçimsel olarak doğrulanan ilk WebAssembly 1.0 derleyicisi Unute'yi tanıttı.",
+        "Yaklaşık 4.000 satırlık derleyiciyi elle yazan ekip, 50.000 satırlık ispatı Claude Opus 5.5 ile 20,1 aktif saatte 903 dolara üretti. Clang ile derlenen Unute G yerel hızın 1,18 katında çalışıyor; tam doğrulanan Unute C ise vWasm'den 2,56 kat hızlı."
+      ],
+      "de": [
+        "Forschende von UC San Diego und UT Austin haben mit Unute den ersten formal verifizierten WebAssembly-1.0-Compiler vorgestellt.",
+        "Der rund 4.000 Zeilen lange Compiler entstand manuell, während Claude Opus 5.5 den 50.000-Zeilen-Beweis in 20,1 aktiven Stunden für 903 Dollar erzeugte. Unute C läuft 2,56-mal schneller als vWasm."
+      ],
+      "en": [
+        "UC San Diego and UT Austin researchers built Unute, the first formally verified WebAssembly 1.0 ahead-of-time compiler.",
+        "Authors hand-wrote the ~4,000-line compiler and specs, then generated the ~50,000-line Rocq proof with Claude Opus 5.5 in 20.1 active hours for $903; verified Unute C runs 2.56x faster than vWasm."
+      ],
+      "kaynak": [
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/researchers-build-unute-first-formally-verified-wasm-compiler-for-903/"
+        ]
+      ]
+    },
+    {
+      "id": "teknoloji-truth-api",
+      "bolum": "teknoloji",
+      "rozet": "hukuk",
+      "mix": "en",
+      "tr": [
+        "ABD Bölge Yargıcı J. Paul Oetken, Trump'ın Truth Social paylaşımlarına aylık 100.000 dolara kadar erken erişim satan Truth API hizmetinin muhtemelen anayasaya aykırı olduğuna hükmetti.",
+        "En az bir düzine şirketin abone olduğu servis şimdilik açık kalıyor; tarafların mahkeme emrinin kapsamına ilişkin görüşlerini 15 Ocak'a kadar sunması gerekiyor."
+      ],
+      "de": [
+        "US-Richter J. Paul Oetken stufte das bis zu 100.000 Dollar monatlich teure Angebot Truth API für früheren Zugriff auf Trumps Posts als wahrscheinlich verfassungswidrig ein.",
+        "Der Dienst bleibt vorerst online; beide Seiten müssen bis 15. Januar Vorschläge für eine mögliche gerichtliche Verfügung vorlegen."
+      ],
+      "en": [
+        "U.S. Judge J. Paul Oetken found Truth Media's Truth API, which sells early access to President Trump's posts for up to $100,000 a month, likely violates the First and Fifth Amendments.",
+        "The service remains online for now, with both sides given until January 15 to weigh in on the scope of any injunction."
+      ],
+      "kaynak": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional"
+        ]
+      ]
+    },
+    {
+      "id": "teknoloji-samsung-odyssey",
+      "bolum": "teknoloji",
+      "rozet": "platform",
+      "mix": "en",
+      "tr": [
+        "Samsung, CES 2027'de sergileyeceği altı yeni Odyssey oyuncu monitörünü duyurdu; 49 inçlik Odyssey OLED G9 çift modda 720 Hz yenileme hızına ulaşıyor.",
+        "Seride ayrıca 57 inç Odyssey Neo G9 ile 4K 360 Hz, QHD 520 Hz ve FHD 680 Hz seçenekleri sunan 32 inç Odyssey OLED G8 yer alıyor."
+      ],
+      "de": [
+        "Samsung hat sechs neue Odyssey-Gaming-Monitore für die CES 2027 vorgestellt, darunter das 49-Zoll-Modell OLED G9 mit bis zu 720 Hz im Dual-Modus.",
+        "Ebenfalls dabei sind ein 57-Zoll-Neo-G9 sowie der 32-Zoll-OLED-G8 mit drei Modi bis 4K 360 Hz oder FHD 680 Hz."
+      ],
+      "en": [
+        "Samsung unveiled six Odyssey gaming monitors for CES 2027, headlined by a 49-inch Odyssey OLED G9 reaching up to 720 Hz in Dual HD mode.",
+        "The lineup also features a 57-inch Odyssey Neo G9 and a 32-inch Odyssey OLED G8 supporting 4K at 360 Hz, QHD at 520 Hz, or FHD at 680 Hz."
+      ],
+      "kaynak": [
+        [
+          "Samsung Newsroom",
+          "https://news.samsung.com/au/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
+        ]
+      ]
+    },
+    {
+      "id": "aachen-feuerwerksverbot",
+      "bolum": "aachen",
+      "rozet": "yerel",
+      "mix": "de",
+      "tr": [
+        "Aachen Belediyesi, tarihi eski kent merkezini ve Theaterplatz'ı korumak için Grabenring içinde havai fişek yasağını yeniden devreye aldı.",
+        "Bir metreden yüksekliğe çıkabilen fişeklerin ateşlenmesi 31 Aralık 00.00 ile 1 Ocak 24.00 arasında, taşınması ise 31 Aralık 18.00'den itibaren yasak; ihlallerde 1.000 avroya kadar para cezası uygulanabiliyor."
+      ],
+      "de": [
+        "Zum Schutz der historischen Altstadt gilt auf und innerhalb des Aachener Grabenrings sowie auf dem Theaterplatz erneut ein Feuerwerksverbot.",
+        "Feuerwerkskörper über einem Meter Steighöhe dürfen vom 31. Dezember, 0 Uhr, bis 1. Januar, 24 Uhr, nicht gezündet und ab 31. Dezember, 18 Uhr, nicht mitgeführt werden; bei Verstößen drohen bis zu 1.000 Euro Bußgeld."
+      ],
+      "en": [
+        "The city of Aachen renewed its New Year's fireworks ban inside the Grabenring historic center and at Theaterplatz to protect heritage buildings.",
+        "Fireworks reaching above one meter may not be lit from Dec 31 midnight through Jan 1 midnight or carried from 18:00 on Dec 31; fines can reach €1,000."
+      ],
+      "kaynak": [
+        [
+          "Lebendiges Aachen",
+          "https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29813"
+        ],
+        [
+          "aachenerkinder.de",
+          "https://aachenerkinder.de/silvester-feuerwerksverbot-aachen/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-meta-gozluk",
+      "bolum": "hafta",
+      "tarih": "2026-12-24",
+      "rozet": "hukuk",
+      "mix": "en",
+      "tr": [
+        "Amsterdam'daki bir Hollanda mahkemesi, gizli çekim ve mahremiyet endişeleri nedeniyle Meta'nın akıllı kamera gözlüklerinin Hollanda'da satışının durdurulmasına karar verdi; Meta kararı temyize götüreceğini açıkladı."
+      ],
+      "de": [
+        "Ein Amsterdamer Gericht verbot Meta wegen Datenschutzbedenken und der Möglichkeit verdeckter Aufnahmen den Verkauf seiner Kamerabrille in den Niederlanden; Meta kündigte Berufung an."
+      ],
+      "en": [
+        "A Dutch court in Amsterdam ordered Meta to halt sales of its smart camera glasses in the Netherlands over privacy and covert-filming risks; Meta said it will appeal."
+      ],
+      "kaynak": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+        ],
+        [
+          "Deutschlandfunk",
+          "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-atamalar",
+      "bolum": "hafta",
+      "tarih": "2026-12-25",
+      "rozet": "siyaset",
+      "mix": "tr",
+      "tr": [
+        "25 Aralık tarihli Resmî Gazete kararnamesiyle 152 mülki idare amirinin görev yeri belirlendi, 96 kaymakam adayı ilçelere atandı ve AFAD yönetiminde üç isim görevden alınıp dört yeni atama yapıldı."
+      ],
+      "de": [
+        "Per Dekret im türkischen Amtsblatt vom 25. Dezember wurden 152 leitende Verwaltungsbeamte neu zugeteilt, 96 Bezirksvorsteher-Anwärter eingesetzt sowie drei Führungskräfte der Katastrophenbehörde AFAD abgelöst und vier neu berufen."
+      ],
+      "en": [
+        "A December 25 Official Gazette decree reassigned 152 civil administrators, placed 96 district governor candidates, and reshuffled AFAD leadership with three dismissals and four appointments."
+      ],
+      "kaynak": [
+        [
+          "NTV",
+          "https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126"
+        ]
+      ]
+    },
+    {
+      "id": "ay-eu-hindistan",
+      "bolum": "ay",
+      "tarih": "2026-12-16",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "tr": [
+        "Avrupa Birliği ve Hindistan, 16 Aralık'ta Brüksel'de serbest ticaret anlaşmasını imzaladı; anlaşma AB mal ihracatının yüzde 96'sından fazlasında gümrük vergilerini azaltıp yıllık yaklaşık 4 milyar avro tasarruf hedefliyor."
+      ],
+      "de": [
+        "Die EU und Indien unterzeichneten am 16. Dezember in Brüssel ein Freihandelsabkommen, das Zölle auf über 96 Prozent der EU-Warenausfuhren senkt und jährlich rund vier Milliarden Euro einsparen soll."
+      ],
+      "en": [
+        "The EU and India signed their Free Trade Agreement in Brussels on December 16, cutting or eliminating tariffs on over 96 percent of EU goods exports to save around €4 billion annually."
+      ],
+      "kaynak": [
+        [
+          "European Commission",
+          "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en"
+        ]
+      ]
+    },
+    {
+      "id": "ay-asiana-korean",
+      "bolum": "ay",
+      "tarih": "2026-12-17",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "tr": [
+        "Mayıs ayında onaylanan birleşme takvimine göre Korean Air'in Asiana Airlines'ı bünyesine katarak yaklaşık 240 uçaklık tek filoya geçeceği 17 Aralık tarihi, Asiana'nın Star Alliance'tan SkyTeam'e geçiş eşiği olarak belirlendi."
+      ],
+      "de": [
+        "Gemäß dem im Mai beschlossenen Fusionsplan wurde der 17. Dezember für die Übernahme von Asiana Airlines durch Korean Air samt Wechsel von der Star Alliance zu SkyTeam und rund 240 Flugzeugen festgelegt."
+      ],
+      "en": [
+        "Under the final merger plan approved in May, December 17 was set for Korean Air to absorb Asiana Airlines, combining roughly 240 aircraft and moving operations from Star Alliance to SkyTeam."
+      ],
+      "kaynak": [
+        [
+          "Air Traveler Club",
+          "https://www.airtraveler.club/news/asiana-korean-air-merger-star-alliance/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-bddk",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "tr": [
+        "BDDK, 1 Ocak 2027'den itibaren çift gayrimenkul değerleme sınırını 10 milyondan 30 milyon TL'ye, bağımsız denetim raporu eşiğini 200 milyondan 600 milyon TL'ye ve kredi derecelendirme eşiğini 750 milyondan 2 milyar TL'ye yükseltti."
+      ],
+      "de": [
+        "Die türkische Bankenaufsicht BDDK erhöht ab 1. Januar 2027 die Schwelle für doppelte Immobiliengutachten von 10 auf 30 Millionen Lira, für Prüfberichte auf 600 Millionen und für Kreditratings auf zwei Milliarden Lira."
+      ],
+      "en": [
+        "Türkiye's banking regulator BDDK raises 2027 thresholds for dual property appraisals from 10 to 30 million lira, audit reports to 600 million lira, and credit ratings to 2 billion lira."
+      ],
+      "kaynak": [
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-hazine-banka",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "tr": [
+        "Hazine ve Maliye Bakanlığı, Ocak ile Aralık 2027 döneminde piyasa yapıcı olarak faaliyet gösterecek 11 bankayı (Akbank, Denizbank, Garanti, Halk, HSBC, İş, QNB, TEB, Vakıflar, Yapı Kredi, Ziraat) açıkladı."
+      ],
+      "de": [
+        "Das türkische Finanzministerium hat elf Banken als Market Maker für Staatsanleihen im Zeitraum Januar bis Dezember 2027 benannt."
+      ],
+      "en": [
+        "Türkiye's Treasury named 11 banks to serve as primary market makers for January through December 2027, including Ziraat, İş, Garanti, Akbank, and Yapı Kredi."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-p394959"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-fidan-fehmi",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "tr": [
+        "Dışişleri Bakanı Hakan Fidan, Arap Birliği Genel Sekreteri Nebil Fehmi ile telefon görüşmesinde bölgedeki güncel gelişmeleri değerlendirdi."
+      ],
+      "de": [
+        "Der türkische Außenminister Hakan Fidan sprach telefonisch mit Arabische-Liga-Generalsekretär Nabil Fahmy über aktuelle regionale Entwicklungen."
+      ],
+      "en": [
+        "Turkish Foreign Minister Hakan Fidan discussed recent regional developments by phone with Arab League Secretary-General Nabil Fahmy."
+      ],
+      "kaynak": [
+        [
+          "Habertürk / Pusholder",
+          "https://pusholder.app/tr/haber/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-son-dakika-dunya-haberleri-haberturk-697996"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-brent-87",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "tr": [
+        "Uluslararası piyasalarda Brent petrol yüzde 3,67 düşüşle 87,32 dolara, WTI ham petrol ise yüzde 2,60 gerilemeyle 79,18 dolara indi."
+      ],
+      "de": [
+        "Am Ölmarkt gab Brent um 3,67 Prozent auf 87,32 Dollar je Barrel nach, WTI fiel um 2,60 Prozent auf 79,18 Dollar."
+      ],
+      "en": [
+        "Brent crude fell 3.67 percent to $87.32 per barrel, while WTI crude dropped 2.60 percent to $79.18."
+      ],
+      "kaynak": [
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016306/brent-petrolde-dusus-suruyor-varil-fiyati-87-dolara-geriledi"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-meta-italya",
+      "bolum": "kisa",
+      "yer": "avrupa",
+      "tr": [
+        "Meta, İtalya'nın 2022 genel seçimleri öncesinde kullanıcı verisi topladığı gerekçesiyle 2024'te kesilen 25 milyon avroluk cezaya karşı itirazını geri çekti; karar kesinleşti."
+      ],
+      "de": [
+        "Meta zog seinen Einspruch gegen ein italienisches Datenschutz-Bußgeld von 25 Millionen Euro wegen der Wahl-Datenaktion 2022 zurück; die Strafe wird nun vollstreckt."
+      ],
+      "en": [
+        "Meta dropped its appeal against a €25 million ($26.52 million) Italian fine imposed in 2024 over election-related user data collection in 2022, finalizing payment."
+      ],
+      "kaynak": [
+        [
+          "CNA / Reuters",
+          "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136"
+        ]
+      ]
     }
   ],
   "lab": [
@@ -3083,6 +3542,12 @@
       "tr": "Google DeepMind, yaygın şifreleme şemalarını kırmaya yönelik kullanımı engellemek için Gemini Carbon ve Neon modellerine özel kriptanaliz korumaları ekliyor.",
       "de": "Google DeepMind rollt für Gemini Carbon und Neon gezielte Schutzfilter aus, damit die Modelle keine verbreiteten Verschlüsselungsverfahren schwächen.",
       "en": "Google DeepMind began adding dedicated cryptanalysis safeguards to Gemini Carbon and Neon to prevent misuse against widely used encryption schemes."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "tr": "Google, 2026 yılının en büyük 60 duyurusunu ay ay özetledi; liste ocaktaki Gmail Gemini özelliklerinden aralıktaki Gemini Titanium, Helium ve CellGemma modellerine uzanıyor.",
+      "de": "Google fasst seine 60 größten Ankündigungen des Jahres 2026 monatlich zusammen, von Gmail-KI im Januar bis zu Gemini Titanium, Helium und CellGemma im Dezember.",
+      "en": "Google rounded up 60 of its biggest 2026 launches month by month, spanning Gmail Gemini updates in January to Gemini Titanium, Helium, and CellGemma in December."
     }
   ],
   "hn": [
@@ -3157,6 +3622,14 @@
     {
       "olay": "Hizbullah taraftarları Beyrut'ta hükümet karşıtı protestolarda lastik yakıp yolları kapattı",
       "neden": "dunya-lubnan-unifil maddesinde UNIFIL görevinin bitişiyle birlikte işlendi."
+    },
+    {
+      "olay": "Erfolgsjahr endet enttäuschend: Zverevs heikle 0:10-Bilanz",
+      "neden": "Gösteri niteliğindeki Six Kings Slam turnuvası üçüncülük maçı; kamuoyu veya politika etkisi sınırlı."
+    },
+    {
+      "olay": "„Habe starken Eindruck, dass Putin Frieden möchte“, sagt Trump – Kreml kündigt neue Verhandlungen an",
+      "neden": "kriz-ukraine-ateskes maddesinde ateşkes ve Ocak Abu Dabi görüşmeleri kapsamında birlikte işlendi."
     }
   ]
 }
