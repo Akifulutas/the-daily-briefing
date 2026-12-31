@@ -1,6 +1,6 @@
 {
-"imza": "aebb2ee73627ba42",
-"zaman": "2026-12-31T07:20",
+"imza": "e5ac8bedbe35aad5",
+"zaman": "2026-12-31T07:22",
 "sonuc": [
 [
 "kriz-s400",
@@ -19,6 +19,18 @@
 "https://www.sozcu.com.tr/tom-barrack-tan-s-400-aciklamasi-simdi-sirada-bu-adim-var-p395085",
 "VAR",
 "her ikisi de Kongre'yi ilgilendiriyor"
+],
+[
+"kriz-s400",
+"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"VAR",
+"These systems belong to Türkiye"
+],
+[
+"kriz-s400",
+"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"VAR",
+"Indonesian officials have denied the reports"
 ],
 [
 "kriz-s400",
@@ -235,24 +247,6 @@
 "https://www.iranintl.com/en/202612311624",
 "VAR",
 "He hasn't made a decision yet"
-],
-[
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"VAR",
-"cyberattack occurred on December 24 and 25"
-],
-[
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"VAR",
-"Gemini 4 Hydrogen and Gemini 4 Carbon"
-],
-[
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"VAR",
-"no signs of model tampering, insider involvement"
 ],
 [
 "kriz-gemini-hack",
@@ -1012,6 +1006,24 @@
 ],
 [
 "ai-spacex-anthropic",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"spent more than a year comparing Grok's answers"
+],
+[
+"ai-spacex-anthropic",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"pay SpaceX $3 billion a month for computing power"
+],
+[
+"ai-spacex-anthropic",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"team training Grok was locked out for good"
+],
+[
+"ai-spacex-anthropic",
 "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
 "VAR",
 "Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması"
@@ -1021,6 +1033,42 @@
 "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
 "VAR",
 "erişimi kesen tarafın Anthropic değil, kendisi olduğunu"
+],
+[
+"ai-bytedance-seedworld",
+"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"VAR",
+"SeedWorld 1.0 Preview is initially available to corporate partners"
+],
+[
+"ai-bytedance-seedworld",
+"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"VAR",
+"static scenes into a 4D world"
+],
+[
+"ai-nejm-peer-review",
+"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"VAR",
+"cut the minimum number of outside reviews from two to one"
+],
+[
+"ai-nejm-peer-review",
+"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"VAR",
+"only licensed enterprise AI tools"
+],
+[
+"ai-guneykore-cagri",
+"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"VAR",
+"1.17 million weekly users, 50 times as many"
+],
+[
+"ai-guneykore-cagri",
+"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"VAR",
+"decide for themselves when to hang up on an AI agent"
 ],
 [
 "ai-meta-wang",
@@ -1063,18 +1111,6 @@
 "https://www.youtube.com/watch?v=2xO9EckDzKE",
 "VAR",
 "How to Stop an Agent From Taking Migration Shortcuts"
-],
-[
-"teknoloji-nsa-kripto",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-"VAR",
-"novel findings that pose a risk to some traditional public key cryptography"
-],
-[
-"teknoloji-nsa-kripto",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-"VAR",
-"starting March 15, 2027, Chrome will block website certificates"
 ],
 [
 "teknoloji-ladybird-windows",
@@ -1156,69 +1192,33 @@
 ],
 [
 "firsat-epic-crab",
-"https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/",
-"YOK",
-"normally costs €29.99 and is now free to keep"
-],
-[
-"firsat-epic-crab",
-"https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/",
-"YOK",
-"December 31, 2026, at 5 PM CET"
-],
-[
-"firsat-epic-crab",
-"",
-"SAYI",
-"1700"
-],
-[
-"firsat-epic-crab",
-"",
-"SAYI",
-"2024"
-],
-[
-"firsat-epic-crab",
-"",
-"SAYI",
-"2999"
-],
-[
-"firsat-epic-crab",
-"",
-"SAYI",
-"31"
+"https://shiftdelete.net/en/another-crabs-treasure-free-epic-games-store",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "firsat-gog-anna",
-"https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/",
-"YOK",
-"giveaway ends on January 2, 2027"
+"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
+"VAR",
+"Anna's Quest was released in 2015"
 ],
 [
 "firsat-gog-anna",
-"https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/",
-"YOK",
-"completely DRM-free and yours to keep forever"
+"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
+"VAR",
+"88% rating after more than 2,000 user reviews"
 ],
 [
 "firsat-gog-anna",
-"",
-"SAYI",
-"10"
+"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
+"VAR",
+"run until January 2, 2027"
 ],
 [
 "firsat-gog-anna",
-"",
-"SAYI",
-"2015"
-],
-[
-"firsat-gog-anna",
-"",
-"SAYI",
-"2027"
+"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
+"VAR",
+"DRM-free version of the game"
 ],
 [
 "kisa-satranc",
@@ -1911,88 +1911,64 @@
 "Italian national elections in September 2022"
 ],
 [
-"kriz-s400",
-"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"kisa-gurlek-imamoglu",
+"https://www.haberturk.com/gundem/bakan-gurlek-ten-imamoglu-nun-diplomasi-aciklamasi-ayni-universiteye-baska-bir-tutuklu-da-basvurdu-3938935",
 "VAR",
-"Indonesian officials have denied the reports"
+"19 başlıkta soru yönelttiğini"
 ],
 [
-"kriz-s400",
-"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"kisa-gurlek-imamoglu",
+"https://www.haberturk.com/gundem/bakan-gurlek-ten-imamoglu-nun-diplomasi-aciklamasi-ayni-universiteye-baska-bir-tutuklu-da-basvurdu-3938935",
 "VAR",
-"These systems belong to Türkiye"
+"Batı'nın ona sahip çıktığının bir göstergesi"
 ],
 [
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"kisa-gurlek-imamoglu",
+"https://www.haberturk.com/gundem/bakan-gurlek-ten-imamoglu-nun-diplomasi-aciklamasi-ayni-universiteye-baska-bir-tutuklu-da-basvurdu-3938935",
 "VAR",
-"pay SpaceX $3 billion a month for computing power"
+"başka bir tutuklu bulunduğunu"
 ],
 [
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"kriz-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
 "VAR",
-"spent more than a year comparing Grok's answers"
+"Gemini 4 Hydrogen and Gemini 4 Carbon"
 ],
 [
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"kriz-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
 "VAR",
-"team training Grok was locked out for good"
+"cyberattack occurred on December 24 and 25"
 ],
 [
-"ai-bytedance-seedworld",
-"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"kriz-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
 "VAR",
-"SeedWorld 1.0 Preview is initially available to corporate partners"
+"no signs of model tampering, insider involvement"
 ],
 [
-"ai-bytedance-seedworld",
-"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"teknoloji-nsa-kripto",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
 "VAR",
-"static scenes into a 4D world"
+"novel findings that pose a risk to some traditional public key cryptography"
 ],
 [
-"ai-nejm-peer-review",
-"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"teknoloji-nsa-kripto",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
 "VAR",
-"cut the minimum number of outside reviews from two to one"
+"starting March 15, 2027, Chrome will block website certificates"
 ],
 [
-"ai-nejm-peer-review",
-"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"hn:51125217",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
 "VAR",
-"only licensed enterprise AI tools"
+"novel findings that pose a risk to some traditional public key cryptography"
 ],
 [
-"ai-guneykore-cagri",
-"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"hn:51125217",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
 "VAR",
-"1.17 million weekly users, 50 times as many"
-],
-[
-"ai-guneykore-cagri",
-"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-"VAR",
-"decide for themselves when to hang up on an AI agent"
-],
-[
-"hn:51121955",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"pay SpaceX $3 billion a month for computing power"
-],
-[
-"hn:51121955",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"spent more than a year comparing Grok's answers"
-],
-[
-"hn:51121955",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"team training Grok was locked out for good"
+"starting March 15, 2027, Chrome will block website certificates"
 ]
 ]
 }
