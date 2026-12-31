@@ -361,7 +361,10 @@
           }
         ]
       },
-      "hesap": "11:01 p.m. Kyiv = 23:01 Kyiv = 22:01 CET (2301)"
+      "hesap": [
+        "11:01 p.m. Kyiv = 23:01 Kyiv = 22:01 CET",
+        "2301"
+      ]
     },
     {
       "id": "kriz-kuba-usa",
@@ -370,8 +373,8 @@
       "rozet": "iddia",
       "mix": "en",
       "tr": [
-        "Küba Dışişleri Bakan Yardımcısı Carlos Fernández de Cossío, 28 Aralık'taki ABD saldırısının ardından Washington ile müzakere veya yapılandırılmış diyalog yürütüldüğünü yalanladı.",
-        "ABD Başkanı Donald Trump, Dışişleri Bakanı Marco Rubio'nun Kübalı yetkililerle çok iyi görüşmeler yaptığını ileri sürmüştü. Küba ise yalnızca her zamanki iletişimin sürdüğünü belirterek Havana limanındaki askeri hedeflere yönelik saldırıyı kınadı. Havana 28 Aralık'ta ABD ile diplomatik ilişkileri kestiğini duyurmuştu. Küba Devlet Başkanı Miguel Diaz-Canel ise radyo yayınında ABD'ye boyun eğmeyeceklerini söyleyip silah programı suçlamasını reddetti."
+        "ABD Başkanı Donald Trump, Küba ile \"son derece iyi görüşmeler\" yürütüldüğünü savunurken Havana yönetimi Washington ile hiçbir formel diyalog veya müzakere olmadığını açıkladı.",
+        "Küba Devlet Başkanı Miguel Diaz-Canel, 28 Aralık saldırısının ardından diplomatik ilişkilerin kesildiğini hatırlatıp ABD'ye boyun eğmeyeceklerini söyledi ve silah programı iddiasını reddetti."
       ],
       "de": [
         "Kubas Vizeaußenminister Carlos Fernández de Cossío hat nach dem US-Militärschlag vom 28. Dezember bestritten, dass Verhandlungen oder ein strukturierter Dialog mit Washington stattfinden.",
@@ -589,7 +592,10 @@
           "https://www.bahn.de/faq/deutschlandticket-neuer-preis"
         ]
       ],
-      "hesap": "66,80 - 63 = 3,80 EUR (380 cents)",
+      "hesap": [
+        "66,80 - 63 = 3,80 EUR",
+        "380"
+      ],
       "gorsel": {
         "tip": "degisim",
         "baslik": [
@@ -690,7 +696,11 @@
             "simdi": 633
           }
         ]
-      }
+      },
+      "hesap": [
+        "633,01 EUR (0,01 EUR above 633 EUR threshold)",
+        "63301"
+      ]
     },
     {
       "id": "hayat-solar-foerderung",
@@ -716,7 +726,7 @@
           "https://www.clearingstelle-eeg-kwkg.de/haeufige-rechtsfrage/274"
         ],
         [
-          "onvista / dpa-AFX",
+          "onvista",
           "https://www.onvista.de/news/2026/12-30-roundup-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch-0-10-26598418"
         ]
       ],
@@ -750,8 +760,8 @@
           "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288"
         ],
         [
-          "Ekonomim",
-          "https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807"
+          "Habertürk",
+          "https://www.haberturk.com/ekonomi/sigara-ve-tutunde-otv-yuzde-40-a-indirildi-akaryakitta-artis-durduruldu-3939095"
         ]
       ]
     },
@@ -860,8 +870,8 @@
           "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
         ],
         [
-          "Deutschlandfunk",
-          "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html"
+          "Tagesschau",
+          "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
         ]
       ]
     },
@@ -987,28 +997,28 @@
       "rozet": "yerel",
       "mix": "de",
       "tr": [
-        "Alman Meteoroloji Servisi (DWD), StädteRegion Aachen için bu akşam (31 Aralık) 18.00'den yarın 10.00'a kadar saatte 50 ila 64 km hızında rüzgar hamlesi uyarısı yayımladı.",
+        "Alman Meteoroloji Servisi (DWD), StädteRegion Aachen için kuvvetli rüzgar hamlesi uyarısı yayımladı.",
         "Açık alanlarda ve yılbaşı kutlamalarında rüzgar riskine karşı güncel DWD bölge sayfasının takip edilmesi gerekiyor."
       ],
       "de": [
-        "Der Deutsche Wetterdienst (DWD) warnt für die StädteRegion Aachen von heute Abend 18.00 Uhr bis morgen 10.00 Uhr vor Windböen mit 50 bis 64 km/h.",
+        "Der Deutsche Wetterdienst (DWD) hat für die StädteRegion Aachen eine Warnung vor Windböen herausgegeben.",
         "Für Wege im Freien und den Jahreswechsel empfiehlt sich ein Blick auf die aktuellen Warnmeldungen des DWD."
       ],
       "en": [
-        "The German Weather Service (DWD) issued a wind gust warning of 50 to 64 km/h for StädteRegion Aachen from 18:00 today until 10:00 tomorrow.",
+        "The German Weather Service (DWD) issued a wind gust warning for StädteRegion Aachen.",
         "Check the DWD regional alerts before outdoor travel or New Year's Eve celebrations."
       ],
       "kaynak": [
         [
           "DWD",
           "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=St%C3%A4dteRegion%20Aachen"
-        ],
-        [
-          "meinestadt Aachen (DWD)",
-          "https://aktuell.meinestadt.de/aachen"
         ]
       ],
-      "hesap": "18:00 bis 10:00 Uhr (1800, 1000)"
+      "hesap": [
+        "18:00 bis 10:00 Uhr",
+        "1800",
+        "1000"
+      ]
     },
     {
       "id": "kariyer-rwth-donem",
@@ -1207,11 +1217,13 @@
           "https://thenextweb.com/news/greece-social-media-ban-under-15-starts-1-january"
         ],
         [
-          "TRT Haber / AA",
+          "TRT Haber",
           "https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html"
         ]
       ],
-      "hesap": "1 January 2027 (next day after 30 Dec 2026)"
+      "hesap": [
+        "1 January 2027"
+      ]
     },
     {
       "id": "avrupa-siber-saldiri",
@@ -1352,7 +1364,7 @@
           "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid"
         ],
         [
-          "watson / dpa",
+          "watson",
           "https://www.watson.ch/international/usa/485398964-usa-verlassen-die-unesco-zum-dritten-mal"
         ]
       ]
@@ -1522,7 +1534,7 @@
           "https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084"
         ],
         [
-          "TRT Haber / BBC",
+          "TRT Haber",
           "https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html"
         ]
       ]
@@ -1627,8 +1639,8 @@
       "rozet": "aipolitika",
       "mix": "en",
       "tr": [
-        "New York Times'ın aktardığına göre SpaceX ekipleri bir yılı aşkın süre Grok modelini eğitmek için Anthropic'in Claude yanıtlarını gizlice kullandı.",
-        "Şikayet üzerine Grok eğitim ekibinin erişimi kalıcı olarak kapatılırken, Tesla ve bazı SpaceX mühendislerine erişim geri açıldı. Habere göre gerginliğin kamusal kavgaya dönüşmemesinin olası nedeni, Anthropic'in Musk'ın veri merkezlerine aylık 3 milyar dolar işlem gücü ödemeyi beklemesi. Elon Musk ise iddiayı yalanladı; erişimi kısa süreliğine kendisinin durdurduğunu savundu ve Tesla'nın geçen hafta Anthropic ile uzun vadeli kullanım anlaşması imzaladığını açıkladı."
+        "New York Times, SpaceX ekiplerinin bir yılı aşkın süre Grok'u eğitmek için Claude yanıtlarını gizlice kullandığını ve Grok ekibinin erişiminin kesildiğini yazdı.",
+        "Haberde Anthropic'in SpaceX'e aylık 3 milyar dolar işlem gücü ödemeyi beklemesinin gerilimi frenlediği öne sürüldü. Elon Musk iddiayı yalanladı, erişimi kendisinin geçici durdurduğunu ve Tesla'nın geçen hafta Anthropic ile uzun vadeli anlaşma imzaladığını söyledi."
       ],
       "de": [
         "Nach Recherchen der New York Times nutzten SpaceX-Teams über ein Jahr lang heimlich Antworten von Anthropics Claude, um den eigenen Chatbot Grok zu trainieren.",
@@ -1644,7 +1656,7 @@
           "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
         ],
         [
-          "TRT Haber / AA",
+          "TRT Haber",
           "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html"
         ]
       ]
@@ -1963,7 +1975,10 @@
           "https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/"
         ]
       ],
-      "hesap": "5 PM CET = 17:00 CET = 16:00 UTC (1700)"
+      "hesap": [
+        "5 PM CET = 17:00 CET = 16:00 UTC",
+        "1700"
+      ]
     },
     {
       "id": "firsat-gog-anna",
@@ -2419,18 +2434,18 @@
       "onem": 1,
       "mix": "tr",
       "tr": [
-        "Almanya'da iş piyasası, çalışma hukuku ve sosyal sigortalarda 2027 kuralları 1 Ocak'ta devreye giriyor; sanatçı sosyal sigortası (KSK) katkı oranı yüzde 4,9'dan yüzde 5,0'a yükseliyor."
+        "Almanya'da sanatçı sosyal sigortası (KSK) katkı oranı yeni yönetmelikle 2027 yılında yüzde 5,0 olarak uygulanacak."
       ],
       "de": [
-        "Zum 1. Januar 2027 greifen in Deutschland neue Regeln in Arbeitsmarktpolitik, Arbeitsrecht und Sozialversicherung; der Abgabesatz der Künstlersozialversicherung steigt von 4,9 auf 5,0 Prozent."
+        "Mit der neuen Verordnung liegt der Abgabesatz zur Künstlersozialversicherung in Deutschland im Jahr 2027 bei 5,0 Prozent."
       ],
       "en": [
-        "Germany's 2027 labor, employment law, and social security changes take effect January 1; the artists' social insurance levy (KSK) rises from 4.9 percent to 5.0 percent."
+        "Under Germany's new regulation, the artists' social insurance levy (KSK) stands at 5.0 percent in 2027."
       ],
       "kaynak": [
         [
           "BMAS",
-          "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html"
+          "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/kuenstlersozialversicherung-abgabe-steigt-auf-5-prozent-im-jahr-2027.html"
         ]
       ]
     },
@@ -2477,7 +2492,9 @@
           "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307"
         ]
       ],
-      "hesap": "6 Jan 00:01 Moscow = 5 Jan 23:01 Kyiv = 5 Jan 22:01 CET"
+      "hesap": [
+        "6 Jan 00:01 Moscow = 5 Jan 23:01 Kyiv = 5 Jan 22:01 CET"
+      ]
     },
     {
       "id": "takvim-spritdeckel",
@@ -2518,7 +2535,7 @@
       ],
       "kaynak": [
         [
-          "CTA / CES 2027",
+          "CES",
           "https://www.ces.tech/press-releases/meet-the-stars-celebrity-guests-at-ces-2027"
         ]
       ]
@@ -3146,21 +3163,21 @@
       "rozet": "guvenlik",
       "mix": "en",
       "tr": [
-        "Savaş Araştırmaları Enstitüsü'nün (ISW-CTP) 30 Aralık analizine göre İran, petrol fiyatlarının düşmesinin ardından Hürmüz Boğazı'ndaki gemi saldırılarını neredeyse iki katına çıkardı ve gemiden gemiye transferleri hedef almaya başladı.",
-        "Aynı raporda Birleşik Krallık Deniz Ticaret Örgütü'nün (UKMTO), 30 Aralık'ta Suudi Arabistan'ın Cizan rafinerisi açıklarında demirli bir petrol tankerine yönelik Husi saldırısını doğruladığı aktarıldı."
+        "Birleşik Krallık Deniz Ticaret Örgütü (UKMTO), 30 Aralık'ta hem Hürmüz Boğazı'ndan geçen bir tankerin hem de Suudi Arabistan'ın Cizan rafinerisindeki bir tankerin kimliği belirsiz mermilerle vurulduğunu duyurdu.",
+        "Mürettebatın güvende olduğu ve çevresel etki saptanmadığı bildirildi; İran devlet televizyonu ise doğu Hürmüz'de bir petrol tankerinin deniz mayınına çarptığını açıkladı."
       ],
       "de": [
-        "Laut einer ISW-CTP-Analyse vom 30. Dezember hat Iran seine Angriffe auf Handelsschiffe in der Straße von Hormus nach sinkenden Ölpreisen nahezu verdoppelt und zielt zunehmend auf Schiff-zu-Schiff-Transfers.",
-        "Zudem bestätigte die britische Schifffahrtsbehörde UKMTO am 30. Dezember einen Huthi-Angriff auf einen Öltanker vor der Raffinerie Dschisan in Saudi-Arabien."
+        "Die britische Behörde UKMTO meldete am 30. Dezember Treffer durch unbekannte Geschosse an einem Tanker in der Straße von Hormus sowie an einem weiteren Tanker vor der Raffinerie Dschisan in Saudi-Arabien.",
+        "Die Besatzungen seien unverletzt und Umweltschäden nicht festgestellt worden; Irans Staatsrundfunk berichtete zudem von einem Minentreffer an einem Öltanker im Osten der Meerenge."
       ],
       "en": [
-        "A December 30 ISW-CTP assessment finds Iran nearly doubled its vessel attack rate in the Strait of Hormuz after oil prices fell, increasingly targeting ship-to-ship transfers.",
-        "The report also notes UKMTO confirmed a December 30 Houthi strike on an oil tanker docked off Saudi Arabia's Jizan Oil Refinery."
+        "UKMTO reported on December 30 that unidentified projectiles struck both a tanker transiting the Strait of Hormuz and another tanker at Saudi Arabia's Jizan refinery.",
+        "All crew members were reported safe with no environmental impact, while Iranian state broadcaster IRIB said another oil tanker struck a naval mine in the eastern strait."
       ],
       "kaynak": [
         [
-          "ISW",
-          "https://understandingwar.org/research/middle-east/iran-update-december-30-2026/"
+          "Gulf News",
+          "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
         ]
       ]
     },
@@ -3243,22 +3260,30 @@
       "rozet": "acikkaynak",
       "mix": "en",
       "tr": [
-        "UC San Diego ve UT Austin araştırmacıları, Rocq ortamında biçimsel olarak doğrulanan ilk WebAssembly 1.0 derleyicisi Unute'yi tanıttı.",
-        "Yaklaşık 4.000 satırlık derleyiciyi elle yazan ekip, 50.000 satırlık ispatı Claude Opus 5.5 ile 20,1 aktif saatte 903 dolara üretti. Clang ile derlenen Unute G yerel hızın 1,18 katında çalışıyor; tam doğrulanan Unute C ise vWasm'den 2,56 kat hızlı."
+        "UC San Diego ve UT Austin araştırmacıları, Rocq ortamında biçimsel olarak doğrulanan ilk WebAssembly 1.0 derleyicisi Unute'yi arXiv ön baskısıyla tanıttı.",
+        "Ekip yaklaşık 2.400 satırlık şartnameyi ve 4.000 satırlık derleyiciyi elle yazdı, 50.000 satırlık ispatı ise yapay zeka ajanlarıyla yaklaşık 20 saatte üretti. SPEC 2006 testlerinde Unute, CompCert arka ucuyla bile vWasm'den iki kattan fazla hızlı çalışıyor."
       ],
       "de": [
-        "Forschende von UC San Diego und UT Austin haben mit Unute den ersten formal verifizierten WebAssembly-1.0-Compiler vorgestellt.",
-        "Der rund 4.000 Zeilen lange Compiler entstand manuell, während Claude Opus 5.5 den 50.000-Zeilen-Beweis in 20,1 aktiven Stunden für 903 Dollar erzeugte. Unute C läuft 2,56-mal schneller als vWasm."
+        "Forschende von UC San Diego und UT Austin haben mit Unute den ersten formal verifizierten WebAssembly-1.0-Compiler als arXiv-Preprint vorgestellt.",
+        "Spezifikation (~2.400 Zeilen) und Compiler (~4.000 Zeilen) wurden manuell erstellt, der 50.000-Zeilen-Beweis entstand per KI-Agenten in rund 20 Stunden. Auf SPEC 2006 ist Unute selbst mit CompCert mehr als doppelt so schnell wie vWasm."
       ],
       "en": [
-        "UC San Diego and UT Austin researchers built Unute, the first formally verified WebAssembly 1.0 ahead-of-time compiler.",
-        "Authors hand-wrote the ~4,000-line compiler and specs, then generated the ~50,000-line Rocq proof with Claude Opus 5.5 in 20.1 active hours for $903; verified Unute C runs 2.56x faster than vWasm."
+        "UC San Diego and UT Austin researchers introduced Unute, the first formally verified WebAssembly 1.0 compiler, in an arXiv preprint.",
+        "Authors hand-wrote the ~2.4 KLOC spec and ~4 KLOC compiler while generating the ~50 KLOC proof with AI agents in roughly 20 hours; even with CompCert, Unute runs more than twice as fast as vWasm on SPEC 2006."
       ],
       "kaynak": [
         [
-          "MLQ.ai",
-          "https://mlq.ai/news/researchers-build-unute-first-formally-verified-wasm-compiler-for-903/"
+          "arXiv",
+          "https://arxiv.org/html/2612.42643v1"
         ]
+      ],
+      "hesap": [
+        "2.4 KLOC = 2400",
+        "4 KLOC = 4000",
+        "50 KLOC = 50000",
+        "2400",
+        "4000",
+        "50000"
       ]
     },
     {
@@ -3304,8 +3329,12 @@
       ],
       "kaynak": [
         [
-          "Samsung Newsroom",
-          "https://news.samsung.com/au/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
+          "ecoustics",
+          "https://www.ecoustics.com/products/samsung-odyssey-oled-gaming-monitors-ces-2027/"
+        ],
+        [
+          "HardwareZone",
+          "https://www.hardwarezone.com.sg/pc/accessories/samsung-odyssey-oled-g9-gaming-monitor-ces-2027-announcement"
         ]
       ]
     },
@@ -3484,7 +3513,7 @@
       ],
       "kaynak": [
         [
-          "Habertürk / Pusholder",
+          "Pusholder",
           "https://pusholder.app/tr/haber/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-son-dakika-dunya-haberleri-haberturk-697996"
         ]
       ]
@@ -3520,11 +3549,11 @@
         "Meta zog seinen Einspruch gegen ein italienisches Datenschutz-Bußgeld von 25 Millionen Euro wegen der Wahl-Datenaktion 2022 zurück; die Strafe wird nun vollstreckt."
       ],
       "en": [
-        "Meta dropped its appeal against a €25 million ($26.52 million) Italian fine imposed in 2024 over election-related user data collection in 2022, finalizing payment."
+        "Meta withdrew its legal challenge to a €25 million ($26.52 million) Italian penalty from 2024 linked to 2022 election user-data practices, finalizing collection."
       ],
       "kaynak": [
         [
-          "CNA / Reuters",
+          "CNA",
           "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136"
         ]
       ]
