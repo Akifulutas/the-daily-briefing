@@ -1,780 +1,948 @@
 {
-"imza": "4d032a3734f278c3",
-"zaman": "2026-12-31T07:25",
+"imza": "f956eb6ac07e035d",
+"zaman": "2026-12-31T19:11",
 "sonuc": [
 [
-"kriz-s400",
-"https://www.aa.com.tr/tr/gundem/msb-s-400-uzun-menzilli-hava-ve-fuze-savunma-sistemleri-ulkemizden-ayrildi/4175401",
+"kriz-iran-gerilim",
+"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
 "VAR",
-"S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri ülkemizden ayrılmış"
+"We are ready for war, more ready than ever"
 ],
 [
-"kriz-s400",
-"https://www.sozcu.com.tr/tom-barrack-tan-s-400-aciklamasi-simdi-sirada-bu-adim-var-p395085",
+"kriz-iran-gerilim",
+"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
 "VAR",
-"Sırada ABD'nin doğrulaması var. CAATSA yaptırımlarından muafiyet"
+"With oil prices rising 4% to $88.3 a barrel"
 ],
 [
-"kriz-s400",
-"https://www.sozcu.com.tr/tom-barrack-tan-s-400-aciklamasi-simdi-sirada-bu-adim-var-p395085",
+"kriz-iran-gerilim",
+"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
 "VAR",
-"her ikisi de Kongre'yi ilgilendiriyor"
+"22 ships had been targeted in attacks in the strait in December"
 ],
 [
-"kriz-s400",
-"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"kriz-iran-gerilim",
+"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
 "VAR",
-"These systems belong to Türkiye"
+"262 maritime security incidents had been recorded in the region since 1 March"
 ],
 [
-"kriz-s400",
-"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"kriz-iran-gerilim",
+"https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi/4177360",
 "VAR",
-"Indonesian officials have denied the reports"
+"sabahın ilk saatlerinden itibaren 4 petrol tankerinde patlama ve yangın meydana geldiği"
 ],
 [
-"kriz-s400",
-"https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516",
+"kriz-iran-gerilim",
+"https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi/4177360",
 "VAR",
-"F-35 konusunda yeniden işbirliği yapılmasının önünün açılacağını"
+"yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını"
 ],
 [
-"kriz-s400",
-"https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516",
+"kriz-kasmir-cig",
+"https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
 "VAR",
-"memnuniyetle karşılamaktadır"
+"At least 65 people are feared to have been killed"
+],
+[
+"kriz-kasmir-cig",
+"https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+"YOK",
+"28 people have lost their lives, and 60 remain missing"
+],
+[
+"kriz-kasmir-cig",
+"https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+"VAR",
+"more than 37cm (14.6in) of snow and rain, the most in 56 years"
 ],
 [
 "kriz-erzurum-kaza",
-"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367",
+"https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasinda-ihmaller-zinciri-sofor-gaza-basinca-duramadi-31-tane-cezasi-var-1758128",
+"VAR",
+"31 Aralık 2026 tarihinde saat 02.25 sıralarında Erzurum'un Tortum ilçesinde"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasinda-ihmaller-zinciri-sofor-gaza-basinca-duramadi-31-tane-cezasi-var-1758128",
+"VAR",
+"23 kişi yaşamını yitirdi, 26 kişi yaralandı"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasinda-ihmaller-zinciri-sofor-gaza-basinca-duramadi-31-tane-cezasi-var-1758128",
+"VAR",
+"takografta Aslan'ın ehliyetinin takılı olduğu, otobüsü ise Ömer Akın'ın kullandığı ortaya çıktı"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
+"VAR",
+"Diyarbakır'dan hareket edip Gürcistan'ın Tiflis şehrine giden bir tur otobüsünün"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
+"VAR",
+"sürücü Ömer Akın'ın daha önce 3'ü aşırı hızdan 14 trafik cezası aldığı"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
+"VAR",
+"kullandığı otobüsün plakasına ise 14'ü aşırı hızdan 31 trafik cezası yazıldığı"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
 "VAR",
 "yaklaşık 50 metrelik yükseklikten uçuruma yuvarlanıyor"
 ],
 [
 "kriz-erzurum-kaza",
-"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367",
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
 "VAR",
-"45'i yolcu, 3'ü firma personeli"
+"20 vatandaşımız olay yerinde, 3'ü de hastanelere sevk olduktan sonra vefat etti"
 ],
 [
 "kriz-erzurum-kaza",
-"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367",
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
 "VAR",
-"20 vatandaşımız olay yerinde, 3'ü de hastanelere sevk olduktan sonra"
+"7 vatandaşımız entübe edilmiş durumda. Bunlardan bir tanesi çocuk"
 ],
 [
-"kriz-erzurum-kaza",
-"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367",
+"kriz-cin-oto-yasak",
+"https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
 "VAR",
-"Toplamda 250 personelimiz olay yerine intikal etti"
+"banned the sale of Chinese cars in the US until at least 2042"
 ],
 [
-"kriz-erzurum-kaza",
-"https://www.diken.com.tr/erzurumda-tur-otobusu-sarampole-devrildi-23-olu-25-yarali/",
+"kriz-cin-oto-yasak",
+"https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
 "VAR",
-"23 ölü 25 yaralı"
+"linked to China, Russia, Iran or North Korea"
 ],
 [
-"kriz-erzurum-kaza",
-"https://www.nhaberizmir.com/erzurum-tortum-yolunda-otobus-ucuruma-yuvarlandi-23-olu",
+"kriz-cin-oto-yasak",
+"https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
 "VAR",
-"45 yolcu ve üç firma çalışanıyla"
+"Europe accounts for 42% of Chinese sales of EVs"
 ],
 [
-"kriz-leverkusen",
+"kriz-cin-oto-yasak",
+"https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+"VAR",
+"China strongly deplores and firmly rejects this"
+],
+[
+"kriz-bakir-gumruk",
+"https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+"VAR",
+"imposed a 15% tariff on refined copper imports starting Jan. 1"
+],
+[
+"kriz-bakir-gumruk",
+"https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+"VAR",
+"tariffs, which will double after one year"
+],
+[
+"kriz-bakir-gumruk",
+"https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+"YOK",
+"BAKIR FİYATLARI %17,25 ARTIŞLA 642,20 DOLARI GÖRDÜ"
+],
+[
+"kriz-bakir-gumruk",
+"",
+"SAYI",
+"1725"
+],
+[
+"kriz-bakir-gumruk",
+"",
+"SAYI",
+"64220"
+],
+[
+"kriz-fransa-siber",
+"https://gulfnews.com/world/europe/france-shuts-id-passport-website-after-data-breach-1.500801963",
+"VAR",
+"website for processing ID cards, passports and driving licences has been suspended"
+],
+[
+"kriz-fransa-siber",
+"https://gulfnews.com/world/europe/france-shuts-id-passport-website-after-data-breach-1.500801963",
+"VAR",
+"stolen 120.4 million rows of data from the driving licence management system"
+],
+[
+"kriz-fransa-siber",
+"https://gulfnews.com/world/europe/france-shuts-id-passport-website-after-data-breach-1.500801963",
+"VAR",
+"possess 70,000 scans of national identity cards and passports"
+],
+[
+"kriz-fransa-siber",
+"https://gulfnews.com/world/europe/france-shuts-id-passport-website-after-data-breach-1.500801963",
+"VAR",
+"same website was hit in April and the data of some 12 million people stolen"
+],
+[
+"eylem-tankrabatt",
+"https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=393e3d6effd24668",
+"ACILAMADI",
+"HTTP Error 401: "
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"Der Entlastungsbetrag beträgt weiterhin 131 Euro"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"bis zu 393 Euro je Quartal, Rest verfällt am Quartalsende"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"schon 2026 Pflegegrad 1 hat, kann den Entlastungsbetrag noch bis 30. Juni 2028"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"Anspruch auf Pflegehilfsmittel zum Verbrauch haben nur noch Menschen unter 25 Jahren"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"bis 42 Euro im Monat"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"15 bis unter 30 Punkte"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"30 bis unter 50 Punkte"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"50 bis unter 70 Punkte"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"12,5 bis unter 27 Punkte"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"27 bis unter 47,5 Punkte"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"47,5 bis unter 70 Punkte"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"bis 3.539 Euro im Jahr"
+],
+[
+"eylem-pflegereform",
+"https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/pflegereform-2027-was-aendert-sich-fuer-die-pflegegrade-128157",
+"VAR",
+"Online Anbieter einer Pflege-Box, sollten Sie diesen kündigen"
+],
+[
+"eylem-nist-kripto",
+"https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+"VAR",
+"including P-256 and Ed25519, is deprecated"
+],
+[
+"eylem-nist-kripto",
+"https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+"VAR",
+"After December 31, 2027: those elliptic curves are disallowed"
+],
+[
+"eylem-nist-kripto",
+"https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+"VAR",
+"After December 31, 2028: other quantum-vulnerable public-key algorithms"
+],
+[
+"eylem-nist-kripto",
+"https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+"VAR",
+"After December 31, 2032: quantum-vulnerable public-key algorithms are planned to be generally disallowed"
+],
+[
+"eylem-nist-kripto",
+"https://www.thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+"VAR",
+"eight years earlier than the plan the agency set on October 27"
+],
+[
+"eylem-nist-kripto",
+"https://www.thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+"VAR",
+"from March 15, 2027, under its distrust plan"
+],
+[
+"eylem-kaliforniya-tarayici",
+"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"degisen-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+"VAR",
+"targeted in unsuccessful cyberattacks around the same time hackers breached Google"
+],
+[
+"degisen-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+"VAR",
+"no evidence of theft or impact to Anthropic's source code"
+],
+[
+"degisen-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+"VAR",
+"Gemini 4 Hydrogen and Gemini 4 Carbon"
+],
+[
+"degisen-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+"VAR",
+"making security its top priority in 2027"
+],
+[
+"degisen-kuba-cia",
+"https://www.pravda.com.ua/eng/news/2026/12/31/8070225/",
+"VAR",
+"Cuban-made unmanned aerial vehicles are incapable of reaching US territory"
+],
+[
+"degisen-kuba-cia",
+"https://www.pravda.com.ua/eng/news/2026/12/31/8070245/",
+"VAR",
+"US intelligence assessments do not support a claim made earlier this week"
+],
+[
+"degisen-kuba-cia",
+"https://www.pravda.com.ua/eng/news/2026/12/31/8070245/",
+"VAR",
+"Cuba has not acquired or developed offensive weaponry to attack US territory"
+],
+[
+"degisen-ukrayna-ateskes",
+"https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906",
+"VAR",
+"began a 48-hour ceasefire Thursday to mark the new year"
+],
+[
+"degisen-ukrayna-ateskes",
+"https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906",
+"VAR",
+"exchanged 350 soldiers from each side at an operation in Belarus"
+],
+[
+"degisen-ukrayna-ateskes",
+"https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906",
+"VAR",
+"returned home a total of more than 3,400 prisoners"
+],
+[
+"degisen-ukrayna-ateskes",
+"https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906",
+"VAR",
+"further swap of 500 prisoners on each side is planned for around Jan. 7"
+],
+[
+"degisen-ukrayna-ateskes",
+"https://www.thestandard.com.hk/world/article/352799/Russia-Ukraine-trade-accusations-of-breaking-New-Year-truce-as-700-POWs-are-exchanged",
+"VAR",
+"violating the current truce 420 times since it went into effect"
+],
+[
+"degisen-ukrayna-ateskes",
+"https://www.thestandard.com.hk/world/article/352799/Russia-Ukraine-trade-accusations-of-breaking-New-Year-truce-as-700-POWs-are-exchanged",
+"VAR",
+"December 31 to January 2 to mark the New Year"
+],
+[
+"degisen-ukrayna-ateskes",
+"https://www.thestandard.com.hk/world/article/352799/Russia-Ukraine-trade-accusations-of-breaking-New-Year-truce-as-700-POWs-are-exchanged",
+"VAR",
+"January 6 to January 8 for Russian Orthodox Christmas"
+],
+[
+"degisen-s400",
+"https://en.yenisafak.com/world/us-says-turkiye-s-400-progress-paves-way-for-renewed-f-35-cooperation-3727357",
+"YOK",
+"paves the way for renewed cooperation on the F-35"
+],
+[
+"degisen-s400",
+"https://en.yenisafak.com/world/us-says-turkiye-s-400-progress-paves-way-for-renewed-f-35-cooperation-3727357",
+"VAR",
+"US verification comes next"
+],
+[
+"degisen-s400",
+"https://en.yenisafak.com/world/us-says-turkiye-s-400-progress-paves-way-for-renewed-f-35-cooperation-3727357",
+"VAR",
+"removed Türkiye from the F-35 program in 2019"
+],
+[
+"degisen-leverkusen",
 "https://koeln.polizei.nrw/presse/hauseinsturz-in-leverkusen-haftbefehl-gegen-den-beschuldigten-erlassen",
 "VAR",
-"wegen des dringenden Tatverdachts des 8-fachen Mordes"
+"dringenden Tatverdachts des 8-fachen Mordes und des 2-fachen versuchten Mordes"
 ],
 [
-"kriz-leverkusen",
+"degisen-leverkusen",
 "https://koeln.polizei.nrw/presse/hauseinsturz-in-leverkusen-haftbefehl-gegen-den-beschuldigten-erlassen",
 "VAR",
 "am heutigen Mittwochnachmittag (30.12.2026) einen Haftbefehl gegen den Beschuldigten erlassen"
 ],
 [
-"kriz-leverkusen",
-"https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
+"degisen-leverkusen",
+"https://koeln.polizei.nrw/presse/hauseinsturz-in-leverkusen-haftbefehl-gegen-den-beschuldigten-erlassen",
 "VAR",
-"insgesamt acht Menschen bei dem Unglück ums Leben gekommen"
+"56-jährigen Beschuldigten"
 ],
 [
-"kriz-leverkusen",
-"https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
+"degisen-leverkusen",
+"https://koeln.polizei.nrw/presse/hauseinsturz-in-leverkusen-haftbefehl-gegen-den-beschuldigten-erlassen",
 "VAR",
-"darunter ein siebenjähriges Mädchen"
+"weder ansprechbar oder vernehmungsfähig"
 ],
 [
-"kriz-leverkusen",
-"https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
+"degisen-leverkusen",
+"https://koeln.polizei.nrw/presse/hauseinsturz-in-leverkusen-haftbefehl-gegen-den-beschuldigten-erlassen",
 "VAR",
-"Es gelte weiterhin die Unschuldsvermutung"
+"Hauseinsturz in Leverkusen-Alkenrath am Montag (28. Dezember)"
 ],
 [
-"kriz-suedbaden-terror",
-"https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html",
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
-"Die 26 und 34 Jahre alten Verdächtigen Vladis P. und Zigmars T."
+"Beitragsbemessungsgrenze (Monat) +9,7 %"
 ],
 [
-"kriz-suedbaden-terror",
-"https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html",
-"VAR",
-"am 20. Dezember in der Nähe der Firma"
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
+"YOK",
+"2026 liegtlag die Beitragsbemessungsgrenze (BBG) bei 5.812,50 € im Monat"
 ],
 [
-"kriz-suedbaden-terror",
-"https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html",
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
-"im Auftrag Russlands einen Brandanschlag"
+"Beitragsbemessungsgrenze 2027: 6.375 € im Monat"
 ],
 [
-"kriz-suedbaden-terror",
-"https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt/",
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
-"Agententätigkeit zu Sabotagezwecken"
+"76.500 € im Jahr"
 ],
 [
-"kriz-suedbaden-terror",
-"https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt/",
-"VAR",
-"mehrere Rauchgranaten und Gegenstände"
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
+"YOK",
+"48 bis 52 € im Monat, je nach Kasse"
 ],
 [
-"kriz-ukraine-ateskes",
-"https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
-"second of three 48-hour holiday ceasefires"
+"84.150 € im Jahr"
 ],
 [
-"kriz-ukraine-ateskes",
-"https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
-"began at 11:01 p.m. Kyiv time"
+"2026 603 € 2027 633 €"
 ],
 [
-"kriz-ukraine-ateskes",
-"https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
-"scheduled Dec. 23-25, Dec. 30-Jan. 1, and Jan. 5-7"
+"Dein Beitrag 2026 508,59 € Dein Beitrag 2027 557,81 €"
 ],
 [
-"kriz-ukraine-ateskes",
-"https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
-"VAR",
-"welcomed home 350 prisoners of war"
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
+"YOK",
+"Zuschlag für Kinderlose steigt auf 0,9 Prozentpunkte"
 ],
 [
-"kriz-ukraine-ateskes",
-"https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
-"VAR",
-"mindestens 18 Menschen bei einem ukrainischen Angriff getötet"
+"hayat-gkv-2027",
+"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
+"YOK",
+"Ab 1. Januar 2027 gilt auch in der Pflege die Grenze von 6.375 €"
 ],
 [
-"kriz-ukraine-ateskes",
-"https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+"hayat-dticket-2027",
+"https://www.bahn.de/faq/deutschlandticket-aenderungen",
 "VAR",
-"eine neue Gesprächsrunde in Abu Dhabi bereits im Januar"
+"Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro pro Monat"
 ],
 [
-"kriz-ukraine-ateskes",
+"hayat-dticket-2027",
+"https://www.bahn.de/faq/deutschlandticket-aenderungen",
+"VAR",
+"Damit müssen Sie künftig nicht mehr den Preisänderungen zustimmen"
+],
+[
+"hayat-dticket-2027",
+"https://www.bahn.de/faq/deutschlandticket-aenderungen",
+"VAR",
+"ist Ihre Zustimmung über das Handy-Ticket oder im Aboportal erforderlich"
+],
+[
+"hayat-eu-roaming-2027",
+"https://www.studiumineuropa.eu/s/5935/88250-Ideen/7010289-EU-Roaming-ab-1-Januar-2027-Datenlimits-Kosten-und-SIM-Karten-fur-das-Auslandsstudium.htm",
+"VAR",
+"Ab dem 1. Januar 2027 dürfen Mobilfunkanbieter in der EU höchstens 1 Euro pro Gigabyte"
+],
+[
+"hayat-eu-roaming-2027",
+"https://www.studiumineuropa.eu/s/5935/88250-Ideen/7010289-EU-Roaming-ab-1-Januar-2027-Datenlimits-Kosten-und-SIM-Karten-fur-das-Auslandsstudium.htm",
+"VAR",
+"1,30 Euro im Jahr 2025, 1,10 Euro im Jahr 2026, 1,00 Euro ab dem 1. Januar 2027"
+],
+[
+"hayat-eu-roaming-2027",
+"https://www.studiumineuropa.eu/s/5935/88250-Ideen/7010289-EU-Roaming-ab-1-Januar-2027-Datenlimits-Kosten-und-SIM-Karten-fur-das-Auslandsstudium.htm",
+"VAR",
+"Bei einem Vertrag für 13 Euro waren das 2025 20 GB, 2027 werden es 26 GB sein"
+],
+[
+"hayat-eu-roaming-2027",
+"https://digital-strategy.ec.europa.eu/de/policies/roaming",
+"VAR",
+"Seit dem 1. Januar 2026 wird das Roaming zu Inlandspreisen"
+],
+[
+"hayat-eu-roaming-2027",
+"https://digital-strategy.ec.europa.eu/de/policies/roaming",
+"VAR",
+"die schrittweise auf 1 EUR im Jahr 2027 gesenkt wurde"
+],
+[
+"hayat-mtv-2027",
+"https://www.ntv.com.tr/turkiye/2027-mtv-ucretleri-belli-oldu-1758179",
+"YOK",
+"2027'de en düşük MTV 758 TL, en yüksek MTV ise 350 bin 784 tl"
+],
+[
+"hayat-mtv-2027",
+"https://www.ntv.com.tr/turkiye/2027-mtv-ucretleri-belli-oldu-1758179",
+"YOK",
+"2027 ÖTV istisnası tutarı 3.673.700 TL olarak belirlendi"
+],
+[
+"hayat-mtv-2027",
+"https://www.ntv.com.tr/turkiye/2027-mtv-ucretleri-belli-oldu-1758179",
+"VAR",
+"engellilerin araç alımında asgari maktu ÖTV getirildi"
+],
+[
+"hayat-mtv-2027",
 "",
 "SAYI",
-"2301"
+"3673700"
 ],
 [
-"kriz-kuba-usa",
-"https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html",
-"VAR",
-"Derzeit gibt es weder Verhandlungen noch einen strukturierten Dialogprozess"
-],
-[
-"kriz-kuba-usa",
-"https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html",
-"VAR",
-"am 28. Dezember den Abbruch der diplomatischen Beziehungen"
-],
-[
-"kriz-kuba-usa",
-"https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html",
-"VAR",
-"äußerst gute Gespräche"
-],
-[
-"kriz-kuba-usa",
-"https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284",
-"VAR",
-"teslim olmaya ve diz çökmeye hiç niyetimiz yok"
-],
-[
-"kriz-kuba-usa",
-"https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284",
-"VAR",
-"saldırının bir silah programını hedef aldığı iddiasını reddederek"
-],
-[
-"kriz-iran-gerilim",
-"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-"VAR",
-"convening a meeting on Iran with his national security team"
-],
-[
-"kriz-iran-gerilim",
-"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-"VAR",
-"he hasn't made a decision yet"
-],
-[
-"kriz-iran-gerilim",
-"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-"VAR",
-"killed an Indian sailor"
-],
-[
-"kriz-iran-gerilim",
-"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-"VAR",
-"promised a vote next week to restrict further military action"
-],
-[
-"kriz-iran-gerilim",
-"https://www.iranintl.com/en/202612311624",
-"VAR",
-"placing its military on high alert"
-],
-[
-"kriz-iran-gerilim",
-"https://www.iranintl.com/en/202612311624",
-"VAR",
-"He hasn't made a decision yet"
-],
-[
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"VAR",
-"cyberattack occurred on December 24 and 25"
-],
-[
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"VAR",
-"Gemini 4 Hydrogen and Gemini 4 Carbon"
-],
-[
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-"VAR",
-"no signs of model tampering, insider involvement"
-],
-[
-"kriz-gemini-hack",
-"https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
-"VAR",
-"calls for clarity about whether the breach involved"
-],
-[
-"eylem-tankrabatt",
-"https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
-"VAR",
-"mit einem Plus von 17 Cent rechnen"
-],
-[
-"eylem-tankrabatt",
-"https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
-"VAR",
-"ab dem 6. Januar eine neue Maßnahme, das Kraftstoffhöchstpreisgesetz"
-],
-[
-"eylem-tankrabatt",
-"https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
-"VAR",
-"Super E10, Diesel sogar 2,07 Euro"
-],
-[
-"eylem-tankrabatt",
-"https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
-"VAR",
-"Anstieg der Spritpreise um 20 bis 30 Cent"
-],
-[
-"eylem-kpss-tercih",
-"https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-saglik-bakanligi-29-bin-61-personel-alacak-2569189",
-"VAR",
-"29 bin 61 sözleşmeli personel alınmasına ilişkin ilan"
-],
-[
-"eylem-kpss-tercih",
-"https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-saglik-bakanligi-29-bin-61-personel-alacak-2569189",
-"VAR",
-"7 Ocak 2027'ye kadar tercih kılavuzunda belirtilen"
-],
-[
-"eylem-kpss-tercih",
-"https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-saglik-bakanligi-29-bin-61-personel-alacak-2569189",
-"VAR",
-"ÖSYM'nin internet sitesi üzerinden TC kimlik numarası"
-],
-[
-"eylem-glibc-yama",
-"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-"VAR",
-"Tracked as CVE-2026-136270"
-],
-[
-"eylem-glibc-yama",
-"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-"VAR",
-"released an official patch on December 8"
-],
-[
-"eylem-glibc-yama",
-"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-"VAR",
-"blocks OUTPUT_CHARSET in secure execution mode"
-],
-[
-"eylem-sparkasse-sid",
-"https://stadt-bremerhaven.de/sparkasse-s-id-check-app-wird-zum-31-januar-2027-eingestellt/",
-"VAR",
-"Am 31. Januar 2027 ist Schluss"
-],
-[
-"eylem-sparkasse-sid",
-"https://www.chip.de/news/geld-finanzen-recht/sparkasse-schaltet-app-ab-wer-nicht-wechselt-riskiert-probleme-beim-bezahlen_dedd4dc0-3a7f-46e8-ba5c-52e88a7141a7.html",
-"VAR",
-"Zum 31. Januar 2027 stellt die Sparkasse den S-ID-Check"
-],
-[
-"hayat-deutschlandticket",
-"https://www.bahn.de/faq/deutschlandticket-neuer-preis",
-"VAR",
-"31. Dezember 2026 noch 63 Euro pro Monat"
-],
-[
-"hayat-deutschlandticket",
-"https://www.bahn.de/faq/deutschlandticket-neuer-preis",
-"VAR",
-"Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro"
-],
-[
-"hayat-deutschlandticket",
-"",
-"SAYI",
-"380"
-],
-[
-"hayat-de-mindestlohn",
-"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html",
-"VAR",
-"Zum 1. Januar 2027 steigt er auf 14,60 Euro"
-],
-[
-"hayat-de-mindestlohn",
-"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html",
-"VAR",
-"von 12,82 Euro auf 13,90 Euro brutto"
-],
-[
-"hayat-de-mindestlohn",
-"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html",
-"VAR",
-"von 603 Euro auf 633 Euro monatlich"
-],
-[
-"hayat-de-mindestlohn",
-"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html",
-"VAR",
-"bis zum 30. Juni 2027 mit Wirkung zum 1. Januar 2028"
-],
-[
-"hayat-de-mindestlohn",
-"",
-"SAYI",
-"63301"
-],
-[
-"hayat-solar-foerderung",
-"https://www.clearingstelle-eeg-kwkg.de/haeufige-rechtsfrage/274",
-"VAR",
-"Das EEG 2027 tritt am 1. Januar 2027 in Kraft"
-],
-[
-"hayat-solar-foerderung",
-"https://www.clearingstelle-eeg-kwkg.de/haeufige-rechtsfrage/274",
-"VAR",
-"keine Förderzahlungen (Prämien, Zuschläge und sonstige Zahlungen)"
-],
-[
-"hayat-solar-foerderung",
-"https://www.clearingstelle-eeg-kwkg.de/haeufige-rechtsfrage/274",
-"VAR",
-"fallen noch unter die Geltung des EEG 2023"
-],
-[
-"hayat-solar-foerderung",
-"https://www.onvista.de/news/2026/12-30-roundup-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch-0-10-26598418",
-"VAR",
-"droht ab dem 1. Januar 2027 eine Förderlücke"
-],
-[
-"hayat-solar-foerderung",
-"https://www.onvista.de/news/2026/12-30-roundup-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch-0-10-26598418",
-"VAR",
-"beihilferechtliche Genehmigung der EU-Kommission"
-],
-[
-"hayat-tr-otv",
-"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
-"VAR",
-"12186 sayılı Cumhurbaşkanı Kararı"
-],
-[
-"hayat-tr-otv",
-"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
-"VAR",
-"Ocak-Haziran 2027 döneminde otomatik olarak artırılmaması"
-],
-[
-"hayat-tr-otv",
-"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
-"VAR",
-"4 Ocak 2027 tarihinde yürürlüğe girecek"
-],
-[
-"hayat-tr-otv",
-"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
-"VAR",
-"ÖTV oranı yüzde 40, maktu vergi tutarı ise 28,05 TL"
-],
-[
-"hayat-tr-otv",
-"https://www.haberturk.com/ekonomi/sigara-ve-tutunde-otv-yuzde-40-a-indirildi-akaryakitta-artis-durduruldu-3939095",
-"VAR",
-"yüzde 42'den yüzde 40'a indirildi"
-],
-[
-"hayat-tr-otv",
-"https://www.haberturk.com/ekonomi/sigara-ve-tutunde-otv-yuzde-40-a-indirildi-akaryakitta-artis-durduruldu-3939095",
-"VAR",
-"28 lira 5 kuruş"
-],
-[
-"hayat-tr-stopaj",
-"https://www.haberturk.com/ekonomi/devlet-tahvili-ve-kira-sertifikalarinda-yuzde-sifir-stopaj-1-yil-uzatildi-3939099",
-"VAR",
-"yüzde 0 stopaj 1 yıl uzatıldı"
-],
-[
-"hayat-tr-stopaj",
-"https://www.haberturk.com/ekonomi/devlet-tahvili-ve-kira-sertifikalarinda-yuzde-sifir-stopaj-1-yil-uzatildi-3939099",
-"VAR",
-"1 Ocak 2027 tarihinden itibaren iktisap edilen"
-],
-[
-"hayat-tr-stopaj",
-"https://www.bloomberght.com/devlet-tahvili-ve-kira-sertifikalarinda-0-stopaj-1-yil-uzatildi-3799287",
-"VAR",
-"%0 stopaj 31 Aralık 2027'ye uzatıldı"
-],
-[
-"hayat-tr-guvenli-odeme",
-"https://www.sozcu.com.tr/ticaret-bakanligi-duyuru-guvenli-odeme-sistemi-1-ocak-2027-de-zorunlu-olacak-p395102",
-"VAR",
-"1 Aralık 2026'da ilk aşamada isteğe bağlı"
-],
-[
-"hayat-tr-guvenli-odeme",
-"https://www.sozcu.com.tr/ticaret-bakanligi-duyuru-guvenli-odeme-sistemi-1-ocak-2027-de-zorunlu-olacak-p395102",
-"VAR",
-"1 Ocak 2027 tarihinden itibaren tüm taşınmaz satışlarında zorunlu"
-],
-[
-"almanya-anayasa-iltica",
-"https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
-"VAR",
-"Grundrecht der beiden Frauen auf effektiven Rechtsschutz verletzt"
-],
-[
-"almanya-anayasa-iltica",
-"https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
-"VAR",
-"konnten beide Frauen im November 2026 nach Deutschland einreisen"
-],
-[
-"almanya-anayasa-iltica",
-"https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-zweier-asylsuchender-frauen-aus-somalia-statt-100.html",
-"VAR",
-"Verfassungsbeschwerden von zwei Frauen aus Somalia stattgegeben"
-],
-[
-"almanya-merz-yilbasi",
-"https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
-"VAR",
-"Lassen wir nicht zu, dass die Spaltung unser Land prägt"
-],
-[
-"almanya-merz-yilbasi",
-"https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
-"VAR",
-"Reformen bei Gesundheit, Pflege und Rente"
-],
-[
-"almanya-merz-yilbasi",
-"https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
-"VAR",
-"27 Millionen Menschen engagierten sich ehrenamtlich"
-],
-[
-"almanya-merz-yilbasi",
-"https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-"VAR",
-"Mit Selbstbewusstsein auch die Erfolge sehen"
-],
-[
-"almanya-eauto-2026",
-"https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-100.html",
-"VAR",
-"über 800.000 gewesen und damit so viele wie noch nie"
-],
-[
-"almanya-eauto-2026",
-"https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-100.html",
-"VAR",
-"Insgesamt seien 2026 gut drei Millionen Autos zugelassen"
-],
-[
-"almanya-dwd-2026",
-"https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
-"VAR",
-"Mit durchschnittlich etwa 10,4 Grad war 2026 etwa 2,2 Grad wärmer"
-],
-[
-"almanya-dwd-2026",
-"https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
-"VAR",
-"Am 27. Juni wurden in Möckern-Drewitz"
-],
-[
-"almanya-dwd-2026",
-"https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
-"VAR",
-"41,8 Grad gemessen"
-],
-[
-"almanya-dwd-2026",
-"https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
-"VAR",
-"insgesamt 16.300 Menschen"
-],
-[
-"almanya-dwd-2026",
-"https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
-"VAR",
-"mindestens 20 Tornados registriert"
+"almanya-ev-rekor",
+"https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=3667f9ca395c2c96",
+"ACILAMADI",
+"HTTP Error 401: "
 ],
 [
-"almanya-dwd-2026",
-"https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
+"aachen-havai-fisek",
+"https://www.geilenkirchen.de/aktuelles/details/Feuerwerksverbotszonen-zum-Jahreswechsel-eingerichtet-2723o/",
 "VAR",
-"683 Liter pro Quadratmeter"
+"vom 31. Dezember 2026, 0 Uhr, bis zum 1. Januar 2027, 24 Uhr"
 ],
 [
-"almanya-dwd-2026",
-"https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
+"aachen-havai-fisek",
+"https://www.geilenkirchen.de/aktuelles/details/Feuerwerksverbotszonen-zum-Jahreswechsel-eingerichtet-2723o/",
 "VAR",
-"2.009 Sonnenstunden"
+"einen Durchmesser von 400 Metern"
 ],
 [
-"almanya-boeller-razzien",
-"https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
+"aachen-havai-fisek",
+"https://www.geilenkirchen.de/aktuelles/details/Feuerwerksverbotszonen-zum-Jahreswechsel-eingerichtet-2723o/",
 "VAR",
-"Abtransport von fünf Tonnen Pyrotechnik"
+"Bußgeld von bis zu 1.000 Euro geahndet werden"
 ],
 [
-"almanya-boeller-razzien",
-"https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
+"aachen-geilenkirchen-yangin",
+"https://www.antenneac.de/artikel/gemeinsame-pressemitteilung-von-staatsanwaltschaft-aachen-2844288",
 "VAR",
-"mehr als 81.000 teils illegale Böller"
+"In der Nacht zum 31.12.26 ist es in Geilenkirchen gegen 01:15 Uhr"
 ],
 [
-"almanya-boeller-razzien",
-"https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
+"aachen-geilenkirchen-yangin",
+"https://www.antenneac.de/artikel/gemeinsame-pressemitteilung-von-staatsanwaltschaft-aachen-2844288",
 "VAR",
-"2.600 Feuerwerkskörper"
+"zwei Bränden an Gebäuden in der Straße \"Am Forsthaus\""
 ],
 [
-"almanya-boeller-razzien",
-"https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
+"aachen-geilenkirchen-yangin",
+"https://www.antenneac.de/artikel/gemeinsame-pressemitteilung-von-staatsanwaltschaft-aachen-2844288",
 "VAR",
-"Im Jahr 2023 waren es laut Zoll-Jahresbericht bundesweit 537 Kilo"
+"zwei Personen verletzt"
 ],
 [
-"aachen-dwd",
-"https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=St%C3%A4dteRegion%20Aachen",
+"aachen-geilenkirchen-yangin",
+"https://www.antenneac.de/artikel/gemeinsame-pressemitteilung-von-staatsanwaltschaft-aachen-2844288",
 "VAR",
-"WINDBÖEN"
+"eine Mordkommission eingerichtet"
 ],
 [
-"kariyer-rwth-donem",
+"kariyer-rwth-tarihler",
 "https://www.rwth-aachen.de/cms/root/studium/im-studium/~egv/semestertermine/",
 "VAR",
 "11.01. bis 01.03.2027"
 ],
 [
-"kariyer-rwth-donem",
+"kariyer-rwth-tarihler",
 "https://www.rwth-aachen.de/cms/root/studium/im-studium/~egv/semestertermine/",
 "VAR",
-"23.12.2026 bis 05.01.2027"
+"Weihnachtsferien 23.12.2026 bis 05.01.2027"
 ],
 [
-"kariyer-yok-portal",
-"https://www.aa.com.tr/tr/gundem/yok-yuksekogretim-veri-portalini-kullanima-acti/4175995",
+"kariyer-rwth-tarihler",
+"https://www.rwth-aachen.de/cms/root/studium/im-studium/~egv/semestertermine/",
 "VAR",
-"6,8 milyon öğrenci, 18,4 milyon mezun ve yaklaşık 192 bin akademisyene"
+"12. Oktober 2026 bis 5. Februar 2027"
 ],
 [
-"kariyer-yok-portal",
-"https://www.aa.com.tr/tr/gundem/yok-yuksekogretim-veri-portalini-kullanima-acti/4175995",
+"kariyer-rwth-tarihler",
+"https://www.rwth-aachen.de/cms/root/studium/im-studium/~egv/semestertermine/",
 "VAR",
-"herhangi bir giriş işlemi gerekmeksizin kamuoyuna açık"
+"5. April bis 16. Juli 2027"
 ],
 [
-"turkiye-ahmet-ozer",
-"https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
+"turkiye-butce-2027",
+"https://www.bloomberght.com/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazete-de-3799320",
 "VAR",
-"Ya yargılama öncelikle sonuçlanmalı ya da Sayın Özer görevine hemen dönmelidir"
+"1 Ocak 2027'de yürürlüğe girmek üzere Resmi Gazete'nin mükerrer sayısında yayımlandı"
 ],
 [
-"turkiye-ahmet-ozer",
-"https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
+"turkiye-butce-2027",
+"https://www.bloomberght.com/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazete-de-3799320",
 "VAR",
-"10 Aralık 2026 tarihinde yeniden oturmuştu"
+"27 trilyon 63 milyar 965 milyon 309 bin lira"
 ],
 [
-"turkiye-ahmet-ozer",
-"https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
+"turkiye-butce-2027",
+"https://www.bloomberght.com/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazete-de-3799320",
 "VAR",
-"iki ay daha uzattı"
+"23 trilyon 182 milyar 878 milyon 626 bin lira"
 ],
 [
-"turkiye-ahmet-ozer",
-"https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262",
+"turkiye-yurtdisi-harci",
+"https://www.ntv.com.tr/turkiye/yurt-disina-cikis-harcina-zam-1590-tl-oldu-1758178",
 "VAR",
-"görevden uzaklaştırılma süresini 2 ay daha uzattı"
+"2026 yılında 1.250 lira olarak uygulanan yurt dışına çıkış harcı"
 ],
 [
-"turkiye-ahmet-ozer",
-"https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262",
+"turkiye-yurtdisi-harci",
+"https://www.ntv.com.tr/turkiye/yurt-disina-cikis-harcina-zam-1590-tl-oldu-1758178",
 "VAR",
-"Ya yargılama öncelikle sonuçlanmalı"
+"1 Ocak 2027 itibarıyla 340 lira artarak 1.590 liraya yükselecek"
 ],
 [
-"turkiye-aclik-siniri",
-"https://www.turkishminute.com/2026/12/30/turkeys-hunger-line-nears-40000-lira-as-new-minimum-wage-falls-short-before-taking-effect/",
+"turkiye-yurtdisi-harci",
+"https://www.ntv.com.tr/turkiye/yurt-disina-cikis-harcina-zam-1590-tl-oldu-1758178",
 "VAR",
-"rose to 39,801 lira"
+"artış yüzde 27,2 olacak"
 ],
 [
-"turkiye-aclik-siniri",
-"https://www.turkishminute.com/2026/12/30/turkeys-hunger-line-nears-40000-lira-as-new-minimum-wage-falls-short-before-taking-effect/",
+"turkiye-yurtdisi-harci",
+"https://www.ntv.com.tr/turkiye/yurt-disina-cikis-harcina-zam-1590-tl-oldu-1758178",
 "VAR",
-"129,646 lira ($2,508) in December"
+"10 Ocak 2027 sonuna kadar yurt dışına çıkan vatandaşlardan harç farkı alınmayacak"
 ],
 [
-"turkiye-aclik-siniri",
-"https://www.turkishminute.com/2026/12/30/turkeys-hunger-line-nears-40000-lira-as-new-minimum-wage-falls-short-before-taking-effect/",
+"turkiye-akaryakit-otv",
+"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
 "VAR",
-"51,400 lira ($994) in December"
+"2027 yılının ilk altı ayında otomatik özel tüketim vergisi"
 ],
 [
-"turkiye-aclik-siniri",
-"https://www.turkishminute.com/2026/12/30/turkeys-hunger-line-nears-40000-lira-as-new-minimum-wage-falls-short-before-taking-effect/",
+"turkiye-akaryakit-otv",
+"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
 "VAR",
-"net monthly minimum wage by 30 percent to 36,521 lira"
+"Karar, 4 Ocak 2027 tarihinde yürürlüğe girecek"
 ],
 [
-"turkiye-saglik-randevu",
-"https://www.ntv.com.tr/turkiye/saglik-bakanligi-2026-yili-verilerini-acikladi-bekleyen-randevu-sayisi-yuzde-90-azaldi-1758013",
+"turkiye-akaryakit-otv",
+"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
 "VAR",
-"MHRS üzerinden 458 milyon randevu verildiğini açıkladı"
+"sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40"
 ],
 [
-"turkiye-saglik-randevu",
-"https://www.ntv.com.tr/turkiye/saglik-bakanligi-2026-yili-verilerini-acikladi-bekleyen-randevu-sayisi-yuzde-90-azaldi-1758013",
+"turkiye-akaryakit-otv",
+"https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
 "VAR",
-"yüzde 90 azalarak 390 bine geriledi"
+"maktu vergi tutarı ise 28,05 TL olarak belirlendi"
 ],
 [
-"turkiye-saglik-randevu",
-"https://www.ntv.com.tr/turkiye/saglik-bakanligi-2026-yili-verilerini-acikladi-bekleyen-randevu-sayisi-yuzde-90-azaldi-1758013",
+"turkiye-aym-sukran",
+"https://www.diken.com.tr/aymnin-yeni-uyesi-sukran-dogan/",
 "VAR",
-"34 yeni hastane hizmete açıldı"
+"Anayasa Mahkemesi (AYM) üyeliğine Danıştay Üyesi Şükran Doğan seçildi"
 ],
 [
-"avrupa-yunanistan-sosyalmedya",
-"https://thenextweb.com/news/greece-social-media-ban-under-15-starts-1-january",
+"turkiye-aym-sukran",
+"https://www.diken.com.tr/aymnin-yeni-uyesi-sukran-dogan/",
 "VAR",
-"children under 15 in Greece will no longer be allowed"
+"51 oy alan adaydan sonra 24 oyla ikinci olmuştu"
 ],
 [
-"avrupa-yunanistan-sosyalmedya",
-"https://thenextweb.com/news/greece-social-media-ban-under-15-starts-1-january",
+"turkiye-aym-sukran",
+"https://www.memurlar.net/haber/1188979/sukran-dogan-anayasa-mahkemesi-uyeligine-secildi.html",
 "VAR",
-"Everyone born in 2012 gets access on Friday"
+"12 yıl aradan sonra görev alacak ilk kadın üye"
 ],
 [
-"avrupa-yunanistan-sosyalmedya",
-"https://thenextweb.com/news/greece-social-media-ban-under-15-starts-1-january",
+"turkiye-aym-sukran",
+"https://www.memurlar.net/haber/1188979/sukran-dogan-anayasa-mahkemesi-uyeligine-secildi.html",
 "VAR",
-"Children born in 2013 must wait until 1 January 2028"
+"Abdullah Aygün 51, Şükran Doğan 24, Gülay Ölmez ise 12 oy aldı"
 ],
 [
-"avrupa-yunanistan-sosyalmedya",
-"https://thenextweb.com/news/greece-social-media-ban-under-15-starts-1-january",
+"turkiye-aym-sukran",
+"https://www.memurlar.net/haber/1188979/sukran-dogan-anayasa-mahkemesi-uyeligine-secildi.html",
 "VAR",
-"fines of up to 6% of their global annual sales"
+"31 Aralık tarihli Resmi Gazete'de yayımlandı"
 ],
 [
-"avrupa-yunanistan-sosyalmedya",
-"https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html",
+"turkiye-tcmb-rezerv",
+"https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1464-milyar-dolar-oldu-968655.html",
 "VAR",
-"1 Ocak 2027'de yürürlüğe girecek"
+"3 milyar 182 milyon dolar artarak 146 milyar 442 milyon dolar"
 ],
 [
-"avrupa-yunanistan-sosyalmedya",
-"https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html",
+"turkiye-tcmb-rezerv",
+"https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1464-milyar-dolar-oldu-968655.html",
 "VAR",
-"şubat sonuna kadar tamamlanması hedefleniyor"
+"60 milyar 384 milyon dolara çıktı"
 ],
 [
-"avrupa-siber-saldiri",
-"https://thenextweb.com/news/france-cyberattacks-online-services-shutdowns-lecornu",
+"turkiye-tcmb-rezerv",
+"https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1464-milyar-dolar-oldu-968655.html",
 "VAR",
-"449 cybersecurity incidents in France so far in December, up from 184"
+"86 milyar 58 milyon dolara indi"
 ],
 [
-"avrupa-siber-saldiri",
-"https://thenextweb.com/news/france-cyberattacks-online-services-shutdowns-lecornu",
+"turkiye-tcmb-rezerv",
+"https://www.forbes.com.tr/para-yatirim/merkez-bankasi-rezervleri-146-4-milyar-dolara-yukseldi",
 "VAR",
-"€130M for tools that spot attacks and fix flaws"
+"30 Ocak haftasında 218 milyar 158 milyon dolarla"
 ],
 [
-"avrupa-siber-saldiri",
-"https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html",
+"turkiye-tcmb-rezerv",
+"https://www.forbes.com.tr/para-yatirim/merkez-bankasi-rezervleri-146-4-milyar-dolara-yukseldi",
 "VAR",
-"digitale Hamburger Hanseatic Bank eigenen Angaben zufolge Ziel eines Cyberangriffs"
+"27 Kasım haftasında 136 milyar 657 milyon dolara kadar geriledikten"
 ],
 [
-"avrupa-siber-saldiri",
-"https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html",
+"turkiye-tcmb-rezerv",
+"https://www.forbes.com.tr/para-yatirim/merkez-bankasi-rezervleri-146-4-milyar-dolara-yukseldi",
 "VAR",
-"Degroof Petercam und dem niederländischen Institut NIBC"
+"140 milyar 249 milyon dolara"
+],
+[
+"turkiye-tcmb-rezerv",
+"https://www.forbes.com.tr/para-yatirim/merkez-bankasi-rezervleri-146-4-milyar-dolara-yukseldi",
+"VAR",
+"144 milyar 301 milyon dolara"
+],
+[
+"turkiye-tcmb-rezerv",
+"https://www.forbes.com.tr/para-yatirim/merkez-bankasi-rezervleri-146-4-milyar-dolara-yukseldi",
+"VAR",
+"143 milyar 260 milyon dolar seviyesinden"
+],
+[
+"turkiye-tcmb-rezerv",
+"",
+"SAYI",
+"1367"
+],
+[
+"turkiye-tcmb-rezerv",
+"",
+"SAYI",
+"1402"
+],
+[
+"turkiye-tcmb-rezerv",
+"",
+"SAYI",
+"1433"
+],
+[
+"turkiye-tcmb-rezerv",
+"",
+"SAYI",
+"1443"
+],
+[
+"turkiye-tcmb-rezerv",
+"",
+"SAYI",
+"2182"
+],
+[
+"turkiye-elektrik-tavan",
+"https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+"VAR",
+"4 bin 500 TL/MWh olan azami fiyat limiti yüzde 66,7 artışla 7 bin 500"
+],
+[
+"turkiye-elektrik-tavan",
+"https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+"VAR",
+"yüzde 33,3 artışla 6 bin TL/MWh'e yükseltildi"
+],
+[
+"turkiye-elektrik-tavan",
+"https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+"VAR",
+"1 Ocak 2027'den itibaren Kurul tarafından yeni bir karar alınıncaya"
+],
+[
+"turkiye-elektrik-tavan",
+"https://www.enerjigunlugu.net/elektrik-piyasasinda-yeni-fiyat-limiti-71228h.htm",
+"VAR",
+"evlerin elektrik faturasında uygulanan tarifeye ilişkin yeni bir rakam içermiyor"
+],
+[
+"turkiye-sok-cihazi",
+"https://www.bloomberght.com/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-3799316",
+"VAR",
+"100 ve üzeri çalışanı bulunan iş yerlerinde taşınabilir otomatik şok cihazı"
+],
+[
+"turkiye-sok-cihazi",
+"https://www.bloomberght.com/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-3799316",
+"VAR",
+"500 ve üzeri çalışanı olan işyerlerinde 1 Ocak'ta, 200-499 çalışanı olanlarda 1 Ocak 2028'de"
+],
+[
+"turkiye-sok-cihazi",
+"https://www.bloomberght.com/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-3799316",
+"VAR",
+"100-199 çalışanı olanlarda ise 1 Ocak 2029'da başlayacak"
+],
+[
+"turkiye-sok-cihazi",
+"https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html",
+"VAR",
+"her yıl yangın tatbikatı yapılması zorunlu hale getirilirken"
+],
+[
+"avrupa-yunanistan-sosyal-medya",
+"https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+"VAR",
+"Children under 15 in Greece will no longer be able to hold social media accounts"
+],
+[
+"avrupa-yunanistan-sosyal-medya",
+"https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+"VAR",
+"fines of up to 6% of a company's global revenue"
+],
+[
+"avrupa-yunanistan-sosyal-medya",
+"https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+"VAR",
+"app called Kids Wallet can be used for age verification"
+],
+[
+"avrupa-yunanistan-sosyal-medya",
+"https://www.tovima.com/society/greeces-social-media-ban-for-children-begins-january-1/",
+"VAR",
+"deactivate accounts belonging to users under 15 by the end of February"
+],
+[
+"avrupa-yunanistan-sosyal-medya",
+"https://www.tovima.com/society/greeces-social-media-ban-for-children-begins-january-1/",
+"VAR",
+"reduced the proportion of children holding accounts on restricted platforms from 49.3% to 42.3%"
+],
+[
+"avrupa-macaristan-roma",
+"https://gulfnews.com/world/europe/hungary-9-year-old-roma-girl-shot-dead-in-suspected-racist-attack-1.500801745",
+"VAR",
+"56-year-old man suspected of posting racist threats on social media"
+],
+[
+"avrupa-macaristan-roma",
+"https://gulfnews.com/world/europe/hungary-9-year-old-roma-girl-shot-dead-in-suspected-racist-attack-1.500801745",
+"VAR",
+"shot and killed a 9-year-old Roma girl in southwestern Hungary"
+],
+[
+"avrupa-macaristan-roma",
+"https://gulfnews.com/world/europe/hungary-9-year-old-roma-girl-shot-dead-in-suspected-racist-attack-1.500801745",
+"VAR",
+"village of Zalaszentbalázs around 6:30 p.m. local time"
+],
+[
+"avrupa-macaristan-roma",
+"",
+"SAYI",
+"1830"
+],
+[
+"avrupa-sirbistan-fabrika",
+"https://www.kvue.com/article/syndication/associatedpress/death-toll-from-serbias-factory-blasts-climbs-to-21/616-f2fe3d1c-1597-49ad-a5bc-fc2f6f6d8389",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"dunya-fed-tutanak",
+"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+"YOK",
+"quarter-point policy rate increase to a 4-4.25% range"
 ],
 [
 "dunya-fed-tutanak",
 "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
 "VAR",
-"3.4% annual rate as of November"
+"rising at a 3.4% annual rate as of November"
 ],
 [
 "dunya-fed-tutanak",
@@ -784,843 +952,669 @@
 ],
 [
 "dunya-fed-tutanak",
-"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+"https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
 "VAR",
-"Most participants assessed that progress on lowering inflation"
+"December 8–9, 2026"
 ],
 [
 "dunya-fed-tutanak",
-"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+"https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
 "VAR",
-"excluding volatile food and energy prices"
+"further increases in the target range for the federal funds rate"
 ],
 [
-"dunya-fed-tutanak",
-"https://modernaction.io/briefing/fed-officials-said-progress-on-taming-inflation-had-stalled-5dc0c063",
+"dunya-unifil-sona-erdi",
+"https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-unifil-peacekeepers-as-missions-mandate-ends/",
 "VAR",
-"unanimously raised the rate a quarter point to 4.00-4.25%"
+"concluded its nearly 50-year mandate on Thursday after beginning operations in 1978"
 ],
 [
-"dunya-fed-tutanak",
-"https://modernaction.io/briefing/fed-officials-said-progress-on-taming-inflation-had-stalled-5dc0c063",
+"dunya-unifil-sona-erdi",
+"https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-unifil-peacekeepers-as-missions-mandate-ends/",
 "VAR",
-"almost all officials expect further rate increases next year"
+"UN Security Council given until 31st March to determine future arrangements"
 ],
 [
-"dunya-lubnan-unifil",
-"https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+"dunya-unifil-sona-erdi",
+"https://www.kiprinform.com/en/news/unifil-mandate-in-southern-lebanon-expires-after-48-years-as-12-month-withdrawal-begins/",
 "VAR",
-"UNIFIL was established in March 1978"
+"mandate lapse on Thursday, 31 December 2026, after 48 years"
 ],
 [
-"dunya-lubnan-unifil",
-"https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+"dunya-unifil-sona-erdi",
+"https://www.kiprinform.com/en/news/unifil-mandate-in-southern-lebanon-expires-after-48-years-as-12-month-withdrawal-begins/",
 "VAR",
-"currently has about 7,500 personnel"
+"about 7,500 troops from 45 countries"
 ],
 [
-"dunya-lubnan-unifil",
-"https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+"dunya-unifil-sona-erdi",
+"https://www.kiprinform.com/en/news/unifil-mandate-in-southern-lebanon-expires-after-48-years-as-12-month-withdrawal-begins/",
 "VAR",
-"decide on future international support for Lebanon by March 31, 2027"
+"withdrawal should be completed, and liquidation begun, by 31 December 2027"
 ],
 [
-"dunya-lubnan-unifil",
-"https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
 "VAR",
-"disrupted operations at the capital's international airport"
+"At least 4,400 refugees and migrants were reported dead or missing"
 ],
 [
-"dunya-lubnan-unifil",
-"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatti/4175750",
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
 "VAR",
-"Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme"
+"Central Mediterranean remained the deadliest known sea route worldwide, with 1,133"
 ],
 [
-"dunya-abd-unesco",
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
+"VAR",
+"Eastern Mediterranean rose by 87 per cent to 625"
+],
+[
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
+"VAR",
+"Western Mediterranean recorded 475 deaths and disappearances"
+],
+[
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
+"VAR",
+"South and Southeast Asia, 820 people"
+],
+[
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
+"VAR",
+"Western Africa Atlantic route, 893 people"
+],
+[
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
+"VAR",
+"Eastern Route to Yemen, 461 people"
+],
+[
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
+"VAR",
+"32 per cent decreased compared to the same period in 2025"
+],
+[
+"dunya-deniz-goc-2026",
+"https://news.un.org/en/story/2026/12/1169092",
+"VAR",
+"78,500 migrants and refugees arrived"
+],
+[
+"dunya-unesco-cikis",
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
 "VAR",
-"outstanding balance of $757.1m"
+"leaving the agency it helped establish eight decades ago with an outstanding balance of $757.1m"
 ],
 [
-"dunya-abd-unesco",
+"dunya-unesco-cikis",
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
 "VAR",
-"marks the third time Washington has abandoned"
+"marks the third time Washington has abandoned the Paris-based organisation"
 ],
 [
-"dunya-abd-unesco",
+"dunya-unesco-cikis",
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
 "VAR",
-"8 percent of UNESCO's overall budget"
+"American contributions accounted for just 8 percent of UNESCO's overall budget"
 ],
 [
-"dunya-abd-unesco",
-"https://www.watson.ch/international/usa/485398964-usa-verlassen-die-unesco-zum-dritten-mal",
+"dunya-unesco-cikis",
+"https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
 "VAR",
-"Die Tür für eine Rückkehr der Vereinigten Staaten bleibt offen"
+"brought the US back into the organisation"
 ],
 [
-"dunya-abd-unesco",
-"https://www.watson.ch/international/usa/485398964-usa-verlassen-die-unesco-zum-dritten-mal",
+"dunya-somali-transfer",
+"https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
 "VAR",
-"Auch Nicaragua verlässt zum Jahreswechsel die Unesco"
+"announced he'll ban remittances from Somali immigrants to their home country"
 ],
 [
-"dunya-kongo-ebola",
-"https://news.un.org/feed/view/en/story/2026/12/1169090",
+"dunya-somali-transfer",
+"https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
 "VAR",
-"More than 14,000 confirmed Ebola cases and 7,184 deaths"
+"deport more than 4,000 Somali refugees, an action temporarily halted by a judge"
 ],
 [
-"dunya-kongo-ebola",
-"https://news.un.org/feed/view/en/story/2026/12/1169090",
-"VAR",
-"297 frontline health workers have also been infected"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"Anthropic Claude Opus 5.6 Max, Default Fallback 65 $11.54"
 ],
 [
-"dunya-kongo-ebola",
-"https://news.un.org/feed/view/en/story/2026/12/1169090",
-"VAR",
-"reached the required 42-day threshold to be declared Ebola-free"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"Anthropic Claude Fable 5.2 Max, Default Fallback 62 $32.67"
 ],
 [
-"dunya-kongo-ebola",
-"https://news.un.org/feed/view/en/story/2026/12/1169090",
-"VAR",
-"22 rapid response teams have been deployed"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"OpenAI GPT-6.3 Astra Max 61 $9.33"
 ],
 [
-"dunya-nijer-mahamid",
-"https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-"VAR",
-"About 27,000 displaced Mahamids have crossed"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"Google Gemini 4 Neon Xhigh 59 $10.79"
 ],
 [
-"dunya-nijer-mahamid",
-"https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-"VAR",
-"Another 10,000 have fled to Chad"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"OpenAI GPT-6.2 Sol Max 54 $1.14"
 ],
 [
-"dunya-nijer-mahamid",
-"https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-"VAR",
-"ahead of a 31 December deadline"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"Meta Muse Ember 1.1 Max 37 $0.0932"
 ],
 [
-"dunya-woolworths-hack",
-"https://www.trthaber.com/haber/turkiye/supermarkete-siber-saldirinin-maliyeti-647-milyon-dolari-968530.html",
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
 "VAR",
-"1 milyar Avustralya doları (647 milyon ABD doları) zarar"
+"DeepSeek V4.1 Flash 1214 Max"
 ],
 [
-"dunya-woolworths-hack",
-"https://www.trthaber.com/haber/turkiye/supermarkete-siber-saldirinin-maliyeti-647-milyon-dolari-968530.html",
-"VAR",
-"14 milyon müşterinin bilgilerini içeren bir veri tabanının"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"Anthropic Claude Sonnet 5.6 Max, Default Fallback 59 $7.96"
 ],
 [
-"dunya-woolworths-hack",
-"https://www.trthaber.com/haber/turkiye/supermarkete-siber-saldirinin-maliyeti-647-milyon-dolari-968530.html",
-"VAR",
-"ocak ayı sonuna kadar yeniden devreye alınmasını"
+"ai-benchmark-lider",
+"https://artificialanalysis.ai/leaderboards/models",
+"YOK",
+"Google Gemini Helium Xhigh 55 $3.78"
 ],
 [
-"dunya-bakir-vergi",
-"https://www.evrensel.net/haber/6016308/trump-tan-bakir-ithalatina-kademeli-vergi-oran-yuzde-30-a-yukselecek",
+"ai-anthropic-dava",
+"https://insight.tmcnet.com/insight/anthropic-faces-privacy-lawsuit-over-claude-desktop-checks-7eb79d",
 "VAR",
-"1 Ocak 2027'den itibaren yüzde 15, 1 Ocak 2028'den itibaren ise yüzde 30"
+"Boswell et al. v. Anthropic, PBC, case No. 3:26-cv-17205"
 ],
 [
-"dunya-bakir-vergi",
-"https://www.evrensel.net/haber/6016308/trump-tan-bakir-ithalatina-kademeli-vergi-oran-yuzde-30-a-yukselecek",
+"ai-anthropic-dava",
+"https://insight.tmcnet.com/insight/anthropic-faces-privacy-lawsuit-over-claude-desktop-checks-7eb79d",
 "VAR",
-"232. Bölümü uyarınca ABD'ye rafine bakır ithalatının"
+"proposed class action, filed December 30, 2026"
 ],
 [
-"dunya-snap-uzlasma",
-"https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits",
+"ai-anthropic-dava",
+"https://insight.tmcnet.com/insight/anthropic-faces-privacy-lawsuit-over-claude-desktop-checks-7eb79d",
 "VAR",
-"33 US states, four territories and Washington, DC"
+"December 15 through December 27, 2026, reaching fewer than 10%"
 ],
 [
-"dunya-snap-uzlasma",
-"https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits",
+"ai-anthropic-dava",
+"https://insight.tmcnet.com/insight/anthropic-faces-privacy-lawsuit-over-claude-desktop-checks-7eb79d",
 "VAR",
-"initial $350m that could balloon to $500m"
+"disabled the test and is deleting the information it collected"
 ],
 [
-"dunya-snap-uzlasma",
-"https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits",
+"ai-spacex-claude",
+"https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
 "VAR",
-"retaining chats for at least seven days by default"
+"secretly used Anthropic's Claude models to train their own chatbot, Grok"
 ],
 [
-"dunya-snap-uzlasma",
-"https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084",
+"ai-spacex-claude",
+"https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
 "VAR",
-"ülkedeki 39 başsavcıyla"
+"One project set out to collect a million examples"
 ],
 [
-"dunya-snap-uzlasma",
-"https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html",
+"ai-spacex-claude",
+"https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
 "VAR",
-"38 başsavcının katıldığı soruşturmanın ardından"
+"It stopped at 100,000"
 ],
 [
-"dunya-snap-uzlasma",
-"https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html",
+"ai-spacex-claude",
+"https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
 "VAR",
-"Ödemeler sekiz yıla yayılacak"
+"they did not cut us off, I cut them off"
 ],
 [
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"ai-spacex-claude",
+"https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
 "VAR",
-"15 per cent duty on refined copper from January 1"
+"reach about $3bn a month"
 ],
 [
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
 "VAR",
-"rising to 30 per cent a year later"
+"maintain pixel-level precision across more than 100 successive edits"
 ],
 [
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
 "VAR",
-"rose as much as 8.1 per cent to $12,974.50 a tonne"
+"accepts up to 10 reference images per request"
 ],
 [
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
 "VAR",
-"banning Chinese cars from the US until at least 2042"
+"pay $0.012 per 1K image and $0.024 per 2K image"
 ],
 [
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
 "VAR",
-"25 per cent or more until the end of 2029"
-],
-[
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
-"VAR",
-"falling to 20 per cent after that"
-],
-[
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
-"VAR",
-"heavy-duty trucks and buses are extended to 2032"
-],
-[
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
-"VAR",
-"Mercedes-Benz, in which China's state-owned BAIC Group"
-],
-[
-"dunya-trump-bakir-oto",
-"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
-"VAR",
-"falls below the threshold"
-],
-[
-"dunya-trump-bakir-oto",
-"https://www.zaobao.com.sg/en/news/world/trump-announces-tariffs-refined-copper-bans-chinese-cars-until-2042",
-"VAR",
-"15% starting on 1 January 2027, and of 30%"
-],
-[
-"dunya-trump-bakir-oto",
-"https://www.zaobao.com.sg/en/news/world/trump-announces-tariffs-refined-copper-bans-chinese-cars-until-2042",
-"VAR",
-"starting on 1 January 2028"
-],
-[
-"dunya-trump-bakir-oto",
-"https://www.zaobao.com.sg/en/news/world/trump-announces-tariffs-refined-copper-bans-chinese-cars-until-2042",
-"VAR",
-"barring Chinese cars from the US market until at least 2042"
-],
-[
-"ai-benchmark-aralik",
-"https://artificialanalysis.ai/models/claude-opus-5-6",
-"VAR",
-"Claude Opus 5.6 (Max, Default Fallback) scores 65"
-],
-[
-"ai-benchmark-aralik",
-"https://artificialanalysis.ai/models/claude-opus-5-6",
-"VAR",
-"it costs $11.54 per task"
-],
-[
-"ai-benchmark-aralik",
-"https://artificialanalysis.ai/models/claude-sonnet-5-6",
-"VAR",
-"Claude Sonnet 5.6 (Max, Default Fallback) scores 59"
-],
-[
-"ai-benchmark-aralik",
-"https://artificialanalysis.ai/models/claude-sonnet-5-6",
-"VAR",
-"it costs $7.96 per task"
-],
-[
-"ai-benchmark-aralik",
-"https://artificialanalysis.ai/models/gemini-4-hydrogen",
-"VAR",
-"Gemini 4 Hydrogen (Xhigh) scores 51"
-],
-[
-"ai-benchmark-aralik",
-"https://artificialanalysis.ai/models/gemini-4-hydrogen",
-"VAR",
-"it costs $3.72 per task"
-],
-[
-"ai-anthropic-saldiri",
-"https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
-"VAR",
-"Anthropic spotted the attempts and stopped them"
-],
-[
-"ai-anthropic-saldiri",
-"https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
-"VAR",
-"did not affect Anthropic's source code, its models"
-],
-[
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"spent more than a year comparing Grok's answers"
-],
-[
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"pay SpaceX $3 billion a month for computing power"
-],
-[
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"team training Grok was locked out for good"
-],
-[
-"ai-spacex-anthropic",
-"https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
-"VAR",
-"Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması"
-],
-[
-"ai-spacex-anthropic",
-"https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
-"VAR",
-"erişimi kesen tarafın Anthropic değil, kendisi olduğunu"
-],
-[
-"ai-bytedance-seedworld",
-"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-"VAR",
-"SeedWorld 1.0 Preview is initially available to corporate partners"
-],
-[
-"ai-bytedance-seedworld",
-"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-"VAR",
-"static scenes into a 4D world"
-],
-[
-"ai-nejm-peer-review",
-"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-"VAR",
-"cut the minimum number of outside reviews from two to one"
-],
-[
-"ai-nejm-peer-review",
-"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-"VAR",
-"only licensed enterprise AI tools"
-],
-[
-"ai-guneykore-cagri",
-"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-"VAR",
-"1.17 million weekly users, 50 times as many"
-],
-[
-"ai-guneykore-cagri",
-"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-"VAR",
-"decide for themselves when to hang up on an AI agent"
-],
-[
-"ai-meta-wang",
-"https://www.trthaber.com/haber/dunya/metanin-yapay-zeka-sefi-insanlara-aptal-dedigi-icin-ozur-diledi-968533.html",
-"VAR",
-"Scale AI'ın yüzde 49'luk hissesini 14,3 milyar dolar"
-],
-[
-"ai-meta-wang",
-"https://www.trthaber.com/haber/dunya/metanin-yapay-zeka-sefi-insanlara-aptal-dedigi-icin-ozur-diledi-968533.html",
-"VAR",
-"tamamen aptalca"
-],
-[
-"ai-meta-wang",
-"https://www.trthaber.com/haber/dunya/metanin-yapay-zeka-sefi-insanlara-aptal-dedigi-icin-ozur-diledi-968533.html",
-"VAR",
-"bağlamından koparıldığını"
+"up to 60 percent cheaper than with Qwen-Image-3.0"
 ],
 [
 "kullanici-yorumlari",
-"https://www.youtube.com/watch?v=1O_OzyG6AuQ",
+"https://www.youtube.com/watch?v=wcggb08BiX4",
 "VAR",
-"Anthropic is being weird again"
+"What Anthropic Just Slipped Onto Your Computer"
+],
+[
+"kullanici-yorumlari",
+"https://www.youtube.com/watch?v=yOYZ9heWHWs",
+"VAR",
+"Anthropic just got CAUGHT red handed"
 ],
 [
 "kullanici-yorumlari",
 "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
 "VAR",
-"injected 861 realistic rogue-agent attacks into its live production monitoring"
+"injected 861 realistic rogue-agent attacks into its live production monitoring pipeline"
 ],
 [
 "kullanici-yorumlari",
-"https://www.youtube.com/watch?v=y5oHwVreTn8",
+"https://www.youtube.com/watch?v=nawYK1_mJ4g",
 "VAR",
-"all my agents only got to 30% even with compromises"
+"copies of code"
 ],
 [
-"kullanici-yorumlari",
-"https://www.youtube.com/watch?v=2xO9EckDzKE",
-"VAR",
-"How to Stop an Agent From Taking Migration Shortcuts"
-],
-[
-"teknoloji-nsa-kripto",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-"VAR",
-"novel findings that pose a risk to some traditional public key cryptography"
-],
-[
-"teknoloji-nsa-kripto",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-"VAR",
-"starting March 15, 2027, Chrome will block website certificates"
-],
-[
-"teknoloji-ladybird-windows",
+"tek-ladybird-windows",
 "https://ladybird.org/posts/windows-alpha/",
 "VAR",
 "The Ladybird alpha is now available for Windows"
 ],
 [
-"teknoloji-ladybird-windows",
+"tek-ladybird-windows",
 "https://ladybird.org/posts/windows-alpha/",
 "VAR",
 "starting with version 2026.53.0"
 ],
 [
-"teknoloji-ladybird-windows",
+"tek-ladybird-windows",
 "https://ladybird.org/posts/windows-alpha/",
 "VAR",
-"we make no promises about security in the alpha"
+"draws pages with Direct3D, decodes video on the GPU"
 ],
 [
-"teknoloji-bsc-riscv",
-"https://www.hackster.io/news/sargantana-the-barcelona-supercomputing-center-s-open-source-risc-v-chip-hits-version-4-0-d334d82f61b4",
+"tek-ladybird-windows",
+"https://ladybird.org/posts/windows-alpha/",
 "VAR",
-"Sargantana is a 64-bit processor based on RISC-V"
+"make no promises about security in the alpha"
 ],
 [
-"teknoloji-bsc-riscv",
-"https://www.hackster.io/news/sargantana-the-barcelona-supercomputing-center-s-open-source-risc-v-chip-hits-version-4-0-d334d82f61b4",
+"tek-glibc-acigi",
+"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+"YOK",
+"Tracked as CVE-2026-136270 and dubbed \"glib*hit,\""
+],
+[
+"tek-glibc-acigi",
+"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
 "VAR",
-"1.26GHz frequency in the typical corner, and up to 1.69GHz"
+"allows unprivileged local attackers to gain root on default installations"
 ],
 [
-"teknoloji-bsc-riscv",
-"https://www.hackster.io/news/sargantana-the-barcelona-supercomputing-center-s-open-source-risc-v-chip-hits-version-4-0-d334d82f61b4",
+"tek-glibc-acigi",
+"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
 "VAR",
-"Solderpad Hardware License v2.1"
+"glibc released an official patch on December 8"
 ],
 [
-"teknoloji-en-yuksek-binalar",
-"https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+"tek-glibc-acigi",
+"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
 "VAR",
-"Jeddah Tower"
+"reported the issue on November 11"
 ],
 [
-"teknoloji-en-yuksek-binalar",
-"https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+"tek-snap-anlasma",
+"https://www.arageek.com/en/snap-to-pay-up-to-500-million-to-settle-us-states-teen-safety-claims-over-snapchat",
 "VAR",
-"Height: 1,000+ m / 3,281+ ft"
+"pay up to $500 million to settle claims brought by attorneys general from 38 US states"
 ],
 [
-"teknoloji-en-yuksek-binalar",
-"https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+"tek-snap-anlasma",
+"https://www.arageek.com/en/snap-to-pay-up-to-500-million-to-settle-us-states-teen-safety-claims-over-snapchat",
 "VAR",
-"Height: 725 m / 2,379 ft"
+"takes effect on 1 February 2027"
 ],
 [
-"teknoloji-en-yuksek-binalar",
-"https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+"tek-snap-anlasma",
+"https://www.arageek.com/en/snap-to-pay-up-to-500-million-to-settle-us-states-teen-safety-claims-over-snapchat",
 "VAR",
-"Height: 596.6 m / 1,957 ft"
+"roughly $350 million, including what Snap owes under a separate deal with Nevada"
 ],
 [
-"teknoloji-en-yuksek-binalar",
-"https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+"tek-snap-anlasma",
+"https://www.arageek.com/en/snap-to-pay-up-to-500-million-to-settle-us-states-teen-safety-claims-over-snapchat",
 "VAR",
-"Height: 595 m / 1,952 ft"
+"Within 18 months, Snap must also switch on, by default, automatic blurring"
 ],
 [
-"teknoloji-en-yuksek-binalar",
-"https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+"tek-cin-25mw-ruzgar",
+"https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
 "VAR",
-"Height: 544 m / 1,785 ft"
+"first 25-megawatt (MW) offshore wind turbine off the production line"
 ],
 [
-"teknoloji-en-yuksek-binalar",
-"https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+"tek-cin-25mw-ruzgar",
+"https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
 "VAR",
-"Height: 532 m / 1,745 ft"
+"adjusted between 22 MW and 25 MW"
 ],
 [
-"firsat-epic-crab",
-"https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/",
+"tek-cin-25mw-ruzgar",
+"https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
 "VAR",
-"free to keep on the Epic Games Store until 4pm GMT"
+"rolled out an 8 MW prototype in 2019"
 ],
 [
-"firsat-epic-crab",
-"https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/",
+"tek-cin-25mw-ruzgar",
+"https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
 "VAR",
-"Thursday 31 December 2026"
+"withstand Force 17 typhoons"
 ],
 [
-"firsat-epic-crab",
-"https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/",
+"tek-voyager-1",
+"https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+"ESKI",
+"2026-12-23"
+],
+[
+"tek-voyager-1",
+"https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
 "VAR",
-"100% discount on the Windows PC base game"
+"returning science data to ground controllers on Earth"
 ],
 [
-"firsat-epic-crab",
-"https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/",
+"tek-voyager-1",
+"https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
 "VAR",
-"Epic account to add it to your library"
+"stopped sending both science and engineering data on Nov. 14"
 ],
 [
-"firsat-epic-crab",
-"https://www.gamemeca.com/en/view.php?gid=1786699",
+"tek-voyager-1",
+"https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
 "VAR",
-"The title originally launched in April 2024 across PC"
+"reached NASA's Deep Space Network on Dec. 19"
 ],
 [
-"firsat-epic-crab",
-"",
-"SAYI",
-"1700"
-],
-[
-"firsat-gog-anna",
-"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
+"tek-voyager-1",
+"https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
 "VAR",
-"Anna's Quest was released in 2015"
+"about 16.1 billion miles, or 25.9 billion kilometers"
 ],
 [
-"firsat-gog-anna",
-"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
-"VAR",
-"88% rating after more than 2,000 user reviews"
+"tek-waf-2026",
+"https://www.worldarchitecturefestival.com/WAF2026/en/page/2026-winners",
+"YOK",
+"World Building of the Year Prestige University"
 ],
 [
-"firsat-gog-anna",
-"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
+"tek-waf-2026",
+"https://www.worldarchitecturefestival.com/WAF2026/en/page/2026-winners",
 "VAR",
-"run until January 2, 2027"
+"Coding Kelp: Artificial Reef and Data Archive"
 ],
 [
-"firsat-gog-anna",
-"https://ixbt.games/en/news/2026/12/30/fantasy-quest-about-adventures-in-a-world-based-on-legends-and-european-folklore-is-being-given-away-on-pc.html",
+"tek-waf-2026",
+"https://www.worldarchitecturefestival.com/WAF2026/en/page/2026-winners",
 "VAR",
-"DRM-free version of the game"
+"Smiles Premium Dental Clinic"
 ],
 [
-"kisa-satranc",
-"https://www.aa.com.tr/tr/spor/2026-dunya-yildirim-satranc-sampiyonasinda-milli-satrancci-ediz-gurel-ikinci-oldu/4176194",
+"tek-waf-2026",
+"https://www.worldarchitecturefestival.com/WAF2026/en/page/2026-winners",
 "VAR",
-"Magnus Carlsen, milli satranççı GM Ediz Gürel'i mağlup ederek şampiyon"
+"Izmir University of Economics Campus"
 ],
 [
-"kisa-satranc",
-"https://www.aa.com.tr/tr/spor/2026-dunya-yildirim-satranc-sampiyonasinda-milli-satrancci-ediz-gurel-ikinci-oldu/4176194",
+"hafta-meta-gozluk",
+"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
 "VAR",
-"18 yaşındaki milli satranççı"
+"On December 24, the ruling was handed down"
 ],
 [
-"kisa-kar-tatili",
-"https://www.evrensel.net/haber/6016310/kar-yagisi-egitimi-durdurdu-5-ilde-okullar-tatil-edildi",
+"hafta-meta-gozluk",
+"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
 "VAR",
-"Ağrı, Hakkari, Kars, Muş ve Van'da bugün eğitime ara verildi"
+"imposed a ban on the sale of Meta glasses with a camera function"
 ],
 [
-"kisa-tdk-kelime",
-"https://www.diken.com.tr/turk-dil-kurumu-yilin-kelimesi-gerceklik/",
+"hafta-meta-gozluk",
+"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
 "VAR",
-"317 bin kişilik oylamasında birinci olmuş"
+"penalty of 100,000 euros for each day it fails to comply"
 ],
 [
-"kisa-tdk-kelime",
-"https://www.diken.com.tr/turk-dil-kurumu-yilin-kelimesi-gerceklik/",
+"hafta-meta-gozluk",
+"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
 "VAR",
-"2026'nın kelimesini/kavramını 'gerçeklik' olduğunu duyurdu"
-],
-[
-"kisa-hakim-alimi",
-"https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
-"VAR",
-"800 adli yargı hakim ve savcı yardımcısı"
-],
-[
-"kisa-hakim-alimi",
-"https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
-"VAR",
-"20-21 Şubat 2027 tarihlerinde ÖSYM tarafından"
-],
-[
-"kisa-kocaeli-gocuk",
-"https://www.diken.com.tr/kocaelide-kaldirim-dorduncu-kez-coktu-bir-olu/",
-"VAR",
-"65 yaşındaki Murat Karslı kaldırıldığı hastanede"
-],
-[
-"kisa-kocaeli-gocuk",
-"https://www.diken.com.tr/kocaelide-kaldirim-dorduncu-kez-coktu-bir-olu/",
-"VAR",
-"4 Aralık'tan beri dördüncü kez çöken kaldırım"
-],
-[
-"kisa-istanbul-metro",
-"https://www.sozcu.com.tr/yilbasi-gecesi-istanbul-da-9-metro-hatti-kesintisiz-calisacak-p395068",
-"VAR",
-"9 metro hattında seferler sabaha kadar kesintisiz sürecek"
-],
-[
-"kisa-istanbul-metro",
-"https://www.trthaber.com/haber/gundem/ankara-istanbul-ve-izmirdeki-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968408.html",
-"VAR",
-"Marmaray, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul"
-],
-[
-"kisa-kering-ozur",
-"https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-"VAR",
-"milk like cows until exhaustion"
-],
-[
-"kisa-kering-ozur",
-"https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-"VAR",
-"tumbled 50% since the beginning of 2026"
-],
-[
-"kisa-kaliforniya-sosyalmedya",
-"https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-"VAR",
-"take effect on 1 January"
-],
-[
-"kisa-kaliforniya-sosyalmedya",
-"https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-"VAR",
-"Judge rejects Google, Meta and TikTok bid to block California youth social media law"
-],
-[
-"kisa-kaliforniya-sosyalmedya",
-"https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-"VAR",
-"Assembly Bill 1709"
-],
-[
-"hafta-kaan-p1",
-"https://www.aa.com.tr/tr/analiz/analiz-kaan-p1-ile-turkiye-5-nesil-savas-ucagi-vizyonuna-bir-adim-daha-yaklasti/4173234",
-"VAR",
-"P1 prototipinin 24 Aralık'taki ilk uçuşu"
-],
-[
-"hafta-kaan-p1",
-"https://www.aa.com.tr/tr/analiz/analiz-kaan-p1-ile-turkiye-5-nesil-savas-ucagi-vizyonuna-bir-adim-daha-yaklasti/4173234",
-"VAR",
-"ilk uçuş 15 dakika sürdü"
-],
-[
-"hafta-asgari-ucret",
-"https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
-"VAR",
-"aylık brüt 42 bin 966 lira"
-],
-[
-"hafta-asgari-ucret",
-"https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
-"VAR",
-"Net asgari ücret ise 36 bin 521 lira"
+"maximum of 10 million"
 ],
 [
 "hafta-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+"https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
 "VAR",
-"Radomir Saicic, backed by the student movement, secured 84.7 percent"
+"Saicic won 84.7% of the ballots on Sunday"
 ],
 [
 "hafta-sirbistan-secim",
-"https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+"https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
 "VAR",
-"boycotted Sunday's election"
+"Socialist Party leader Ivica Dacic had 8.5%"
 ],
 [
-"hafta-almanya-silah",
-"https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+"hafta-sirbistan-secim",
+"https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
 "VAR",
-"im Wert von 20,71 Milliarden Euro"
+"low turnout of just around 33%"
 ],
 [
-"hafta-almanya-silah",
-"https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+"hafta-sirbistan-secim",
+"https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
 "VAR",
-"Ukraine mit einem Exportvolumen von 6,23 Milliarden Euro"
+"following the 14 years of Vucic and his party's rule"
 ],
 [
-"hafta-singapur-megaspeed",
+"hafta-kuba-saldiri",
+"https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"hafta-megaspeed-nvidia",
+"https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+"VAR",
+"charged data centre company Megaspeed International"
+],
+[
+"hafta-megaspeed-nvidia",
 "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
 "VAR",
 "576 servers containing Nvidia chips valued at $161.8m"
 ],
 [
-"ay-bundesrat-afd",
-"https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+"hafta-megaspeed-nvidia",
+"https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
 "VAR",
-"Zwölf von 16 Ländern nahmen einen entsprechenden Antrag am Freitag an"
+"Published On 28 Dec 2026"
 ],
 [
-"ay-bundesrat-afd",
-"https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
-"VAR",
-"bis zum 1. November 2027 ein Ergebnis vorlegen"
+"hafta-kaan-p1",
+"https://envantermedya.com/en/kaan-p1-second-flight/",
+"OLU",
+"HTTP Error 404: Not Found"
 ],
 [
-"ay-istanbul-m12",
-"https://www.ntv.com.tr/turkiye/m12-umraniye-atasehir-goztepe-metrosu-acildi-iste-yeni-metro-hattinin-duraklari-1756216",
+"ay-ab-hindistan-fta",
+"https://www.india-briefing.com/news/india-eu-fta-electronics-sector-48403.html/",
 "VAR",
-"13 kilometrelik bir hatta sahip olan yeni metro"
+"India and the EU signed the FTA on 16 December 2026"
 ],
 [
-"ay-istanbul-m12",
-"https://www.ntv.com.tr/turkiye/m12-umraniye-atasehir-goztepe-metrosu-acildi-iste-yeni-metro-hattinin-duraklari-1756216",
+"ay-ab-hindistan-fta",
+"https://www.india-briefing.com/news/india-eu-fta-electronics-sector-48403.html/",
 "VAR",
-"yolculuk süresi 21 dakikaya indi"
+"conclusion of negotiations on 27 January 2026"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.india-briefing.com/news/india-eu-fta-electronics-sector-48403.html/",
+"VAR",
+"objective of provisional application around summer 2027"
 ],
 [
 "ay-starship-16",
-"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
-"VAR",
-"first full recovery of an orbital rocket in history"
+"https://www.spacex.com/launches/starship-flight-16",
+"YOK",
+"launched on Monday, December 21 from Pad 2 at Starbase, Texas"
 ],
 [
 "ay-starship-16",
-"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
-"VAR",
-"deployed 24 of SpaceX's next-gen Starlink satellites"
+"https://www.spacex.com/launches/starship-flight-16",
+"YOK",
+"marked the first time an entire orbital launch system was recovered"
 ],
 [
-"ay-abd-cin-ateskes",
-"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-"VAR",
-"extended until 10 July 2027"
+"ay-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
+"YOK",
+"deployed 24 Starlink V3 satellites"
 ],
 [
-"ay-kenya-ebola",
-"https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
-"VAR",
-"completed its 42-day countdown"
+"ay-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
+"YOK",
+"spent approximately 22 hours in space"
 ],
 [
-"ay-kenya-ebola",
-"https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
-"VAR",
-"total of nine cases were reported, including two people"
+"ay-starship-16",
+"",
+"SAYI",
+"16"
 ],
 [
-"takvim-yeniyil-kurallar",
-"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/kuenstlersozialversicherung-abgabe-steigt-auf-5-prozent-im-jahr-2027.html",
-"VAR",
-"im Jahr 2027 der Abgabesatz zur Künstlersozialversicherung 5,0 Prozent betragen"
+"ay-starship-16",
+"",
+"SAYI",
+"21"
 ],
 [
-"takvim-viyana-konser",
-"https://www.wienerphilharmoniker.at/de/neujahrskonzert/neujahrskonzert2027",
-"VAR",
-"Freitag, 1. Jänner 2027, 11.15 Uhr"
+"ay-starship-16",
+"",
+"SAYI",
+"22"
 ],
 [
-"takvim-viyana-konser",
-"https://www.wienerphilharmoniker.at/de/neujahrskonzert/neujahrskonzert2027",
-"VAR",
-"Leitung von Maestro Tugan Sokhiev"
+"ay-starship-16",
+"",
+"SAYI",
+"24"
 ],
 [
-"takvim-ateskes-3",
-"https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
+"ay-saksonya-anhalt-siegmund",
+"https://www.poppress.de/en/saxony-anhalt-premier-calls-for-end-to-political-firewall-against-afd-57768/",
 "VAR",
-"3. geçici ateşkesin 6 Ocak'ta Moskova saatiyle 00.01'de başlaması bekleniyor"
+"election as minister-president on December 8"
 ],
 [
-"takvim-spritdeckel",
-"https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+"ay-saksonya-anhalt-siegmund",
+"https://www.poppress.de/en/saxony-anhalt-premier-calls-for-end-to-political-firewall-against-afd-57768/",
 "VAR",
-"Er soll am 6. Januar erstmals greifen"
+"won 44 votes in the second round"
 ],
 [
-"takvim-spritdeckel",
-"https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+"ay-saksonya-anhalt-siegmund",
+"https://www.poppress.de/en/saxony-anhalt-premier-calls-for-end-to-political-firewall-against-afd-57768/",
 "VAR",
-"zehn bis 15 Euro im Jahr liegen"
+"holds 39 of the 83 seats"
+],
+[
+"ay-ford-koln",
+"https://www.fromtheroad.ford.com/eur/en/articles/2026/cologne-vehicle-production-announcement",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"ay-israil-eisenkot",
+"https://www.gov.uk/government/news/pm-call-with-prime-minister-eisenkot-of-israel-23-december-2026",
+"VAR",
+"spoke to Israeli Prime Minister Gadi Eisenkot today"
+],
+[
+"ay-israil-eisenkot",
+"https://www.gov.uk/government/news/pm-call-with-prime-minister-eisenkot-of-israel-23-december-2026",
+"VAR",
+"congratulate him on successfully forming a government"
+],
+[
+"takvim-perihel",
+"https://www.timeanddate.de/astronomie/perihel-aphel-sonne",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"takvim-quadrantid",
+"https://www.timeanddate.com/news/astronomy/quadrantid-meteor-shower-2027",
+"YOK",
+"peak on the night of January 3–4, 2027"
+],
+[
+"takvim-quadrantid",
+"https://www.timeanddate.com/news/astronomy/quadrantid-meteor-shower-2027",
+"VAR",
+"around 03:30 UTC on January 4"
+],
+[
+"takvim-quadrantid",
+"https://www.timeanddate.com/news/astronomy/quadrantid-meteor-shower-2027",
+"VAR",
+"up to 80 meteors per hour under ideal conditions"
 ],
 [
 "takvim-ces-2027",
-"https://www.ces.tech/press-releases/meet-the-stars-celebrity-guests-at-ces-2027",
+"https://www.ces.tech/plan-your-visit/dates-and-hours/",
 "VAR",
-"taking place January 6-9 in Las Vegas"
+"Media Day 1 at Mandalay Bay"
 ],
 [
-"takvim-kpss-son",
-"https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-saglik-bakanligi-personel-alimi-tercihleri-ne-zaman-saat-kacta-1757889",
+"takvim-ces-2027",
+"https://www.ces.tech/plan-your-visit/dates-and-hours/",
 "VAR",
-"29 bin 61 sözleşmeli personel"
+"WEDNESDAY, JAN 6 Show Floor Press Conferences"
 ],
 [
-"takvim-kpss-son",
-"https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-saglik-bakanligi-personel-alimi-tercihleri-ne-zaman-saat-kacta-1757889",
+"takvim-ces-2027",
+"https://www.ces.tech/plan-your-visit/dates-and-hours/",
 "VAR",
-"7 Ocak 2027'ye kadar tercih kılavuzunda belirtilen"
+"SATURDAY, JAN 9"
 ],
 [
-"gh-plugins",
-"https://github.com/cursor/plugins",
+"gh-nv-uefi-unlocker",
+"https://github.com/physicsdolphin/nv-uefi-unlocker",
 "VAR",
-"Cursor plugin specification and official plugins"
-],
-[
-"gh-agent-sprite-forge",
-"https://github.com/0x0funky/agent-sprite-forge",
-"VAR",
-"Agent skills that turn a request into 2D"
+"UEFI pre-driver NVIDIA GPU unlocker"
 ],
 [
 "gh-skills",
@@ -1629,34 +1623,10 @@
 "Skills for Real Engineers. Straight from my .agents"
 ],
 [
-"gh-voxcpm",
-"https://github.com/OpenBMB/VoxCPM",
+"gh-agent-sprite-forge",
+"https://github.com/0x0funky/agent-sprite-forge",
 "VAR",
-"VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative"
-],
-[
-"gh-impeccable",
-"https://github.com/pbakaus/impeccable",
-"VAR",
-"The design vocabulary for your coding agent. Steer"
-],
-[
-"gh-decepticon",
-"https://github.com/BitterSecurity/Decepticon",
-"VAR",
-"Autonomous Hacking Agent for Red Team"
-],
-[
-"gh-ragflow",
-"https://github.com/infiniflow/ragflow",
-"VAR",
-"RAGFlow is an agent-native database: a Retrieval-Augmented Generation"
-],
-[
-"gh-superpowers",
-"https://github.com/obra/superpowers",
-"VAR",
-"An agentic skills framework & software development methodology"
+"Agent skills that turn a request into 2D"
 ],
 [
 "gh-firecrawl",
@@ -1671,16 +1641,22 @@
 "Transforms complex documents like PDFs and Office docs"
 ],
 [
-"film-die-odyssee",
-"https://www.justwatch.com/de/Film/the-odyssey-2026",
+"gh-raea",
+"https://github.com/shinyobjectz/raea",
 "VAR",
-"Die Odyssee"
+"Render Anything Engine: tell your AI what to"
 ],
 [
-"film-spider-man-brand-new-day",
-"https://www.justwatch.com/de/Film/spider-man-4",
+"gh-deer-flow",
+"https://github.com/bytedance/deer-flow",
 "VAR",
-"Spider-Man: Brand New Day"
+"An open-source long-horizon SuperAgent harness that researches, codes,"
+],
+[
+"gh-minicpm-o",
+"https://github.com/OpenBMB/MiniCPM-o",
+"VAR",
+"See, listen, and speak while thinking and acting."
 ],
 [
 "film-you-can-see-everything",
@@ -1695,16 +1671,34 @@
 "Dune: Part Two"
 ],
 [
-"film-detroit",
-"https://www.justwatch.com/de/Film/Detroit",
+"film-die-odyssee",
+"https://www.justwatch.com/de/Film/the-odyssey-2026",
 "VAR",
-"Detroit"
+"Die Odyssee"
 ],
 [
-"dizi-mobland",
+"film-dune",
+"https://www.justwatch.com/de/Film/Dune",
+"OLU",
+"HTTP Error 404: Not Found"
+],
+[
+"film-spider-man-brand-new-day",
+"https://www.justwatch.com/de/Film/spider-man-4-2026",
+"OLU",
+"HTTP Error 404: Not Found"
+],
+[
+"dizi-mobland-familie-bis-aufs-blu",
 "https://www.justwatch.com/de/Serie/mobland",
 "VAR",
 "MobLand: Familie bis aufs Blut"
+],
+[
+"dizi-dead-like-me-so-gut-wie-tot",
+"https://www.justwatch.com/de/Serie/Dead-Like-Me",
+"VAR",
+"Dead Like Me - So gut wie tot"
 ],
 [
 "dizi-harry-potter",
@@ -1723,366 +1717,6 @@
 "https://www.justwatch.com/de/Serie/From",
 "VAR",
 "From"
-],
-[
-"dizi-nocturne",
-"https://www.justwatch.com/de/Serie/lazarus",
-"VAR",
-"Nocturne"
-],
-[
-"degisen-claude-desktop",
-"https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-"VAR",
-"ran between December 15 and 27"
-],
-[
-"degisen-claude-desktop",
-"https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-"VAR",
-"affected less than 10% of users on Free, Pro, Max, and Ultra plans"
-],
-[
-"degisen-claude-desktop",
-"https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-"VAR",
-"updating Claude Code to version 20.3155.2"
-],
-[
-"degisen-hormuz",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"Tanker struck by unknown projectile in Strait of Hormuz"
-],
-[
-"degisen-hormuz",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"struck by an unidentified projectile at the Jazan refinery"
-],
-[
-"degisen-hormuz",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"All crew members were reported safe, with no environmental impact"
-],
-[
-"degisen-hormuz",
-"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-"VAR",
-"oil tanker struck a naval mine in the eastern Strait of Hormuz"
-],
-[
-"degisen-gkv-2027",
-"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
-"VAR",
-"hkk: Günstigste deutschlandweite Krankenkasse"
-],
-[
-"degisen-gkv-2027",
-"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
-"VAR",
-"17,19%"
-],
-[
-"degisen-gkv-2027",
-"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
-"VAR",
-"Knappschaft"
-],
-[
-"degisen-gkv-2027",
-"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
-"VAR",
-"BKK firmus"
-],
-[
-"teknoloji-withings-graphene",
-"https://www.neoteo.com/en/withings-schedules-january-4-restoration-of-grapheneos-app-access",
-"VAR",
-"scheduled version 27.01 to restore access on January 4, 2027"
-],
-[
-"teknoloji-withings-graphene",
-"https://www.neoteo.com/en/withings-schedules-january-4-restoration-of-grapheneos-app-access",
-"VAR",
-"name GrapheneOS and MicroG as affected"
-],
-[
-"teknoloji-confusedtcp",
-"https://www.openwall.com/lists/oss-security/2026/12/29/9",
-"VAR",
-"CVE-2026-157840"
-],
-[
-"teknoloji-confusedtcp",
-"https://www.openwall.com/lists/oss-security/2026/12/29/9",
-"VAR",
-"Fixed in v7.4 (2026-12-20)"
-],
-[
-"teknoloji-confusedtcp",
-"https://www.openwall.com/lists/oss-security/2026/12/29/9",
-"VAR",
-"7.3.11, 6.18.71"
-],
-[
-"teknoloji-confusedtcp",
-"https://www.openwall.com/lists/oss-security/2026/12/29/9",
-"VAR",
-"not available for the stable branches 6.12, 6.6 and 6.1"
-],
-[
-"teknoloji-unute-wasm",
-"https://arxiv.org/html/2612.42643v1",
-"VAR",
-"Unute, the first formally verified WebAssembly (Wasm) compiler"
-],
-[
-"teknoloji-unute-wasm",
-"https://arxiv.org/html/2612.42643v1",
-"VAR",
-"2.4 KLOC specification"
-],
-[
-"teknoloji-unute-wasm",
-"https://arxiv.org/html/2612.42643v1",
-"VAR",
-"50 KLOC proof in roughly 20 hours"
-],
-[
-"teknoloji-unute-wasm",
-"https://arxiv.org/html/2612.42643v1",
-"VAR",
-"more than twice as fast as vWasm"
-],
-[
-"teknoloji-truth-api",
-"https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional",
-"VAR",
-"costs up to $100,000 a month"
-],
-[
-"teknoloji-truth-api",
-"https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional",
-"VAR",
-"under the First and Fifth Amendments"
-],
-[
-"teknoloji-truth-api",
-"https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional",
-"VAR",
-"until 15 January to tell him which orders"
-],
-[
-"teknoloji-samsung-odyssey",
-"https://www.ecoustics.com/products/samsung-odyssey-oled-gaming-monitors-ces-2027/",
-"VAR",
-"six new Odyssey gaming monitors ahead of CES 2027"
-],
-[
-"teknoloji-samsung-odyssey",
-"https://www.ecoustics.com/products/samsung-odyssey-oled-gaming-monitors-ces-2027/",
-"VAR",
-"2,560 x 720 resolution at up to 720Hz"
-],
-[
-"teknoloji-samsung-odyssey",
-"https://www.ecoustics.com/products/samsung-odyssey-oled-gaming-monitors-ces-2027/",
-"VAR",
-"4K UHD (3,840 x 2,160): 360Hz"
-],
-[
-"teknoloji-samsung-odyssey",
-"https://www.hardwarezone.com.sg/pc/accessories/samsung-odyssey-oled-g9-gaming-monitor-ces-2027-announcement",
-"VAR",
-"Triple Mode feature that lets you switch between 4K at 360Hz"
-],
-[
-"aachen-feuerwerksverbot",
-"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29813",
-"VAR",
-"31. Dezember 2026, 0 Uhr, bis zum 1. Januar 2027, 24 Uhr"
-],
-[
-"aachen-feuerwerksverbot",
-"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29813",
-"VAR",
-"Geldbuße von bis zu 1.000 Euro"
-],
-[
-"aachen-feuerwerksverbot",
-"https://aachenerkinder.de/silvester-feuerwerksverbot-aachen/",
-"VAR",
-"auf und innerhalb des Grabenrings sowie den Theaterplatz"
-],
-[
-"hafta-meta-gozluk",
-"https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
-"VAR",
-"Dutch court orders Meta to halt sales of smart glasses"
-],
-[
-"hafta-meta-gozluk",
-"https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
-"VAR",
-"Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille"
-],
-[
-"hafta-atamalar",
-"https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
-"VAR",
-"152 isim yeni görevlere atandı"
-],
-[
-"hafta-atamalar",
-"https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
-"VAR",
-"96 kaymakam adayının görev yapacağı ilçeler belirlendi"
-],
-[
-"hafta-atamalar",
-"https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
-"VAR",
-"AFAD'DA 3 GÖREVDEN ALMA, 4 ATAMA"
-],
-[
-"ay-eu-hindistan",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"signed their Free Trade Agreement on 16 December 2026"
-],
-[
-"ay-eu-hindistan",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"over 96% of EU goods exports"
-],
-[
-"ay-eu-hindistan",
-"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
-"VAR",
-"save around €4 billion every year"
-],
-[
-"ay-asiana-korean",
-"https://www.airtraveler.club/news/asiana-korean-air-merger-star-alliance/",
-"VAR",
-"December 17, 2026 is when South Korea's second-largest carrier"
-],
-[
-"ay-asiana-korean",
-"https://www.airtraveler.club/news/asiana-korean-air-merger-star-alliance/",
-"VAR",
-"roughly 240 aircraft combined"
-],
-[
-"ay-asiana-korean",
-"https://www.airtraveler.club/news/asiana-korean-air-merger-star-alliance/",
-"VAR",
-"single alliance flag: SkyTeam"
-],
-[
-"kisa-bddk",
-"https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti",
-"VAR",
-"10 milyon liradan 30 milyon liraya yükseltildi"
-],
-[
-"kisa-bddk",
-"https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti",
-"VAR",
-"200 milyon liradan 600 milyon liraya yükseltildi"
-],
-[
-"kisa-bddk",
-"https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti",
-"VAR",
-"750 milyon liradan 2 milyar liraya çıkarıldı"
-],
-[
-"kisa-hazine-banka",
-"https://www.sozcu.com.tr/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-p394959",
-"VAR",
-"Ocak-Aralık 2027 döneminde"
-],
-[
-"kisa-hazine-banka",
-"https://www.sozcu.com.tr/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-p394959",
-"VAR",
-"Akbank, Denizbank, HSBC Bank, QNB Bank, Ziraat Bankası"
-],
-[
-"kisa-fidan-fehmi",
-"https://pusholder.app/tr/haber/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-son-dakika-dunya-haberleri-haberturk-697996",
-"VAR",
-"bölgede yaşanan son gelişmeleri ele aldı"
-],
-[
-"kisa-brent-87",
-"https://www.evrensel.net/haber/6016306/brent-petrolde-dusus-suruyor-varil-fiyati-87-dolara-geriledi",
-"VAR",
-"yüzde 3,67 gerileyerek 87,32 dolara"
-],
-[
-"kisa-brent-87",
-"https://www.evrensel.net/haber/6016306/brent-petrolde-dusus-suruyor-varil-fiyati-87-dolara-geriledi",
-"VAR",
-"yüzde 2,60 düşüşle 79,18 dolara"
-],
-[
-"kisa-meta-italya",
-"https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136",
-"VAR",
-"dropped its appeal against a €25 million ($26.52 million) fine"
-],
-[
-"kisa-meta-italya",
-"https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136",
-"VAR",
-"Italian national elections in September 2022"
-],
-[
-"kisa-gurlek-imamoglu",
-"https://www.haberturk.com/gundem/bakan-gurlek-ten-imamoglu-nun-diplomasi-aciklamasi-ayni-universiteye-baska-bir-tutuklu-da-basvurdu-3938935",
-"VAR",
-"19 başlıkta soru yönelttiğini"
-],
-[
-"kisa-gurlek-imamoglu",
-"https://www.haberturk.com/gundem/bakan-gurlek-ten-imamoglu-nun-diplomasi-aciklamasi-ayni-universiteye-baska-bir-tutuklu-da-basvurdu-3938935",
-"VAR",
-"Batı'nın ona sahip çıktığının bir göstergesi"
-],
-[
-"kisa-gurlek-imamoglu",
-"https://www.haberturk.com/gundem/bakan-gurlek-ten-imamoglu-nun-diplomasi-aciklamasi-ayni-universiteye-baska-bir-tutuklu-da-basvurdu-3938935",
-"VAR",
-"başka bir tutuklu bulunduğunu"
-],
-[
-"kisa-riyad-fuze",
-"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
-"VAR",
-"An explosion was heard in Saudi Arabia's capital on Thursday"
-],
-[
-"kisa-riyad-fuze",
-"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
-"VAR",
-"Majdoul Tower received phone alerts warning of a \"hostile aerial threat\""
-],
-[
-"kisa-riyad-fuze",
-"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
-"VAR",
-"Yemen's Houthis had earlier threatened to target the tower"
-],
-[
-"kisa-riyad-fuze",
-"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
-"VAR",
-"saw no smoke or apparent major damage"
 ]
 ]
 }
