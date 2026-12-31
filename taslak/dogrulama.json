@@ -1,6 +1,6 @@
 {
-"imza": "61ae24dbcb0ebc16",
-"zaman": "2026-12-31T07:12",
+"imza": "f31c80ad8f502dec",
+"zaman": "2026-12-31T07:17",
 "sonuc": [
 [
 "kriz-s400",
@@ -33,6 +33,18 @@
 "Indonesian officials have denied the reports"
 ],
 [
+"kriz-s400",
+"https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516",
+"VAR",
+"F-35 konusunda yeniden işbirliği yapılmasının önünün açılacağını"
+],
+[
+"kriz-s400",
+"https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516",
+"VAR",
+"memnuniyetle karşılamaktadır"
+],
+[
 "kriz-erzurum-kaza",
 "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367",
 "VAR",
@@ -55,6 +67,18 @@
 "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367",
 "VAR",
 "Toplamda 250 personelimiz olay yerine intikal etti"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.diken.com.tr/erzurumda-tur-otobusu-sarampole-devrildi-23-olu-25-yarali/",
+"VAR",
+"23 ölü 25 yaralı"
+],
+[
+"kriz-erzurum-kaza",
+"https://www.nhaberizmir.com/erzurum-tortum-yolunda-otobus-ucuruma-yuvarlandi-23-olu",
+"VAR",
+"45 yolcu ve üç firma çalışanıyla"
 ],
 [
 "kriz-leverkusen",
@@ -103,6 +127,18 @@
 "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html",
 "VAR",
 "im Auftrag Russlands einen Brandanschlag"
+],
+[
+"kriz-suedbaden-terror",
+"https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt/",
+"VAR",
+"Agententätigkeit zu Sabotagezwecken"
+],
+[
+"kriz-suedbaden-terror",
+"https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt/",
+"VAR",
+"mehrere Rauchgranaten und Gegenstände"
 ],
 [
 "kriz-ukraine-ateskes",
@@ -161,8 +197,20 @@
 [
 "kriz-kuba-usa",
 "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html",
-"YOK",
-"Rubio führe äußerst gute Gespräche"
+"VAR",
+"äußerst gute Gespräche"
+],
+[
+"kriz-kuba-usa",
+"https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284",
+"VAR",
+"teslim olmaya ve diz çökmeye hiç niyetimiz yok"
+],
+[
+"kriz-kuba-usa",
+"https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284",
+"VAR",
+"saldırının bir silah programını hedef aldığı iddiasını reddederek"
 ],
 [
 "kriz-iran-gerilim",
@@ -187,6 +235,18 @@
 "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
 "VAR",
 "promised a vote next week to restrict further military action"
+],
+[
+"kriz-iran-gerilim",
+"https://www.iranintl.com/en/202612311624",
+"VAR",
+"placing its military on high alert"
+],
+[
+"kriz-iran-gerilim",
+"https://www.iranintl.com/en/202612311624",
+"VAR",
+"He hasn't made a decision yet"
 ],
 [
 "kriz-gemini-hack",
@@ -327,6 +387,12 @@
 "bis zum 30. Juni 2027 mit Wirkung zum 1. Januar 2028"
 ],
 [
+"hayat-de-mindestlohn",
+"",
+"SAYI",
+"63301"
+],
+[
 "hayat-solar-foerderung",
 "https://www.clearingstelle-eeg-kwkg.de/haeufige-rechtsfrage/274",
 "VAR",
@@ -343,6 +409,24 @@
 "https://www.clearingstelle-eeg-kwkg.de/haeufige-rechtsfrage/274",
 "VAR",
 "fallen noch unter die Geltung des EEG 2023"
+],
+[
+"hayat-solar-foerderung",
+"https://www.onvista.de/news/2026/12-30-roundup-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch-0-10-26598418",
+"VAR",
+"droht ab dem 1. Januar 2027 eine Förderlücke"
+],
+[
+"hayat-solar-foerderung",
+"https://www.onvista.de/news/2026/12-30-roundup-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch-0-10-26598418",
+"VAR",
+"beihilferechtliche Genehmigung der EU-Kommission"
+],
+[
+"hayat-tr-otv",
+"https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "hayat-tr-otv",
@@ -381,6 +465,12 @@
 "1 Ocak 2027 tarihinden itibaren iktisap edilen"
 ],
 [
+"hayat-tr-stopaj",
+"https://www.bloomberght.com/devlet-tahvili-ve-kira-sertifikalarinda-0-stopaj-1-yil-uzatildi-3799287",
+"VAR",
+"%0 stopaj 31 Aralık 2027'ye uzatıldı"
+],
+[
 "hayat-tr-guvenli-odeme",
 "https://www.sozcu.com.tr/ticaret-bakanligi-duyuru-guvenli-odeme-sistemi-1-ocak-2027-de-zorunlu-olacak-p395102",
 "VAR",
@@ -405,6 +495,12 @@
 "konnten beide Frauen im November 2026 nach Deutschland einreisen"
 ],
 [
+"almanya-anayasa-iltica",
+"https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-zweier-asylsuchender-frauen-aus-somalia-statt-100.html",
+"VAR",
+"Verfassungsbeschwerden von zwei Frauen aus Somalia stattgegeben"
+],
+[
 "almanya-merz-yilbasi",
 "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
 "VAR",
@@ -421,6 +517,12 @@
 "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
 "VAR",
 "27 Millionen Menschen engagierten sich ehrenamtlich"
+],
+[
+"almanya-merz-yilbasi",
+"https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
+"YOK",
+"Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen"
 ],
 [
 "almanya-eauto-2026",
@@ -502,15 +604,15 @@
 ],
 [
 "aachen-dwd",
-"https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=St%C3%A4dteRegion%20Aachen",
-"VAR",
-"WINDBÖEN"
+"https://aktuell.meinestadt.de/aachen",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "aachen-dwd",
-"",
-"SAYI",
-"1800"
+"https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=St%C3%A4dteRegion%20Aachen",
+"VAR",
+"WINDBÖEN"
 ],
 [
 "kariyer-rwth-donem",
@@ -539,12 +641,6 @@
 [
 "turkiye-ahmet-ozer",
 "https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
-"YOK",
-"görevden uzaklaştırılma süresini iki ay daha uzattı"
-],
-[
-"turkiye-ahmet-ozer",
-"https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
 "VAR",
 "Ya yargılama öncelikle sonuçlanmalı ya da Sayın Özer görevine hemen dönmelidir"
 ],
@@ -553,6 +649,24 @@
 "https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
 "VAR",
 "10 Aralık 2026 tarihinde yeniden oturmuştu"
+],
+[
+"turkiye-ahmet-ozer",
+"https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
+"VAR",
+"iki ay daha uzattı"
+],
+[
+"turkiye-ahmet-ozer",
+"https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262",
+"VAR",
+"görevden uzaklaştırılma süresini 2 ay daha uzattı"
+],
+[
+"turkiye-ahmet-ozer",
+"https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262",
+"VAR",
+"Ya yargılama öncelikle sonuçlanmalı"
 ],
 [
 "turkiye-aclik-siniri",
@@ -622,9 +736,15 @@
 ],
 [
 "avrupa-yunanistan-sosyalmedya",
-"",
-"SAYI",
-"2027"
+"https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html",
+"VAR",
+"1 Ocak 2027'de yürürlüğe girecek"
+],
+[
+"avrupa-yunanistan-sosyalmedya",
+"https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html",
+"VAR",
+"şubat sonuna kadar tamamlanması hedefleniyor"
 ],
 [
 "avrupa-siber-saldiri",
@@ -653,18 +773,6 @@
 [
 "dunya-fed-tutanak",
 "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-"YOK",
-"unanimously approved a quarter-point policy rate increase to a 4-4.25% range"
-],
-[
-"dunya-fed-tutanak",
-"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-"YOK",
-"further increases in the target range for the federal funds rate"
-],
-[
-"dunya-fed-tutanak",
-"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
 "VAR",
 "3.4% annual rate as of November"
 ],
@@ -673,6 +781,30 @@
 "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
 "VAR",
 "upcoming 26-27 January meeting"
+],
+[
+"dunya-fed-tutanak",
+"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+"VAR",
+"Most participants assessed that progress on lowering inflation"
+],
+[
+"dunya-fed-tutanak",
+"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+"VAR",
+"excluding volatile food and energy prices"
+],
+[
+"dunya-fed-tutanak",
+"https://modernaction.io/briefing/fed-officials-said-progress-on-taming-inflation-had-stalled-5dc0c063",
+"VAR",
+"unanimously raised the rate a quarter point to 4.00-4.25%"
+],
+[
+"dunya-fed-tutanak",
+"https://modernaction.io/briefing/fed-officials-said-progress-on-taming-inflation-had-stalled-5dc0c063",
+"VAR",
+"almost all officials expect further rate increases next year"
 ],
 [
 "dunya-lubnan-unifil",
@@ -699,6 +831,12 @@
 "disrupted operations at the capital's international airport"
 ],
 [
+"dunya-lubnan-unifil",
+"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatti/4175750",
+"VAR",
+"Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme"
+],
+[
 "dunya-abd-unesco",
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
 "VAR",
@@ -715,6 +853,18 @@
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
 "VAR",
 "8 percent of UNESCO's overall budget"
+],
+[
+"dunya-abd-unesco",
+"https://www.watson.ch/international/usa/485398964-usa-verlassen-die-unesco-zum-dritten-mal",
+"VAR",
+"Die Tür für eine Rückkehr der Vereinigten Staaten bleibt offen"
+],
+[
+"dunya-abd-unesco",
+"https://www.watson.ch/international/usa/485398964-usa-verlassen-die-unesco-zum-dritten-mal",
+"VAR",
+"Auch Nicaragua verlässt zum Jahreswechsel die Unesco"
 ],
 [
 "dunya-kongo-ebola",
@@ -807,6 +957,24 @@
 "retaining chats for at least seven days by default"
 ],
 [
+"dunya-snap-uzlasma",
+"https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084",
+"VAR",
+"ülkedeki 39 başsavcıyla"
+],
+[
+"dunya-snap-uzlasma",
+"https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html",
+"VAR",
+"38 başsavcının katıldığı soruşturmanın ardından"
+],
+[
+"dunya-snap-uzlasma",
+"https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html",
+"VAR",
+"Ödemeler sekiz yıla yayılacak"
+],
+[
 "ai-benchmark-aralik",
 "https://artificialanalysis.ai/models/claude-opus-5-6",
 "VAR",
@@ -843,24 +1011,6 @@
 "it costs $3.72 per task"
 ],
 [
-"ai-benchmark-aralik",
-"",
-"SAYI",
-"1079"
-],
-[
-"ai-benchmark-aralik",
-"",
-"SAYI",
-"3267"
-],
-[
-"ai-benchmark-aralik",
-"",
-"SAYI",
-"933"
-],
-[
 "ai-anthropic-saldiri",
 "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
 "VAR",
@@ -889,6 +1039,18 @@
 "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
 "VAR",
 "team training Grok was locked out for good"
+],
+[
+"ai-spacex-anthropic",
+"https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
+"VAR",
+"Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması"
+],
+[
+"ai-spacex-anthropic",
+"https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
+"VAR",
+"erişimi kesen tarafın Anthropic değil, kendisi olduğunu"
 ],
 [
 "ai-bytedance-seedworld",
@@ -935,8 +1097,14 @@
 [
 "ai-meta-wang",
 "https://www.trthaber.com/haber/dunya/metanin-yapay-zeka-sefi-insanlara-aptal-dedigi-icin-ozur-diledi-968533.html",
-"YOK",
-"ifadelerini tamamen aptalca ve yanlış"
+"VAR",
+"tamamen aptalca"
+],
+[
+"ai-meta-wang",
+"https://www.trthaber.com/haber/dunya/metanin-yapay-zeka-sefi-insanlara-aptal-dedigi-icin-ozur-diledi-968533.html",
+"VAR",
+"bağlamından koparıldığını"
 ],
 [
 "kullanici-yorumlari",
@@ -994,9 +1162,21 @@
 ],
 [
 "teknoloji-bsc-riscv",
-"https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
-"ACILAMADI",
-"The read operation timed out"
+"https://www.hackster.io/news/sargantana-the-barcelona-supercomputing-center-s-open-source-risc-v-chip-hits-version-4-0-d334d82f61b4",
+"VAR",
+"Sargantana is a 64-bit processor based on RISC-V"
+],
+[
+"teknoloji-bsc-riscv",
+"https://www.hackster.io/news/sargantana-the-barcelona-supercomputing-center-s-open-source-risc-v-chip-hits-version-4-0-d334d82f61b4",
+"VAR",
+"1.26GHz frequency in the typical corner, and up to 1.69GHz"
+],
+[
+"teknoloji-bsc-riscv",
+"https://www.hackster.io/news/sargantana-the-barcelona-supercomputing-center-s-open-source-risc-v-chip-hits-version-4-0-d334d82f61b4",
+"VAR",
+"Solderpad Hardware License v2.1"
 ],
 [
 "teknoloji-en-yuksek-binalar",
@@ -1151,14 +1331,20 @@
 [
 "kisa-kaliforniya-sosyalmedya",
 "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-"YOK",
-"rejected a bid by Google, Meta and TikTok"
+"VAR",
+"take effect on 1 January"
 ],
 [
 "kisa-kaliforniya-sosyalmedya",
 "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
 "VAR",
-"take effect on 1 January"
+"Judge rejects Google, Meta and TikTok bid to block California youth social media law"
+],
+[
+"kisa-kaliforniya-sosyalmedya",
+"https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+"VAR",
+"Assembly Bill 1709"
 ],
 [
 "hafta-kaan-p1",
@@ -1270,21 +1456,9 @@
 ],
 [
 "takvim-yeniyil-kurallar",
-"https://www.bahn.de/faq/deutschlandticket-neuer-preis",
-"VAR",
-"Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro"
-],
-[
-"takvim-yeniyil-kurallar",
-"",
-"SAYI",
-"1460"
-],
-[
-"takvim-yeniyil-kurallar",
-"",
-"SAYI",
-"15"
+"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html",
+"YOK",
+"im Jahr 2027 5,0 Prozent (2026: 4,9 Prozent)"
 ],
 [
 "takvim-viyana-konser",
@@ -1300,25 +1474,37 @@
 ],
 [
 "takvim-ateskes-3",
-"https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+"https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
 "VAR",
-"scheduled Dec. 23-25, Dec. 30-Jan. 1, and Jan. 5-7"
+"3. geçici ateşkesin 6 Ocak'ta Moskova saatiyle 00.01'de başlaması bekleniyor"
 ],
 [
 "takvim-spritdeckel",
-"https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+"https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
 "VAR",
-"ab dem 6. Januar eine neue Maßnahme, das Kraftstoffhöchstpreisgesetz"
+"Er soll am 6. Januar erstmals greifen"
+],
+[
+"takvim-spritdeckel",
+"https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+"VAR",
+"zehn bis 15 Euro im Jahr liegen"
 ],
 [
 "takvim-ces-2027",
-"https://www.ces.tech/",
+"https://www.ces.tech/press-releases/meet-the-stars-celebrity-guests-at-ces-2027",
 "VAR",
-"January 6-9"
+"taking place January 6-9 in Las Vegas"
 ],
 [
 "takvim-kpss-son",
-"https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-saglik-bakanligi-29-bin-61-personel-alacak-2569189",
+"https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-saglik-bakanligi-personel-alimi-tercihleri-ne-zaman-saat-kacta-1757889",
+"VAR",
+"29 bin 61 sözleşmeli personel"
+],
+[
+"takvim-kpss-son",
+"https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-saglik-bakanligi-personel-alimi-tercihleri-ne-zaman-saat-kacta-1757889",
 "VAR",
 "7 Ocak 2027'ye kadar tercih kılavuzunda belirtilen"
 ],
@@ -1401,12 +1587,6 @@
 "You Can See Everything"
 ],
 [
-"film-you-can-see-everything",
-"",
-"SAYI",
-"34"
-],
-[
 "film-dune-part-two",
 "https://www.justwatch.com/de/Film/Dune-Part-Two",
 "VAR",
@@ -1447,6 +1627,264 @@
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
+],
+[
+"degisen-claude-desktop",
+"https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+"VAR",
+"ran between December 15 and 27"
+],
+[
+"degisen-claude-desktop",
+"https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+"VAR",
+"affected less than 10% of users on Free, Pro, Max, and Ultra plans"
+],
+[
+"degisen-claude-desktop",
+"https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+"VAR",
+"updating Claude Code to version 20.3155.2"
+],
+[
+"degisen-hormuz",
+"https://understandingwar.org/research/middle-east/iran-update-december-30-2026/",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"degisen-gkv-2027",
+"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
+"VAR",
+"hkk: Günstigste deutschlandweite Krankenkasse"
+],
+[
+"degisen-gkv-2027",
+"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
+"VAR",
+"17,19%"
+],
+[
+"degisen-gkv-2027",
+"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
+"VAR",
+"Knappschaft"
+],
+[
+"degisen-gkv-2027",
+"https://www.krankenkassen.de/gesetzliche-krankenkassen/krankenkasse-beitrag/zusatzbeitrag/",
+"VAR",
+"BKK firmus"
+],
+[
+"teknoloji-withings-graphene",
+"https://www.neoteo.com/en/withings-schedules-january-4-restoration-of-grapheneos-app-access",
+"VAR",
+"scheduled version 27.01 to restore access on January 4, 2027"
+],
+[
+"teknoloji-withings-graphene",
+"https://www.neoteo.com/en/withings-schedules-january-4-restoration-of-grapheneos-app-access",
+"VAR",
+"name GrapheneOS and MicroG as affected"
+],
+[
+"teknoloji-confusedtcp",
+"https://www.openwall.com/lists/oss-security/2026/12/29/9",
+"VAR",
+"CVE-2026-157840"
+],
+[
+"teknoloji-confusedtcp",
+"https://www.openwall.com/lists/oss-security/2026/12/29/9",
+"VAR",
+"Fixed in v7.4 (2026-12-20)"
+],
+[
+"teknoloji-confusedtcp",
+"https://www.openwall.com/lists/oss-security/2026/12/29/9",
+"VAR",
+"7.3.11, 6.18.71"
+],
+[
+"teknoloji-confusedtcp",
+"https://www.openwall.com/lists/oss-security/2026/12/29/9",
+"VAR",
+"not available for the stable branches 6.12, 6.6 and 6.1"
+],
+[
+"teknoloji-unute-wasm",
+"https://mlq.ai/news/researchers-build-unute-first-formally-verified-wasm-compiler-for-903/",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"teknoloji-truth-api",
+"https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional",
+"VAR",
+"costs up to $100,000 a month"
+],
+[
+"teknoloji-truth-api",
+"https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional",
+"VAR",
+"under the First and Fifth Amendments"
+],
+[
+"teknoloji-truth-api",
+"https://thenextweb.com/news/truth-api-trump-posts-early-access-likely-unconstitutional",
+"VAR",
+"until 15 January to tell him which orders"
+],
+[
+"teknoloji-samsung-odyssey",
+"https://news.samsung.com/au/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"aachen-feuerwerksverbot",
+"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29813",
+"VAR",
+"31. Dezember 2026, 0 Uhr, bis zum 1. Januar 2027, 24 Uhr"
+],
+[
+"aachen-feuerwerksverbot",
+"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29813",
+"VAR",
+"Geldbuße von bis zu 1.000 Euro"
+],
+[
+"aachen-feuerwerksverbot",
+"https://aachenerkinder.de/silvester-feuerwerksverbot-aachen/",
+"VAR",
+"auf und innerhalb des Grabenrings sowie den Theaterplatz"
+],
+[
+"hafta-meta-gozluk",
+"https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+"VAR",
+"Dutch court orders Meta to halt sales of smart glasses"
+],
+[
+"hafta-meta-gozluk",
+"https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
+"VAR",
+"Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille"
+],
+[
+"hafta-atamalar",
+"https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
+"VAR",
+"152 isim yeni görevlere atandı"
+],
+[
+"hafta-atamalar",
+"https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
+"VAR",
+"96 kaymakam adayının görev yapacağı ilçeler belirlendi"
+],
+[
+"hafta-atamalar",
+"https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
+"VAR",
+"AFAD'DA 3 GÖREVDEN ALMA, 4 ATAMA"
+],
+[
+"ay-eu-hindistan",
+"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
+"VAR",
+"signed their Free Trade Agreement on 16 December 2026"
+],
+[
+"ay-eu-hindistan",
+"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
+"VAR",
+"over 96% of EU goods exports"
+],
+[
+"ay-eu-hindistan",
+"https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en",
+"VAR",
+"save around €4 billion every year"
+],
+[
+"ay-asiana-korean",
+"https://www.airtraveler.club/news/asiana-korean-air-merger-star-alliance/",
+"VAR",
+"December 17, 2026 is when South Korea's second-largest carrier"
+],
+[
+"ay-asiana-korean",
+"https://www.airtraveler.club/news/asiana-korean-air-merger-star-alliance/",
+"VAR",
+"roughly 240 aircraft combined"
+],
+[
+"ay-asiana-korean",
+"https://www.airtraveler.club/news/asiana-korean-air-merger-star-alliance/",
+"VAR",
+"single alliance flag: SkyTeam"
+],
+[
+"kisa-bddk",
+"https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti",
+"VAR",
+"10 milyon liradan 30 milyon liraya yükseltildi"
+],
+[
+"kisa-bddk",
+"https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti",
+"VAR",
+"200 milyon liradan 600 milyon liraya yükseltildi"
+],
+[
+"kisa-bddk",
+"https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti",
+"VAR",
+"750 milyon liradan 2 milyar liraya çıkarıldı"
+],
+[
+"kisa-hazine-banka",
+"https://www.sozcu.com.tr/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-p394959",
+"VAR",
+"Ocak-Aralık 2027 döneminde"
+],
+[
+"kisa-hazine-banka",
+"https://www.sozcu.com.tr/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-p394959",
+"VAR",
+"Akbank, Denizbank, HSBC Bank, QNB Bank, Ziraat Bankası"
+],
+[
+"kisa-fidan-fehmi",
+"https://pusholder.app/tr/haber/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-son-dakika-dunya-haberleri-haberturk-697996",
+"VAR",
+"bölgede yaşanan son gelişmeleri ele aldı"
+],
+[
+"kisa-brent-87",
+"https://www.evrensel.net/haber/6016306/brent-petrolde-dusus-suruyor-varil-fiyati-87-dolara-geriledi",
+"VAR",
+"yüzde 3,67 gerileyerek 87,32 dolara"
+],
+[
+"kisa-brent-87",
+"https://www.evrensel.net/haber/6016306/brent-petrolde-dusus-suruyor-varil-fiyati-87-dolara-geriledi",
+"VAR",
+"yüzde 2,60 düşüşle 79,18 dolara"
+],
+[
+"kisa-meta-italya",
+"https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136",
+"VAR",
+"dropped its appeal against a €25 million ($26.52 million) fine"
+],
+[
+"kisa-meta-italya",
+"https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136",
+"VAR",
+"Italian national elections in September 2022"
 ]
 ]
 }
