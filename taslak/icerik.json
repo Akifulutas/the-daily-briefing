@@ -1540,6 +1540,35 @@
       ]
     },
     {
+      "id": "dunya-trump-bakir-oto",
+      "bolum": "dunya",
+      "rozet": "ekonomi",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "ABD Başkanı Donald Trump, 30 Aralık'ta rafine bakır ve bakır alaşımlarına 1 Ocak 2027'den itibaren yüzde 15 gümrük vergisi getiren kararı imzaladı; oran 1 Ocak 2028'de yüzde 30'a çıkacak.",
+        "Açıklamanın ardından Londra Metal Borsası'nda bakır fiyatı yüzde 8,1 artışla ton başına 12.974,50 doları gördü. Trump aynı gün Çinli üreticilerin binek araçlarını en az 2042'ye kadar ABD pazarından men eden yasayı da onayladı; Çin sahiplik eşiği 2029 sonuna dek yüzde 25, ardından yüzde 20 olarak belirlenirken ağır ticari araç yasağı 2032'ye uzatıldı ve Mercedes-Benz bu sınırın altında kaldı."
+      ],
+      "de": [
+        "US-Präsident Donald Trump hat am 30. Dezember einen Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer ab dem 1. Januar 2027 verhängt; ab dem 1. Januar 2028 steigt der Satz auf 30 Prozent.",
+        "Nach dem Beschluss kletterte der Londoner Kupferpreis in der Spitze um 8,1 Prozent auf 12.974,50 Dollar je Tonne. Zudem unterzeichnete Trump ein Gesetz, das chinesische Pkw bis mindestens 2042 vom US-Markt fernhält. Als Schwelle gelten bis Ende 2029 mindestens 25 Prozent und danach 20 Prozent chinesischer Anteile; Mercedes-Benz bleibt darunter, für schwere Lkw und Busse gilt das Verbot bis 2032."
+      ],
+      "en": [
+        "On December 30, President Donald Trump approved a 15% tariff on refined copper imports starting January 1, 2027, scheduled to double to 30% on January 1, 2028.",
+        "London Metal Exchange copper surged as much as 8.1% to $12,974.50 per metric ton following the proclamation. Separately, Trump signed legislation shutting Chinese passenger cars out of the United States through at least 2042, applying to makers with 25% Chinese ownership through late 2029 and 20% thereafter. Heavy trucks and buses face restrictions through 2032, while Mercedes-Benz stays under the threshold."
+      ],
+      "kaynak": [
+        [
+          "The National",
+          "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+        ],
+        [
+          "Lianhe Zaobao",
+          "https://www.zaobao.com.sg/en/news/world/trump-announces-tariffs-refined-copper-bans-chinese-cars-until-2042"
+        ]
+      ]
+    },
+    {
       "id": "ai-benchmark-aralik",
       "bolum": "ai",
       "rozet": "aiolcum",
@@ -1958,27 +1987,35 @@
       "rozet": "tasarruf",
       "mix": "de",
       "tr": [
-        "Aggro Crab'in 2024 çıkışlı su altı aksiyon oyunu Another Crab's Treasure (normal fiyatı 29,99 € / 419 TL), Epic Games Store'da bugün 19.00'a (TSİ) kadar ücretsiz.",
-        "Bir kez kütüphaneye eklendiğinde kalıcı olarak senin oluyor; Almanya saatiyle son saat 17.00 (16.00 UTC)."
+        "Aggro Crab tarafından Nisan 2024'te çıkarılan su altı aksiyon oyunu Another Crab's Treasure, Epic Games Store'da bugün TSİ 19.00'a kadar ücretsiz.",
+        "Windows PC sürümü Almanya saatiyle 17.00'ye (16.00 GMT) dek yüzde 100 indirimle alınıyor; hesabına eklediğinde kütüphanede kalıcı oluyor."
       ],
       "de": [
-        "Das Unterwasser-Soulslike Another Crab's Treasure von 2024 (regulär 29,99 Euro) ist noch bis heute 17.00 Uhr MEZ kostenlos im Epic Games Store erhältlich.",
-        "Einmal beansprucht, bleibt der Titel dauerhaft in deiner Bibliothek; die Aktion endet um 16.00 Uhr UTC."
+        "Das im April 2024 erschienene Unterwasser-Soulslike Another Crab's Treasure von Aggro Crab ist noch bis heute 17.00 Uhr MEZ gratis im Epic Games Store.",
+        "Das Angebot gilt bis 16.00 Uhr GMT für die Windows-PC-Basisversion; einmal gesichert, bleibt der Titel dauerhaft in deinem Konto."
       ],
       "en": [
-        "Aggro Crab's 2024 underwater soulslike Another Crab's Treasure (normally €29.99 / $29.99) is free to keep on the Epic Games Store until 16:00 UTC today (17:00 CET).",
-        "Claim it once before the 24-hour window closes to keep it permanently in your library."
+        "Aggro Crab's April 2024 underwater soulslike Another Crab's Treasure is offered with a full 100% discount on the Epic Games Store until 16:00 GMT today (17:00 CET).",
+        "Add the Windows PC base game to your Epic account before the deadline expires to keep it permanently."
       ],
       "kaynak": [
         [
-          "ShiftDelete.Net",
-          "https://shiftdelete.net/en/another-crabs-treasure-free-epic-games-store"
+          "Respawning",
+          "https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/"
+        ],
+        [
+          "Gamemeca",
+          "https://www.gamemeca.com/en/view.php?gid=1786699"
         ]
       ],
       "hesap": [
-        "16:00 UTC = 17:00 CET = 19:00 TRT",
+        "4pm GMT = 16:00 UTC = 17:00 CET = 19:00 TRT",
+        "1600",
         "1700",
-        "1900"
+        "1900",
+        "16",
+        "17",
+        "19"
       ]
     },
     {
@@ -3576,6 +3613,27 @@
         [
           "Habertürk",
           "https://www.haberturk.com/gundem/bakan-gurlek-ten-imamoglu-nun-diplomasi-aciklamasi-ayni-universiteye-baska-bir-tutuklu-da-basvurdu-3938935"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-riyad-fuze",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "Suudi Arabistan'ın başkenti Riyad'da, Husilerin Mecdul Kulesi'ni tahliye etme tehdidinin ardından hava tehlikesi uyarısı verildi ve kentte bir patlama sesi duyuldu; ilk gözlemlerde duman veya büyük hasar görülmedi."
+      ],
+      "de": [
+        "In Saudi-Arabiens Hauptstadt Riad war nach einer Houthi-Drohung gegen den Majdoul-Turm und einer Luftwarnung eine Explosion zu hören; Rauch oder größere Schäden wurden zunächst nicht gemeldet."
+      ],
+      "en": [
+        "An explosion was heard in Riyadh on Thursday following an aerial threat warning near the Majdoul Tower after Yemen's Houthis threatened the skyscraper; initial reports noted no smoke or major damage."
+      ],
+      "kaynak": [
+        [
+          "Gulf News",
+          "https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111"
         ]
       ]
     }
