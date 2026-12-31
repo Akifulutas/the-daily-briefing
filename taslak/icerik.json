@@ -32,31 +32,31 @@
     {
       "rol": "Frontier",
       "model": "Claude Opus 5.6 (Max)",
-      "puan": 65,
+      "puan": 64.82,
       "metin": [
-        "Artificial Analysis sıralamasında en yüksek zekâ puanı (65). Görev başına 11,54 dolar, 27,1 dakika ve 1M bağlam penceresi.",
-        "Höchster Intelligenzwert (65) bei Artificial Analysis. 11,54 Dollar und 27,1 Minuten je Aufgabe, 1M Kontext.",
-        "Top Artificial Analysis intelligence score (65). Costs $11.54 and takes 27.1 min per task, 1M context."
+        "AA v5.1 sıralamasında 64,82 puanla lider; Terminal-Bench 4.1'de %73,2 başarı. Görev başına ortalama maliyet 11,37 dolar.",
+        "Führt den AA-v5.1-Index mit 64,82 Punkten und 73,2 % in Terminal-Bench 4.1 an. Kosten je Aufgabe: 11,37 Dollar.",
+        "Leads the AA v5.1 index at 64.82 with 73.2% on Terminal-Bench 4.1. Average cost per task: $11.37."
+      ]
+    },
+    {
+      "rol": "Science & Docs",
+      "model": "GPT-6.3 Astra (Max)",
+      "puan": 61.46,
+      "metin": [
+        "61,46 puan ve görev başına 8,06 dolarla üçüncü; Terminal-Bench-Science testinde %82,9 ile grubun önünde.",
+        "61,46 Punkte bei 8,06 Dollar je Aufgabe; führt in Terminal-Bench-Science mit 82,9 %.",
+        "Scores 61.46 at $8.06 per task and leads the group on Terminal-Bench-Science at 82.9%."
       ]
     },
     {
       "rol": "Daily driver",
-      "model": "GPT-6.2 Sol (Max)",
-      "puan": 54,
+      "model": "Gemini 4 Neon (Xhigh)",
+      "puan": 59.1,
       "metin": [
-        "54 puanla üst sıralara yakın ama görev başına 1,14 dolar ve 9,4 dakika ile çok daha hesaplı ve hızlı.",
-        "Mit 54 Punkten nah an der Spitze, aber deutlich günstiger und schneller: 1,14 Dollar und 9,4 Minuten.",
-        "Near the top at 54 points while far cheaper and faster: $1.14 and 9.4 min per task."
-      ]
-    },
-    {
-      "rol": "Efficient",
-      "model": "Muse Ember 1.1 (Max)",
-      "puan": 37,
-      "metin": [
-        "37 puanı görev başına 0,0932 dolar ve 6,7 dakika ile sunuyor; toplu işler ve düşük bütçe için öne çıkıyor.",
-        "37 Punkte für 0,0932 Dollar und 6,7 Minuten je Aufgabe; geeignet für günstige Massenabfragen.",
-        "37 points at $0.0932 and 6.7 min per task, suited for high-volume low-cost workloads."
+        "59,10 puanı görev başına 7,52 dolarla veriyor; Zapier'in tekrarlı iş akışı testinde 100 görevden 71'ini beş denemede de geçti.",
+        "59,10 Punkte für 7,52 Dollar je Aufgabe; bestand 71 von 100 Zapier-Workflows in fünf Durchläufen.",
+        "Delivers 59.10 points at $7.52 per task and passed 71 of 100 repeated Zapier workflows across all five trials."
       ]
     }
   ],
@@ -191,6 +191,10 @@
         [
           "The Guardian",
           "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+        ],
+        [
+          "CBC News",
+          "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876"
         ]
       ],
       "gorsel": {
@@ -279,6 +283,10 @@
         [
           "The Guardian",
           "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        ],
+        [
+          "PBS NewsHour",
+          "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
         ]
       ]
     },
@@ -289,25 +297,29 @@
       "rozet": "ekonomi",
       "mix": "en",
       "tr": [
-        "ABD, 1 Ocak 2027'den itibaren rafine bakır ithalatına yüzde 15 gümrük vergisi getiriyor.",
-        "Karar uyarınca vergi oranı bir yıl sonra iki katına çıkarılacak. Duyurunun ardından küresel metal piyasaları sert tepki verdi; vadeli bakır fiyatları yüzde 17,25 artışla 642,20 dolara çıktı. Elektrik altyapısı, kablo ve sanayi üreticileri yeni yılda artan girdi maliyetleriyle karşılaşacak."
+        "ABD, 1 Ocak 2027'den itibaren rafine bakır ithalatına yüzde 15 gümrük vergisi getiriyor; oran 2028'de yüzde 30'a çıkacak.",
+        "Kararın ardından New York'ta Comex bakır vadeli kontratı gün içinde yüzde 18,6 artışla pound başına 6,4965 dolara kadar yükseldi; Şanghay'da ise fiyatlar yüzde 9 günlük tavan limitine vurdu. ABD tüketiminin yaklaşık yarısını ithal ederken, rafine bakır ithalatının yüzde 46'sını Şili karşılıyor."
       ],
       "de": [
-        "Die USA erheben ab 1. Januar 2027 einen Zoll von 15 % auf raffinierte Kupferimporte.",
-        "Nach einem Jahr soll sich der Zollsatz verdoppeln. An den Metallmärkten sprangen die Kupferpreise infolge der Ankündigung um 17,25 % auf 642,20 Dollar. Für Stromnetz-, Kabel- und Industrieunternehmen steigen damit die Rohstoffrisiken."
+        "Die USA erheben ab 1. Januar 2027 einen Zoll von 15 % auf raffiniertes Kupfer; ab 2028 steigt der Satz auf 30 %.",
+        "Daraufhin sprang der Comex-Kupferpreis in New York zeitweise um 18,6 % auf 6,4965 Dollar je Pfund, während Shanghai das Tageslimit von 9 % erreichte. Die USA importieren rund die Hälfte ihres Bedarfs, zu 46 % aus Chile."
       ],
       "en": [
-        "The US will impose a 15% tariff on refined copper imports starting January 1, 2027.",
-        "The levy is scheduled to double after one year. Following the announcement, copper futures jumped 17.25% to $642.20 on the COMEX ticker. Power-grid builders, cable makers, and manufacturers face higher input costs heading into 2027."
+        "The United States is imposing a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% in 2028.",
+        "New York Comex copper jumped as much as 18.6% to $6.4965 a pound after the announcement, while Shanghai futures hit their 9% daily limit. Chile supplies 46% of U.S. refined copper imports."
       ],
       "kaynak": [
         [
-          "Japan Times",
+          "The Japan Times",
           "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/"
         ],
         [
-          "Bloomberg HT",
-          "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255"
+          "CBC News",
+          "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981"
+        ],
+        [
+          "MINING.COM",
+          "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
         ]
       ]
     },
@@ -333,6 +345,10 @@
         [
           "Gulf News",
           "https://gulfnews.com/world/europe/france-shuts-id-passport-website-after-data-breach-1.500801963"
+        ],
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/en/europe/france-confirms-data-breach-at-driving-license-agency-amid-wave-of-cyberattacks/4177346"
         ]
       ]
     },
@@ -349,8 +365,8 @@
         "Filling up before midnight may avoid a 17 to 30 cent per liter jump."
       ],
       "tr": [
-        "Almanya'da yakıt vergisi indirimi (Tankrabatt) ve günde tek zam kuralı bugün gece yarısı sona eriyor.",
-        "Aracı olan herkes için bu son akşam; yakıt sektörü biyoyakıt kotası ve CO2 maliyetiyle litrede 30 sente kadar artış öngörüyor. ADAC'a göre öğle saatlerinde Super E10 yaklaşık 1,969, dizel 2,167 avro oldu. 6 Ocak'ta yürürlüğe girecek dört aylık tavan fiyat (Spritpreisdeckel) ise otoyolda +35 sent pay bırakacak."
+        "Almanya'da benzin ve dizelde yaklaşık 17 sentlik vergi indirimini (Tankrabatt) ve günde tek zam kuralını içeren düzenleme 31 Aralık gece yarısı sona eriyor.",
+        "Sektör verilerine göre bugün saat 12 civarında süper E10 14 sent artışla 1,969 avroya, dizel ise 12 sent artışla 2,167 avroya çıktı; 1 Ocak'ta litrede 30 sente varan sıçrama bekleniyor. Yerine 6 Ocak'ta dört ay sürecek tavan fiyat uygulaması devreye girecek, otoyol istasyonlarında tavan 35 sent daha yüksek olacak."
       ],
       "de": [
         "Tankrabatt und 12-Uhr-Regel in Deutschland laufen heute um Mitternacht aus.",
@@ -362,7 +378,7 @@
       ],
       "kaynak": [
         [
-          "comdirect / dpa-AFX",
+          "comdirect",
           "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=393e3d6effd24668"
         ]
       ]
@@ -728,8 +744,8 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "Almanya'da sağlık sigortası prim tavanı (BBG) 1 Ocak'ta aylık 5.812,50 avrodan 6.375 avroya çıkıyor.",
-        "Brüt geliri 6.375 avro ve üzerinde olan çalışanların maaşından kasa oranına göre ayda 48 ila 52 avro daha fazla kesilecek; ortalama ek katkı (%2,9) ile tavan prim 508,59 avrodan 557,81 avroya yükseliyor. Özel sigortaya geçiş sınırı yılda 84.150 avro, Minijob sınırı ayda 603'ten 633 avroya çıkıyor. Bakım sigortasında çocuksuz ek primi de yasa yayımlanınca 0,9 puana yükselecek."
+        "Almanya'da yasal sağlık sigortası prim tavanı (BBG) 1 Ocak'ta %9,7 artışla aylık 5.812,50 avrodan 6.375 avroya (yıllık 76.500 avro) çıkıyor.",
+        "Ortalama %2,9 ek katkı payında çalışan payı aylık 49,22 avro (yıllık 591 avro) artarak 557,81 avroya yükseliyor; sigorta sandığına göre fark 48 ila 52 avro arasında değişiyor. Özel sigortaya geçiş sınırı (JAEG) ise yıllık 84.150 avro oluyor; bakım sigortasında çocuksuz ek payı 0,9 puan artıyor."
       ],
       "de": [
         "Die Beitragsbemessungsgrenze der gesetzlichen Krankenversicherung steigt am 1. Januar um 9,7 % auf 6.375 Euro monatlich (76.500 Euro/Jahr).",
@@ -743,6 +759,10 @@
         [
           "krankenkasse-guenstiger.de",
           "https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html"
+        ],
+        [
+          "PKV",
+          "https://www.pkv.de/verband/presse/meldungen/beitragsbemessungsgrenze-so-teuer-wird-es-fuer-gesetzlich-versicherte/"
         ]
       ],
       "gorsel": {
@@ -804,16 +824,16 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "Deutschlandticket fiyatı 1 Ocak 2027'den itibaren aylık 66,80 avroya yükseliyor.",
-        "Deutsche Bahn ayrıca kendi sattığı aboneliklerde yeni tarife koşullarına geçiyor: gelecekte fiyat değişikliklerine ayrıca onay vermek gerekmeyecek. Mevcut aboneliğin 2027'de sürmesi için uygulama veya abonelik portalı üzerinden onay verilmesi gerekiyor; olağan fesih hakkı korunuyor."
+        "Deutschlandticket ücreti 1 Ocak 2027 itibarıyla aylık 66,80 avroya yükseliyor.",
+        "Aboneliğini sürdürmek isteyen yolcuların yeni fiyatı uygulama veya abonelik portalı üzerinden onaylaması gerekiyor. Yapılan düzenlemeyle birlikte abonelerin gelecekteki fiyat güncellemelerine her seferinde ayrı onay vermesi şartı kalkıyor."
       ],
       "de": [
-        "Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro im Monat.",
-        "DB Regio führt zugleich ergänzende Tarifbedingungen ein, sodass künftigen Preisanpassungen nicht mehr einzeln zugestimmt werden muss. Um ein bestehendes DB-Abo fortzuführen, ist die Zustimmung im Handy-Ticket oder Aboportal nötig; das reguläre Kündigungsrecht bleibt bestehen."
+        "Das Deutschland-Ticket wird zum Jahreswechsel teurer: Ab Januar 2027 zahlen Fahrgäste monatlich 66,80 Euro.",
+        "Wer das Abo behalten möchte, muss den neuen Tarifpreis direkt in der App oder im Kundenkonto bestätigen. Eine geänderte Regelung sorgt dafür, dass Bestandsabonnenten künftige Anpassungen nicht mehr jedes Mal einzeln freigeben müssen."
       ],
       "en": [
         "Germany's nationwide Deutschlandticket rises to 66.80 euros per month starting January 1, 2027.",
-        "DB Regio is also introducing updated fare terms removing the requirement for separate approval of future price hikes. Existing subscribers must confirm the new terms in the app or subscription portal to keep their ticket active in 2027."
+        "Existing subscribers must confirm the new fare inside the mobile ticket app or subscription portal. Updated terms also remove the need to re-approve future fare adjustments individually."
       ],
       "kaynak": [
         [
@@ -858,21 +878,25 @@
       "rozet": "odeme",
       "mix": "tr",
       "tr": [
-        "Resmî Gazete'de yayımlanan tebliğe göre 2027 yılında en düşük MTV 758 TL, en yüksek MTV 350.784 TL oldu.",
-        "Aynı düzenlemeyle malul ve engelli vatandaşların araç alımındaki 2027 ÖTV istisna sınırı 3.673.700 TL olarak belirlendi. Engelli araç alımında ayrıca asgari maktu ÖTV uygulaması getirildi."
+        "Resmî Gazete'nin 5. mükerrer sayısında yayımlanan tebliğle 2027 Motorlu Taşıtlar Vergisi (MTV) tutarları %27,83 yeniden değerleme oranıyla güncellendi: otomobillerde en düşük yıllık vergi 758 TL, en yüksek 350.784 TL oldu.",
+        "1 Ocak'tan itibaren geçerli tarifede elektrikli araçlara normal dilimin %25'i uygulanıyor; 1-3 yaş 1300 cc altı otomobillerde alt tutar 7.350 TL'den başlıyor. Ödemeler Ocak ve Temmuz aylarında iki eşit taksitte yapılıyor."
       ],
       "de": [
-        "Die Kfz-Steuer MTV in der Türkei liegt 2027 zwischen mindestens 758 TL und höchstens 350.784 TL.",
-        "Die Steuerbefreiungsgrenze für Fahrzeuge von Menschen mit Behinderung steigt auf 3.673.700 TL. Neu eingeführt wurde dabei eine pauschale Mindest-Verbrauchsteuer."
+        "Die türkische Kfz-Steuer (MTV) steigt 2027 um den Neubewertungssatz von 27,83 %: Pkw zahlen jährlich zwischen 758 TL und 350.784 TL.",
+        "Für reine Elektroautos fällt ab 1. Januar nur ein Viertel (25 %) des regulären Tarifs an; bei ein bis drei Jahre alten Pkw bis 1.300 ccm startet die Steuer bei 7.350 TL. Gezahlt wird in zwei Raten im Januar und Juli."
       ],
       "en": [
-        "Türkiye set 2027 motor vehicle tax (MTV) rates ranging from a minimum of 758 TL to a maximum of 350,784 TL.",
-        "The vehicle-purchase special consumption tax (ÖTV) exemption ceiling for citizens with disabilities was set at 3,673,700 TL. Authorities also introduced a minimum fixed ÖTV for those purchases."
+        "Türkiye updated its 2027 motor vehicle tax (MTV) by the 27.83% revaluation rate, setting annual car tax between 758 TL and 350,784 TL.",
+        "Taking effect January 1, electric vehicles are taxed at 25% of the equivalent bracket, while new cars up to 1,300 cc start at 7,350 TL. Payments are due in two equal installments in January and July."
       ],
       "kaynak": [
         [
           "NTV",
           "https://www.ntv.com.tr/turkiye/2027-mtv-ucretleri-belli-oldu-1758179"
+        ],
+        [
+          "12punto",
+          "https://12punto.com.tr/ekonomi/2027-mtv-tarifesi-resmi-gazetede-otomobillerde-yillik-vergi-758-tl-ile-350-bin-784-tl-arasinda-174055"
         ]
       ]
     },
@@ -883,7 +907,7 @@
       "mix": "de",
       "tr": [
         "Almanya'da 2026 yılında 800.000'den fazla tam elektrikli otomobil trafiğe kaydedilerek rekor kırıldı.",
-        "Ulaştırma Bakanı Steffen Bilger, her dört yeni araçtan fazlasının elektrikli olduğunu, Kasım'da payın üçte biri aştığını açıkladı. KBA verilerine göre Ocak–Kasım'da 797.619 araç kaydedildi; günlük ortalama 75 yeni kamuya açık şarj noktası ekleniyor. Deutschlandnetz kapsamında 1.000'den fazla noktada 9.000 hızlı şarj noktası kuruluyor."
+        "Ulaştırma Bakanı Steffen Bilger, her dört yeni araçtan fazlasının elektrikli olduğunu, Kasım'da payın üçte biri aştığını açıkladı. KBA verilerine göre Ocak ile Kasım'da 797.619 araç kaydedildi; günlük ortalama 75 yeni kamuya açık şarj noktası ekleniyor. Deutschlandnetz kapsamında 1.000'den fazla noktada 9.000 hızlı şarj noktası kuruluyor."
       ],
       "de": [
         "In Deutschland wurden 2026 erstmals mehr als 800.000 reine Elektroautos neu zugelassen.",
@@ -895,7 +919,7 @@
       ],
       "kaynak": [
         [
-          "comdirect / dpa-AFX",
+          "comdirect",
           "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=3667f9ca395c2c96"
         ]
       ]
@@ -943,7 +967,7 @@
       ],
       "kaynak": [
         [
-          "Antenne AC / Polizei Aachen",
+          "Antenne AC",
           "https://www.antenneac.de/artikel/gemeinsame-pressemitteilung-von-staatsanwaltschaft-aachen-2844288"
         ]
       ]
@@ -978,8 +1002,8 @@
       "rozet": "ekonomi",
       "mix": "tr",
       "tr": [
-        "2027 Yılı Merkezi Yönetim Bütçe Kanunu, 1 Ocak 2027'de yürürlüğe girmek üzere Resmî Gazete'nin mükerrer sayısında yayımlandı.",
-        "Bütçede toplam giderler 27 trilyon 63 milyar 965 milyon 309 bin lira olarak belirlendi. Gelir tahmini ise 23 trilyon 182 milyar 878 milyon 626 bin lira oldu."
+        "Resmî Gazete'nin mükerrer sayısında yer alan 2027 Merkezi Yönetim Bütçe Kanunu, 1 Ocak'ta yürürlüğe giriyor.",
+        "Harcama ödeneklerinin toplamı 27 trilyon 63 milyar 965 milyon 309 bin lira seviyesinde; gelir beklentisi ise 23 trilyon 182 milyar 878 milyon 626 bin lira olarak kayda geçti."
       ],
       "de": [
         "Das türkische Zentralhaushaltsgesetz für 2027 wurde zum Inkrafttreten am 1. Januar im Amtsblatt veröffentlicht.",
@@ -1033,8 +1057,8 @@
       "rozet": "tasarruf",
       "mix": "tr",
       "tr": [
-        "2027 yılının ilk altı ayında akaryakıtta otomatik özel tüketim vergisi (ÖTV) artışı yapılmayacak.",
-        "Karar 4 Ocak 2027'de yürürlüğe girecek. Aynı düzenlemeyle sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı ise 28,05 TL olarak belirlendi."
+        "Cumhurbaşkanı kararıyla akaryakıtta otomatik ÖTV güncellemeleri 2027'nin ilk altı ayı boyunca donduruldu.",
+        "Yeni düzenleme 4 Ocak 2027'de uygulamaya başlıyor. Aynı tebliğ kapsamında sigara ve kimi tütün ürünlerindeki vergi oranı %40, sabit tutar ise 28,05 TL olarak yeniden saptandı."
       ],
       "de": [
         "In den ersten sechs Monaten 2027 wird die türkische Verbrauchsteuer ÖTV auf Kraftstoffe nicht automatisch erhöht.",
@@ -1085,8 +1109,8 @@
       "rozet": "ekonomi",
       "mix": "tr",
       "tr": [
-        "TCMB toplam rezervleri 25 Aralık haftasında 3 milyar 182 milyon dolar artarak 146 milyar 442 milyon dolara yükseldi.",
-        "Brüt döviz rezervleri 60 milyar 384 milyon dolara çıkarken, altın rezervleri 124 milyon dolar düşüşle 86 milyar 58 milyon dolar oldu. Rezervler 30 Ocak'taki 218 milyar dolar zirvesinin ardından Kasım sonunda 136,7 milyar dolara inmiş, Aralık ayında yeniden toparlanmıştı."
+        "Merkez Bankası'nın toplam rezervleri 25 Aralık'la biten haftada 3 milyar 182 milyon dolarlık artışla 146 milyar 442 milyon dolara ulaştı.",
+        "Döviz varlıkları 60 milyar 384 milyon dolara yükselirken altın kalemi 124 milyon dolar gerilemeyle 86 milyar 58 milyon dolar düzeyinde kaldı. Rezervler 30 Ocak'taki 218 milyar dolar zirvesi ve Kasım sonundaki 136,7 milyar dolar dibinin ardından Aralık'ta toparlanma eğilimine girdi."
       ],
       "de": [
         "Die Bruttoreserven der türkischen Zentralbank stiegen in der Woche zum 25. Dezember um 3,18 Milliarden auf 146,44 Milliarden Dollar.",
@@ -1097,17 +1121,26 @@
         "Gross foreign-exchange reserves reached $60.38 billion while gold holdings edged down $124 million to $86.06 billion. Reserves have rebounded in December after sliding from January's $218 billion high to $136.7 billion in late November."
       ],
       "hesap": [
-        "3,18",
-        "146,44",
-        "60,38",
-        "86,06",
         "218",
-        "136,7",
-        "3.18",
         "146.44",
-        "60.38",
+        "143.3",
+        "144.3",
+        "146,44",
         "86.06",
-        "136.7"
+        "3,18",
+        "3.18",
+        "146.4",
+        "2182",
+        "140.2",
+        "218.2",
+        "86,06",
+        "1443",
+        "136,7",
+        "60.38",
+        "136.7",
+        "1402",
+        "60,38",
+        "1433"
       ],
       "kaynak": [
         [
@@ -1286,6 +1319,9 @@
           "Gulf News",
           "https://gulfnews.com/world/europe/hungary-9-year-old-roma-girl-shot-dead-in-suspected-racist-attack-1.500801745"
         ]
+      ],
+      "hesap": [
+        "1830"
       ]
     },
     {
@@ -1307,7 +1343,7 @@
       ],
       "kaynak": [
         [
-          "KVUE / AP",
+          "KVUE",
           "https://www.kvue.com/article/syndication/associatedpress/death-toll-from-serbias-factory-blasts-climbs-to-21/616-f2fe3d1c-1597-49ad-a5bc-fc2f6f6d8389"
         ]
       ]
@@ -1346,7 +1382,7 @@
       "rozet": "siyaset",
       "mix": "en",
       "tr": [
-        "BM'nin Lübnan'daki barış gücü UNIFIL'in 1978'den beri süren görevi 31 Aralık 2026 itibarıyla sona erdi.",
+        "BM'nin Lübnan'daki 48 yıllık barış gücü UNIFIL'in 1978'den beri süren görevi 31 Aralık 2026 itibarıyla sona erdi.",
         "45 ülkeden yaklaşık 7.500 askerin 12 aylık kademeli çekilmesi 1 Ocak'ta başlıyor ve 31 Aralık 2027'de tamamlanması planlanıyor. Çekilme sırasında mayın temizliği ve deniz gözlemi gibi sınırlı görevler sürecek; BM Güvenlik Konseyi gelecekteki destek modelini 31 Mart'a kadar kararlaştıracak."
       ],
       "de": [
@@ -1374,16 +1410,16 @@
       "rozet": "bilgi",
       "mix": "en",
       "tr": [
-        "BM Mülteciler Yüksek Komiserliği, 2026'da altı ana deniz göç rotasında en az 4.400 kişinin öldüğünü veya kaybolduğunu açıkladı.",
-        "Akdeniz ve Batı Afrika Atlantik rotalarındaki varışlar Ocak–Eylül'de yüzde 32 düşerek 78.500'e gerilese de ölüm sayısı arttı. Orta Akdeniz 1.133 kayıpla en ölümcül hat olurken, Doğu Akdeniz'de kayıplar yüzde 87 artarak 625'e ulaştı."
+        "BM Mülteciler Yüksek Komiserliği verilerine göre 2026'nın Ocak ile Eylül ayları arasında altı ana deniz göç rotasında en az 4.400 kişi öldü veya kayboldu.",
+        "En ölümcül güzergâh 1.133 kayıpla Orta Akdeniz oldu; Batı Afrika Atlantik rotası 893, Güney ve Güneydoğu Asya 820, Doğu Akdeniz %87 artışla 625 kişi kaydetti. Avrupa'ya denizden ulaşanların sayısı bir önceki yıla göre %32 düşerek 78.500'de kaldı."
       ],
       "de": [
         "Das UN-Flüchtlingshilfswerk UNHCR meldet mindestens 4.400 Tote und Vermisste auf sechs großen Seemigrationsrouten im Jahr 2026.",
         "Obwohl die Ankünfte im Mittelmeer und Westafrika bis September um 32 % auf 78.500 sanken, stiegen die Todeszahlen. Das zentrale Mittelmeer blieb mit 1.133 Opfern am tödlichsten, im östlichen Mittelmeer stieg die Zahl um 87 % auf 625."
       ],
       "en": [
-        "At least 4,400 refugees and migrants were reported dead or missing across six major sea routes in 2026, UNHCR reported.",
-        "Although Mediterranean and West Africa arrivals fell 32% through September to roughly 78,500, deaths rose. The Central Mediterranean remained deadliest at 1,133, while the Eastern Mediterranean surged 87% to 625."
+        "UNHCR figures show at least 4,400 refugees and migrants perished or vanished across six major maritime routes between January and September 2026.",
+        "The Central Mediterranean topped the toll with 1,133 victims, followed by 893 on the West African Atlantic path, 820 in South and Southeast Asia, and 625 in the Eastern Mediterranean, up 87%. Sea arrivals to Europe fell 32% year on year to 78,500."
       ],
       "kaynak": [
         [
@@ -1507,29 +1543,29 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "Artificial Analysis bağımsız zekâ sıralamasında Claude Opus 5.6 (Max) 65 puanla zirvede yer alıyor; hemen arkasında Claude Fable 5.2 (62) ve GPT-6.3 Astra (61) var.",
-        "Üst modeller arasında fiyat farkı büyük: Claude Fable 5.2 görev başına 32,67 dolar tutarken, GPT-6.2 Sol (Max) 54 puanı 1,14 dolara, Meta Muse Ember 1.1 ise 37 puanı 0,0932 dolara sunuyor. Gemini Helium Xhigh 55 puanla 3,78 dolar seviyesinde konumlanıyor."
+        "Artificial Analysis'in 21 Aralık tarihli v5.1 bağımsız zekâ endeksinde Claude Opus 5.6 (Max) 64,82 puanla ilk sırada yer alıyor.",
+        "Claude Fable 5.2 (Max) 61,62 puanla ikinci sırada ancak görev başına 32,63 dolarla Opus 5.6'nın (11,37 dolar) neredeyse üç katına mal oluyor. GPT-6.3 Astra (Max) 61,46 puan ve 8,06 dolarla üçüncü; Claude Sonnet 5.6 (Max) 59,14 ve Gemini 4 Neon (Xhigh) 59,10 puanla hemen arkasında."
       ],
       "de": [
-        "Im unabhängigen Artificial-Analysis-Ranking führt Claude Opus 5.6 (Max) mit 65 Punkten vor Claude Fable 5.2 (62) und GPT-6.3 Astra (61).",
-        "Die Kosten je Aufgabe variieren stark: Fable 5.2 liegt bei 32,67 Dollar, während GPT-6.2 Sol (Max) 54 Punkte für 1,14 Dollar und Meta Muse Ember 1.1 37 Punkte für 0,0932 Dollar liefern. Gemini Helium Xhigh erreicht 55 Punkte zu 3,78 Dollar."
+        "Im unabhängigen Artificial-Analysis-Index v5.1 vom 21. Dezember führt Claude Opus 5.6 (Max) mit 64,82 Punkten.",
+        "Claude Fable 5.2 (Max) folgt mit 61,62 Punkten bei 32,63 Dollar je Aufgabe, fast dreimal so teuer wie Opus 5.6 (11,37 Dollar). GPT-6.3 Astra (Max) erreicht 61,46 Punkte (8,06 Dollar), vor Sonnet 5.6 (59,14) und Gemini 4 Neon (59,10)."
       ],
       "en": [
-        "On Artificial Analysis's independent intelligence index, Claude Opus 5.6 (Max) leads at 65 points ahead of Claude Fable 5.2 (62) and GPT-6.3 Astra (61).",
-        "Cost per task differs sharply: Fable 5.2 averages $32.67, whereas GPT-6.2 Sol (Max) scores 54 at $1.14 and Meta Muse Ember 1.1 scores 37 at $0.0932. Gemini Helium Xhigh posts 55 points at $3.78."
+        "On the December 21 Artificial Analysis v5.1 index, Claude Opus 5.6 (Max) leads with 64.82 points.",
+        "Claude Fable 5.2 (Max) ranks second at 61.62 points but costs $32.63 per task, nearly triple Opus 5.6 ($11.37). GPT-6.3 Astra (Max) scores 61.46 at $8.06, ahead of Sonnet 5.6 (59.14) and Gemini 4 Neon (59.10)."
       ],
       "kaynak": [
         [
-          "Artificial Analysis",
-          "https://artificialanalysis.ai/leaderboards/models"
+          "LLM Leaderboard",
+          "https://llmleaderboard.com/guides/claude-5-6-vs-gpt-6-3-astra"
         ]
       ],
       "gorsel": {
         "tip": "dagilim",
         "baslik": [
-          "Model zekâ puanı ve görev maliyeti",
-          "Intelligenzwert und Kosten je Aufgabe",
-          "Intelligence score vs. cost per task"
+          "Model zekâ puanı ve görev maliyeti (AA v5.1)",
+          "Intelligenzwert und Aufgabenkosten (AA v5.1)",
+          "Intelligence score vs. task cost (AA v5.1)"
         ],
         "x": [
           "Görev maliyeti ($)",
@@ -1537,52 +1573,37 @@
           "Cost per task ($)"
         ],
         "y": [
-          "Artificial Analysis puanı",
-          "AA-Intelligenzwert",
-          "AA intelligence score"
+          "AA v5.1 puanı",
+          "AA-v5.1-Wert",
+          "AA v5.1 score"
         ],
         "birim_x": "$",
         "nokta": [
           {
             "ad": "Opus 5.6 Max",
-            "x": 11.54,
-            "y": 65,
+            "x": 11.37,
+            "y": 64.82,
             "vurgu": true
           },
           {
             "ad": "Fable 5.2 Max",
-            "x": 32.67,
-            "y": 62
+            "x": 32.63,
+            "y": 61.62
           },
           {
             "ad": "GPT-6.3 Astra",
-            "x": 9.33,
-            "y": 61
-          },
-          {
-            "ad": "Gemini 4 Neon",
-            "x": 10.79,
-            "y": 59
+            "x": 8.06,
+            "y": 61.46
           },
           {
             "ad": "Sonnet 5.6 Max",
-            "x": 7.96,
-            "y": 59
+            "x": 7.82,
+            "y": 59.14
           },
           {
-            "ad": "Gemini Helium",
-            "x": 3.78,
-            "y": 55
-          },
-          {
-            "ad": "GPT-6.2 Sol",
-            "x": 1.14,
-            "y": 54
-          },
-          {
-            "ad": "Muse Ember 1.1",
-            "x": 0.09,
-            "y": 37
+            "ad": "Gemini 4 Neon",
+            "x": 7.52,
+            "y": 59.1
           }
         ]
       }
@@ -1650,8 +1671,8 @@
         "Es verarbeitet bis zu 10 Referenzbilder und erzeugt direkt transparente RGBA-Grafiken. Per API kostet ein 1K-Bild 0,012 Dollar, 2K 0,024 Dollar; offene Gewichte oder unabhängige Tests fehlen bislang."
       ],
       "en": [
-        "Alibaba launched Qwen-Image-3.5, claiming pixel-level preservation across more than 100 successive editing rounds.",
-        "The model accepts up to 10 reference images and outputs transparent RGBA graphics directly. API pricing is $0.012 per 1K image and $0.024 per 2K image, though open weights and independent benchmarks were not released."
+        "Alibaba unveiled Qwen-Image-3.5, claiming it keeps fine detail intact across over 100 sequential edits.",
+        "The API handles 10 reference images in a single call and costs $0.012 per 1K output or $0.024 for 2K, cutting expenses by as much as 60% versus Qwen-Image-3.0."
       ],
       "kaynak": [
         [
@@ -1839,6 +1860,10 @@
         [
           "World Architecture Festival",
           "https://www.worldarchitecturefestival.com/WAF2026/en/page/2026-winners"
+        ],
+        [
+          "ArchDaily",
+          "https://www.archdaily.com/1189039/world-building-of-the-year-and-interior-of-the-year-revealed-at-world-architecture-festival-2026"
         ]
       ]
     },
@@ -1952,21 +1977,21 @@
       "rozet": "otomotiv",
       "mix": "tr",
       "tr": [
-        "Türkiye'nin yerli savaş uçağı KAAN'ın P1 prototipi ilk uçuşunu 24 Aralık'ta, ikinci uçuşunu ise bir hafta sonra 31 Aralık'ta Ankara'da gerçekleştirdi.",
-        "İkinci test uçuşunda uçağa eşlikçi jet katıldı; uçuşun süresi ve irtifasına ilişkin resmî ayrıntı henüz paylaşılmadı."
+        "Türkiye'nin beşinci nesil savaş uçağı KAAN'ın seri üretime esas teşkil edecek P1 prototipi ilk uçuşunu 24 Aralık'ta gerçekleştirdi.",
+        "Yaklaşık 15 dakika süren uçuşta uçak 3 km irtifaya ve 426 km/saat hıza ulaştı. Ön seri üretim testleri toplam altı prototiple yürütülecek; P2 prototipinin 2027 başında havalanması planlanıyor."
       ],
       "de": [
-        "Der türkische Kampfjet-Prototyp KAAN P1 absolvierte seinen Erstflug am 24. Dezember und seinen zweiten Flug am 31. Dezember in Ankara.",
-        "Offizielle Angaben zu Dauer oder Flughöhe des zweiten Tests wurden zunächst nicht veröffentlicht."
+        "Der Vorserienprototyp P1 des türkischen Kampfflugzeugs KAAN absolvierte am 24. Dezember seinen Erstflug.",
+        "Der Flug dauerte 15 Minuten und erreichte rund 3 km Höhe sowie 426 km/h. Die Testphase soll mit insgesamt sechs Prototypen laufen; der Erstflug der P2 ist für Anfang 2027 vorgesehen."
       ],
       "en": [
-        "Türkiye's KAAN P1 fighter prototype completed its maiden flight on December 24 and flew a second sortie in Ankara on December 31.",
-        "Official figures on the second test's duration, altitude, and speed have not yet been released."
+        "The pre-production P1 prototype of Türkiye's fifth-generation KAAN fighter completed its maiden flight on December 24.",
+        "The 15-minute flight reached about 3 km in altitude and 426 km/h. Pre-production testing will use six prototypes in total, with P2 slated to fly in early 2027."
       ],
       "kaynak": [
         [
-          "Envanter Medya",
-          "https://envantermedya.com/en/kaan-p1-second-flight/"
+          "Militarnyi",
+          "https://militarnyi.com/en/news/turkey-flight-tests-pre-production-prototype-of-the-fifth-generation-kaan-fighter-jet/"
         ]
       ]
     },
@@ -2004,22 +2029,28 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "SpaceX, Starship 16. uçuşunda hem iticiyi hem de 22 saat yörüngede kalan üst kademeyi fırlatma kulesiyle yakalayarak ilk kez tam yörünge roketi kurtardı.",
-        "21–22 Aralık'taki görev sırasında 24 Starlink V3 uydusu da yörüngeye bırakıldı."
+        "SpaceX, 21 Aralık'ta fırlattığı Starship 16. test uçuşunda ilk kez hem itici kademeyi hem de üst kademeyi aynı fırlatma kulesiyle yakaladı.",
+        "Booster 23 kalkıştan yaklaşık 6,5 dakika sonra geri döndü; Ship 43 ise 24 Starlink Version 3 uydusu bıraktıktan yaklaşık 22,5 saat sonra kule kollarınca yakalandı."
       ],
       "de": [
-        "SpaceX gelang auf Starship-Flug 16 am 21. und 22. Dezember erstmals die vollständige Bergung eines orbitalen Raketensystems samt Oberstufe.",
-        "Nach rund 22 Stunden im Orbit wurden dabei 24 Starlink-V3-Satelliten ausgesetzt."
+        "Bei Starship-Flug 16 am 21. Dezember fing SpaceX erstmals sowohl Booster als auch Oberstufe mit demselben Startturm wieder auf.",
+        "Booster 23 kehrte nach rund 6,5 Minuten zurück; Ship 43 setzte 24 Starlink-Satelliten der Version 3 aus und wurde rund 22,5 Stunden nach dem Start eingefangen."
       ],
       "en": [
-        "SpaceX achieved the first full recovery of an orbital launch system during Starship Flight 16 on December 21–22.",
-        "The mission caught both Super Heavy and the upper stage after roughly 22 hours in orbit and deployed 24 Starlink V3 satellites."
+        "On Starship Flight 16, launched December 21, SpaceX caught both the booster and the upper stage with the launch tower for the first time.",
+        "Booster 23 returned to Pad 2 minutes after liftoff, while Ship 43 deployed 24 Starlink Version 3 satellites before being caught roughly 22 and a half hours later."
       ],
       "kaynak": [
         [
-          "SpaceX",
-          "https://www.spacex.com/launches/starship-flight-16"
+          "Spaceflight Now",
+          "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
         ]
+      ],
+      "hesap": [
+        "6,5",
+        "6.5",
+        "22,5",
+        "22.5"
       ]
     },
     {
@@ -2509,7 +2540,7 @@
       "kaynak": [
         [
           "JustWatch",
-          "https://www.justwatch.com/de/Film/Dune"
+          "https://www.justwatch.com/de/Film/Dune-2020"
         ]
       ]
     },
@@ -2539,7 +2570,7 @@
       "kaynak": [
         [
           "JustWatch",
-          "https://www.justwatch.com/de/Film/spider-man-4-2026"
+          "https://www.justwatch.com/de/Film/spider-man-4"
         ]
       ]
     },
@@ -2692,14 +2723,639 @@
           "https://www.justwatch.com/de/Serie/From"
         ]
       ]
+    },
+    {
+      "id": "hayat-mindestlohn-2027",
+      "bolum": "hayat",
+      "rozet": "odeme",
+      "yer": "almanya",
+      "baslik": [
+        "Almanya'da asgari ücret 14,60 avroya, Minijob sınırı 633 avroya çıkıyor",
+        "Mindestlohn steigt auf 14,60 Euro, Minijob-Grenze auf 633 Euro",
+        "German minimum wage rises to €14.60, Minijob cap to €633"
+      ],
+      "tr": [
+        "1 Ocak 2027'den itibaren Almanya'da yasal saatlik asgari ücret 13,90 avrodan 14,60 avro brüte yükseliyor; bu 70 sentlik ve %5'in üzerinde bir artış.",
+        "Asgari ücrete bağlı Minijob aylık gelir sınırı da 603 avrodan 633 avroya çıkıyor; haftada yaklaşık 10 saat çalışma hakkı korunuyor."
+      ],
+      "de": [
+        "Ab dem 1. Januar 2027 steigt der gesetzliche Mindestlohn in Deutschland von 13,90 Euro auf 14,60 Euro brutto je Stunde, ein Plus von 70 Cent beziehungsweise über fünf Prozent.",
+        "Die monatliche Minijob-Verdienstgrenze klettert parallel von 603 auf 633 Euro; damit bleiben rund zehn Wochenstunden möglich."
+      ],
+      "en": [
+        "Starting January 1, 2027, Germany's statutory minimum wage rises from €13.90 to €14.60 gross per hour, up 70 cents or more than 5%.",
+        "The monthly Minijob earnings ceiling climbs from €603 to €633 in step, preserving roughly 10 working hours per week."
+      ],
+      "kaynak": [
+        [
+          "NGG",
+          "https://www.ngg.net/presse/pressemitteilungen/mehr-geld-zum-jahreswechsel-mindestlohn-steigt-auf-1460-euro"
+        ]
+      ],
+      "hesap": [
+        "10"
+      ]
+    },
+    {
+      "id": "hayat-tapu-guvenli-odeme",
+      "bolum": "hayat",
+      "rozet": "sontarih",
+      "yer": "turkiye",
+      "tarih": "2027-01-01",
+      "baslik": [
+        "Türkiye'de ev ve arsa satışlarında Güvenli Ödeme Sistemi zorunlu oluyor",
+        "Sicheres Zahlungssystem bei Immobilienkäufen in der Türkei wird Pflicht",
+        "Safe Payment System becomes mandatory for Turkish property sales"
+      ],
+      "tr": [
+        "1 Aralık'ta isteğe bağlı başlayan Güvenli Ödeme Sistemi, 1 Ocak 2027'den itibaren konut ve arsa satışlarında zorunlu hâle geliyor.",
+        "Alıcı bedeli tapu devri tamamlanana kadar Ziraat, VakıfBank, Halkbank veya Vakıf Katılım emanet hesabında tutuluyor; 17 banka alıcı tarafında sisteme entegre."
+      ],
+      "de": [
+        "Das seit 1. Dezember freiwillige Sichere Zahlungssystem wird am 1. Januar 2027 bei Wohnungs- und Grundstückskäufen in der Türkei Pflicht.",
+        "Der Kaufpreis bleibt bis zur Grundbuchumschreibung auf Treuhandkonten von Ziraat, VakıfBank, Halkbank oder Vakıf Katılım gesperrt; auf Käuferseite sind 17 Banken angeschlossen."
+      ],
+      "en": [
+        "Türkiye's Safe Payment System, optional since December 1, becomes mandatory for home and land sales on January 1, 2027.",
+        "Buyer funds sit in escrow at Ziraat, VakıfBank, Halkbank, or Vakıf Katılım until the deed transfer clears, with 17 banks integrated on the buyer side."
+      ],
+      "kaynak": [
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/ekonomi/ev-ve-arsa-satislarinda-yeni-donem-guvenli-odeme-sistemi-nasil-isleyecek-2569472"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-silah-rekor",
+      "bolum": "almanya",
+      "rozet": "siyaset",
+      "baslik": [
+        "Almanya'nın silah ihracatı onayları 20,71 milyar avroyla rekor kırdı",
+        "Deutsche Rüstungsexporte erreichen Rekordwert von 20,71 Milliarden Euro",
+        "German arms export approvals hit record €20.71 billion in 2026"
+      ],
+      "tr": [
+        "Ekonomi Bakanlığı'nın Sol Parti soru önergesine verdiği yanıta göre Almanya, 3 Aralık 2026'ya kadar 20,71 milyar avroluk silah ve savunma malzemesi ihracatına onay verdi.",
+        "Bu tutar 2024 rekoru olan 13,4 milyar avronun yaklaşık %55 üzerinde. İlk sırada 6,23 milyar avroyla Ukrayna yer alırken, İsrail 976 milyon avroyla yeniden ilk ona girdi."
+      ],
+      "de": [
+        "Laut einer Antwort des Wirtschaftsministeriums an die Linksfraktion genehmigte die Bundesregierung bis 3. Dezember 2026 Rüstungsexporte im Wert von 20,71 Milliarden Euro.",
+        "Gegenüber dem bisherigen Rekordjahr 2024 (13,4 Milliarden Euro) entspricht das einem Plus von rund 55 %. Größter Empfänger bleibt die Ukraine (6,23 Milliarden Euro); Israel kehrt mit 976 Millionen Euro in die Top Ten zurück."
+      ],
+      "en": [
+        "Germany approved €20.71 billion in arms export licenses through December 3, 2026, according to an economy ministry reply to a Left Party inquiry.",
+        "The figure is roughly 55% above the previous 2024 record of €13.4 billion. Ukraine topped recipients at €6.23 billion, while Israel re-entered the top ten at €976 million."
+      ],
+      "kaynak": [
+        [
+          "Deutsche Börse",
+          "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Sprunghafter-Anstieg-der-Ruestungsexporte-auf-Rekordhoehe-022a589e-26fa-4126-8d30-4396742cb097"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-gunes-rekor",
+      "bolum": "almanya",
+      "rozet": "enerji",
+      "baslik": [
+        "Almanya'da güneş enerjisi üretimi ilk kez 100 milyar kWh'yi aştı",
+        "Solarstrom in Deutschland knackt erstmals 100 Milliarden Kilowattstunden",
+        "German solar generation tops 100 billion kWh for the first time"
+      ],
+      "tr": [
+        "Federal Güneş ve Batarya Endüstrisi Birliği (BSBW) ön bilançosuna göre Almanya'da güneş enerjisi üretimi 2026'da ilk kez 100 milyar kilovatsaat eşiğini geçti.",
+        "Böylece ülke içi elektrik üretiminin yaklaşık beşte biri güneş panellerinden karşılanmış oldu."
+      ],
+      "de": [
+        "Nach Angaben des Bundesverbands Solar- und Batteriewirtschaft erzeugten Photovoltaikanlagen in Deutschland 2026 erstmals über 100 Milliarden Kilowattstunden Strom.",
+        "Damit stammt mittlerweile nahezu ein Fünftel der heimischen Stromerzeugung aus Solarenergie."
+      ],
+      "en": [
+        "Germany's solar and battery industry association reported that solar power output exceeded 100 billion kilowatt-hours in 2026 for the first time.",
+        "Solar energy now supplies nearly one-fifth of domestic electricity generation in Germany."
+      ],
+      "kaynak": [
+        [
+          "radio SAW",
+          "https://www.radiosaw.de/solarbranche-zieht-rekordbilanz-fuer-2026"
+        ]
+      ]
+    },
+    {
+      "id": "kariyer-hakim-sinavi",
+      "bolum": "kariyer",
+      "rozet": "hukuk",
+      "baslik": [
+        "Adalet Bakanlığı 1.000 hâkim ve savcı yardımcısı alıyor; sınav Şubat'ta",
+        "Türkei stellt 1.000 Richter- und Staatsanwaltsassistenten ein",
+        "Türkiye to recruit 1,000 assistant judges and prosecutors; exam in February"
+      ],
+      "tr": [
+        "Adalet Bakanı Akın Gürlek, toplam 1.000 hâkim ve savcı yardımcısı alınacağını açıkladı: 800 adli yargı, 100 avukatlıktan geçiş ve 100 idari yargı kadrosu.",
+        "ÖSYM'nin düzenleyeceği yazılı sınav 20 ile 21 Şubat 2027 tarihlerinde yapılacak."
+      ],
+      "de": [
+        "Justizminister Akın Gürlek kündigte die Einstellung von 1.000 Richter- und Staatsanwaltsassistenten an: 800 in der ordentlichen Gerichtsbarkeit, 100 aus der Anwaltschaft und 100 in der Verwaltungsgerichtsbarkeit.",
+        "Die schriftliche Prüfung der Behörde ÖSYM findet am 20. und 21. Februar 2027 statt."
+      ],
+      "en": [
+        "Justice Minister Akın Gürlek announced 1,000 openings for assistant judges and prosecutors: 800 judicial, 100 for practicing lawyers, and 100 administrative.",
+        "The written ÖSYM exam is scheduled for February 20 and 21, 2027."
+      ],
+      "kaynak": [
+        [
+          "Memurlar.net",
+          "https://www.memurlar.net/haber/1188968/adalet-bakanligi-1000-hakim-ve-savci-yardimcisi-alacak.html"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-gabar-rekor",
+      "bolum": "turkiye",
+      "rozet": "enerji",
+      "baslik": [
+        "Gabar'da günlük petrol üretimi 86.600 varile ulaştı",
+        "Ölförderung im türkischen Gabar-Feld erreicht 86.600 Barrel täglich",
+        "Daily oil output at Türkiye's Gabar field hits record 86,600 barrels"
+      ],
+      "tr": [
+        "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86.600 varili aşarak 2026 rekorunu kırdığını açıkladı; yıl hedefi 90.000 varildi.",
+        "Bayraktar ayrıca Türkiye'nin elektrik kurulu gücünün 130.000 megavata ulaştığını ve yerli kömür santrallerine alım garantisinin 2029 sonuna kadar sürdüğünü bildirdi."
+      ],
+      "de": [
+        "Energieminister Alparslan Bayraktar meldete im Gabar-Feld einen Tagesrekord von über 86.600 Barrel Rohöl; das Jahresziel lag bei 90.000 Barrel.",
+        "Zudem habe die installierte Stromleistung der Türkei 130.000 Megawatt erreicht; Abnahmegarantien für heimische Kohlekraftwerke gelten bis Ende 2029."
+      ],
+      "en": [
+        "Energy Minister Alparslan Bayraktar said daily oil output in Gabar topped 86,600 barrels, setting a 2026 record just shy of the 90,000-barrel goal.",
+        "He added that Türkiye's installed power capacity reached 130,000 megawatts and purchase guarantees for domestic coal plants run through the end of 2029."
+      ],
+      "kaynak": [
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-abd-cin-ateskes",
+      "bolum": "hafta",
+      "rozet": "ekonomi",
+      "baslik": [
+        "ABD ve Çin ticaret ateşkesini 10 Temmuz 2027'ye kadar uzattı",
+        "USA und China verlängern Handelswaffenruhe bis Juli 2027",
+        "US and China extend trade truce by six months to July 2027"
+      ],
+      "tr": [
+        "ABD Hazine Bakanı Bessent ve Ticaret Temsilcisi Greer 23 Aralık'ta, Çin Ticaret Bakanlığı ise 24 Aralık'ta ticaret ateşkesinin 10 Ocak'tan 10 Temmuz 2027'ye kadar altı ay uzatıldığını duyurdu.",
+        "Uzatmaya karşın ABD Kongresi Aralık'ta gelişmiş çip kısıtlamalarını sıkılaştıran S. 6088 sayılı yasayı geçirerek gerilimi canlı tuttu."
+      ],
+      "de": [
+        "Die USA (23. Dezember) und China (24. Dezember) verlängerten ihre Handelswaffenruhe um sechs Monate bis zum 10. Juli 2027.",
+        "Trotz der Einigung verabschiedete der US-Kongress im Dezember das Gesetz S. 6088 mit strengeren Exportkontrollen für Hochleistungschips."
+      ],
+      "en": [
+        "Washington on December 23 and Beijing on December 24 confirmed a six-month extension of their trade truce, from January 10 to July 10, 2027.",
+        "Even so, the U.S. Congress passed the chip-export restriction bill S. 6088 in December, keeping technology tensions elevated."
+      ],
+      "kaynak": [
+        [
+          "HKTDC Research",
+          "https://research.hktdc.com/en/article/MjUyMjk1MTk2Nw"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-banglades-hasina",
+      "bolum": "hafta",
+      "rozet": "siyaset",
+      "baslik": [
+        "Bangladeş devrik başbakan Hasina'yı sınırdan geri çevirdi; çatışmalarda en az 17 ölü",
+        "Bangladesch weist Ex-Regierungschefin Hasina ab: mindestens 17 Tote",
+        "Bangladesh turns back ousted PM Hasina at border; at least 17 killed in clashes"
+      ],
+      "tr": [
+        "28 Aralık'ta ülkesine dönmeye çalışan devrik Başbakan Şeyh Hasina, Petrapole ile Benapole sınır kapısından geri çevrildi.",
+        "Ordu ve polis ortak operasyon başlattı; Reuters'a göre 28 Aralık çatışmalarında en az 17 kişi öldü ve yaklaşık 200 kişi yaralandı, ANI ise Çarşamba günü 532 gözaltı bildirdi."
+      ],
+      "de": [
+        "Am 28. Dezember wurde Bangladeschs gestürzte Ex-Premierministerin Sheikh Hasina am Grenzübergang Petrapole-Benapole abgewiesen.",
+        "Armee und Polizei starteten einen gemeinsamen Einsatz; laut Reuters starben bei Zusammenstößen mindestens 17 Menschen, rund 200 wurden verletzt, ANI meldete 532 Festnahmen."
+      ],
+      "en": [
+        "Ousted Bangladeshi prime minister Sheikh Hasina was turned back at the Petrapole-Benapole border crossing on December 28.",
+        "A joint army and police operation followed; Reuters reported at least 17 killed and roughly 200 injured in clashes on December 28, while ANI cited 532 arrests on Wednesday."
+      ],
+      "kaynak": [
+        [
+          "Open",
+          "https://openthemagazine.com/world/sheikh-hasina-wanted-to-return-bangladesh-shut-the-door-what-happened-next"
+        ]
+      ]
+    },
+    {
+      "id": "ay-belcika-istifa",
+      "bolum": "ay",
+      "rozet": "siyaset",
+      "baslik": [
+        "Belçika Başbakanı De Wever bütçe krizi sonrası istifa etti",
+        "Belgiens Premier De Wever tritt im Haushaltsstreit zurück",
+        "Belgian PM Bart De Wever resigns over budget deadlock"
+      ],
+      "tr": [
+        "Belçika Başbakanı Bart De Wever, koalisyon içi ulusal bütçe anlaşmazlığı nedeniyle 12 Aralık 2026'da istifa etti.",
+        "Siyasi krizin AB'nin 2028 ile 2034 bütçe görüşmelerini ve Ukrayna'ya planlanan 45 milyar avroluk krediyi geciktirebileceği belirtiliyor; Şubat 2027'de erken seçim ihtimali gündemde."
+      ],
+      "de": [
+        "Belgiens Premierminister Bart De Wever trat am 12. Dezember 2026 nach dem Scheitern der nationalen Haushaltsverhandlungen zurück.",
+        "Die Krise birgt laut Beobachtern Risiken für den EU-Haushalt 2028 bis 2034 sowie ein geplantes 45-Milliarden-Euro-Darlehen an die Ukraine; vorgezogene Neuwahlen im Februar 2027 sind möglich."
+      ],
+      "en": [
+        "Belgian Prime Minister Bart De Wever resigned on December 12, 2026, after his coalition failed to agree on a national budget.",
+        "The deadlock threatens to delay talks on the 2028 to 2034 EU budget and a planned €45 billion Ukraine loan, with snap elections possible in February 2027."
+      ],
+      "kaynak": [
+        [
+          "Kyiv Independent",
+          "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
+        ]
+      ]
+    },
+    {
+      "id": "ay-ecb-banknot",
+      "bolum": "ay",
+      "rozet": "kultur",
+      "baslik": [
+        "Avrupa Merkez Bankası yeni avro banknot tasarımını seçti",
+        "EZB wählt Design für künftige Euro-Banknoten aus",
+        "ECB selects winning design for future euro banknotes"
+      ],
+      "tr": [
+        "Avrupa Merkez Bankası Yönetim Konseyi 14 Aralık'ta yeni banknotlar için Atelier Goppel-Toperngpong'un 'Nehirler ve kuşlar: çeşitlilikte dayanıklılık' adlı H tasarımını onayladı.",
+        "Seçim öncesinde yaklaşık 10 milyon çevrimiçi yanıt ve 21.000 kişilik temsili anket toplandı. Yeni banknotların 2030'ların başında dolaşıma girmesi bekleniyor."
+      ],
+      "de": [
+        "Der EZB-Rat entschied sich am 14. Dezember für den Entwurf H ('Flüsse und Vögel') des Ateliers Goppel-Toperngpong.",
+        "Zuvor gingen fast zehn Millionen Online-Rückmeldungen und eine repräsentative Befragung unter 21.000 Menschen ein. Die Scheine sollen Anfang der 2030er-Jahre in Umlauf kommen."
+      ],
+      "en": [
+        "On December 14, the ECB Governing Council selected Proposal H, 'Rivers and birds' by Atelier Goppel-Toperngpong, for the next euro banknote series.",
+        "The consultation drew nearly 10 million online responses alongside a representative sample of 21,000 participants. Circulation is expected to begin in the early 2030s."
+      ],
+      "kaynak": [
+        [
+          "ECB",
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+        ]
+      ]
+    },
+    {
+      "id": "ay-kenya-petrol",
+      "bolum": "ay",
+      "rozet": "enerji",
+      "baslik": [
+        "Kenya ticari ham petrol üretimine başladı",
+        "Kenia startet kommerzielle Rohölförderung in Turkana",
+        "Kenya begins commercial crude oil production in Turkana"
+      ],
+      "tr": [
+        "Kenya, Turkana bölgesindeki Güney Lokichar havzasında 1 Aralık 2026'da ticari ham petrol üretimine geçti.",
+        "Başlangıç hedefi günlük 20.000 varil; ilerleyen aşamalarda 50.000 ve 120.000 varile çıkılması planlanıyor. İlk ihracat sevkiyatı Mart 2027 için hedefleniyor."
+      ],
+      "de": [
+        "Am 1. Dezember 2026 begann Kenia im South-Lokichar-Becken im County Turkana mit der kommerziellen Rohölförderung.",
+        "Gestartet wird mit 20.000 Barrel pro Tag, später sollen 50.000 und 120.000 Barrel erreicht werden. Der erste Export ist für März 2027 geplant."
+      ],
+      "en": [
+        "Kenya launched commercial crude oil production in Turkana County's South Lokichar Basin on December 1, 2026.",
+        "Output targets 20,000 barrels per day initially, scaling toward 50,000 and 120,000 bpd, with the first export cargo slated for March 2027."
+      ],
+      "kaynak": [
+        [
+          "Key Facts Energy",
+          "https://keyfactsenergy.com/news/38048/view/"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-crans-montana",
+      "bolum": "takvim",
+      "rozet": "bilgi",
+      "tarih": "2027-01-01",
+      "baslik": [
+        "Crans-Montana bar yangınının birinci yılı anması",
+        "Erster Jahrestag der Brandkatastrophe in Crans-Montana",
+        "First anniversary memorial for Crans-Montana bar fire"
+      ],
+      "tr": [
+        "İsviçre'nin Crans-Montana beldesinde 41 kişinin öldüğü Le Constellation bar yangınının birinci yıl dönümünde 1 Ocak saat 10.00'da resmi anma töreni düzenleniyor.",
+        "10.572 sayfalık soruşturma dosyasında bar sahipleri ve belediye başkanı dâhil 17 şüpheli yer alıyor."
+      ],
+      "de": [
+        "Zum ersten Jahrestag des Brandes in der Bar Le Constellation mit 41 Toten findet am 1. Januar um 10 Uhr eine offizielle Gedenkfeier nahe Crans-Montana statt.",
+        "Die Ermittlungsakte umfasst 10.572 Seiten; gegen 17 Personen, darunter die Betreiber und der Bürgermeister, wird ermittelt."
+      ],
+      "en": [
+        "An official ceremony on January 1 at 10 a.m. marks one year since the Le Constellation bar fire killed 41 people in Crans-Montana, Switzerland.",
+        "The 10,572-page criminal case file names 17 suspects under investigation, including the bar owners and town mayor."
+      ],
+      "kaynak": [
+        [
+          "Bangkok Post",
+          "https://www.bangkokpost.com/world/3380208/survivors-bereaved-brace-for-anniversary-of-swiss-fire-tragedy"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-tuik-enflasyon",
+      "bolum": "takvim",
+      "rozet": "ekonomi",
+      "tarih": "2027-01-04",
+      "baslik": [
+        "TÜİK Aralık 2026 enflasyon verisi açıklanıyor",
+        "Türkei veröffentlicht Inflationsdaten für Dezember 2026",
+        "Türkiye releases December 2026 inflation data"
+      ],
+      "tr": [
+        "TÜİK, Aralık 2026 enflasyonunu 4 Ocak Pazartesi saat 10.00'da yayımlıyor; veriyle kira artış tavanı, memur ve emekli Ocak zamları kesinleşecek.",
+        "AA Finans anketinde aylık %0,75 artış bekleniyor; yıllık oranın Kasım'daki %30,08'den yaklaşık %29,89'a gerilemesi öngörülüyor."
+      ],
+      "de": [
+        "Am Montag, 4. Januar um 10 Uhr veröffentlicht TÜİK die Dezember-Inflation, die über Mietobergrenzen sowie Renten- und Beamtenanpassungen entscheidet.",
+        "Ökonomen erwarten im Schnitt 0,75 % Monatsplus; die Jahresrate dürfte leicht von 30,08 % auf 29,89 % sinken."
+      ],
+      "en": [
+        "TÜİK releases December 2026 inflation on Monday, January 4 at 10:00, locking in rent caps and January civil-servant and retiree adjustments.",
+        "AA Finans polled an average 0.75% monthly rise, pointing to annual inflation edging from 30.08% in November to about 29.89%."
+      ],
+      "kaynak": [
+        [
+          "CNN Türk",
+          "https://www.cnnturk.com/ekonomi/aralik-ayi-enflasyonu-ne-zaman-aciklanacak-emekli-ve-memur-zammi-kira-artisi-o-gun-netlesecek-tuik-enflasyon-verisi-4-ocakta-saat-kacta-3517464"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-uc-kral",
+      "bolum": "takvim",
+      "rozet": "bilgi",
+      "tarih": "2027-01-06",
+      "baslik": [
+        "Heilige Drei Könige: Almanya'da üç eyalette resmî tatil",
+        "Heilige Drei Könige: Gesetzlicher Feiertag in drei Bundesländern",
+        "Epiphany public holiday in three German states"
+      ],
+      "tr": [
+        "6 Ocak 2027 Çarşamba günü Heilige Drei Könige yalnızca Baden-Württemberg, Bavyera ve Saksonya-Anhalt eyaletlerinde resmî tatil.",
+        "Kuzey Ren-Vestfalya ve diğer eyaletlerde ise normal iş günü uygulanıyor."
+      ],
+      "de": [
+        "Am Mittwoch, 6. Januar 2027, ist Heilige Drei Könige nur in Baden-Württemberg, Bayern und Sachsen-Anhalt ein gesetzlicher Feiertag.",
+        "In Nordrhein-Westfalen und den übrigen Bundesländern bleiben Geschäfte und Behörden regulär geöffnet."
+      ],
+      "en": [
+        "On Wednesday, January 6, 2027, Epiphany (Heilige Drei Könige) is a statutory holiday only in Baden-Württemberg, Bavaria, and Saxony-Anhalt.",
+        "North Rhine-Westphalia and Germany's other states observe a regular workday."
+      ],
+      "kaynak": [
+        [
+          "timeanddate.de",
+          "https://www.timeanddate.de/feiertage/deutschland/dreikoenigstag"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-artemis-3",
+      "bolum": "takvim",
+      "rozet": "uzay",
+      "tarih": "2027-01-06",
+      "baslik": [
+        "NASA, Artemis III yakıt dolum testini planlıyor",
+        "NASA plant Betankungstest für Artemis III",
+        "NASA targets Artemis III tanking test for January 6"
+      ],
+      "tr": [
+        "NASA, 28 Aralık'ta 39B rampasına çıkardığı Artemis III SLS kısa gövde konfigürasyonu için yakıt dolum testini en erken 6 Ocak 2027'de gerçekleştirmeyi hedefliyor.",
+        "Yeniden tasarlanan sıvı hidrojen ve oksijen bağlantı donanımını sınayacak geri sayım T-30 saniyede durdurulacak."
+      ],
+      "de": [
+        "Die NASA peilt frühestens für den 6. Januar 2027 einen Betankungstest der am 28. Dezember zur Rampe 39B gerollten Artemis-III-Stufe an.",
+        "Dabei werden überarbeitete Wasserstoff- und Sauerstoffanschlüsse geprüft; der Countdown stoppt nach T-30 Sekunden."
+      ],
+      "en": [
+        "NASA is targeting no earlier than January 6, 2027, for a tanking test of the Artemis III SLS short stack rolled to Pad 39B on December 28.",
+        "The countdown test checks redesigned liquid hydrogen and oxygen quick-disconnect hardware and cuts off after T-30 seconds."
+      ],
+      "kaynak": [
+        [
+          "NASA",
+          "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-sebze-besin",
+      "bolum": "radar",
+      "rozet": "bilim",
+      "yer": "dunya",
+      "baslik": [
+        "Araştırma: Sebze ve tahılların besin değeri 60 yılda yarıya indi",
+        "Studie: Nährstoffgehalt in Gemüse und Getreide halbiert sich",
+        "Study: Crop nutrient levels fell up to half since the 1960s"
+      ],
+      "tr": [
+        "Deep Science Ventures çalışmasına göre verim odaklı tarım ve toprak kalitesindeki düşüş nedeniyle havuç, elma ve tahıllar 1960'lara kıyasla temel minerallerinin %20 ila %50'sini kaybetti.",
+        "Buğday çeşitlerinin üçte birinden azı önerilen çinko hedefini karşılıyor; araştırmacılar GLP-1 zayıflama ilaçları kullanan yaklaşık 5 milyon İngiliz yetişkinin yetersiz beslenme riski taşıyabileceğini belirtiyor."
+      ],
+      "de": [
+        "Laut einer Studie von Deep Science Ventures verloren Obst, Gemüse und Getreide seit den 1960er-Jahren durch ertragsorientierten Anbau 20 bis 50 % wichtiger Mineralstoffe.",
+        "Weniger als ein Drittel der untersuchten Weizensorten erreicht das empfohlene Zinkziel; in Großbritannien könnten in Kombination mit GLP-1-Abnehmmitteln rund 5 Millionen Erwachsene betroffen sein."
+      ],
+      "en": [
+        "A Deep Science Ventures study suggests carrots, apples, wheat, and peas lost 20% to 50% of key minerals compared with the 1960s due to yield-focused farming and soil decline.",
+        "Fewer than a third of bread-wheat varieties released since then meet recommended zinc targets, raising deficiency risks alongside rising GLP-1 weight-loss drug use."
+      ],
+      "kaynak": [
+        [
+          "The Independent",
+          "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+        ]
+      ]
+    },
+    {
+      "id": "radar-california-ab1709",
+      "bolum": "radar",
+      "rozet": "hukuk",
+      "yer": "dunya",
+      "baslik": [
+        "ABD yargıcı Google, Meta ve TikTok'un gençlik yasası itirazını reddetti",
+        "US-Richter lehnt Klage von Google, Meta und TikTok ab",
+        "Judge rejects Google, Meta, TikTok bid to block California youth law"
+      ],
+      "tr": [
+        "Federal yargıç Edward Davila, Kaliforniya'nın 16 yaş altına yönelik 'psikolojik olarak sömürücü' özellikleri sınırlayan AB 1709 yasasını durdurma talebini 30 Aralık'ta reddetti.",
+        "Otomatik oynatma ve kişiselleştirilmiş akışları hedefleyen yasa 1 Ocak 2027'de yürürlüğe giriyor; teknoloji şirketlerinin temyize gitmesi bekleniyor."
+      ],
+      "de": [
+        "US-Bundesrichter Edward Davila wies am 30. Dezember den Antrag von Google, Meta und TikTok ab, Kaliforniens Jugendschutzgesetz AB 1709 zu blockieren.",
+        "Das Gesetz gegen manipulatives Design wie Autoplay und personalisierte Feeds für Unter-16-Jährige tritt am 1. Januar 2027 in Kraft; Berufung gilt als sicher."
+      ],
+      "en": [
+        "U.S. District Judge Edward Davila rejected a bid by Google, Meta, and TikTok on December 30 to block California's AB 1709 youth social media law.",
+        "Targeting features such as autoplay and personalized feeds for users under 16, the law takes effect January 1, 2027, with appeals expected."
+      ],
+      "kaynak": [
+        [
+          "Investing.com",
+          "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+        ]
+      ]
+    },
+    {
+      "id": "radar-tr-getiri-2026",
+      "bolum": "radar",
+      "rozet": "ekonomi",
+      "yer": "turkiye",
+      "baslik": [
+        "Türkiye'de 2026'nın en çok kazandıran yatırım aracı dolar oldu",
+        "US-Dollar war 2026 die stärkste Anlage in der Türkei",
+        "US dollar led Türkiye's 2026 investment returns at 21.09%"
+      ],
+      "tr": [
+        "2026 yıllık kapanışlarına göre Türkiye'de dolar %21,09 artışla (42,8090 TL'den 51,8390 TL'ye) ilk sırada yer aldı; avro %9,24 yükseldi.",
+        "BIST 100 endeksi yılı %4,45 artışla 11.762,39 puanda tamamlarken gram altın %0,88 yükseldi, Cumhuriyet altını ise %1,73 değer kaybetti."
+      ],
+      "de": [
+        "Der US-Dollar legte 2026 in der Türkei um 21,09 % zu (von 42,8090 auf 51,8390 TL), gefolgt vom Euro mit plus 9,24 %.",
+        "Der Aktienindex BIST 100 schloss 4,45 % höher bei 11.762,39 Punkten, Gramm-Gold gewann 0,88 %, während die Cumhuriyet-Goldmünze 1,73 % verlor."
+      ],
+      "en": [
+        "The U.S. dollar topped annual asset returns in Türkiye in 2026, climbing 21.09% from 42.8090 to 51.8390 TL, ahead of the euro at 9.24%.",
+        "The BIST 100 rose 4.45% to 11,762.39, gram gold edged up 0.88%, and Cumhuriyet gold coins slipped 1.73%."
+      ],
+      "kaynak": [
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/2026-nin-en-cok-kazandiran-yatirim-araci-dolar-oldu-3799396"
+        ]
+      ],
+      "gorsel": {
+        "tip": "cubuk",
+        "baslik": [
+          "2026 yıllık getiri (%)",
+          "Jahresrendite 2026 (%)",
+          "2026 annual return (%)"
+        ],
+        "birim": "%",
+        "satir": [
+          {
+            "ad": [
+              "Dolar",
+              "US-Dollar",
+              "USD"
+            ],
+            "deger": 21.09,
+            "vurgu": true
+          },
+          {
+            "ad": [
+              "Avro",
+              "Euro",
+              "EUR"
+            ],
+            "deger": 9.24
+          },
+          {
+            "ad": [
+              "BIST 100",
+              "BIST 100",
+              "BIST 100"
+            ],
+            "deger": 4.45
+          },
+          {
+            "ad": [
+              "Gram altın",
+              "Gramm-Gold",
+              "Gram gold"
+            ],
+            "deger": 0.88
+          }
+        ]
+      }
+    },
+    {
+      "id": "radar-mozambik-saldiri",
+      "bolum": "radar",
+      "rozet": "uyari",
+      "yer": "dunya",
+      "baslik": [
+        "BM, Mozambik'in kuzeyindeki şapel ve pazar saldırılarını kınadı",
+        "UN verurteilen Angriffe im Norden Mosambiks",
+        "UN condemns deadly chapel and market attacks in northern Mozambique"
+      ],
+      "tr": [
+        "BM Genel Sekreteri António Guterres, 30 Aralık açıklamasıyla Mozambik'in kuzeyinde sivilleri hedef alan saldırıları kınadı.",
+        "20 Aralık'ta Niassa eyaletindeki bir Katolik şapeline yapılan saldırıda 34 kişinin öldüğü bildirildi; 25 Aralık'ta Cabo Delgado'daki bir pazar yerinde ise 8 kişi hayatını kaybetti."
+      ],
+      "de": [
+        "UN-Generalsekretär António Guterres verurteilte am 30. Dezember Angriffe auf Zivilisten im Norden Mosambiks.",
+        "Bei einem Überfall auf eine katholische Kapelle in Niassa am 20. Dezember wurden Berichten zufolge 34 Menschen getötet; am 25. Dezember starben acht weitere auf einem Markt in Cabo Delgado."
+      ],
+      "en": [
+        "UN Secretary-General António Guterres condemned attacks on civilians in northern Mozambique in a December 30 statement.",
+        "A December 20 attack on a Catholic chapel in Niassa province reportedly killed 34 people, followed by a December 25 marketplace attack in Cabo Delgado leaving eight dead."
+      ],
+      "kaynak": [
+        [
+          "UN Press",
+          "https://press.un.org/en/2026/sgsm23426.doc.htm"
+        ]
+      ]
+    },
+    {
+      "id": "radar-sudan-gazeteci",
+      "bolum": "radar",
+      "rozet": "uyari",
+      "yer": "dunya",
+      "baslik": [
+        "Sudan'da otele İHA saldırısı: Al Jazeera kameramanı öldü",
+        "Drohnenangriff auf Hotel im Sudan tötet Al-Jazeera-Kameramann",
+        "Drone strike on eastern Sudan hotel kills Al Jazeera cameraman"
+      ],
+      "tr": [
+        "Sudan'ın doğusundaki Gadarif kentinde bir otele 31 Aralık'ta düzenlenen İHA saldırısında bir Al Jazeera kameramanı yaşamını yitirdi.",
+        "Saldırının ordu mu yoksa paramiliter HDK tarafından mı gerçekleştirildiği henüz bağımsız olarak doğrulanmadı."
+      ],
+      "de": [
+        "Bei einem Drohnenangriff auf ein Hotel in Gedaref im Ostsudan wurde am 31. Dezember ein Kameramann von Al Jazeera getötet.",
+        "Unklar ist bislang, ob die Armee oder die paramilitärischen RSF den Angriff ausführten."
+      ],
+      "en": [
+        "An Al Jazeera cameraman was killed on December 31 when a drone struck a hotel in Gedaref in eastern Sudan.",
+        "Responsibility for the strike remains unconfirmed amid fighting between the army and paramilitary Rapid Support Forces."
+      ],
+      "kaynak": [
+        [
+          "Ghana News Agency",
+          "https://gna.org.gh/2026/12/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan/"
+        ]
+      ]
     }
   ],
   "lab": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "tr": "Google, Aralık 2026 özetinde yüzde 40'tan az çıktı tokeni kullanan Gemini Helium ile 5 kat fazla doğrulanmış açık bulan siber güvenlik modeli Gemini Titanium'u duyurdu.",
+      "tr": "Google, Aralık 2026 özetinde yüzde 40'tan fazla daha az çıktı tokeni kullanan Gemini Helium ile 5 kat fazla doğrulanmış açık bulan siber güvenlik modeli Gemini Titanium'u duyurdu.",
       "de": "Google fasste im Dezember-Rückblick Gemini Helium mit über 40 % weniger Ausgabetoken sowie das Sicherheitsmodell Gemini Titanium mit fünffach höherer Trefferquote zusammen.",
       "en": "Google's December recap highlighted Gemini Helium, cutting output tokens by over 40%, alongside Gemini Titanium, finding 5x more verified vulnerabilities in Chrome testing."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "tr": "Google'ın 2026 yıl sonu özetinde yılın en büyük 60 duyurusu derlendi; Aralık ayında Nano Banana 3, Gemini Helium, Gemini Titanium ve kanser araştırmaları için açık CellGemma modeli öne çıktı.",
+      "de": "Google bündelte 60 große Ankündigungen aus 2026; im Dezember standen Nano Banana 3, Gemini Helium, Gemini Titanium und das offene Forschungsmodell CellGemma im Mittelpunkt.",
+      "en": "Google's 2026 recap rounded up 60 major announcements, closing December with Nano Banana 3, Gemini Helium, Gemini Titanium, and CellGemma for cancer research."
     },
     {
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -2712,6 +3368,14 @@
       "tr": "Anthropic'in açık kaynak projeler için sunduğu ücretsiz OSS Scanner aracına 594 proje katıldı; geliştiriciler bildirilen 21.337 sorunu yamadı.",
       "de": "594 Open-Source-Projekte nutzen mittlerweile Anthropics kostenloses OSS-Scanner-Werkzeug; Betreuer behoben bislang 21.337 gemeldete Fehler.",
       "en": "Anthropic reported that 594 open-source projects enrolled in its free OSS Scanner since October, patching 21,337 scanner-reported issues."
+    },
+    {
+      "lab": "xAI",
+      "tarih": "2026-12-25",
+      "url": "https://ceoeconomy.com/article/musk-says-xai-will-rush-out-grok-4-8-beta-after-disclosing-huge-new-tr",
+      "tr": "Elon Musk, xAI'ın 1,8 trilyon parametreli döngüsel mimarili Grok 4.8 beta sürümünü hızlandıracağını, ayrıca 220.000 Nvidia GB300 GPU üzerinde ayrı bir 3,6 trilyon parametreli model eğittiğini açıkladı; bağımsız test veya sürüm notu henüz yayımlanmadı.",
+      "de": "Elon Musk kündigte eine beschleunigte Beta von Grok 4.8 mit 1,8 Billionen Parametern sowie ein separates Modell mit 3,6 Billionen Parametern auf 220.000 Nvidia-GB300-GPUs an; offizielle Benchmarks fehlen bislang.",
+      "en": "Elon Musk said xAI will rush a 1.8-trillion-parameter Grok 4.8 beta and separately trained a 3.6-trillion-parameter model on 220,000 Nvidia GB300 GPUs; no official benchmarks or release notes exist yet."
     }
   ],
   "hn": [
@@ -2728,6 +3392,34 @@
       "tr": "Withings, Play Store dışı Android sistemleri (GrapheneOS gibi) etkileyen kısıtlamayı geri çekti; 4 Ocak'taki 27.01 sürümü erişimi geri getirecek.",
       "de": "Withings nimmt die Einschränkung für alternative Android-Systeme wie GrapheneOS zurück; Version 27.01 am 4. Januar stellt den Zugang wieder her.",
       "en": "Withings reversed an Android app change blocking non-Play-Store operating systems such as GrapheneOS, restoring access with version 27.01 on January 4."
+    },
+    {
+      "id": "51130170",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "tr": "Bir geliştirici, macOS Claude Desktop önbelleğinde üçüncü taraf dolandırıcılık izleyicisi Sift'in özel sohbet başlıklarını ve hesap kimliklerini aldığını gösteren ham dosyaları yayımladı.",
+      "de": "Ein Entwickler veröffentlichte Rohdaten aus dem macOS-Cache von Claude Desktop, laut denen der Tracker Sift Klartext-Chattitel samt Konto-UUID erhielt.",
+      "en": "A developer published raw macOS Claude Desktop cache files showing fraud tracker Sift received plaintext private chat titles alongside account UUIDs via CNAME cloaking."
+    },
+    {
+      "id": "51131916",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "tr": "4chan, Küresel Kural 5'i güncelleyerek gerçek kişilere ait pornografik görüntüleri ve deepfake içerikleri site genelinde yasakladı; iki boyutlu çizimler kapsama alınmadı.",
+      "de": "4chan änderte Regel 5 und verbannt fortan reale Pornografie sowie Deepfakes identifizierbarer Personen; 2D-Illustrationen bleiben erlaubt.",
+      "en": "4chan updated Global Rule 5 to ban real sexually explicit content and deepfakes of identifiable people site-wide while leaving 2D illustrations unaffected."
+    },
+    {
+      "id": "51123718",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "tr": "Algoritma ve bildirim gürültüsünden bunalan kullanıcıların RSS akışlarına dönüşünü savunan blog yazısı, küçük çevrimiçi topluluklar ve yavaş okuma tartışması başlattı.",
+      "de": "Ein viel diskutierter Blogbeitrag lobt RSS als ruhigeres Gegengewicht zu großen sozialen Netzwerken ohne Algorithmen und Push-Benachrichtigungen.",
+      "en": "An essay arguing that RSS offers a calmer, opt-in alternative to algorithm-driven social networks sparked broad discussion about smaller web communities."
+    },
+    {
+      "id": "51130327",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "tr": "The Times araştırmasına göre Sri Lanka'daki ücretli çevrimiçi derslerde yüzlerce kişi, Britanya'daki Facebook kullanıcılarına yönelik ırkçı yapay zekâ videolarıyla gelir elde etmeyi öğreniyor.",
+      "de": "Laut einer Times-Recherche lernen in Sri Lanka Hunderte zahlende Teilnehmer, rassistische KI-Videos für britische Facebook-Seiten gewinnbringend zu produzieren.",
+      "en": "A Times investigation cited by Tamil Guardian found hundreds paying £17 each in Sri Lanka for courses teaching how to monetize divisive AI videos targeting British Facebook users."
     }
   ],
   "disarida": [
@@ -2742,7 +3434,48 @@
     {
       "olay": "Hagel A31",
       "neden": "Hava kaynaklı tekil trafik kazası; bölgesel ulaşım kararı veya sistemik etki yok."
+    },
+    {
+      "olay": "Silvester 2026 in NRW: Feuerwerk, Wetter und Partys im Überblick",
+      "neden": "Genel yılbaşı kutlama, hava durumu ve etkinlik rehberi; yeni güvenlik veya politika kararı içermiyor."
     }
   ],
-  "bos": {}
+  "bos": {},
+  "manset": [
+    {
+      "url": "https://www.sozcu.com.tr/rojin-kabais-sorusturmasinda-502-kisiden-dna-ornegi-alindi-p395276",
+      "yer": "turkiye",
+      "tr": "Van Cumhuriyet Başsavcısı Osman Kara, Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındığını ve henüz eşleşme olmadığını açıkladı.",
+      "de": "Im Fall Rojin Kabaiş nahm die Staatsanwaltschaft Van nach eigenen Angaben DNA-Proben von 502 Personen; ein Treffer liegt noch nicht vor.",
+      "en": "Van's chief prosecutor said DNA samples from 502 people have been collected in the Rojin Kabaiş investigation, with no match yet."
+    },
+    {
+      "url": "https://www.evrensel.net/haber/6016310/kar-yagisi-egitimi-durdurdu-5-ilde-okullar-tatil-edildi",
+      "yer": "turkiye",
+      "tr": "Kar yağışı ve buzlanma nedeniyle 31 Aralık'ta Ağrı, Hakkari, Kars, Muş ve Van olmak üzere beş ilde okullar tatil edildi.",
+      "de": "Wegen starken Schneefalls und Glätte fielen am 31. Dezember in fünf osttürkischen Provinzen (Ağrı, Hakkari, Kars, Muş und Van) die Schulen aus.",
+      "en": "Heavy snow and icing shut schools on December 31 in five eastern Turkish provinces: Ağrı, Hakkari, Kars, Muş, and Van."
+    },
+    {
+      "url": "https://www.trthaber.com/haber/turkiye/istanbulda-metro-seferlerine-yilbasi-duzenlemesi-968506.html",
+      "yer": "turkiye",
+      "tr": "İstanbul'da dokuz metro hattı yılbaşı gecesi sabaha kadar çalışıyor; 1 Ocak'ta kişiselleştirilmiş İstanbulkart sahiplerine toplu ulaşım ücretsiz.",
+      "de": "In Istanbul fahren in der Silvesternacht neun U-Bahn-Linien durch; am 1. Januar ist der Nahverkehr mit personalisierter Istanbulkart kostenlos.",
+      "en": "Nine Istanbul metro lines run nonstop on New Year's Eve, and public transit is free on January 1 for personalized Istanbulkart holders."
+    },
+    {
+      "url": "https://www.diken.com.tr/motorine-indirim-geldi-guncel-akaryakit-fiyatlari-13/",
+      "yer": "turkiye",
+      "tr": "31 Aralık gecesi motorine litrede 3,10 TL indirim yapıldı; İstanbul Avrupa yakasında motorin 86,10 TL, benzin 77,50 TL oldu.",
+      "de": "In der Türkei fiel Diesel in der Nacht zum 31. Dezember um 3,10 TL je Liter auf 86,10 TL auf der europäischen Seite Istanbuls.",
+      "en": "Diesel prices in Türkiye dropped 3.10 TL per liter overnight on December 31, putting Istanbul's European side at 86.10 TL."
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/new-year-world-celebration-2027-kiribati-island-b3110525.html",
+      "yer": "dunya",
+      "tr": "2027'ye ilk giren yer Kiribati'ye bağlı Kiritimati adası oldu; ardından Auckland, Sidney ve Doğu Asya kentleri yeni yılı kutladı.",
+      "de": "Die Pazifikinsel Kiritimati (Kiribati) begrüßte 2027 als Erster, gefolgt von Auckland, Sydney sowie Japan und Korea.",
+      "en": "Kiritimati in Kiribati became the first place to welcome 2027, followed by Auckland, Sydney, and East Asia."
+    }
+  ]
 }
