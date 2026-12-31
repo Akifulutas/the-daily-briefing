@@ -1,6 +1,6 @@
 {
-"imza": "e5ac8bedbe35aad5",
-"zaman": "2026-12-31T07:22",
+"imza": "7cd5382e15851fad",
+"zaman": "2026-12-31T07:23",
 "sonuc": [
 [
 "kriz-s400",
@@ -247,6 +247,24 @@
 "https://www.iranintl.com/en/202612311624",
 "VAR",
 "He hasn't made a decision yet"
+],
+[
+"kriz-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"VAR",
+"cyberattack occurred on December 24 and 25"
+],
+[
+"kriz-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"VAR",
+"Gemini 4 Hydrogen and Gemini 4 Carbon"
+],
+[
+"kriz-gemini-hack",
+"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"VAR",
+"no signs of model tampering, insider involvement"
 ],
 [
 "kriz-gemini-hack",
@@ -957,6 +975,54 @@
 "Ödemeler sekiz yıla yayılacak"
 ],
 [
+"dunya-trump-bakir-oto",
+"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"VAR",
+"imposing a 15 per cent duty on refined copper from January 1, rising to 30 per cent a year later"
+],
+[
+"dunya-trump-bakir-oto",
+"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"VAR",
+"rose as much as 8.1 per cent to $12,974.50 a tonne"
+],
+[
+"dunya-trump-bakir-oto",
+"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"VAR",
+"banning Chinese cars from the US until at least 2042"
+],
+[
+"dunya-trump-bakir-oto",
+"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"VAR",
+"ownership of 25 per cent or more until the end of 2029, falling to 20 per cent after that"
+],
+[
+"dunya-trump-bakir-oto",
+"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"VAR",
+"prohibitions on Chinese heavy-duty trucks and buses are extended to 2032"
+],
+[
+"dunya-trump-bakir-oto",
+"https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+"VAR",
+"Mercedes-Benz, in which China's state-owned BAIC Group and Geely chairman Li Shufu each hold nearly 10 per cent, falls below the threshold"
+],
+[
+"dunya-trump-bakir-oto",
+"https://www.zaobao.com.sg/en/news/world/trump-announces-tariffs-refined-copper-bans-chinese-cars-until-2042",
+"VAR",
+"15% starting on 1 January 2027, and of 30% starting on 1 January 2028"
+],
+[
+"dunya-trump-bakir-oto",
+"https://www.zaobao.com.sg/en/news/world/trump-announces-tariffs-refined-copper-bans-chinese-cars-until-2042",
+"VAR",
+"barring Chinese cars from the US market until at least 2042"
+],
+[
 "ai-benchmark-aralik",
 "https://artificialanalysis.ai/models/claude-opus-5-6",
 "VAR",
@@ -1113,6 +1179,18 @@
 "How to Stop an Agent From Taking Migration Shortcuts"
 ],
 [
+"teknoloji-nsa-kripto",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"VAR",
+"novel findings that pose a risk to some traditional public key cryptography"
+],
+[
+"teknoloji-nsa-kripto",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"VAR",
+"starting March 15, 2027, Chrome will block website certificates"
+],
+[
 "teknoloji-ladybird-windows",
 "https://ladybird.org/posts/windows-alpha/",
 "VAR",
@@ -1192,9 +1270,33 @@
 ],
 [
 "firsat-epic-crab",
-"https://shiftdelete.net/en/another-crabs-treasure-free-epic-games-store",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/",
+"VAR",
+"Another Crab's Treasure is free to keep on the Epic Games Store until 4pm GMT on Thursday 31 December 2026"
+],
+[
+"firsat-epic-crab",
+"https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/",
+"VAR",
+"100% discount on the Windows PC base game"
+],
+[
+"firsat-epic-crab",
+"https://respawning.co.uk/gaming-news/another-crabs-treasure-epic-free-december-31-2026-uk/",
+"VAR",
+"You will need an Epic account to add it to your library during that window, after which it is yours to keep"
+],
+[
+"firsat-epic-crab",
+"https://www.gamemeca.com/en/view.php?gid=1786699",
+"VAR",
+"The title originally launched in April 2024 across PC"
+],
+[
+"firsat-epic-crab",
+"",
+"SAYI",
+"1700"
 ],
 [
 "firsat-gog-anna",
@@ -1929,46 +2031,28 @@
 "başka bir tutuklu bulunduğunu"
 ],
 [
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"kisa-riyad-fuze",
+"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
 "VAR",
-"Gemini 4 Hydrogen and Gemini 4 Carbon"
+"An explosion was heard in Saudi Arabia's capital on Thursday"
 ],
 [
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"kisa-riyad-fuze",
+"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
 "VAR",
-"cyberattack occurred on December 24 and 25"
+"Riyadh residents living near the Majdoul Tower received phone alerts warning of a \"hostile aerial threat\""
 ],
 [
-"kriz-gemini-hack",
-"https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"kisa-riyad-fuze",
+"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
 "VAR",
-"no signs of model tampering, insider involvement"
+"Yemen's Houthis had earlier threatened to target the tower"
 ],
 [
-"teknoloji-nsa-kripto",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"kisa-riyad-fuze",
+"https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
 "VAR",
-"novel findings that pose a risk to some traditional public key cryptography"
-],
-[
-"teknoloji-nsa-kripto",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-"VAR",
-"starting March 15, 2027, Chrome will block website certificates"
-],
-[
-"hn:51125217",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-"VAR",
-"novel findings that pose a risk to some traditional public key cryptography"
-],
-[
-"hn:51125217",
-"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-"VAR",
-"starting March 15, 2027, Chrome will block website certificates"
+"saw no smoke or apparent major damage"
 ]
 ]
 }
