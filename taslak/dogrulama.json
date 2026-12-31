@@ -1,6 +1,6 @@
 {
-"imza": "f31c80ad8f502dec",
-"zaman": "2026-12-31T07:17",
+"imza": "aebb2ee73627ba42",
+"zaman": "2026-12-31T07:20",
 "sonuc": [
 [
 "kriz-s400",
@@ -19,18 +19,6 @@
 "https://www.sozcu.com.tr/tom-barrack-tan-s-400-aciklamasi-simdi-sirada-bu-adim-var-p395085",
 "VAR",
 "her ikisi de Kongre'yi ilgilendiriyor"
-],
-[
-"kriz-s400",
-"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
-"VAR",
-"These systems belong to Türkiye"
-],
-[
-"kriz-s400",
-"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
-"VAR",
-"Indonesian officials have denied the reports"
 ],
 [
 "kriz-s400",
@@ -424,12 +412,6 @@
 ],
 [
 "hayat-tr-otv",
-"https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
-],
-[
-"hayat-tr-otv",
 "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
 "VAR",
 "12186 sayılı Cumhurbaşkanı Kararı"
@@ -451,6 +433,18 @@
 "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
 "VAR",
 "ÖTV oranı yüzde 40, maktu vergi tutarı ise 28,05 TL"
+],
+[
+"hayat-tr-otv",
+"https://www.haberturk.com/ekonomi/sigara-ve-tutunde-otv-yuzde-40-a-indirildi-akaryakitta-artis-durduruldu-3939095",
+"VAR",
+"yüzde 42'den yüzde 40'a indirildi"
+],
+[
+"hayat-tr-otv",
+"https://www.haberturk.com/ekonomi/sigara-ve-tutunde-otv-yuzde-40-a-indirildi-akaryakitta-artis-durduruldu-3939095",
+"VAR",
+"28 lira 5 kuruş"
 ],
 [
 "hayat-tr-stopaj",
@@ -520,9 +514,9 @@
 ],
 [
 "almanya-merz-yilbasi",
-"https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
-"YOK",
-"Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen"
+"https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+"VAR",
+"Mit Selbstbewusstsein auch die Erfolge sehen"
 ],
 [
 "almanya-eauto-2026",
@@ -601,12 +595,6 @@
 "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
 "VAR",
 "Im Jahr 2023 waren es laut Zoll-Jahresbericht bundesweit 537 Kilo"
-],
-[
-"aachen-dwd",
-"https://aktuell.meinestadt.de/aachen",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
 ],
 [
 "aachen-dwd",
@@ -1024,24 +1012,6 @@
 ],
 [
 "ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"spent more than a year comparing Grok's answers"
-],
-[
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"pay SpaceX $3 billion a month for computing power"
-],
-[
-"ai-spacex-anthropic",
-"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-"VAR",
-"team training Grok was locked out for good"
-],
-[
-"ai-spacex-anthropic",
 "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
 "VAR",
 "Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması"
@@ -1051,42 +1021,6 @@
 "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html",
 "VAR",
 "erişimi kesen tarafın Anthropic değil, kendisi olduğunu"
-],
-[
-"ai-bytedance-seedworld",
-"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-"VAR",
-"SeedWorld 1.0 Preview is initially available to corporate partners"
-],
-[
-"ai-bytedance-seedworld",
-"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-"VAR",
-"static scenes into a 4D world"
-],
-[
-"ai-nejm-peer-review",
-"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-"VAR",
-"cut the minimum number of outside reviews from two to one"
-],
-[
-"ai-nejm-peer-review",
-"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-"VAR",
-"only licensed enterprise AI tools"
-],
-[
-"ai-guneykore-cagri",
-"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-"VAR",
-"1.17 million weekly users, 50 times as many"
-],
-[
-"ai-guneykore-cagri",
-"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-"VAR",
-"decide for themselves when to hang up on an AI agent"
 ],
 [
 "ai-meta-wang",
@@ -1223,13 +1157,13 @@
 [
 "firsat-epic-crab",
 "https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/",
-"VAR",
+"YOK",
 "normally costs €29.99 and is now free to keep"
 ],
 [
 "firsat-epic-crab",
 "https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/",
-"VAR",
+"YOK",
 "December 31, 2026, at 5 PM CET"
 ],
 [
@@ -1239,16 +1173,52 @@
 "1700"
 ],
 [
+"firsat-epic-crab",
+"",
+"SAYI",
+"2024"
+],
+[
+"firsat-epic-crab",
+"",
+"SAYI",
+"2999"
+],
+[
+"firsat-epic-crab",
+"",
+"SAYI",
+"31"
+],
+[
 "firsat-gog-anna",
 "https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/",
-"VAR",
+"YOK",
 "giveaway ends on January 2, 2027"
 ],
 [
 "firsat-gog-anna",
 "https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/",
-"VAR",
+"YOK",
 "completely DRM-free and yours to keep forever"
+],
+[
+"firsat-gog-anna",
+"",
+"SAYI",
+"10"
+],
+[
+"firsat-gog-anna",
+"",
+"SAYI",
+"2015"
+],
+[
+"firsat-gog-anna",
+"",
+"SAYI",
+"2027"
 ],
 [
 "kisa-satranc",
@@ -1456,9 +1426,9 @@
 ],
 [
 "takvim-yeniyil-kurallar",
-"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html",
-"YOK",
-"im Jahr 2027 5,0 Prozent (2026: 4,9 Prozent)"
+"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/kuenstlersozialversicherung-abgabe-steigt-auf-5-prozent-im-jahr-2027.html",
+"VAR",
+"im Jahr 2027 der Abgabesatz zur Künstlersozialversicherung 5,0 Prozent betragen"
 ],
 [
 "takvim-viyana-konser",
@@ -1648,9 +1618,27 @@
 ],
 [
 "degisen-hormuz",
-"https://understandingwar.org/research/middle-east/iran-update-december-30-2026/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+"VAR",
+"Tanker struck by unknown projectile in Strait of Hormuz"
+],
+[
+"degisen-hormuz",
+"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+"VAR",
+"struck by an unidentified projectile at the Jazan refinery"
+],
+[
+"degisen-hormuz",
+"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+"VAR",
+"All crew members were reported safe, with no environmental impact"
+],
+[
+"degisen-hormuz",
+"https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+"VAR",
+"oil tanker struck a naval mine in the eastern Strait of Hormuz"
 ],
 [
 "degisen-gkv-2027",
@@ -1714,9 +1702,27 @@
 ],
 [
 "teknoloji-unute-wasm",
-"https://mlq.ai/news/researchers-build-unute-first-formally-verified-wasm-compiler-for-903/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://arxiv.org/html/2612.42643v1",
+"VAR",
+"Unute, the first formally verified WebAssembly (Wasm) compiler"
+],
+[
+"teknoloji-unute-wasm",
+"https://arxiv.org/html/2612.42643v1",
+"VAR",
+"2.4 KLOC specification"
+],
+[
+"teknoloji-unute-wasm",
+"https://arxiv.org/html/2612.42643v1",
+"VAR",
+"50 KLOC proof in roughly 20 hours"
+],
+[
+"teknoloji-unute-wasm",
+"https://arxiv.org/html/2612.42643v1",
+"VAR",
+"more than twice as fast as vWasm"
 ],
 [
 "teknoloji-truth-api",
@@ -1738,9 +1744,27 @@
 ],
 [
 "teknoloji-samsung-odyssey",
-"https://news.samsung.com/au/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.ecoustics.com/products/samsung-odyssey-oled-gaming-monitors-ces-2027/",
+"VAR",
+"six new Odyssey gaming monitors ahead of CES 2027"
+],
+[
+"teknoloji-samsung-odyssey",
+"https://www.ecoustics.com/products/samsung-odyssey-oled-gaming-monitors-ces-2027/",
+"VAR",
+"2,560 x 720 resolution at up to 720Hz"
+],
+[
+"teknoloji-samsung-odyssey",
+"https://www.ecoustics.com/products/samsung-odyssey-oled-gaming-monitors-ces-2027/",
+"VAR",
+"4K UHD (3,840 x 2,160): 360Hz"
+],
+[
+"teknoloji-samsung-odyssey",
+"https://www.hardwarezone.com.sg/pc/accessories/samsung-odyssey-oled-g9-gaming-monitor-ces-2027-announcement",
+"VAR",
+"Triple Mode feature that lets you switch between 4K at 360Hz"
 ],
 [
 "aachen-feuerwerksverbot",
@@ -1885,6 +1909,90 @@
 "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136",
 "VAR",
 "Italian national elections in September 2022"
+],
+[
+"kriz-s400",
+"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"VAR",
+"Indonesian officials have denied the reports"
+],
+[
+"kriz-s400",
+"https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
+"VAR",
+"These systems belong to Türkiye"
+],
+[
+"ai-spacex-anthropic",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"pay SpaceX $3 billion a month for computing power"
+],
+[
+"ai-spacex-anthropic",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"spent more than a year comparing Grok's answers"
+],
+[
+"ai-spacex-anthropic",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"team training Grok was locked out for good"
+],
+[
+"ai-bytedance-seedworld",
+"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"VAR",
+"SeedWorld 1.0 Preview is initially available to corporate partners"
+],
+[
+"ai-bytedance-seedworld",
+"https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+"VAR",
+"static scenes into a 4D world"
+],
+[
+"ai-nejm-peer-review",
+"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"VAR",
+"cut the minimum number of outside reviews from two to one"
+],
+[
+"ai-nejm-peer-review",
+"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"VAR",
+"only licensed enterprise AI tools"
+],
+[
+"ai-guneykore-cagri",
+"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"VAR",
+"1.17 million weekly users, 50 times as many"
+],
+[
+"ai-guneykore-cagri",
+"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"VAR",
+"decide for themselves when to hang up on an AI agent"
+],
+[
+"hn:51121955",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"pay SpaceX $3 billion a month for computing power"
+],
+[
+"hn:51121955",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"spent more than a year comparing Grok's answers"
+],
+[
+"hn:51121955",
+"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+"VAR",
+"team training Grok was locked out for good"
 ]
 ]
 }
