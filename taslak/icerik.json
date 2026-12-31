@@ -2854,26 +2854,26 @@
       "bolum": "almanya",
       "rozet": "enerji",
       "baslik": [
-        "Almanya'da güneş enerjisi üretimi ilk kez 100 milyar kWh'yi aştı",
-        "Solarstrom in Deutschland knackt erstmals 100 Milliarden Kilowattstunden",
-        "German solar generation tops 100 billion kWh for the first time"
+        "Almanya'da güneş enerjisi 100 milyar kWh eşiğine dayandı",
+        "Solarstrom in Deutschland vor historischer 100-TWh-Marke",
+        "German solar output nears historic 100 billion kWh milestone"
       ],
       "tr": [
-        "Almanya'da güneş enerjisi üretimi Aralık ayında ilk kez bir takvim yılında 100 milyar kilovatsaati (100 TWh) aştı; 20 yıl önce bu miktar 2,2 milyar kWh düzeyindeydi.",
-        "İlk üç çeyrekte brüt elektrik üretiminin %24,1'i fotovoltaik sistemlerden sağlandı; BSW-Solar verilerine göre 2020 ile 2025 arasında yaklaşık 270 milyon ton sera gazı engellendi."
+        "BSW-Solar'ın 14 Kasım 2026 tarihli değerlendirmesine göre Almanya, bir takvim yılında ilk kez 100 milyar kilovatsaati (100 TWh) aşmaya çok yaklaştı; 20 yıl önce yıllık üretim 2,2 milyar kWh düzeyindeydi.",
+        "İlk üç çeyrekte brüt elektrik üretiminin %24,1'i fotovoltaik sistemlerden sağlandı; birlik, güneş enerjisinin 2020 ile 2025 arasında yaklaşık 270 milyon ton sera gazını önlediğini hesapladı."
       ],
       "de": [
-        "Die Solarstromerzeugung in Deutschland überschritt im Dezember erstmals in einem Kalenderjahr die Marke von 100 Milliarden Kilowattstunden (100 TWh), nach 2,2 Milliarden vor 20 Jahren.",
-        "In den ersten drei Quartalen 2026 stammten 24,1 % der Bruttostromerzeugung aus Photovoltaik; laut BSW-Solar wurden zwischen 2020 und 2025 rund 270 Millionen Tonnen Treibhausgase vermieden."
+        "Laut BSW-Solar vom 14. November 2026 stand Deutschland kurz davor, erstmals in einem Kalenderjahr mehr als 100 Milliarden Kilowattstunden (100 TWh) Solarstrom zu erzeugen; vor 20 Jahren waren es 2,2 Milliarden.",
+        "In den ersten drei Quartalen 2026 stammten 24,1 % der Bruttostromerzeugung aus Photovoltaik; zwischen 2020 und 2025 wurden laut Verband rund 270 Millionen Tonnen Treibhausgase vermieden."
       ],
       "en": [
-        "Solar electricity output in Germany surpassed 100 billion kilowatt-hours (100 TWh) in a single calendar year for the first time in December, up from 2.2 billion 20 years ago.",
-        "Over the first three quarters of 2026, photovoltaics supplied 24.1% of gross generation; BSW-Solar estimates solar avoided roughly 270 million tonnes of greenhouse gases from 2020 to 2025."
+        "According to BSW-Solar on November 14, 2026, Germany was close to exceeding 100 billion kilowatt-hours (100 TWh) of solar electricity in a single calendar year for the first time, up from 2.2 billion 20 years ago.",
+        "In the first three quarters of 2026, photovoltaics supplied 24.1% of gross generation; the association estimates solar avoided around 270 million tonnes of greenhouse gases from 2020 to 2025."
       ],
       "kaynak": [
         [
-          "ZVEH",
-          "https://www.zveh.de/news/detailansicht/historischer-solarstrom-rekord.html"
+          "BSW-Solar",
+          "https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/"
         ]
       ]
     },
@@ -3242,15 +3242,15 @@
       ],
       "tr": [
         "Federal yargıç Edward Davila, Kaliforniya'nın 16 yaş altına yönelik 'psikolojik olarak sömürücü' özellikleri sınırlayan AB 1709 yasasını durdurma talebini 30 Aralık'ta reddetti.",
-        "Otomatik oynatma ve kişiselleştirilmiş akışları hedefleyen yasa 1 Ocak 2027'de yürürlüğe giriyor; teknoloji şirketlerinin temyize gitmesi bekleniyor."
+        "Otomatik oynatma ve kişiselleştirilmiş akışları hedefleyen yasa 1 Ocak'ta yürürlüğe giriyor; teknoloji şirketlerinin temyize gitmesi bekleniyor."
       ],
       "de": [
         "US-Bundesrichter Edward Davila wies am 30. Dezember den Antrag von Google, Meta und TikTok ab, Kaliforniens Jugendschutzgesetz AB 1709 zu blockieren.",
-        "Das Gesetz gegen manipulatives Design wie Autoplay und personalisierte Feeds für Unter-16-Jährige tritt am 1. Januar 2027 in Kraft; Berufung gilt als sicher."
+        "Das Gesetz gegen manipulatives Design wie Autoplay und personalisierte Feeds für Unter-16-Jährige tritt am 1. Januar in Kraft; Berufung gilt als sicher."
       ],
       "en": [
         "U.S. District Judge Edward Davila rejected a bid by Google, Meta, and TikTok on December 30 to block California's AB 1709 youth social media law.",
-        "Targeting features such as autoplay and personalized feeds for users under 16, the law takes effect January 1, 2027, with appeals expected."
+        "Targeting features such as autoplay and personalized feeds for users under 16, the law takes effect January 1, with appeals expected."
       ],
       "kaynak": [
         [
@@ -3359,6 +3359,9 @@
           "CBS News",
           "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/"
         ]
+      ],
+      "hesap": [
+        "25"
       ]
     },
     {
@@ -3372,21 +3375,21 @@
         "Drone strike on eastern Sudan hotel kills Al Jazeera cameraman"
       ],
       "tr": [
-        "Sudan'ın doğusundaki Gadarif kentinde bir otele 31 Aralık'ta düzenlenen İHA saldırısında bir Al Jazeera kameramanı yaşamını yitirdi.",
-        "Saldırının ordu mu yoksa paramiliter HDK tarafından mı gerçekleştirildiği henüz bağımsız olarak doğrulanmadı."
+        "Sudan'ın doğusundaki Gadarif kentinde bir otele 31 Aralık'ta düzenlenen İHA saldırısında bir Al Jazeera kameramanı ve iki sivil yaşamını yitirdi.",
+        "Sudan Doktorlar Ağı, 18 kişinin yaralandığı saldırıdan paramiliter HDK'yi sorumlu tutarak bağımsız uluslararası soruşturma çağrısı yaptı."
       ],
       "de": [
-        "Bei einem Drohnenangriff auf ein Hotel in Gedaref im Ostsudan wurde am 31. Dezember ein Kameramann von Al Jazeera getötet.",
-        "Unklar ist bislang, ob die Armee oder die paramilitärischen RSF den Angriff ausführten."
+        "Bei einem Drohnenangriff auf ein Hotel in Gedaref im Ostsudan wurden am 31. Dezember ein Al-Jazeera-Kameramann und zwei Zivilisten getötet.",
+        "Das Sudan Doctors Network machte die paramilitärischen RSF für den Angriff mit 18 Verletzten verantwortlich und forderte eine unabhängige Untersuchung."
       ],
       "en": [
-        "An Al Jazeera cameraman was killed on December 31 when a drone struck a hotel in Gedaref in eastern Sudan.",
-        "Responsibility for the strike remains unconfirmed amid fighting between the army and paramilitary Rapid Support Forces."
+        "An Al Jazeera cameraman and two civilians were killed on December 31 when a drone struck a hotel in Gedaref in eastern Sudan.",
+        "The Sudan Doctors Network blamed the paramilitary Rapid Support Forces for the attack, which wounded 18 people, and urged an independent probe."
       ],
       "kaynak": [
         [
-          "Ghana News Agency",
-          "https://gna.org.gh/2026/12/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan/"
+          "Sudan Tribune",
+          "https://sudantribune.com/article/322974"
         ]
       ]
     },
@@ -3628,7 +3631,10 @@
       "en": "Updated TFF winter spending limits place Galatasaray first at 11.69 billion TL, ahead of Fenerbahçe (11.41B) and Beşiktaş (7.04B).",
       "hesap": [
         "7,04",
-        "7.04"
+        "7.04",
+        "11,41",
+        "11.41",
+        "1141"
       ]
     },
     {
@@ -3641,9 +3647,9 @@
     {
       "url": "https://www.japantimes.co.jp/news/2026/12/31/world/crime-legal/new-mexico-epstein-report-abuse/",
       "yer": "dunya",
-      "tr": "New Mexico Hakikat Komisyonu'nun 332 sayfalık raporu, Jeffrey Epstein'ın çiftliğine dair istismar iddialarını soruşturmada yıllara yayılan kurumsal ihmalleri sıraladı.",
-      "de": "Ein 332 Seiten starker Bericht der Wahrheitskommission von New Mexico dokumentiert wiederholte Ermittlungsversäumnisse rund um Jeffrey Epsteins Ranch.",
-      "en": "A 332-page New Mexico Truth Commission report detailed systemic missed chances by authorities to investigate abuse at Jeffrey Epstein's ranch."
+      "tr": "New Mexico Hakikat Komisyonu'nun raporu, Jeffrey Epstein'ın çiftliğine dair istismar iddialarını soruşturmada yıllara yayılan kurumsal ihmalleri sıraladı.",
+      "de": "Ein Bericht der Wahrheitskommission von New Mexico dokumentiert wiederholte Ermittlungsversäumnisse rund um Jeffrey Epsteins Ranch.",
+      "en": "A New Mexico Truth Commission report detailed systemic missed chances by authorities to investigate abuse at Jeffrey Epstein's ranch."
     },
     {
       "url": "https://www.sozcu.com.tr/manisa-da-3-6-buyuklugunde-deprem-p395094",
