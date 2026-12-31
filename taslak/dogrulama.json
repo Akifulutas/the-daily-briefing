@@ -1,6 +1,6 @@
 {
-"imza": "b4d5d73903bbc819",
-"zaman": "2026-12-31T19:20",
+"imza": "d07654dd362952df",
+"zaman": "2026-12-31T19:21",
 "sonuc": [
 [
 "kriz-iran-gerilim",
@@ -387,30 +387,6 @@
 "from March 15, 2027, under its distrust plan"
 ],
 [
-"eylem-kaliforniya-tarayici",
-"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
-"VAR",
-"AB 566, takes effect on Friday, Jan. 1, 2027"
-],
-[
-"eylem-kaliforniya-tarayici",
-"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
-"VAR",
-"Global Privacy Control\" to Safari in iOS, iPadOS, macOS and visionOS 27.3"
-],
-[
-"eylem-kaliforniya-tarayici",
-"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
-"VAR",
-"California as the only eligible region"
-],
-[
-"eylem-kaliforniya-tarayici",
-"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
-"VAR",
-"Firefox, Brave and DuckDuckGo already support the signal"
-],
-[
 "degisen-gemini-hack",
 "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
 "VAR",
@@ -575,12 +551,6 @@
 [
 "hayat-gkv-2027",
 "https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
-"YOK",
-"48 bis 52"
-],
-[
-"hayat-gkv-2027",
-"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
 "84.150 € im Jahr"
 ],
@@ -601,12 +571,6 @@
 "https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
 "VAR",
 "557,81"
-],
-[
-"hayat-gkv-2027",
-"https://www.krankenkasse-guenstiger.de/beitragsbemessungsgrenze-2027.html",
-"YOK",
-"steigt auf 0,9"
 ],
 [
 "hayat-gkv-2027",
@@ -1419,6 +1383,30 @@
 "reach about $3bn a month"
 ],
 [
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"VAR",
+"maintain pixel-level precision across more than 100 successive edits"
+],
+[
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"VAR",
+"accepts up to 10 reference images per request"
+],
+[
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"VAR",
+"pay $0.012 per 1K image and $0.024 per 2K image"
+],
+[
+"ai-qwen-image-35",
+"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"VAR",
+"up to 60 percent cheaper than with Qwen-Image-3.0"
+],
+[
 "kullanici-yorumlari",
 "https://www.youtube.com/watch?v=wcggb08BiX4",
 "VAR",
@@ -2140,9 +2128,45 @@
 ],
 [
 "almanya-gunes-rekor",
-"https://www.zveh.de/news/detailansicht/historischer-solarstrom-rekord.html",
-"ACILAMADI",
-"HTTP Error 303: The HTTP server returned a redirect error th"
+"https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/",
+"ESKI",
+"2026-11-13"
+],
+[
+"almanya-gunes-rekor",
+"https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/",
+"VAR",
+"14.11.2026"
+],
+[
+"almanya-gunes-rekor",
+"https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/",
+"VAR",
+"mehr als 100 Milliarden Kilowattstunden"
+],
+[
+"almanya-gunes-rekor",
+"https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/",
+"VAR",
+"gerade einmal 2,2 Milliarden Kilowattstunden"
+],
+[
+"almanya-gunes-rekor",
+"https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/",
+"VAR",
+"24,1 Prozent der Bruttostromerzeugung"
+],
+[
+"almanya-gunes-rekor",
+"https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/",
+"VAR",
+"zwischen 2020 und 2025"
+],
+[
+"almanya-gunes-rekor",
+"https://www.solarwirtschaft.de/2026/11/14/deutschland-steht-vor-historischem-solarstrom-rekord-100-milliarden-kilowattstunden-in-sicht/",
+"VAR",
+"rund 270 Millionen Tonnen Treibhausgase"
 ],
 [
 "kariyer-hakim-sinavi",
@@ -2481,12 +2505,6 @@
 "psychologically exploitative features"
 ],
 [
-"radar-california-ab1709",
-"",
-"SAYI",
-"2027"
-],
-[
 "radar-tr-getiri-2026",
 "https://www.bloomberght.com/2026-nin-en-cok-kazandiran-yatirim-araci-dolar-oldu-3799396",
 "VAR",
@@ -2572,27 +2590,9 @@
 ],
 [
 "radar-sudan-gazeteci",
-"https://gna.org.gh/2026/12/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan/",
-"YOK",
-"Gedaref"
-],
-[
-"radar-sudan-gazeteci",
-"https://gna.org.gh/2026/12/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan/",
-"YOK",
-"Al Jazeera cameraman"
-],
-[
-"radar-sudan-gazeteci",
-"https://gna.org.gh/2026/12/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan/",
-"YOK",
-"drone strike on a hotel"
-],
-[
-"radar-sudan-gazeteci",
-"",
-"SAYI",
-"31"
+"https://sudantribune.com/article/322974",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "ai-kaliforniya-etiket",
@@ -2685,34 +2685,28 @@
 "704"
 ],
 [
-"manset:new-mexico-epstein-report-abuse",
-"",
-"SAYI",
-"332"
+"eylem-kaliforniya-tarayici",
+"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
+"VAR",
+"AB 566, takes effect on Friday, Jan. 1, 2027"
 ],
 [
-"ai-qwen-image-35",
-"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"eylem-kaliforniya-tarayici",
+"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
 "VAR",
-"accepts up to 10 reference images per request"
+"California as the only eligible region"
 ],
 [
-"ai-qwen-image-35",
-"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"eylem-kaliforniya-tarayici",
+"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
 "VAR",
-"maintain pixel-level precision across more than 100 successive edits"
+"Firefox, Brave and DuckDuckGo already support the signal"
 ],
 [
-"ai-qwen-image-35",
-"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+"eylem-kaliforniya-tarayici",
+"https://mlq.ai/news/california-makes-every-browser-offer-a-do-not-sell-switch-from-jan-1/",
 "VAR",
-"pay $0.012 per 1K image and $0.024 per 2K image"
-],
-[
-"ai-qwen-image-35",
-"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-"VAR",
-"up to 60 percent cheaper than with Qwen-Image-3.0"
+"Global Privacy Control\" to Safari in iOS, iPadOS, macOS and visionOS 27.3"
 ]
 ]
 }
