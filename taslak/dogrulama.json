@@ -1,6 +1,6 @@
 {
-"imza": "6faf6b6a3a76378e",
-"zaman": "2027-01-01T19:11",
+"imza": "d216b76ff25e6252",
+"zaman": "2027-01-01T19:14",
 "sonuc": [
 [
 "kriz-gaza",
@@ -115,6 +115,18 @@
 "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
 "VAR",
 "total number of PoWs exchanged this week to 1,400"
+],
+[
+"kriz-ukrayna",
+"https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+"VAR",
+"second of three holiday ceasefires in place"
+],
+[
+"kriz-ukrayna",
+"https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+"VAR",
+"fourth stage of a large prisoner-of-war exchange"
 ],
 [
 "kriz-ab-rus-lng",
@@ -233,8 +245,20 @@
 [
 "eylem-ios-d0wnp0ur",
 "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-"YOK",
-"targets CVE-2026-132519, a WebKit vulnerability"
+"VAR",
+"discovered by Report URI on December 28"
+],
+[
+"eylem-ios-d0wnp0ur",
+"https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+"VAR",
+"targeting devices running iOS 27.0 through 27.2.1"
+],
+[
+"eylem-ios-d0wnp0ur",
+"https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+"VAR",
+"patched on December 14 with the release of iOS 27.3"
 ],
 [
 "eylem-ios-d0wnp0ur",
@@ -269,8 +293,14 @@
 [
 "eylem-apache-syncope",
 "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+"VAR",
+"discovered on December 8 and allowed threat actors"
+],
+[
+"eylem-apache-syncope",
+"https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
 "YOK",
-"high-severity flaw (tracked as CVE-2026-149407)"
+"access to credentials and backups stored"
 ],
 [
 "eylem-apache-syncope",
@@ -460,6 +490,18 @@
 ],
 [
 "hayat-tr-vergi-harc",
+"https://www.cgtnturk.com/2027-imei-kayit-ucreti-ve-yurt-disi-cikis-harci-belli-oldu",
+"VAR",
+"yurt dışına çıkış harcı bin 250 liradan bin 590 liraya yükseltildi"
+],
+[
+"hayat-tr-vergi-harc",
+"https://www.cgtnturk.com/2027-imei-kayit-ucreti-ve-yurt-disi-cikis-harci-belli-oldu",
+"VAR",
+"54 bin 258 liradan 69 bin 358 liraya çıkarıldı"
+],
+[
+"hayat-tr-vergi-harc",
 "",
 "SAYI",
 "1270"
@@ -475,6 +517,18 @@
 "https://www.evrensel.net/haber/6016429/yemek-bedelinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu",
 "VAR",
 "KDV hariç 380 TL, KDV dahil 418 TL olarak belirlendi"
+],
+[
+"hayat-tr-yemek-istisna",
+"https://www.cumhuriyet.com.tr/ekonomi/yemek-kartinda-yeni-gunluk-sinir-belli-oldu-isci-ay-sonunu-cebinden-getiriyor-2569820",
+"VAR",
+"KDV dahil vergi istisnası 418 TL olarak uygulanacak"
+],
+[
+"hayat-tr-yemek-istisna",
+"https://www.cumhuriyet.com.tr/ekonomi/yemek-kartinda-yeni-gunluk-sinir-belli-oldu-isci-ay-sonunu-cebinden-getiriyor-2569820",
+"VAR",
+"Nakit ödemelerde ise 380 TL'lik sınır esas alınıyor"
 ],
 [
 "hayat-tr-50cc-sigorta",
@@ -495,6 +549,18 @@
 "muayene işlemleri öncesinde de trafik sigortası kontrolü"
 ],
 [
+"hayat-tr-50cc-sigorta",
+"https://www.haberturk.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-3939445",
+"VAR",
+"1,2 milyonu aşkın motorlu bisikletin sigorta sistemine"
+],
+[
+"hayat-tr-50cc-sigorta",
+"https://www.haberturk.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-3939445",
+"VAR",
+"motosiklet primlerinden yüzde 40 daha düşük olacak"
+],
+[
 "hayat-tr-akaryakit",
 "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358",
 "VAR",
@@ -505,6 +571,18 @@
 "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358",
 "VAR",
 "benzinin litre fiyatına 10 kuruş zam"
+],
+[
+"hayat-tr-akaryakit",
+"https://www.haberturk.com/ekonomi/yeni-yilin-ilk-gununde-motorine-indirim-geldi-benzine-zam-yapildi-3939362",
+"VAR",
+"Motorinin litresine ortalama 1,60 TL indirim"
+],
+[
+"hayat-tr-akaryakit",
+"https://www.haberturk.com/ekonomi/yeni-yilin-ilk-gununde-motorine-indirim-geldi-benzine-zam-yapildi-3939362",
+"VAR",
+"Benzine ise 10 kuruş zam geldi"
 ],
 [
 "hayat-uk-sigara-yasagi",
@@ -525,6 +603,18 @@
 "Elektronik sigaralarsa yasağın kapsamı dışında"
 ],
 [
+"hayat-uk-sigara-yasagi",
+"https://www.haberturk.com/dunya/birlesik-krallik-ta-2009-ve-sonrasi-doganlara-tutun-satisi-yasagi-yururlukte-3939485",
+"VAR",
+"1 Ocak 2009 ve sonrasında doğan kişilere tütün ürünü satışını"
+],
+[
+"hayat-uk-sigara-yasagi",
+"https://www.haberturk.com/dunya/birlesik-krallik-ta-2009-ve-sonrasi-doganlara-tutun-satisi-yasagi-yururlukte-3939485",
+"VAR",
+"Maldivler'in ardından dünyada bu uygulamaya geçen ikinci"
+],
+[
 "hayat-yunanistan-sosyal-medya",
 "https://www.trthaber.com/haber/dunya/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-basladi-968792.html",
 "VAR",
@@ -541,6 +631,18 @@
 "https://www.trthaber.com/haber/dunya/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-basladi-968792.html",
 "VAR",
 "yıllık küresel cirolarının yüzde 6'sına kadar para cezası"
+],
+[
+"hayat-yunanistan-sosyal-medya",
+"https://www.diken.com.tr/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-yururluge-giriyor/",
+"VAR",
+"15 yaşından küçük çocukların sosyal medya platformlarına erişimini yasaklayan"
+],
+[
+"hayat-yunanistan-sosyal-medya",
+"https://www.diken.com.tr/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-yururluge-giriyor/",
+"VAR",
+"Meta ve TikTok, ocak başından itibaren yaş sınırının"
 ],
 [
 "almanya-silvester",
@@ -597,6 +699,12 @@
 "CHP İstanbul İl Başkanlığı"
 ],
 [
+"turkiye-galata-miting",
+"https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html",
+"VAR",
+"yürüyüşe 670 bin kişinin katıldığı açıklandı"
+],
+[
 "turkiye-ito-enflasyon",
 "https://www.diken.com.tr/ito-istanbulun-2026-enflasyonu-yuzde-3298/",
 "VAR",
@@ -648,7 +756,7 @@
 "turkiye-zonguldak-gocuk",
 "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-gocuk-faciasi-bir-isci-oldu-bir-isciyi-kurtarma-calismalari-suruyor-2569822",
 "YOK",
-"Selçuk Günay'ın cansız bedenine olay günü ulaşıldı"
+"Bölüm Mahallesi'nde bulunan ruhsatsız maden ocağında"
 ],
 [
 "turkiye-zonguldak-gocuk",
@@ -659,8 +767,8 @@
 [
 "turkiye-zonguldak-gocuk",
 "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-gocuk-faciasi-bir-isci-oldu-bir-isciyi-kurtarma-calismalari-suruyor-2569822",
-"YOK",
-"Y.A., olayın ardından çıkarıldığı mahkemece tutuklandı"
+"VAR",
+"Ekiplerin 30 Aralık sabahı göçük noktasından ses aldığı bildirildi"
 ],
 [
 "turkiye-konya-tutuklama",
@@ -673,6 +781,12 @@
 "https://www.ntv.com.tr/turkiye/3-kisi-hayatini-kaybetmisti-konyada-coken-binanin-yapi-sorumlusu-tutuklandi-1758312",
 "VAR",
 "yapı denetim sorumlusu Sabri K."
+],
+[
+"turkiye-konya-tutuklama",
+"https://www.haberturk.com/gundem/konya-da-talha-sitesi-nin-cokmesine-iliskin-sorusturmada-yapi-denetim-sorumlusu-tutuklandi-3939483",
+"VAR",
+"Sabri K. çıkarıldığı mahkemece tutuklanırken"
 ],
 [
 "turkiye-marmara-musilaj",
@@ -724,39 +838,27 @@
 ],
 [
 "avrupa-fransa-firtina",
-"https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-52-bin-hane-elektriksiz-kaldi/4178084",
-"YOK",
-"52 bin hane elektriksiz kaldı"
+"https://www.thestar.com.my/news/world/2027/01/02/storm-leaves-400000-households-without-power-in-france",
+"VAR",
+"About 400,000 households remained without electricity across France"
 ],
 [
 "avrupa-fransa-firtina",
-"https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-52-bin-hane-elektriksiz-kaldi/4178084",
-"YOK",
-"2 vilayette alarm seviyesi kırmızıya, 66 vilayette ise turuncuya"
+"https://www.thestar.com.my/news/world/2027/01/02/storm-leaves-400000-households-without-power-in-france",
+"VAR",
+"around 90,000 households remained without power"
 ],
 [
 "avrupa-fransa-firtina",
-"https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-52-bin-hane-elektriksiz-kaldi/4178084",
-"YOK",
-"saatteki hızı 140 kilometreye çıkan rüzgarlar"
+"https://www.thestar.com.my/news/world/2027/01/02/storm-leaves-400000-households-without-power-in-france",
+"VAR",
+"57 departments were placed on orange alert"
 ],
 [
 "avrupa-fransa-firtina",
-"",
-"SAYI",
-"140"
-],
-[
-"avrupa-fransa-firtina",
-"",
-"SAYI",
-"52"
-],
-[
-"avrupa-fransa-firtina",
-"",
-"SAYI",
-"66"
+"https://www.thestar.com.my/news/world/2027/01/02/storm-leaves-400000-households-without-power-in-france",
+"VAR",
+"Eiffel Tower was closed for the remainder of Friday"
 ],
 [
 "avrupa-hollanda-yilbasi",
@@ -825,6 +927,36 @@
 "BMGK, 18 Aralık'ta Fransa'nın hazırladığı"
 ],
 [
+"dunya-unifil-cekilme",
+"https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html",
+"VAR",
+"çekilme sürecinin bugün güvenli ve düzenli şekilde başladığı"
+],
+[
+"ai-grok-5",
+"https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+"VAR",
+"Claude Opus 5.6 (Max, Default Fallback) scores the highest"
+],
+[
+"ai-grok-5",
+"https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+"VAR",
+"with a score of 65"
+],
+[
+"ai-grok-5",
+"https://artificialanalysis.ai/articles/grok-5",
+"VAR",
+"scores 60 on the Artificial Analysis Intelligence Index"
+],
+[
+"ai-grok-5",
+"https://artificialanalysis.ai/articles/grok-5",
+"VAR",
+"13% and 25% for Grok 4.7 (xhigh)"
+],
+[
 "ai-grok-5",
 "https://artificialanalysis.ai/articles/grok-5",
 "VAR",
@@ -853,60 +985,6 @@
 "https://artificialanalysis.ai/articles/grok-5",
 "VAR",
 "available upon request on the SpaceX platform"
-],
-[
-"ai-grok-5",
-"https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-"VAR",
-"Claude Opus 5.6 (Max, Default Fallback) scores the highest"
-],
-[
-"ai-grok-5",
-"https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-"VAR",
-"with a score of 65"
-],
-[
-"ai-grok-5",
-"",
-"SAYI",
-"1079"
-],
-[
-"ai-grok-5",
-"",
-"SAYI",
-"1154"
-],
-[
-"ai-grok-5",
-"",
-"SAYI",
-"117"
-],
-[
-"ai-grok-5",
-"",
-"SAYI",
-"378"
-],
-[
-"ai-grok-5",
-"",
-"SAYI",
-"54"
-],
-[
-"ai-grok-5",
-"",
-"SAYI",
-"59"
-],
-[
-"ai-grok-5",
-"",
-"SAYI",
-"933"
 ],
 [
 "ai-openai-codex-sizinti",
@@ -1176,19 +1254,31 @@
 "takvim-heilige-drei-koenige",
 "https://www.smart-rechner.de/feiertage/infothek/feiertage_2027.php",
 "YOK",
-"Gesetzlicher Feiertag in Baden-Württemberg, Bayern und Sachsen-Anhalt"
+"Baden-Württemberg, Bayern und Sachsen-Anhalt"
+],
+[
+"takvim-heilige-drei-koenige",
+"https://www.smart-rechner.de/feiertage/infothek/feiertage_2027.php",
+"VAR",
+"in allen Bundesländern"
 ],
 [
 "takvim-ces-2027",
-"https://www.ces.tech/",
+"https://www.ces.tech/press-releases/us-and-global-government-leaders-headline-innovation-policy-programming-at-ces-2027",
 "VAR",
-"January 6-9 Las Vegas, NV"
+"CES 2027 takes place Jan. 6-9 in Las Vegas"
 ],
 [
 "takvim-ces-2027",
-"https://www.ces.tech/",
+"https://www.ces.tech/press-releases/us-and-global-government-leaders-headline-innovation-policy-programming-at-ces-2027",
 "VAR",
-"CES 2027 spans 13 venues"
+"innovations from more than 4000 exhibitors"
+],
+[
+"takvim-ces-2027",
+"https://www.ces.tech/press-releases/us-and-global-government-leaders-headline-innovation-policy-programming-at-ces-2027",
+"VAR",
+"more than 140 countries, regions and territories"
 ],
 [
 "hafta-google-gemini-sizinti",
@@ -1245,28 +1335,34 @@
 "The AfD won 43.8% of the vote"
 ],
 [
-"ay-s400-f35",
+"degisen-s400-turkiye",
 "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
 "VAR",
 "acquired from Russia had departed from Turkey"
 ],
 [
-"ay-s400-f35",
+"degisen-s400-turkiye",
 "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
 "VAR",
 "sent to U.S. Defense Secretary Pete Hegseth"
 ],
 [
-"ay-s400-f35",
-"https://bianet.org/haber/turkey-announces-removal-of-s-400-air-defense-systems-from-the-country-326763",
-"YOK",
-"no longer in the country"
+"degisen-s400-turkiye",
+"https://en.yenisafak.com/world/us-says-turkiye-s-400-progress-paves-way-for-renewed-f-35-cooperation-3727357",
+"VAR",
+"systems have left Turkish territory"
 ],
 [
-"ay-s400-f35",
-"https://bianet.org/haber/turkey-announces-removal-of-s-400-air-defense-systems-from-the-country-326763",
-"YOK",
-"which country the systems had been sent to"
+"degisen-s400-turkiye",
+"https://en.yenisafak.com/world/us-says-turkiye-s-400-progress-paves-way-for-renewed-f-35-cooperation-3727357",
+"VAR",
+"paving the way for renewed cooperation"
+],
+[
+"degisen-s400-turkiye",
+"https://en.yenisafak.com/world/us-says-turkiye-s-400-progress-paves-way-for-renewed-f-35-cooperation-3727357",
+"VAR",
+"US verification comes next"
 ],
 [
 "ay-bundesbank-tahmin",
@@ -1435,6 +1531,336 @@
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
+],
+[
+"teknoloji-ssd-2027",
+"https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+"VAR",
+"drop by 3% to 8% sequentially in the first quarter of 2027"
+],
+[
+"teknoloji-ssd-2027",
+"https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+"VAR",
+"NAND flash market to face oversupply next year"
+],
+[
+"almanya-glomas-siber",
+"https://karlobag.eu/en/technology/possible-cyberattack-on-glomas-german-state-parliaments-suspend-important-digita-b0mnc/",
+"VAR",
+"supplies software for parliamentary documentation to eleven"
+],
+[
+"almanya-glomas-siber",
+"https://karlobag.eu/en/technology/possible-cyberattack-on-glomas-german-state-parliaments-suspend-important-digita-b0mnc/",
+"VAR",
+"recommended that clients disconnect the web connectivity"
+],
+[
+"almanya-feribot-gedser",
+"https://www.sat1regional.de/artikel/faehre-laeuft-auf-dem-weg-von-daenemark-nach-rostock-auf-grund",
+"VAR",
+"kurz nach dem Ablegen bei einem Wendemanöver einen Maschinenausfall"
+],
+[
+"almanya-feribot-gedser",
+"https://www.sat1regional.de/artikel/faehre-laeuft-auf-dem-weg-von-daenemark-nach-rostock-auf-grund",
+"VAR",
+"Fahrten der «Berlin» seien für den Rest des Tages ausgesetzt"
+],
+[
+"almanya-feribot-gedser",
+"https://ostdeutscheallgemeine.com/article/rostock-faehre-vor-gedser-auf-grund-gelaufen-rund-290-menschen-sassen-fest-10751113",
+"VAR",
+"250 Passagiere und etwa 40 Besatzungsmitglieder"
+],
+[
+"almanya-feribot-gedser",
+"https://ostdeutscheallgemeine.com/article/rostock-faehre-vor-gedser-auf-grund-gelaufen-rund-290-menschen-sassen-fest-10751113",
+"VAR",
+"Um 16.12 Uhr teilte Scandlines mit, die Fähre sei mit eigener"
+],
+[
+"aachen-silvester-bilanz",
+"https://www.filmpost.de/aktuell/archiv/2027/bilanz-der-polizei-aachen-zur-silvesternacht-2026/2027.html",
+"VAR",
+"kam es in der StädteRegion Aachen zu rund 250 Polizeieinsätzen"
+],
+[
+"aachen-silvester-bilanz",
+"https://www.filmpost.de/aktuell/archiv/2027/bilanz-der-polizei-aachen-zur-silvesternacht-2026/2027.html",
+"VAR",
+"elf Brände, zehn Sachbeschädigungen, zehn Streitigkeiten"
+],
+[
+"aachen-silvester-bilanz",
+"https://www.antenneac.de/artikel/bilanz-der-polizei-aachen-zur-silvesternacht-20262027-2844671",
+"VAR",
+"nahm die Polizei Aachen drei Personen in Gewahrsam"
+],
+[
+"aachen-silvester-bilanz",
+"https://www.antenneac.de/artikel/bilanz-der-polizei-aachen-zur-silvesternacht-20262027-2844671",
+"VAR",
+"blieben alle Polizeibeamtinnen und Polizeibeamten unverletzt"
+],
+[
+"aachen-kindertheater-2027",
+"https://www.simmerath.de/news/2026/dezember/kindertheaterreihe-der-staedteregion-2027/",
+"VAR",
+"jährlich sieben Vorführungen bestehend aus Schauspiel, Figurentheater"
+],
+[
+"aachen-kindertheater-2027",
+"https://www.simmerath.de/news/2026/dezember/kindertheaterreihe-der-staedteregion-2027/",
+"VAR",
+"29. Januar: Das Theater Rosinante aus Münster"
+],
+[
+"hafta-meta-gozluk",
+"https://www.thetechbag.com/blog/dutch-court-bans-meta-smart-glasses-100000-euros-a-day",
+"VAR",
+"banned Meta from offering its smart glasses in the Netherlands"
+],
+[
+"hafta-meta-gozluk",
+"https://www.thetechbag.com/blog/dutch-court-bans-meta-smart-glasses-100000-euros-a-day",
+"VAR",
+"from 18 January a breach costs €100,000 a day"
+],
+[
+"hafta-megaspeed-nvidia",
+"https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+"VAR",
+"transfer of 576 servers containing Nvidia's advanced chips"
+],
+[
+"hafta-megaspeed-nvidia",
+"https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+"VAR",
+"The servers were worth $161.8 million"
+],
+[
+"hafta-almanya-silah-ihracat",
+"https://oplan.de/en/2026/12/30/german-arms-exports-hit-record-e20-71-billion-in-2026/",
+"VAR",
+"reached a record €20.71 billion by early December 2026"
+],
+[
+"hafta-almanya-silah-ihracat",
+"https://oplan.de/en/2026/12/30/german-arms-exports-hit-record-e20-71-billion-in-2026/",
+"VAR",
+"most important recipient country remains Ukraine"
+],
+[
+"hafta-erzurum-otobus",
+"https://www.ntv.com.tr/turkiye/erzurumda-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari-1758209",
+"VAR",
+"Kazada 23 kişi hayatını kaybederken, 26 kişi de yaralandı"
+],
+[
+"hafta-erzurum-otobus",
+"https://www.ntv.com.tr/turkiye/erzurumda-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari-1758209",
+"VAR",
+"direksiyon başında ikinci sürücü Ö.A.'nın bulunduğunu tespit etti"
+],
+[
+"ay-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
+"YOK",
+"first time an entire orbital launch system was recovered"
+],
+[
+"ay-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
+"YOK",
+"deployed 24 Starlink V3 satellites"
+],
+[
+"ay-starship-16",
+"https://www.spacex.com/launches/starship-flight-16",
+"YOK",
+"first ever launch and return of a Super Heavy V3 booster"
+],
+[
+"ay-starship-16",
+"",
+"SAYI",
+"16"
+],
+[
+"ay-starship-16",
+"",
+"SAYI",
+"21"
+],
+[
+"ay-starship-16",
+"",
+"SAYI",
+"22"
+],
+[
+"ay-starship-16",
+"",
+"SAYI",
+"24"
+],
+[
+"ay-abd-cin-ateskes",
+"https://www.gpb.org/news/2026/12/24/us-and-china-agree-extend-their-trade-truce-for-6-months",
+"VAR",
+"extending their trade truce by six months, until July"
+],
+[
+"ay-abd-cin-ateskes",
+"https://www.gpb.org/news/2026/12/24/us-and-china-agree-extend-their-trade-truce-for-6-months",
+"VAR",
+"truce, which will last until July 10, 2027"
+],
+[
+"ay-bddk-limit",
+"https://www.ntv.com.tr/ntvpara/bddk-kredi-karti-limitleri-aciklamasi-1757114",
+"VAR",
+"kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı"
+],
+[
+"ay-bddk-limit",
+"https://www.ntv.com.tr/ntvpara/bddk-kredi-karti-limitleri-aciklamasi-1757114",
+"VAR",
+"bankalara 1 Temmuz 2027'ye kadar süre verildiği"
+],
+[
+"ay-doral-tripp",
+"https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+"VAR",
+"Signed at Doral, Florida on December 15, 2026"
+],
+[
+"ay-doral-tripp",
+"https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+"VAR",
+"Trump Route for International Peace and Prosperity"
+],
+[
+"ay-tripoli-havalimani",
+"https://www.travelextra.ie/libya-reopens-tripoli-international-airport-after-12-years/",
+"VAR",
+"reopened Tripoli International Airport to commercial flights on 24 December"
+],
+[
+"ay-tripoli-havalimani",
+"https://www.travelextra.ie/libya-reopens-tripoli-international-airport-after-12-years/",
+"VAR",
+"designed to handle up to 6m passengers annually"
+],
+[
+"kisa-tr-patent-2027",
+"https://www.bloomberght.com/patent-basvurularinda-2027-ucretleri-belli-oldu-3799411",
+"VAR",
+"patent ve faydalı model başvurularının her biri için ücret 102 lira"
+],
+[
+"kisa-tr-patent-2027",
+"https://www.bloomberght.com/patent-basvurularinda-2027-ucretleri-belli-oldu-3799411",
+"VAR",
+"marka tescil ücreti 2 bin 590 lira 67 kuruş"
+],
+[
+"kisa-tr-tunel-kopru",
+"https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+"VAR",
+"62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün"
+],
+[
+"kisa-tr-tunel-kopru",
+"https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+"VAR",
+"toplam uzunluğu 1756 kilometreye ulaşarak"
+],
+[
+"kisa-abd-zeldin-bm",
+"https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html",
+"VAR",
+"Chef der Umweltbehörde EPA, Lee Zeldin, zum geschäftsführenden Botschafter"
+],
+[
+"kisa-papa-yeni-yil",
+"https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
+"VAR",
+"neither the worship of power nor the acceleration of technological progress"
+],
+[
+"kisa-papa-yeni-yil",
+"https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
+"VAR",
+"Dec. 20 attack on a church in northern Mozambique"
+],
+[
+"kisa-crans-montana-anma",
+"https://www.boston25news.com/news/world/mourners-gather/5LT2PQTGZY3BRIP3B7CVWUTJWI/",
+"VAR",
+"41 people were killed and 115 injured in the blaze"
+],
+[
+"kisa-crans-montana-anma",
+"https://www.boston25news.com/news/world/mourners-gather/5LT2PQTGZY3BRIP3B7CVWUTJWI/",
+"VAR",
+"Seventeen people are under investigation"
+],
+[
+"kisa-crans-montana-anma",
+"",
+"SAYI",
+"17"
+],
+[
+"kisa-kaliforniya-idam",
+"https://www.1news.co.nz/2027/01/01/california-court-rejects-plea-to-commute-hundreds-of-death-row-sentences/",
+"VAR",
+"would have to approve 382 of those commutations"
+],
+[
+"kisa-kaliforniya-idam",
+"https://www.1news.co.nz/2027/01/01/california-court-rejects-plea-to-commute-hundreds-of-death-row-sentences/",
+"VAR",
+"Only three voted to recommend commutation"
+],
+[
+"kisa-scharfenberg-garmisch",
+"https://www.fis-ski.com/ski-jumping/news/2026-27/stroem-claims-garmisch-partenkirchen-victory-as-home-fans-celebrate-scharfenberg-s-surprise-podium",
+"VAR",
+"Scharfenberg celebrated her first-ever World Cup podium finish"
+],
+[
+"kisa-scharfenberg-garmisch",
+"https://www.fis-ski.com/ski-jumping/news/2026-27/stroem-claims-garmisch-partenkirchen-victory-as-home-fans-celebrate-scharfenberg-s-surprise-podium",
+"VAR",
+"Anna Odine Stroem (NOR) closed out 2026 with a victory"
+],
+[
+"kisa-office-mac-ocak31",
+"https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/",
+"VAR",
+"need AutoUpdate 4.87 or later by January 31"
+],
+[
+"kisa-office-mac-ocak31",
+"https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/",
+"VAR",
+"updated through the Mac App Store aren't affected"
+],
+[
+"kisa-apple-wallet-ids",
+"https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/",
+"VAR",
+"currently available in 16 U.S. states"
+],
+[
+"kisa-apple-wallet-ids",
+"https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/",
+"VAR",
+"aimed to support the trio of digital wallets"
 ]
 ]
 }
