@@ -1,6 +1,6 @@
 {
-"imza": "d216b76ff25e6252",
-"zaman": "2027-01-01T19:14",
+"imza": "808a557dd2b0e982",
+"zaman": "2027-01-01T19:16",
 "sonuc": [
 [
 "kriz-gaza",
@@ -299,8 +299,8 @@
 [
 "eylem-apache-syncope",
 "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-"YOK",
-"access to credentials and backups stored"
+"VAR",
+"to access credentials and backups stored on"
 ],
 [
 "eylem-apache-syncope",
@@ -755,8 +755,8 @@
 [
 "turkiye-zonguldak-gocuk",
 "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-gocuk-faciasi-bir-isci-oldu-bir-isciyi-kurtarma-calismalari-suruyor-2569822",
-"YOK",
-"Bölüm Mahallesi'nde bulunan ruhsatsız maden ocağında"
+"VAR",
+"bulunan ruhsatsız maden ocağında önceki gün göçük meydana geldi"
 ],
 [
 "turkiye-zonguldak-gocuk",
@@ -1252,15 +1252,21 @@
 ],
 [
 "takvim-heilige-drei-koenige",
-"https://www.smart-rechner.de/feiertage/infothek/feiertage_2027.php",
-"YOK",
-"Baden-Württemberg, Bayern und Sachsen-Anhalt"
+"https://www.kalenderpedia.de/kalender/kalender-januar-2027-pdf-vorlagen.html",
+"VAR",
+"2027 ist Heilige Drei Könige ein Mittwoch"
 ],
 [
 "takvim-heilige-drei-koenige",
-"https://www.smart-rechner.de/feiertage/infothek/feiertage_2027.php",
+"https://www.kalenderpedia.de/kalender/kalender-januar-2027-pdf-vorlagen.html",
 "VAR",
-"in allen Bundesländern"
+"Gesetzlicher Feiertag ist er in Baden-Württemberg, Bayern und Sachsen-Anhalt"
+],
+[
+"takvim-heilige-drei-koenige",
+"https://www.kalenderpedia.de/kalender/kalender-januar-2027-pdf-vorlagen.html",
+"VAR",
+"Heilige Drei Könige (Mittwoch, 6. Januar)"
 ],
 [
 "takvim-ces-2027",
@@ -1617,13 +1623,13 @@
 "29. Januar: Das Theater Rosinante aus Münster"
 ],
 [
-"hafta-meta-gozluk",
+"ay-meta-gozluk",
 "https://www.thetechbag.com/blog/dutch-court-bans-meta-smart-glasses-100000-euros-a-day",
 "VAR",
 "banned Meta from offering its smart glasses in the Netherlands"
 ],
 [
-"hafta-meta-gozluk",
+"ay-meta-gozluk",
 "https://www.thetechbag.com/blog/dutch-court-bans-meta-smart-glasses-100000-euros-a-day",
 "VAR",
 "from 18 January a breach costs €100,000 a day"
@@ -1666,45 +1672,27 @@
 ],
 [
 "ay-starship-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"first time an entire orbital launch system was recovered"
+"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"VAR",
+"marking the first time the company has recovered both parts"
 ],
 [
 "ay-starship-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"deployed 24 Starlink V3 satellites"
+"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"VAR",
+"just more than 22 hours after catching the Super Heavy booster"
 ],
 [
 "ay-starship-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"first ever launch and return of a Super Heavy V3 booster"
+"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"VAR",
+"where it released 24 Starlink Version 3 satellites"
 ],
 [
 "ay-starship-16",
-"",
-"SAYI",
-"16"
-],
-[
-"ay-starship-16",
-"",
-"SAYI",
-"21"
-],
-[
-"ay-starship-16",
-"",
-"SAYI",
-"22"
-],
-[
-"ay-starship-16",
-"",
-"SAYI",
-"24"
+"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"VAR",
+"For the first time in human history, we have fully recovered"
 ],
 [
 "ay-abd-cin-ateskes",
