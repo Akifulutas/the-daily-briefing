@@ -277,6 +277,10 @@
         [
           "The Guardian",
           "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        ],
+        [
+          "The Japan Times",
+          "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/"
         ]
       ],
       "gorsel": {
@@ -494,11 +498,19 @@
         ],
         "olay": [
           {
+            "tarih": "2026-12-31",
+            "metin": [
+              "Vergi indirimi ve 12:00 kuralı son günü",
+              "Letzter Tag mit Tankrabatt",
+              "Final day of fuel tax cut"
+            ]
+          },
+          {
             "tarih": "2027-01-01",
             "metin": [
-              "Tankrabatt ve 12:00 kuralı bitti",
-              "Tankrabatt und 12-Uhr-Regel enden",
-              "Tax cut and noon rule end"
+              "Fiyatlar yaklaşık 17 sent arttı",
+              "Sprit rund 17 Cent teurer",
+              "Fuel roughly 17 cents higher"
             ]
           },
           {
@@ -617,6 +629,9 @@
           "The Guardian",
           "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
         ]
+      ],
+      "hesap": [
+        "41"
       ]
     },
     {
@@ -767,7 +782,7 @@
       "rozet": "hukuk",
       "mix": "de",
       "tr": [
-        "Almanya'da bakım sigortasını yeniden düzenleyen Pflegeneuordnungsgesetz, 30 Aralık 2026'da Federal Resmî Gazete'de yayımlanarak yürürlüğe giden süreci tamamladı.",
+        "Almanya'da bakım sigortasını yeniden düzenleyen Pflegeneuordnungsgesetz, 30 Aralık 2026'da Federal Resmî Gazete'de (Nr. 438) yayımlanarak yürürlüğe giden süreci tamamladı.",
         "22 Aralık'ta imzalanan ve sağlık bakanlığının öncülüğündeki yasa, bakım ve ilaç katkı kuralları dahil sosyal sigorta çerçevesinde değişiklikler getiriyor. Yeni yılda katkı payı veya bakım derecesi başvurusu yapacak sigortalıların güncel koşulları kendi kasalarından doğrulaması gerekiyor."
       ],
       "de": [
@@ -879,6 +894,10 @@
         [
           "Sözcü",
           "https://www.sozcu.com.tr/pasaport-ehliyet-mtv-imei-kaydi-ve-yurt-disi-cikis-harci-guncellendi-iste-yeni-vergi-ve-harclar-p395348"
+        ],
+        [
+          "CGTN Türk",
+          "https://www.cgtnturk.com/2027-imei-kayit-ucreti-ve-yurt-disi-cikis-harci-belli-oldu"
         ]
       ],
       "gorsel": {
@@ -973,6 +992,10 @@
         [
           "Evrensel",
           "https://www.evrensel.net/haber/6016429/yemek-bedelinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu"
+        ],
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/ekonomi/yemek-kartinda-yeni-gunluk-sinir-belli-oldu-isci-ay-sonunu-cebinden-getiriyor-2569820"
         ]
       ]
     },
@@ -998,6 +1021,10 @@
         [
           "Sözcü",
           "https://www.sozcu.com.tr/motorlu-bisikletlere-zorunlu-trafik-sigortasi-donemi-basladi-p395325"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-3939445"
         ]
       ]
     },
@@ -1023,6 +1050,10 @@
         [
           "Sözcü",
           "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/ekonomi/yeni-yilin-ilk-gununde-motorine-indirim-geldi-benzine-zam-yapildi-3939362"
         ]
       ]
     },
@@ -1048,6 +1079,10 @@
         [
           "Diken",
           "https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/dunya/birlesik-krallik-ta-2009-ve-sonrasi-doganlara-tutun-satisi-yasagi-yururlukte-3939485"
         ]
       ]
     },
@@ -1073,6 +1108,10 @@
         [
           "TRT Haber",
           "https://www.trthaber.com/haber/dunya/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-basladi-968792.html"
+        ],
+        [
+          "Diken",
+          "https://www.diken.com.tr/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-yururluge-giriyor/"
         ]
       ]
     },
@@ -1147,6 +1186,10 @@
         [
           "Diken",
           "https://www.diken.com.tr/galata-koprusunde-filistin-eylemi-670-bin-kisi-katildi/"
+        ],
+        [
+          "TRT Haber",
+          "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html"
         ]
       ]
     },
@@ -1320,6 +1363,10 @@
         [
           "NTV",
           "https://www.ntv.com.tr/turkiye/3-kisi-hayatini-kaybetmisti-konyada-coken-binanin-yapi-sorumlusu-tutuklandi-1758312"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/gundem/konya-da-talha-sitesi-nin-cokmesine-iliskin-sorusturmada-yapi-denetim-sorumlusu-tutuklandi-3939483"
         ]
       ]
     },
@@ -1402,21 +1449,21 @@
       "rozet": "uyari",
       "mix": "de",
       "tr": [
-        "Fransa'yı vuran Eric Fırtınası nedeniyle elektrik şirketi Enedis'e göre 52 bin hane elektriksiz kaldı.",
-        "Meteo-France iki vilayette kırmızı, 66 vilayette turuncu alarm verdi; Bretonya kıyılarında rüzgar saatte 140 kilometreye ulaştı. SNCF demir yolları iki güney bölgesi dışında seferleri kısıtlarken İçişleri Bakanlığı can kaybı bildirilmediğini açıkladı."
+        "Fransa'yı vuran Eric Fırtınası nedeniyle elektrik şirketi Enedis'e göre yaklaşık 400.000 hane elektriksiz kaldı.",
+        "En ağır etkilenen Bretonya bölgesinde 90.000 hane karanlıkta kalırken Meteo-France iki vilayette kırmızı, 57 vilayette turuncu alarm verdi; şiddetli rüzgar nedeniyle Eyfel Kulesi cuma gününün kalanında kapatıldı."
       ],
       "de": [
-        "Sturm Eric hat in Frankreich laut Netzbetreiber Enedis 52.000 Haushalte von der Stromversorgung abgeschnitten.",
-        "Meteo-France rief für zwei Departements Rot und für 66 Orange aus; in der Bretagne wurden Böen bis 140 km/h gemessen. Die Bahn SNCF schränkte den Betrieb außerhalb zweier Südregionen ein; Todesopfer wurden bislang nicht gemeldet."
+        "Sturm Eric hat in Frankreich nach Angaben des Netzbetreibers Enedis rund 400.000 Haushalte von der Stromversorgung abgeschnitten.",
+        "Allein in der Bretagne waren 90.000 Haushalte betroffen; Meteo-France rief für zwei Departements Rot und für 57 Orange aus, zudem blieb der Eiffelturm wegen starken Windes am Freitag geschlossen."
       ],
       "en": [
-        "Storm Eric knocked out power to 52,000 homes in France, grid operator Enedis reported on January 1.",
-        "Météo-France placed two departments on red alert and 66 on orange, with gusts hitting 140 km/h in Brittany. Rail operator SNCF curtailed services nationwide outside two southern regions, though the Interior Ministry reported no fatalities."
+        "Storm Eric left about 400,000 households without electricity across France, power provider Enedis said on January 1.",
+        "Brittany was hardest hit with around 90,000 homes offline; Météo-France put two departments on red alert and 57 on orange, and the Eiffel Tower closed for the remainder of Friday due to high winds."
       ],
       "kaynak": [
         [
-          "Anadolu Ajansı",
-          "https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-52-bin-hane-elektriksiz-kaldi/4178084"
+          "The Star",
+          "https://www.thestar.com.my/news/world/2027/01/02/storm-leaves-400000-households-without-power-in-france"
         ]
       ]
     },
@@ -1539,6 +1586,10 @@
         [
           "Evrensel",
           "https://www.evrensel.net/haber/6016518/unifil-lubnan-dan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz"
+        ],
+        [
+          "TRT Haber",
+          "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html"
         ]
       ]
     },
@@ -1571,65 +1622,43 @@
         ]
       ],
       "gorsel": {
-        "tip": "dagilim",
+        "tip": "degisim",
         "baslik": [
-          "Intelligence Index v5.1.1: Puan ve Maliyet",
-          "Intelligence Index v5.1.1: Punkte vs. Kosten",
-          "Intelligence Index v5.1.1: Score vs. Cost"
+          "Grok 4.7 ve Grok 5 terminal testleri (%)",
+          "Grok 4.7 vs. Grok 5 in Terminal-Tests (%)",
+          "Grok 4.7 vs. Grok 5 terminal benchmarks (%)"
         ],
-        "x": [
-          "Görev başı maliyet ($)",
-          "Kosten je Aufgabe ($)",
-          "Cost per task ($)"
+        "birim": "%",
+        "sutun": [
+          [
+            "Grok 4.7 (xhigh)",
+            "Grok 4.7 (xhigh)",
+            "Grok 4.7 (xhigh)"
+          ],
+          [
+            "Grok 5 (max)",
+            "Grok 5 (max)",
+            "Grok 5 (max)"
+          ]
         ],
-        "y": [
-          "Index puanı",
-          "Index-Punkte",
-          "Index score"
-        ],
-        "birim_x": "$",
-        "nokta": [
+        "satir": [
           {
-            "ad": "Claude Opus 5.6 (max)",
-            "x": 11.54,
-            "y": 65
+            "ad": [
+              "Terminal-Bench-Science",
+              "Terminal-Bench-Science",
+              "Terminal-Bench-Science"
+            ],
+            "once": 13,
+            "simdi": 79
           },
           {
-            "ad": "GPT-6.3 Astra (max)",
-            "x": 9.33,
-            "y": 61
-          },
-          {
-            "ad": "Grok 5 (max)",
-            "x": 6.97,
-            "y": 60,
-            "vurgu": true
-          },
-          {
-            "ad": "Grok 5 (high)",
-            "x": 2.98,
-            "y": 60,
-            "vurgu": true
-          },
-          {
-            "ad": "Gemini 4 Neon (xhigh)",
-            "x": 10.79,
-            "y": 59
-          },
-          {
-            "ad": "Gemini Helium (xhigh)",
-            "x": 3.78,
-            "y": 55
-          },
-          {
-            "ad": "GPT-6.2 Sol (max)",
-            "x": 1.14,
-            "y": 54
-          },
-          {
-            "ad": "DeepSeek V4.1 Flash",
-            "x": 1.17,
-            "y": 40
+            "ad": [
+              "Terminal-Bench 4.1",
+              "Terminal-Bench 4.1",
+              "Terminal-Bench 4.1"
+            ],
+            "once": 25,
+            "simdi": 68
           }
         ]
       }
@@ -2315,7 +2344,7 @@
       ],
       "en": [
         "Epiphany on Wednesday, January 6, is a public holiday in Germany only in Baden-Württemberg, Bavaria, and Saxony-Anhalt.",
-        "Shops and public offices remain open on their regular schedules in North Rhine-Westphalia and the other 13 states."
+        "Shops and public offices remain open on their regular schedules in North Rhine-Westphalia and the remaining states."
       ],
       "kaynak": [
         [
@@ -2332,21 +2361,21 @@
       "rozet": "bilgi",
       "mix": "tr",
       "tr": [
-        "Tüketici elektroniği fuarı CES 2027, 6 ile 9 Ocak tarihleri arasında Las Vegas'ta 13 farklı mekânda düzenlenecek.",
-        "Qualcomm, Waymo ve Lenovo yöneticilerinin açılış konuşmalarıyla birlikte robotik, yapay zekâ, mobilite ve soğutma donanımı duyuruları bekleniyor."
+        "Tüketici elektroniği fuarı CES 2027, 6 ile 9 Ocak tarihleri arasında Las Vegas'ta 4.000'den fazla katılımcı ve 140'tan fazla ülkeden temsilcilerle düzenlenecek.",
+        "Açılış konuşmaları ve politika oturumlarında yapay zekâ, otonom sürüş, robotik, siber güvenlik, enerji ve tüketici donanımı duyuruları öne çıkacak."
       ],
       "de": [
-        "Die Technikmesse CES 2027 findet vom 6. bis 9. Januar an 13 Veranstaltungsorten in Las Vegas statt.",
-        "Keynotes von Qualcomm, Waymo und Lenovo sowie neue Ankündigungen zu Robotik, KI, Fahrzeugtechnik und Hardware stehen im Mittelpunkt."
+        "Die Technikmesse CES 2027 findet vom 6. bis 9. Januar mit über 4.000 Ausstellern und Vertretern aus mehr als 140 Ländern in Las Vegas statt.",
+        "Schwerpunkte sind KI, autonomes Fahren, Robotik, Cybersicherheit, Energie und neue Hardware."
       ],
       "en": [
-        "CES 2027 runs January 6 to 9 across 13 venues in Las Vegas.",
-        "Keynotes from Qualcomm, Waymo, and Lenovo lead a slate of robotics, AI, mobility, and consumer hardware announcements."
+        "CES 2027 takes place January 6 to 9 in Las Vegas with more than 4,000 exhibitors and attendees from over 140 countries.",
+        "Policy panels and keynotes focus on AI, autonomous driving, robotics, cybersecurity, energy, and consumer hardware."
       ],
       "kaynak": [
         [
           "CES",
-          "https://www.ces.tech/"
+          "https://www.ces.tech/press-releases/us-and-global-government-leaders-headline-innovation-policy-programming-at-ces-2027"
         ]
       ]
     },
@@ -2455,23 +2484,22 @@
       ]
     },
     {
-      "id": "ay-s400-f35",
-      "bolum": "ay",
-      "tarih": "2026-12-30",
+      "id": "degisen-s400-turkiye",
+      "bolum": "degisen",
       "rozet": "siyaset",
       "mix": "tr",
       "onem": 1,
       "tr": [
-        "Türkiye Milli Savunma Bakanlığı 30 Aralık'ta Rus yapımı S-400 hava savunma sistemlerinin ülke dışına çıkarıldığını duyurdu ve ABD'ye resmi bildirim gönderdi.",
-        "Sistemlerin gönderildiği ülke açıklanmadı; Endonezya daha önce alım planı olmadığını bildirmişti. Aralık başında Trump'ın çıkış sinyali vermesinin ardından atılan bu adım, 2019'da durdurulan F-35 sürecinde Kongre güvenceleri dahil yeni bir aşamaya işaret ediyor."
+        "Türkiye'nin S-400 sistemlerinin ülke dışına çıktığını ABD'ye bildirmesinin ardından Washington, gelişmenin F-35 işbirliğinde yeni sürecin önünü açtığını duyurdu.",
+        "ABD Dışişleri Bakanlığı ve Ankara Büyükelçisi Tom Barrack, doğrulama aşamasının başlayacağını ve CAATSA ile F-35 adımlarının Kongre bilgilendirmesiyle ayrı yasal kanallardan yürüyeceğini bildirdi."
       ],
       "de": [
-        "Das türkische Verteidigungsministerium teilte am 30. Dezember mit, die russischen S-400-Luftabwehrsysteme hätten das Land verlassen, und informierte das Pentagon schriftlich.",
-        "Das Zielland wurde nicht genannt; Indonesien hatte entsprechende Berichte zuvor dementiert. Der Schritt folgt auf Signale von US-Präsident Trump vom 1. Dezember und könnte nach dem Ausschluss 2019 den Weg für neue F-35-Verhandlungen öffnen."
+        "Nachdem die Türkei den Abzug ihrer S-400-Systeme schriftlich gemeldet hatte, begrüßte das US-Außenministerium den Schritt als Weg zu neuer F-35-Kooperation.",
+        "US-Botschafter Tom Barrack verwies auf die bevorstehende Überprüfung sowie getrennte gesetzliche Verfahren unter Einbindung des Kongresses für CAATSA-Sanktionen und F-35."
       ],
       "en": [
-        "Türkiye's Defense Ministry confirmed on December 30 that its Russian-made S-400 air defense systems have left the country and sent formal notice to the Pentagon.",
-        "Ankara did not disclose the destination after Indonesia denied reports it would receive them. Following Trump's December 1 remarks, the departure could pave the way for F-35 talks pending US Congress assurances and confirmation of Russian approval."
+        "After Türkiye formally notified the Pentagon that its S-400 systems departed, the US State Department welcomed the move as opening renewed F-35 cooperation.",
+        "US Ambassador Tom Barrack noted US verification comes next, with CAATSA sanctions relief and F-35 eligibility following separate statutory paths involving Congress."
       ],
       "kaynak": [
         [
@@ -2479,10 +2507,11 @@
           "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/"
         ],
         [
-          "Bianet",
-          "https://bianet.org/haber/turkey-announces-removal-of-s-400-air-defense-systems-from-the-country-326763"
+          "Yeni Şafak EN",
+          "https://en.yenisafak.com/world/us-says-turkiye-s-400-progress-paves-way-for-renewed-f-35-cooperation-3727357"
         ]
-      ]
+      ],
+      "onceki": "kriz-s400-turkiye"
     },
     {
       "id": "ay-bundesbank-tahmin",
@@ -3209,6 +3238,557 @@
           "https://www.justwatch.com/de/Serie/lazarus"
         ]
       ]
+    },
+    {
+      "id": "teknoloji-ssd-2027",
+      "bolum": "teknoloji",
+      "rozet": "bilgi",
+      "mix": "en",
+      "tr": [
+        "TrendForce raporuna göre zayıf bilgisayar talebi ve artan stoklar nedeniyle tüketici SSD fiyatları 2027 ilk çeyrekte düşmeye hazırlanıyor.",
+        "NAND bellek sözleşme fiyatlarının çeyreklik yüzde 3 ile 8 arasında gerilemesi bekleniyor; kurumsal SSD fiyatlarının ise bulut talebine rağmen şimdilik yatay kalacağı öngörülüyor."
+      ],
+      "de": [
+        "Laut TrendForce dürften die Preise für Consumer-SSDs im ersten Quartal 2027 wegen schwacher PC-Nachfrage und voller Lager sinken.",
+        "Für NAND-Flash-Vertragspreise erwarten Analysten einen Rückgang um drei bis acht Prozent, während Enterprise-SSDs voraussichtlich stabil bleiben."
+      ],
+      "en": [
+        "Consumer SSD prices are set to soften in Q1 2027 as weak PC shipments leave memory makers with excess inventory, according to TrendForce.",
+        "Analysts project NAND flash contract prices to fall 3 percent to 8 percent sequentially, while enterprise SSD pricing holds roughly flat."
+      ],
+      "kaynak": [
+        [
+          "Tom's Hardware",
+          "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-glomas-siber",
+      "bolum": "almanya",
+      "rozet": "guvenlik",
+      "mix": "de",
+      "onem": 1,
+      "tr": [
+        "Brandenburg eyalet parlamentosu, yazılım tedarikçisi Glomas'taki olası siber saldırı uyarısı üzerine belge sistemi, kütüphane ve lobi sicilini çevrimdışı aldı.",
+        "Glomas 16 Alman eyalet parlamentosundan 11'ine belge yazılımı sağladığı için Berlin meclisindeki erişim kesintilerinin de bağlantılı olup olmadığı inceleniyor; Brandenburg acil başvurular için e-posta kanalı açtı."
+      ],
+      "de": [
+        "Der Landtag Brandenburg hat nach einer Warnung vor einem möglichen Cyberangriff beim Softwareanbieter Glomas Parlamentsdokumentation, Bibliothek und Lobbyregister vorsorglich abgeschaltet.",
+        "Da Glomas elf von 16 deutschen Landesparlamenten beliefert, wird auch ein Zusammenhang mit Störungen im Berliner Abgeordnetenhaus geprüft; für dringende Eingaben gilt ein E-Mail-Notkanal."
+      ],
+      "en": [
+        "Brandenburg's state parliament took its legislative documentation system, library, and lobby register offline preventively after software vendor Glomas warned of a suspected cyberattack.",
+        "Because Glomas serves 11 of Germany's 16 state legislatures, officials are checking links to simultaneous outages at Berlin's parliament; urgent filings were routed to email."
+      ],
+      "kaynak": [
+        [
+          "KarloBag",
+          "https://karlobag.eu/en/technology/possible-cyberattack-on-glomas-german-state-parliaments-suspend-important-digita-b0mnc/"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-feribot-gedser",
+      "bolum": "almanya",
+      "rozet": "uyari",
+      "mix": "de",
+      "tr": [
+        "Danimarka'nın Gedser limanından Rostock'a gitmek üzere ayrılan Scandlines feribotu 'Berlin', motor arızası sonucu yaklaşık 290 kişiyle karaya oturdu.",
+        "250 yolcu ve yaklaşık 40 mürettebat taşıyan gemi yaklaşık iki buçuk saat sonra kendi gücüyle kurtulup limana döndü; günün kalan seferleri iptal edildi ve yolcular 'Copenhagen' gemisine yönlendirildi."
+      ],
+      "de": [
+        "Die Scandlines-Fähre 'Berlin' lief kurz nach dem Ablegen im dänischen Gedser auf dem Weg nach Rostock nach einem Maschinenausfall mit rund 290 Menschen auf Grund.",
+        "Das Schiff mit 250 Passagieren und etwa 40 Besatzungsmitgliedern kam nach rund zweieinhalb Stunden aus eigener Kraft frei und kehrte zurück; übrige Fahrten wurden gestrichen."
+      ],
+      "en": [
+        "Scandlines ferry Berlin ran aground shortly after leaving Gedser, Denmark for Rostock following an engine failure with roughly 290 people aboard.",
+        "Carrying 250 passengers and about 40 crew, the vessel freed itself under its own power after roughly two and a half hours and returned to Gedser; remaining sailings were canceled."
+      ],
+      "kaynak": [
+        [
+          "SAT.1 Regional",
+          "https://www.sat1regional.de/artikel/faehre-laeuft-auf-dem-weg-von-daenemark-nach-rostock-auf-grund"
+        ],
+        [
+          "Ostdeutsche Allgemeine",
+          "https://ostdeutscheallgemeine.com/article/rostock-faehre-vor-gedser-auf-grund-gelaufen-rund-290-menschen-sassen-fest-10751113"
+        ]
+      ]
+    },
+    {
+      "id": "aachen-silvester-bilanz",
+      "bolum": "aachen",
+      "rozet": "bilgi",
+      "mix": "de",
+      "tr": [
+        "Aachen polisi yılbaşı gecesinde StädteRegion Aachen genelinde yaklaşık 250 olaya müdahale etti; 45'ten fazla çağrı havai fişek kaynaklı oldu.",
+        "Toplam 11 yangın, 10 mala zarar ve altı yaralama kayda geçerken üç kişi gözaltına alındı; görev yapan hiçbir polis memuru yaralanmadı."
+      ],
+      "de": [
+        "Die Polizei Aachen verzeichnete in der Silvesternacht in der StädteRegion rund 250 Einsätze, davon mehr als 45 wegen Pyrotechnik.",
+        "Neben elf Bränden, zehn Sachbeschädigungen und sechs Körperverletzungen wurden drei Personen in Gewahrsam genommen; alle Beamtinnen und Beamten blieben unverletzt."
+      ],
+      "en": [
+        "Aachen police responded to roughly 250 calls across the StädteRegion Aachen on New Year's Eve, including more than 45 involving fireworks.",
+        "Officers logged 11 fires, 10 property damage incidents, and six assault cases, taking three people into custody; no police officers were injured."
+      ],
+      "kaynak": [
+        [
+          "Filmpost",
+          "https://www.filmpost.de/aktuell/archiv/2027/bilanz-der-polizei-aachen-zur-silvesternacht-2026/2027.html"
+        ],
+        [
+          "Antenne AC",
+          "https://www.antenneac.de/artikel/bilanz-der-polizei-aachen-zur-silvesternacht-20262027-2844671"
+        ]
+      ]
+    },
+    {
+      "id": "aachen-kindertheater-2027",
+      "bolum": "aachen",
+      "rozet": "kultur",
+      "mix": "de",
+      "tr": [
+        "StädteRegion Aachen'in 2027 çocuk tiyatrosu dizisi 29 Ocak'ta Monschau'da başlıyor ve yıl boyunca yedi farklı gösteri sunuyor.",
+        "Dört yaş ve üzeri çocuklar için hazırlanan oyunlar cuma günleri 15.30 ile 16.30 arasında sahneleniyor; bilet ücreti 5 avro ve önceden rezervasyon gerekiyor."
+      ],
+      "de": [
+        "Die Kindertheaterreihe 2027 der StädteRegion Aachen startet am 29. Januar in Monschau mit insgesamt sieben Vorstellungen im Jahresverlauf.",
+        "Die Stücke für Kinder ab vier Jahren laufen freitags von 15:30 bis 16:30 Uhr; der Eintritt beträgt 5 Euro mit vorheriger Reservierung."
+      ],
+      "en": [
+        "The StädteRegion Aachen 2027 children's theater series opens on January 29 in Monschau with seven scheduled family performances across the year.",
+        "Aimed at children aged four and up, shows run Fridays from 15:30 to 16:30 with 5-euro tickets requiring advance reservation."
+      ],
+      "kaynak": [
+        [
+          "Gemeinde Simmerath",
+          "https://www.simmerath.de/news/2026/dezember/kindertheaterreihe-der-staedteregion-2027/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-meta-gozluk",
+      "bolum": "hafta",
+      "tarih": "2026-12-24",
+      "rozet": "hukuk",
+      "mix": "en",
+      "onem": 1,
+      "tr": [
+        "Amsterdam Bölge Mahkemesi 24 Aralık'ta Meta'nın akıllı gözlüklerinin Hollanda'da satışını yasakladı ve rızasız görüntü işlenmesini durdurdu.",
+        "18 Ocak'tan itibaren her ihlal günü için 100.000 avro ceza öngörülüyor; karar Ray-Ban ve Oakley işbirlikli modelleri kapsıyor ve Meta temyize gideceğini açıkladı."
+      ],
+      "de": [
+        "Das Bezirksgericht Amsterdam untersagte Meta am 24. Dezember den Verkauf seiner KI-Brillen in den Niederlanden sowie die Bildverarbeitung ohne Rechtsgrundlage.",
+        "Ab dem 18. Januar drohen pro Verstoßtag 100.000 Euro Zwangsgeld; das Urteil gilt auch für Ray-Ban- und Oakley-Modelle, Meta kündigte Berufung an."
+      ],
+      "en": [
+        "On December 24, the Amsterdam District Court banned Meta from selling its smart glasses in the Netherlands and processing bystander footage without legal basis.",
+        "Starting January 18, violations carry fines of 100,000 euros per day; the order covers Ray-Ban and Oakley models, and Meta plans to appeal."
+      ],
+      "kaynak": [
+        [
+          "The TechBag",
+          "https://www.thetechbag.com/blog/dutch-court-bans-meta-smart-glasses-100000-euros-a-day"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-megaspeed-nvidia",
+      "bolum": "hafta",
+      "tarih": "2026-12-28",
+      "rozet": "hukuk",
+      "mix": "en",
+      "onem": 1,
+      "tr": [
+        "Singapur savcılığı 28 Aralık'ta eski Nvidia müşterisi Megaspeed'e 161,8 milyon dolar değerinde 576 yapay zekâ sunucusunu yasa dışı devretme suçlamasıyla dava açtı.",
+        "Soruşturma kapsamında yedi şirket ve beş kişi yargılanıyor; duruşma 22 Şubat'a ertelendi ve dava ABD'deki çip ihracat soruşturmasından ayrı yürütülüyor."
+      ],
+      "de": [
+        "Singapur klagte am 28. Dezember das Cloud-Unternehmen Megaspeed wegen des mutmaßlich illegalen Transfers von 576 Nvidia-Servern im Wert von 161,8 Millionen Dollar an.",
+        "Damit sind insgesamt sieben Firmen und fünf Personen angeklagt; die Verhandlung wurde auf den 22. Februar vertagt."
+      ],
+      "en": [
+        "Singapore charged cloud firm Megaspeed on December 28 over the alleged illegal transfer of 576 servers containing advanced Nvidia chips valued at 161.8 million dollars.",
+        "It is the seventh company charged in the transnational probe; proceedings were adjourned to February 22 separately from a US export-control inquiry."
+      ],
+      "kaynak": [
+        [
+          "OPB",
+          "https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-almanya-silah-ihracat",
+      "bolum": "hafta",
+      "tarih": "2026-12-28",
+      "rozet": "ekonomi",
+      "mix": "de",
+      "onem": 1,
+      "tr": [
+        "Almanya'nın onayladığı silah ihracatı aralık başı itibarıyla 20,71 milyar avroya ulaşarak yıllık rekor kırdı.",
+        "En büyük alıcı ülke açık ara Ukrayna olurken İsrail yeniden ilk on alıcı arasına girdi ve siyasi tartışmayı alevlendirdi."
+      ],
+      "de": [
+        "Die deutschen Rüstungsexportgenehmigungen erreichten Anfang Dezember 2026 einen Rekordwert von 20,71 Milliarden Euro.",
+        "Wichtigstes Empfängerland blieb die Ukraine; die Rückkehr Israels unter die zehn größten Abnehmer sorgte für neue Debatten."
+      ],
+      "en": [
+        "German arms export approvals reached a record 20.71 billion euros by early December 2026.",
+        "Ukraine remained by far the top recipient, while Israel returned to the top ten buyers, reigniting political debate."
+      ],
+      "kaynak": [
+        [
+          "OPLAN",
+          "https://oplan.de/en/2026/12/30/german-arms-exports-hit-record-e20-71-billion-in-2026/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-erzurum-otobus",
+      "bolum": "hafta",
+      "tarih": "2026-12-31",
+      "rozet": "afet",
+      "mix": "tr",
+      "onem": 1,
+      "tr": [
+        "Erzurum Tortum'da 31 Aralık'ta buzlanma nedeniyle şarampole devrilen tur otobüsünde 23 kişi öldü, 26 kişi yaralandı.",
+        "İlk ifadelerde direksiyonda ölen şirket sahibinin olduğu öne sürülse de PTS kayıtları ikinci sürücü Ö.A.'yı ortaya çıkardı; tedavisi sonrası gözaltı kararı verildi."
+      ],
+      "de": [
+        "Beim Absturz eines Reisebusses auf vereister Straße im türkischen Tortum (Erzurum) starben am 31. Dezember 23 Menschen, 26 wurden verletzt.",
+        "Kennzeichenscanner zeigten, dass nicht der getötete Firmeneigner, sondern ein zweiter Fahrer am Steuer saß; gegen ihn erging ein Festnahmebefehl."
+      ],
+      "en": [
+        "A tour bus skidded off an icy road in Tortum, Erzurum on December 31, killing 23 people and injuring 26.",
+        "License-plate camera records contradicted initial claims and identified a second driver at the wheel, prompting a detention order pending hospital discharge."
+      ],
+      "kaynak": [
+        [
+          "NTV",
+          "https://www.ntv.com.tr/turkiye/erzurumda-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari-1758209"
+        ]
+      ]
+    },
+    {
+      "id": "ay-starship-16",
+      "bolum": "ay",
+      "tarih": "2026-12-22",
+      "rozet": "uzay",
+      "mix": "en",
+      "onem": 1,
+      "tr": [
+        "SpaceX, 21 Aralık'ta fırlattığı Starship Flight 16 görevinde hem Super Heavy iticiyi hem de 22 saat yörüngede kalan üst kademeyi kuleye yakalayarak ilk kez tam yeniden kullanılabilir yörünge roketi kurtarmasını tamamladı.",
+        "Üst kademe 24 adet Starlink V3 uydusunu yörüngeye bıraktıktan sonra 22 Aralık'ta Teksas Starbase kulesine indi."
+      ],
+      "de": [
+        "Bei Starship Flight 16 fing SpaceX am 21. und 22. Dezember erstmals sowohl den Super-Heavy-Booster als auch die Oberstufe nach rund 22 Stunden im Orbit wieder mit dem Turm auf.",
+        "Während des Flugs wurden 24 Starlink-V3-Satelliten ausgesetzt, ehe die Stufe in Starbase landete."
+      ],
+      "en": [
+        "SpaceX completed the first full recovery of an orbital rocket on Starship Flight 16 on December 21 and 22, catching both the Super Heavy booster and the returning upper stage at Starbase.",
+        "The spacecraft deployed 24 Starlink V3 satellites during roughly 22 hours in orbit before its tower catch."
+      ],
+      "kaynak": [
+        [
+          "SpaceX",
+          "https://www.spacex.com/launches/starship-flight-16"
+        ]
+      ]
+    },
+    {
+      "id": "ay-abd-cin-ateskes",
+      "bolum": "ay",
+      "tarih": "2026-12-24",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "onem": 1,
+      "tr": [
+        "ABD ve Çin, ticaret savaşındaki ateşkesi altı ay daha uzatarak 10 Temmuz 2027 tarihine kadar yürürlükte tutma konusunda anlaştı.",
+        "Anlaşma nadir toprak elementleri ihracat kısıtlarını yumuşatıp tarifeleri düşük tutsa da Kongre'nin yapay zekâ çip yasaları gerilimi canlı tutuyor."
+      ],
+      "de": [
+        "Die USA und China verlängerten ihre Handelspause am 24. Dezember um sechs Monate bis zum 10. Juli 2027.",
+        "Beide Seiten halten Zölle vorerst niedrig und lockern Exportregeln etwa für seltene Erden, trotz anhaltendem Streit über KI-Chips."
+      ],
+      "en": [
+        "The US and China agreed on December 24 to extend their trade truce by six months until July 10, 2027.",
+        "The pause keeps tariffs low and eases export curbs including rare earths, even as US congressional chip restrictions remain a flashpoint."
+      ],
+      "kaynak": [
+        [
+          "GPB News",
+          "https://www.gpb.org/news/2026/12/24/us-and-china-agree-extend-their-trade-truce-for-6-months"
+        ]
+      ]
+    },
+    {
+      "id": "ay-bddk-limit",
+      "bolum": "ay",
+      "tarih": "2026-12-24",
+      "rozet": "odeme",
+      "mix": "tr",
+      "onem": 1,
+      "tr": [
+        "BDDK 24 Aralık kararıyla bireysel kredi kartlarında kullanılmayan limitlerin düşürülmesine yönelik hükmü yürürlükten kaldırdı.",
+        "1 Nisan 2027 Basel III uyumunda kullanılmayan kısma yüzde 10 dönüşüm oranı uygulanacak; gelir teyidi altyapısı için bankalara 1 Temmuz 2027'ye kadar süre verildi ve 400 bin TL'ye kadar limit taleplerinde mevcut uygulama sürdü."
+      ],
+      "de": [
+        "Die türkische Bankenaufsicht BDDK hob am 24. Dezember die geplante Kürzung ungenutzter Kreditkartenlimits auf.",
+        "Für Basel III gilt ab 1. April 2027 ein Umrechnungsfaktor von zehn Prozent; für Einkommensprüfungen erhielten Banken Frist bis 1. Juli 2027."
+      ],
+      "en": [
+        "Türkiye's banking regulator BDDK repealed rules requiring banks to cut unused personal credit card limits on December 24.",
+        "Unused balances carry a 10 percent Basel III conversion factor from April 1, 2027, while banks have until July 1, 2027, to build income-verification systems."
+      ],
+      "kaynak": [
+        [
+          "NTV",
+          "https://www.ntv.com.tr/ntvpara/bddk-kredi-karti-limitleri-aciklamasi-1757114"
+        ]
+      ]
+    },
+    {
+      "id": "ay-doral-tripp",
+      "bolum": "ay",
+      "tarih": "2026-12-15",
+      "rozet": "siyaset",
+      "mix": "tr",
+      "onem": 1,
+      "tr": [
+        "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan 15 Aralık'ta Florida Doral'da Güney Kafkasya ve Orta Asya ticaret koridoru TRIPP bildirgesini imzaladı.",
+        "Belge, onlarca yıldır kapalı kalan Asya ve Avrupa kara bağlantılarının egemenlik ve uluslararası sınırlar temelinde yeniden açılmasını hedefliyor."
+      ],
+      "de": [
+        "Die USA, die Türkei, Aserbaidschan, Armenien, Kasachstan und Usbekistan unterzeichneten am 15. Dezember in Doral (Florida) die TRIPP-Erklärung für einen Handelskorridor.",
+        "Sie zielt auf die Wiederöffnung seit Jahrzehnten geschlossener Landrouten zwischen Asien und Europa auf Basis bestehender Grenzen."
+      ],
+      "en": [
+        "On December 15 in Doral, Florida, the US, Türkiye, Azerbaijan, Armenia, Kazakhstan, and Uzbekistan signed the Trump Route (TRIPP) corridor declaration.",
+        "The accord promotes reopening land routes between Asia and Europe closed for decades, grounded in sovereignty and recognized borders."
+      ],
+      "kaynak": [
+        [
+          "The White House",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+        ]
+      ]
+    },
+    {
+      "id": "ay-tripoli-havalimani",
+      "bolum": "ay",
+      "tarih": "2026-12-24",
+      "rozet": "bilgi",
+      "mix": "en",
+      "tr": [
+        "Libya, iç savaş nedeniyle 12 yıldan uzun süredir kapalı kalan Trablus Uluslararası Havalimanı'nı 24 Aralık'ta yeniden ticari uçuşlara açtı.",
+        "Yeniden inşa edilen Terminal 1 yıllık 6 milyon yolcu kapasiteli; ilk uçuşlar Bingazi ve Sebha hatlarında başladı, ancak Libya havayollarına uygulanan 2014 AB hava sahası yasağı sürüyor."
+      ],
+      "de": [
+        "Libyen eröffnete am 24. Dezember den seit über zwölf Jahren geschlossenen Flughafen Tripolis wieder für Linienflüge.",
+        "Das neue Terminal 1 fasst bis zu sechs Millionen Passagiere pro Jahr; das EU-Flugverbot für libysche Airlines aus dem Jahr 2014 bleibt in Kraft."
+      ],
+      "en": [
+        "Libya reopened Tripoli International Airport to commercial flights on December 24, ending more than 12 years of closure.",
+        "The rebuilt Terminal 1 handles up to 6 million passengers yearly starting with domestic routes, though the 2014 EU airspace ban on Libyan airlines remains active."
+      ],
+      "kaynak": [
+        [
+          "Travel Extra",
+          "https://www.travelextra.ie/libya-reopens-tripoli-international-airport-after-12-years/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-tr-patent-2027",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "mix": "tr",
+      "tr": [
+        "TÜRKPATENT'in 1 Ocak'ta yürürlüğe giren 2027 tarifesinde e-Devlet patent başvurusu 102 TL, tasarım tescili 412,33 TL, marka tescili 2.590,67 TL ve coğrafi işaret 27 TL (KDV hariç) oldu."
+      ],
+      "de": [
+        "In der seit 1. Januar geltenden türkischen TÜRKPATENT-Gebührenordnung 2027 kostet ein Patentantrag 102 Lira, ein Design 412,33 Lira und eine Markenregistrierung 2.590,67 Lira (zzgl. MwSt.)."
+      ],
+      "en": [
+        "Under TÜRKPATENT's 2027 schedule effective January 1, e-government patent filings cost 102 lira, designs 412.33 lira, trademarks 2,590.67 lira, and geographical indications 27 lira before VAT."
+      ],
+      "kaynak": [
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/patent-basvurularinda-2027-ucretleri-belli-oldu-3799411"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-tr-tunel-kopru",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "mix": "tr",
+      "tr": [
+        "Ulaştırma Bakanlığı, Türkiye'de 2026 yılında toplam 62,8 km uzunluğunda 21 tünel ve 28,7 km uzunluğunda 161 köprünün tamamlandığını, toplam tünel ve köprü ağının 1.756 km'ye ulaştığını açıkladı."
+      ],
+      "de": [
+        "Das türkische Verkehrsministerium meldete für 2026 den Abschluss von 21 Tunneln (62,8 km) und 161 Brücken (28,7 km), womit das Gesamtnetz auf 1.756 km stieg."
+      ],
+      "en": [
+        "Türkiye's Transport Ministry reported completing 21 tunnels spanning 62.8 km and 161 bridges spanning 28.7 km in 2026, bringing total tunnel and bridge length to 1,756 km."
+      ],
+      "kaynak": [
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-abd-zeldin-bm",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "ABD Başkanı Trump, Beyaz Saray sözcülüğüne geçen Mike Waltz'ın yerine EPA Başkanı Lee Zeldin'i mevcut görevine ek olarak geçici BM büyükelçisi atadı."
+      ],
+      "de": [
+        "US-Präsident Trump ernannte EPA-Chef Lee Zeldin zusätzlich zu seinem Amt zum geschäftsführenden UN-Botschafter als Nachfolger des ins Weiße Haus wechselnden Mike Waltz."
+      ],
+      "en": [
+        "President Trump named EPA Administrator Lee Zeldin as acting US ambassador to the United Nations alongside his current role, replacing Mike Waltz."
+      ],
+      "kaynak": [
+        [
+          "ZDFheute",
+          "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-papa-yeni-yil",
+      "bolum": "kisa",
+      "yer": "avrupa",
+      "mix": "de",
+      "tr": [
+        "Papa Leo XIV yeni yıl ayininde güç tapınması ve teknolojik hızlanmanın kurtuluş getirmeyeceğini vurguladı; Mozambik'te 20 Aralık'ta kiliseye düzenlenen ve 30'dan fazla kişinin öldüğü saldırıyı kınadı."
+      ],
+      "de": [
+        "Papst Leo XIV. warnte zum Neujahrstag vor Machtstreben und ungebremster Technologie und verurteilte den Kirchenangriff in Mosambik vom 20. Dezember mit über 30 Toten."
+      ],
+      "en": [
+        "In his New Year's Day Mass, Pope Leo XIV warned neither power worship nor rapid technology brings salvation and condemned the December 20 church attack in Mozambique."
+      ],
+      "kaynak": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-crans-montana-anma",
+      "bolum": "kisa",
+      "yer": "avrupa",
+      "mix": "de",
+      "tr": [
+        "İsviçre'nin Crans-Montana beldesinde 1 Ocak 2026'da 41 kişinin öldüğü ve 115 kişinin yaralandığı gece kulübü yangını birinci yılında anıldı; 17 kişi hakkındaki soruşturma sürüyor, henüz dava açılmadı."
+      ],
+      "de": [
+        "Im Schweizer Crans-Montana wurde ein Jahr nach dem Barbrand mit 41 Toten und 115 Verletzten der Opfer gedacht; gegen 17 Personen wird ermittelt, Anklagen gibt es bislang nicht."
+      ],
+      "en": [
+        "Crans-Montana marked one year since the New Year's Day bar fire that killed 41 and injured 115, with 17 people still under investigation and no charges filed yet."
+      ],
+      "kaynak": [
+        [
+          "Boston 25 News",
+          "https://www.boston25news.com/news/world/mourners-gather/5LT2PQTGZY3BRIP3B7CVWUTJWI/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-kaliforniya-idam",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "Kaliforniya Yüksek Mahkemesi, Vali Gavin Newsom'un görevden ayrılmadan önce 382 idam mahkûmunun cezasını müebbet hapse çevirme talebini gereken dört oy sağlanamadığı için 3'e 2 oyla reddetti."
+      ],
+      "de": [
+        "Der Oberste Gerichtshof Kaliforniens lehnte den Antrag von Gouverneur Newsom ab, 382 Todesurteile in lebenslange Haft umzuwandeln, da nur drei statt der nötigen vier Richter zustimmten."
+      ],
+      "en": [
+        "California's Supreme Court rejected Governor Gavin Newsom's bid to commute 382 death row sentences after only three justices backed the move, short of the four votes required."
+      ],
+      "kaynak": [
+        [
+          "1News",
+          "https://www.1news.co.nz/2027/01/01/california-court-rejects-plea-to-commute-hundreds-of-death-row-sentences/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-scharfenberg-garmisch",
+      "bolum": "kisa",
+      "yer": "almanya",
+      "mix": "de",
+      "tr": [
+        "Dört Tepe Turnuvası kadınlar Garmisch-Partenkirchen ayağında 20 yaşındaki Alman kayakla atlamacı Anna-Fay Scharfenberg sürpriz biçimde üçüncü olarak kariyerinin ilk Dünya Kupası podyumuna çıktı."
+      ],
+      "de": [
+        "Bei der zweiten Station der Frauen-Vierschanzentournee in Garmisch-Partenkirchen sprang die 20-jährige Deutsche Anna-Fay Scharfenberg überraschend auf Rang drei und erstmals aufs Weltcup-Podest."
+      ],
+      "en": [
+        "At the Garmisch-Partenkirchen stop of the women's Four Hills Tournament, 20-year-old German Anna-Fay Scharfenberg finished third for her first World Cup podium."
+      ],
+      "kaynak": [
+        [
+          "FIS",
+          "https://www.fis-ski.com/ski-jumping/news/2026-27/stroem-claims-garmisch-partenkirchen-victory-as-home-fans-celebrate-scharfenberg-s-surprise-podium"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-office-mac-ocak31",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "Apple'ın 1 Şubat'ta eski yükleyici sertifikasını sonlandırması nedeniyle Mac'te Microsoft Office kullananların güvenlik güncellemeleri için 31 Ocak'a kadar AutoUpdate 4.87'ye geçmesi gerekiyor; App Store sürümleri etkilenmiyor."
+      ],
+      "de": [
+        "Mac-Nutzer von Microsoft Office brauchen bis 31. Januar mindestens AutoUpdate 4.87, um weiter Sicherheitsupdates zu erhalten; App-Store-Versionen sind nicht betroffen."
+      ],
+      "en": [
+        "Mac users running Microsoft Office directly need AutoUpdate 4.87 or later by January 31 to keep receiving security fixes before Apple retires an older certificate on February 1."
+      ],
+      "kaynak": [
+        [
+          "MacRumors",
+          "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-apple-wallet-ids",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "Şu an 16 ABD eyaletinde kullanılabilen Apple Wallet dijital ehliyet ve kimlik kartı desteğinin 2027'de Connecticut, Kuzey Carolina ve Utah'a da genişlemesi bekleniyor."
+      ],
+      "de": [
+        "Digitale Führerscheine und Ausweise in Apple Wallet sind bislang in 16 US-Bundesstaaten verfügbar und sollen 2027 unter anderem auf Connecticut, North Carolina und Utah ausgeweitet werden."
+      ],
+      "en": [
+        "Apple Wallet digital driver's licenses, currently live in 16 US states, are slated to expand to Connecticut, North Carolina, and Utah in 2027."
+      ],
+      "kaynak": [
+        [
+          "MacRumors",
+          "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/"
+        ]
+      ]
     }
   ],
   "lab": [
@@ -3292,7 +3872,19 @@
   "disarida": [
     {
       "olay": "BMW ve Mercedes Çin geri çağırma",
-      "neden": "almanya bölümünde almanya-bmw-mercedes-cin maddesinde işlendi; market/mağaza ürünü geri çağırması değil."
+      "neden": "almanya bölümünde almanya-bmw-mercedes-cin maddesinde işlendi; market veya mağaza ürünü geri çağırması değil."
+    },
+    {
+      "olay": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+      "neden": "Genel yılbaşı kutlamaları görsel galerisi; can kaybı, gözaltı ve kural değişiklikleri almanya-silvester ve avrupa-hollanda-yilbasi maddelerinde işlendi."
+    },
+    {
+      "olay": "Brasilien: Ehefrau von verstorbenem Torwart erhebt Vorwürfe gegen Bootsführer",
+      "neden": "Tekil adli soruşturma ve bireysel tekne kazası olduğu için kamusal gündem ve karar etkisi sınırlı."
+    },
+    {
+      "olay": "Unfälle bei Hagelschauern - Toter und Verletzte",
+      "neden": "Yerel dolu yağışına bağlı tekil otoyol kazası; genel kış uyarısı ve fırtına başlıkları önceliklendirildi."
     },
     {
       "olay": "Van'da okulların tatil edilmesi",
@@ -3303,24 +3895,19 @@
       "neden": "Sembolik kutlama haberi olduğu için politika etkisi sınırlı, dışarıda bırakıldı."
     },
     {
-      "olay": "Avusturya yılbaşı havai fişek yaralanmaları",
-      "neden": "Almanya ve Hollanda bilançoları önceliklendirildi; Avusturya ayrı madde yapılmadı."
-    },
-    {
       "olay": "Milli Piyango 1 milyar TL ikramiye",
       "neden": "Şans oyunu sonucu okur için kamusal veya pratik karar değeri taşımıyor."
     },
     {
-      "olay": "Crans-Montana yangını 1. yıl anması",
-      "neden": "Yeni hukuki karar veya pratik değişiklik içermeyen anma töreni haberi olduğu için ana gündem dışı tutuldu."
-    },
-    {
       "olay": "DR Kongo bir aylık insani ateşkes",
       "neden": "Kısa süreli yerel duyurunun uygulama koşulları henüz ikinci bağımsız kaynaktan doğrulanmadığı için beklemeye alındı."
+    },
+    {
+      "olay": "xAI docs.x.ai sürüm notları",
+      "neden": "Otomatik tarama 2027-12-14 gibi ileri tarihli veya eski API notlarını yeni işaretlediği için yeni model duyurusu olarak eklenmedi."
     }
   ],
   "bos": {
-    "aachen": "Aachener Zeitung, WDR ve DWD bu oturumdan açılamadığı için yerel haberler doğrulanamadı.",
     "firsat": "Almanya'da güvenilir bağımsız kaynaktan doğrulanmış yeni fiyat düşüşü veya indirim ilanı çıkmadı."
   }
 }
