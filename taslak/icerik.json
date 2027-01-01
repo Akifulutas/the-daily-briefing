@@ -2348,8 +2348,8 @@
       ],
       "kaynak": [
         [
-          "Smart-Rechner",
-          "https://www.smart-rechner.de/feiertage/infothek/feiertage_2027.php"
+          "Kalenderpedia",
+          "https://www.kalenderpedia.de/kalender/kalender-januar-2027-pdf-vorlagen.html"
         ]
       ]
     },
@@ -3369,8 +3369,8 @@
       ]
     },
     {
-      "id": "hafta-meta-gozluk",
-      "bolum": "hafta",
+      "id": "ay-meta-gozluk",
+      "bolum": "ay",
       "tarih": "2026-12-24",
       "rozet": "hukuk",
       "mix": "en",
@@ -3480,21 +3480,21 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "SpaceX, 21 Aralık'ta fırlattığı Starship Flight 16 görevinde hem Super Heavy iticiyi hem de 22 saat yörüngede kalan üst kademeyi kuleye yakalayarak ilk kez tam yeniden kullanılabilir yörünge roketi kurtarmasını tamamladı.",
-        "Üst kademe 24 adet Starlink V3 uydusunu yörüngeye bıraktıktan sonra 22 Aralık'ta Teksas Starbase kulesine indi."
+        "SpaceX, 22 Aralık'ta tamamladığı Starship Flight 16 görevinde hem Super Heavy iticiyi hem de 22 saatten uzun süre yörüngede kalan üst kademeyi kuleyle yakalayarak ilk kez bir yörünge roketinin tamamını kurtardı.",
+        "Bir gün önce fırlatılan görevde üst kademe 24 adet Starlink V3 uydusunu yörüngeye bıraktı ve ardından Teksas Starbase kulesine döndü."
       ],
       "de": [
-        "Bei Starship Flight 16 fing SpaceX am 21. und 22. Dezember erstmals sowohl den Super-Heavy-Booster als auch die Oberstufe nach rund 22 Stunden im Orbit wieder mit dem Turm auf.",
-        "Während des Flugs wurden 24 Starlink-V3-Satelliten ausgesetzt, ehe die Stufe in Starbase landete."
+        "Bei Starship Flight 16 schloss SpaceX am 22. Dezember erstmals die vollständige Bergung einer Orbitalrakete ab: Sowohl der Super-Heavy-Booster als auch die Oberstufe nach gut 22 Stunden im Orbit wurden vom Turm aufgefangen.",
+        "Auf dem tags zuvor gestarteten Flug setzte die Oberstufe 24 Starlink-V3-Satelliten aus, bevor sie nach Starbase in Texas zurückkehrte."
       ],
       "en": [
-        "SpaceX completed the first full recovery of an orbital rocket on Starship Flight 16 on December 21 and 22, catching both the Super Heavy booster and the returning upper stage at Starbase.",
-        "The spacecraft deployed 24 Starlink V3 satellites during roughly 22 hours in orbit before its tower catch."
+        "On December 22, SpaceX completed the first full recovery of an orbital rocket with Starship Flight 16, catching both the Super Heavy booster and the returning upper stage at Starbase after more than 22 hours in orbit.",
+        "Launched a day earlier, the spacecraft deployed 24 Starlink V3 satellites before coming back to the launch tower."
       ],
       "kaynak": [
         [
-          "SpaceX",
-          "https://www.spacex.com/launches/starship-flight-16"
+          "Spaceflight Now",
+          "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
         ]
       ]
     },
@@ -3506,7 +3506,7 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "ABD ve Çin, ticaret savaşındaki ateşkesi altı ay daha uzatarak 10 Temmuz 2027 tarihine kadar yürürlükte tutma konusunda anlaştı.",
+        "ABD ve Çin, 24 Aralık'ta ticaret savaşındaki ateşkesi altı ay daha uzatarak 10 Temmuz 2027 tarihine kadar yürürlükte tutma konusunda anlaştı.",
         "Anlaşma nadir toprak elementleri ihracat kısıtlarını yumuşatıp tarifeleri düşük tutsa da Kongre'nin yapay zekâ çip yasaları gerilimi canlı tutuyor."
       ],
       "de": [
@@ -3690,6 +3690,9 @@
       "bolum": "kisa",
       "yer": "avrupa",
       "mix": "de",
+      "hesap": [
+        "17"
+      ],
       "tr": [
         "İsviçre'nin Crans-Montana beldesinde 1 Ocak 2026'da 41 kişinin öldüğü ve 115 kişinin yaralandığı gece kulübü yangını birinci yılında anıldı; 17 kişi hakkındaki soruşturma sürüyor, henüz dava açılmadı."
       ],
