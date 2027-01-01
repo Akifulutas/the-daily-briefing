@@ -1,6 +1,6 @@
 {
-"imza": "8dde142f019d8c88",
-"zaman": "2027-01-01T07:13",
+"imza": "eef16457f8b07bd0",
+"zaman": "2027-01-01T07:18",
 "sonuc": [
 [
 "kriz-s400-turkiye",
@@ -55,12 +55,6 @@
 "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
 "VAR",
 "Twenty-eight bodies have been recovered."
-],
-[
-"kriz-kasmir-cig",
-"https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-"YOK",
-"28 people have lost their lives, and 60 remain missing"
 ],
 [
 "kriz-kasmir-cig",
@@ -507,6 +501,18 @@
 "Osmangazi Köprüsü'nde 1'inci sınıf araçlar için 1290 TL"
 ],
 [
+"hayat-tr-kopru-gecis",
+"https://www.haberturk.com/ekonomi/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-3939308",
+"VAR",
+"75 TL, motosikletler için ise 32 TL"
+],
+[
+"hayat-tr-kopru-gecis",
+"https://www.haberturk.com/ekonomi/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-3939308",
+"VAR",
+"1290 TL, motosikletler için 905 TL olarak belirlenen"
+],
+[
 "hayat-tr-oed-zorunluluk",
 "https://www.bloomberght.com/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-3799316",
 "VAR",
@@ -523,6 +529,18 @@
 "https://www.bloomberght.com/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-3799316",
 "VAR",
 "her yıl yangın tatbikatı yapılması zorunlu hale getirilirken"
+],
+[
+"hayat-tr-oed-zorunluluk",
+"https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html",
+"VAR",
+"100 ve üzeri çalışanı bulunan iş yerlerinde taşınabilir otomatik şok cihazı"
+],
+[
+"hayat-tr-oed-zorunluluk",
+"https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html",
+"VAR",
+"500 ve üzeri çalışanı olan işyerlerinde 1 Ocak'ta, 200-499"
 ],
 [
 "hayat-uk-sigara-yasak",
@@ -544,27 +562,33 @@
 ],
 [
 "aachen-studierendenwerk-kapanis",
-"https://www.studierendenwerk-aachen.de/",
+"https://www.studierendenwerk-aachen.de/bewerberportal-voruebergehend-nicht-erreichbar/",
 "VAR",
-"öffnen wieder am 4. Januar 2027"
+"Wegen vermehrter Cyberangriffe auf IT-Dienste bleibt unser Bewerberportal"
 ],
 [
 "aachen-studierendenwerk-kapanis",
-"https://www.studierendenwerk-aachen.de/",
+"https://www.studierendenwerk-aachen.de/bewerberportal-voruebergehend-nicht-erreichbar/",
 "VAR",
-"bis einschl. 5. Januar geschlossen"
+"bis einschließlich 3. Januar 2027 geschlossen"
 ],
 [
 "aachen-studierendenwerk-kapanis",
-"https://www.studierendenwerk-aachen.de/",
+"https://www.studierendenwerk-aachen.de/bewerberportal-voruebergehend-nicht-erreichbar/",
 "VAR",
-"Wegen vermehrter Cyberangriffe auf IT-Dienste"
+"Ab dem 4. Januar 2027 steht der Dienst wieder zur Verfügung"
 ],
 [
 "aachen-studierendenwerk-kapanis",
-"https://www.studierendenwerk-aachen.de/",
+"https://www.studierendenwerk-aachen.de/gutscheine-bis-31-januar-2027-einloesen/",
 "VAR",
 "Gutscheine bis 31. Januar 2027 einlösen"
+],
+[
+"aachen-studierendenwerk-kapanis",
+"https://www.studierendenwerk-aachen.de/gutscheine-bis-31-januar-2027-einloesen/",
+"VAR",
+"in den Kaffeebars des Studierendenwerks einlösen"
 ],
 [
 "kariyer-rwth-rueckmeldung",
@@ -607,6 +631,18 @@
 "https://www.diken.com.tr/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alinmis/",
 "VAR",
 "Soruşturmanın bir cinayet şüphelisi henüz yok."
+],
+[
+"tr-rojin-kabais",
+"https://www.evrensel.net/haber/6016392/savciliktan-rojin-kabais-sorusturmasi-aciklamasi-502-kisiden-kan-ve-dna-ornegi-alindi-ancak-eslesme-tespit-edilemedi",
+"VAR",
+"502 kişiden kan ve DNA örneğinin alındığını"
+],
+[
+"tr-rojin-kabais",
+"https://www.evrensel.net/haber/6016392/savciliktan-rojin-kabais-sorusturmasi-aciklamasi-502-kisiden-kan-ve-dna-ornegi-alindi-ancak-eslesme-tespit-edilemedi",
+"VAR",
+"21 yaşındaki üniversite öğrencisi Rojin Kabaiş"
 ],
 [
 "tr-steam-engel",
@@ -664,21 +700,21 @@
 ],
 [
 "tr-rtuk-2026-ceza",
-"",
-"SAYI",
-"44639081"
+"https://www.cumhuriyet.com.tr/turkiye/rtuk-un-2026-yaptirim-karnesi-sozcu-tv-halk-tv-koza-tv-ve-now-tv-ye-18-yaptirim-2569523",
+"VAR",
+"toplam 44,6 milyon TL, ATV ve Beyaz TV'ye ise 8,3 milyon TL"
 ],
 [
 "tr-rtuk-2026-ceza",
-"",
-"SAYI",
-"5170408"
+"https://www.cumhuriyet.com.tr/turkiye/rtuk-un-2026-yaptirim-karnesi-sozcu-tv-halk-tv-koza-tv-ve-now-tv-ye-18-yaptirim-2569523",
+"VAR",
+"DİJİTAL PLATFORMLARA 5,1 MİLYON TL CEZA"
 ],
 [
 "tr-rtuk-2026-ceza",
-"",
-"SAYI",
-"8316311"
+"https://www.cumhuriyet.com.tr/turkiye/rtuk-un-2026-yaptirim-karnesi-sozcu-tv-halk-tv-koza-tv-ve-now-tv-ye-18-yaptirim-2569523",
+"VAR",
+"2026 yılında toplam 11 yaptırım uygulandığını belirten"
 ],
 [
 "tr-emekli-teklif",
@@ -751,6 +787,18 @@
 "https://www.diken.com.tr/aymnin-yeni-uyesi-sukran-dogan/",
 "VAR",
 "24 oyla ikinci olmuştu"
+],
+[
+"tr-aym-sukran-dogan",
+"https://www.haberturk.com/gundem/aym-uyeligine-sukran-dogan-secildi-3939125",
+"VAR",
+"Anayasa Mahkemesi (AYM) üyeliğine Danıştay Üyesi Şükran Doğan seçildi"
+],
+[
+"tr-aym-sukran-dogan",
+"https://www.haberturk.com/gundem/aym-uyeligine-sukran-dogan-secildi-3939125",
+"VAR",
+"Danıştay Genel Kurulunca gösterilen üç aday arasından"
 ],
 [
 "tr-bddk-kapital",
@@ -831,10 +879,28 @@
 "Together, they add up to €30 million"
 ],
 [
+"avrupa-hollanda-meta-gozluk",
+"https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+"VAR",
+"Dutch court banned Meta's smart glasses in Netherlands on privacy grounds"
+],
+[
 "dunya-abd-cin-oto-yasak",
-"https://mlq.ai/news/trump-signs-connected-vehicle-security-act-barring-chinese-autos-from-us-until-2042/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+"VAR",
+"signed legislation on Wednesday to ban Chinese cars through at least 2042"
+],
+[
+"dunya-abd-cin-oto-yasak",
+"https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+"VAR",
+"allow the Commerce Department to extend the ban indefinitely"
+],
+[
+"dunya-abd-cin-oto-yasak",
+"https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+"VAR",
+"prohibitions on Chinese heavy-duty trucks and buses to 2032"
 ],
 [
 "dunya-abd-bakir-gumruk",
@@ -850,15 +916,21 @@
 ],
 [
 "dunya-abd-zeldin-bm",
-"https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html",
+"https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
 "VAR",
-"Chef der Umweltbehörde EPA, Lee Zeldin, zum geschäftsführenden Botschafter"
+"Lee Zeldin will also serve as acting U.S. ambassador to the United Nations"
 ],
 [
 "dunya-abd-zeldin-bm",
-"https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html",
+"https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
 "VAR",
-"weil Botschafter Mike Waltz neuer Pressesprecher des Weißen Hauses wird"
+"limited to 210 days under the law"
+],
+[
+"dunya-abd-zeldin-bm",
+"https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+"VAR",
+"switches from the president's fellow Republicans to Democrats on Jan. 3"
 ],
 [
 "dunya-unifil-sudan-mozambik",
@@ -889,6 +961,12 @@
 "",
 "SAYI",
 "34"
+],
+[
+"dunya-unifil-sudan-mozambik",
+"",
+"SAYI",
+"48"
 ],
 [
 "dunya-kaliforniya-firtina",
@@ -963,12 +1041,6 @@
 "costs $1.17 per task to evaluate DeepSeek V4.1 Flash"
 ],
 [
-"ai-grok-5",
-"https://artificialanalysis.ai/models/deepseek-v4-1-flash",
-"YOK",
-"65 62 61 60 59 59 55 55 54"
-],
-[
 "ai-river-1-base",
 "https://river.ai/river-1-base",
 "VAR",
@@ -994,9 +1066,27 @@
 ],
 [
 "ai-openai-codex-bug",
-"https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+"VAR",
+"disabled a Codex desktop analytics feature on December 31, 2026"
+],
+[
+"ai-openai-codex-bug",
+"https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+"VAR",
+"a bug introduced in June caused the behavior"
+],
+[
+"ai-openai-codex-bug",
+"https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+"VAR",
+"per-turn ceiling of 1 MiB of plaintext workspace-diff JSON"
+],
+[
+"ai-openai-codex-bug",
+"https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+"VAR",
+"training opt-outs on the server regardless of what the client sends"
 ],
 [
 "ai-anthropic-dava",
@@ -1108,9 +1198,27 @@
 ],
 [
 "tek-nist-pqc",
-"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"VAR",
+"five U.S. federal agencies responsible for national intelligence"
+],
+[
+"tek-nist-pqc",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"VAR",
+"novel findings that pose a risk to some traditional public key cryptography"
+],
+[
+"tek-nist-pqc",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"VAR",
+"starting March 15, 2027, Chrome will block website certificates"
+],
+[
+"tek-nist-pqc",
+"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"VAR",
+"EC DSA P-256, or Ed25519"
 ],
 [
 "tek-virginia-siber-ohal",
@@ -1336,9 +1444,15 @@
 ],
 [
 "hafta-kaliforniya-filigran",
-"",
-"SAYI",
-"2027"
+"https://explainx.ai/blog/california-ab-853-january-1-2027-ai-model-hosting-platforms-provenance-hugging-face-github",
+"VAR",
+"California's second wave of AI provenance rules starts on January 1, 2027"
+],
+[
+"hafta-kaliforniya-filigran",
+"https://explainx.ai/blog/california-ab-853-january-1-2027-ai-model-hosting-platforms-provenance-hugging-face-github",
+"VAR",
+"Penalty of $5,000 per violation, each day separate"
 ],
 [
 "hafta-sri-lanka-ai",
@@ -1372,69 +1486,99 @@
 ],
 [
 "ay-saksonya-anhalt-afd",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-"YOK",
-"CDU 15 (-25)"
+"https://www.euinsider.eu/news/afd-siegmund-elected-saxony-anhalt-premier-2026",
+"VAR",
+"The CDU holds 15, the Left, SPD and Greens eight each"
 ],
 [
 "ay-saksonya-anhalt-afd",
-"",
-"SAYI",
-"15"
+"https://www.euinsider.eu/news/afd-siegmund-elected-saxony-anhalt-premier-2026",
+"VAR",
+"won 44 of 83 votes in the second round"
+],
+[
+"ay-saksonya-anhalt-afd",
+"https://www.euinsider.eu/news/afd-siegmund-elected-saxony-anhalt-premier-2026",
+"VAR",
+"AfD holds 39 seats, so at least five votes came from outside"
 ],
 [
 "ay-ab-hindistan-fta",
-"https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en",
-"ACILAMADI",
-"HTTP Error 429: Too Many Requests"
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"signed their free trade agreement in Brussels on Wednesday 16 December"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"96.6% of what the EU sells it"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"around €4 billion a year"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"worth about €180 billion a year"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"from up to 110% down to 10% within a 250,000-vehicle annual quota"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"Wine, which faces a 150% tariff, drops to 20% for premium bottles and 30%"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"Machinery tariffs of up to 44%, chemicals tariffs of up to 22%"
+],
+[
+"ay-ab-hindistan-fta",
+"https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026",
+"VAR",
+"11% duty on pharmaceuticals all go to zero"
 ],
 [
 "ay-spacex-starship-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"launched on Monday, December 21 from Pad 2 at Starbase"
+"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+"VAR",
+"successfully caught the Starship Flight 16 upper stage"
 ],
 [
 "ay-spacex-starship-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"first time an entire orbital launch system was recovered"
+"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+"VAR",
+"occurred today (Dec. 21), about 6.5 minutes into Starship's 16th test flight"
 ],
 [
 "ay-spacex-starship-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"deployed 24 Starlink V3 satellites"
+"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+"VAR",
+"carrying 24 of SpaceX's Starlink V3 spacecraft"
 ],
 [
 "ay-spacex-starship-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"approximately 22 hours in space"
+"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+"VAR",
+"about 22.5 hours after liftoff"
 ],
 [
 "ay-spacex-starship-16",
-"",
-"SAYI",
-"16"
-],
-[
-"ay-spacex-starship-16",
-"",
-"SAYI",
-"21"
-],
-[
-"ay-spacex-starship-16",
-"",
-"SAYI",
-"22"
-],
-[
-"ay-spacex-starship-16",
-"",
-"SAYI",
-"24"
+"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+"VAR",
+"first full recovery of an orbital-class launch system"
 ],
 [
 "tak-vierschanzen",
@@ -1456,9 +1600,15 @@
 ],
 [
 "tak-abd-kongre",
-"https://www.britannica.com/topic/Members-of-the-120th-US-Congress",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3260",
+"VAR",
+"The CBC will begin the 120th Congress on January 3, 2027, with 68 members"
+],
+[
+"tak-abd-kongre",
+"https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3260",
+"VAR",
+"62 members of the U.S. House of Representatives and six"
 ],
 [
 "tak-tuik-enflasyon",
@@ -1504,9 +1654,15 @@
 ],
 [
 "tak-drei-koenige",
-"https://www.timeanddate.de/feiertage/deutschland/dreikoenigstag",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.teachpie.de/feiertage/tage/heilige-drei-koenige",
+"VAR",
+"Mittwoch, 6. Januar 2027"
+],
+[
+"tak-drei-koenige",
+"https://www.teachpie.de/feiertage/tage/heilige-drei-koenige",
+"VAR",
+"in 3 von 16 Bundesländern gesetzlicher Feiertag: Baden-Württemberg, Bayern und Sachsen-Anhalt"
 ],
 [
 "tak-ecb-hicp",
@@ -1587,12 +1743,6 @@
 "You Can See Everything"
 ],
 [
-"film-you-can-see-everything",
-"",
-"SAYI",
-"34"
-],
-[
 "film-dune-part-two",
 "https://www.justwatch.com/de/Film/Dune-Part-Two",
 "VAR",
@@ -1645,6 +1795,372 @@
 "https://www.justwatch.com/de/Serie/From",
 "VAR",
 "From"
+],
+[
+"aachen-aseag-sternsinger",
+"https://www.aseag.de/aktuelles/detail/kostenlos-und-unkompliziert-unterwegs-sternsingerkinder-fahren-gratis-mit-der-aseag",
+"VAR",
+"vom 2. bis einschließlich 10. Januar 2027 kostenlos mit den Bussen"
+],
+[
+"aachen-aseag-sternsinger",
+"https://www.aseag.de/aktuelles/detail/kostenlos-und-unkompliziert-unterwegs-sternsingerkinder-fahren-gratis-mit-der-aseag",
+"VAR",
+"Beispielland ist Guatemala"
+],
+[
+"aachen-aseag-sternsinger",
+"https://www.aseag.de/aktuelles/detail/kostenlos-und-unkompliziert-unterwegs-sternsingerkinder-fahren-gratis-mit-der-aseag",
+"VAR",
+"Hilfsprojekte für Kinder in rund 80 Ländern"
+],
+[
+"almanya-a31-hagel",
+"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"VAR",
+"Heftige Hagelschauer und Glätte haben auf der Autobahn 31"
+],
+[
+"almanya-a31-hagel",
+"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"VAR",
+"kam ein 44-Jähriger ums Leben, mehrere Menschen wurden verletzt, darunter zwei lebensgefährlich"
+],
+[
+"almanya-a31-hagel",
+"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"VAR",
+"zwischen den Anschlussstellen Geeste und Wietmarschen"
+],
+[
+"almanya-grossspenden-2026",
+"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"VAR",
+"22 Millionen Euro, waren es 2026 nun nur noch rund 5,5 Millionen"
+],
+[
+"almanya-grossspenden-2026",
+"https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+"VAR",
+"Dabei lag die CDU erneut vor allen anderen Parteien"
+],
+[
+"almanya-galeria-insolvenz",
+"https://www.staatsanzeiger.de/nachrichten/wirtschaft/galeria-insolvenzverfahren-soll-zum-januar-2027-starten/",
+"VAR",
+"Insolvenzverfahren für die Warenhauskette Galeria soll zum 1. Januar 2027"
+],
+[
+"almanya-galeria-insolvenz",
+"https://www.staatsanzeiger.de/nachrichten/wirtschaft/galeria-insolvenzverfahren-soll-zum-januar-2027-starten/",
+"VAR",
+"Gehälter seiner rund 12.000 Beschäftigten"
+],
+[
+"almanya-galeria-insolvenz",
+"https://www.staatsanzeiger.de/nachrichten/wirtschaft/galeria-insolvenzverfahren-soll-zum-januar-2027-starten/",
+"VAR",
+"zum vierten Mal in sechs Jahren"
+],
+[
+"almanya-dwd-2026",
+"https://live.deutsche-boerse.com/nachrichten/Hitze-und-Rekorde---So-war-das-Wetter-2026-7aa4ce3e-27f4-4454-9b8b-96523e5d5cd9",
+"VAR",
+"durchschnittlich etwa 10,4 Grad war 2026"
+],
+[
+"almanya-dwd-2026",
+"https://live.deutsche-boerse.com/nachrichten/Hitze-und-Rekorde---So-war-das-Wetter-2026-7aa4ce3e-27f4-4454-9b8b-96523e5d5cd9",
+"VAR",
+"Am 27. Juni wurden in Möckern-Drewitz (Sachsen-Anhalt) 41,8 Grad"
+],
+[
+"almanya-dwd-2026",
+"https://live.deutsche-boerse.com/nachrichten/Hitze-und-Rekorde---So-war-das-Wetter-2026-7aa4ce3e-27f4-4454-9b8b-96523e5d5cd9",
+"VAR",
+"insgesamt 16.300 Menschen"
+],
+[
+"almanya-dwd-2026",
+"https://live.deutsche-boerse.com/nachrichten/Hitze-und-Rekorde---So-war-das-Wetter-2026-7aa4ce3e-27f4-4454-9b8b-96523e5d5cd9",
+"VAR",
+"Am 19. August seien in Deutschland mindestens 20 Tornados"
+],
+[
+"almanya-dwd-2026",
+"https://live.deutsche-boerse.com/nachrichten/Hitze-und-Rekorde---So-war-das-Wetter-2026-7aa4ce3e-27f4-4454-9b8b-96523e5d5cd9",
+"VAR",
+"Etwa 683 Liter pro Quadratmeter Niederschlag"
+],
+[
+"almanya-dwd-2026",
+"https://live.deutsche-boerse.com/nachrichten/Hitze-und-Rekorde---So-war-das-Wetter-2026-7aa4ce3e-27f4-4454-9b8b-96523e5d5cd9",
+"VAR",
+"etwa 2.009 Sonnenstunden"
+],
+[
+"almanya-vierschanzen-scharfenberg",
+"https://thueringen.de/dpa-meldungen/im-tv-statt-klopp-skisprung-talent-verzueckt-und-weint-414236",
+"ILGISIZ",
+"Link11 - CAPTCHA"
+],
+[
+"almanya-vierschanzen-scharfenberg",
+"https://thueringen.de/dpa-meldungen/im-tv-statt-klopp-skisprung-talent-verzueckt-und-weint-414236",
+"YOK",
+"die 20 Jahre junge Skispringerin, die vollkommen unerwartet Platz drei"
+],
+[
+"almanya-vierschanzen-scharfenberg",
+"https://thueringen.de/dpa-meldungen/im-tv-statt-klopp-skisprung-talent-verzueckt-und-weint-414236",
+"YOK",
+"den ersten Podestplatz bei einer Vierschanzentournee"
+],
+[
+"almanya-vierschanzen-scharfenberg",
+"https://thueringen.de/dpa-meldungen/im-tv-statt-klopp-skisprung-talent-verzueckt-und-weint-414236",
+"YOK",
+"zwei Sprüngen auf jeweils 134 Meter"
+],
+[
+"almanya-vierschanzen-scharfenberg",
+"https://thueringen.de/dpa-meldungen/im-tv-statt-klopp-skisprung-talent-verzueckt-und-weint-414236",
+"YOK",
+"am 2. Januar in Innsbruck sowie am 5. Januar in Bischofshofen"
+],
+[
+"almanya-vierschanzen-scharfenberg",
+"",
+"SAYI",
+"134"
+],
+[
+"hafta-singapur-megaspeed",
+"https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+"VAR",
+"charged in court on Monday for its role in the illegal transfer"
+],
+[
+"hafta-singapur-megaspeed",
+"https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+"VAR",
+"more than $160 million of servers containing Nvidia chips"
+],
+[
+"hafta-singapur-megaspeed",
+"https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+"YOK",
+"faces two charges under Singapore's laws"
+],
+[
+"hafta-banglades-hasina",
+"https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+"YOK",
+"summoned India's High Commissioner Dinesh Trivedi"
+],
+[
+"hafta-banglades-hasina",
+"https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+"YOK",
+"including as many as 14 on Monday"
+],
+[
+"hafta-banglades-hasina",
+"https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+"YOK",
+"called for a 48-hour shutdown starting Tuesday"
+],
+[
+"hafta-banglades-hasina",
+"",
+"SAYI",
+"14"
+],
+[
+"hafta-banglades-hasina",
+"",
+"SAYI",
+"48"
+],
+[
+"hafta-tel-aviv-protesto",
+"https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+"VAR",
+"arrested 100 people during protests that erupted in Tel Aviv"
+],
+[
+"hafta-tel-aviv-protesto",
+"https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+"VAR",
+"took 74 people to hospital, including 23 police officers"
+],
+[
+"hafta-tel-aviv-protesto",
+"https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+"VAR",
+"blocked for seven hours"
+],
+[
+"hafta-tel-aviv-protesto",
+"https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+"VAR",
+"third consecutive weekly protest"
+],
+[
+"ay-libya-trablus-havalimani",
+"https://www.travelextra.ie/libya-reopens-tripoli-international-airport-after-12-years/",
+"VAR",
+"reopened Tripoli International Airport to commercial flights on 24 December 2026"
+],
+[
+"ay-libya-trablus-havalimani",
+"https://www.travelextra.ie/libya-reopens-tripoli-international-airport-after-12-years/",
+"VAR",
+"handle up to 6m passengers annually"
+],
+[
+"ay-libya-trablus-havalimani",
+"https://www.travelextra.ie/libya-reopens-tripoli-international-airport-after-12-years/",
+"VAR",
+"total annual capacity to 20m travellers"
+],
+[
+"ay-poundland-kurtarildi",
+"https://nation.cymru/news/poundland-rescued-from-collapse-in-lifeline-for-10500-workers",
+"VAR",
+"17 December 2026"
+],
+[
+"ay-poundland-kurtarildi",
+"https://nation.cymru/news/poundland-rescued-from-collapse-in-lifeline-for-10500-workers",
+"VAR",
+"future of its 10,500 workers"
+],
+[
+"ay-poundland-kurtarildi",
+"https://nation.cymru/news/poundland-rescued-from-collapse-in-lifeline-for-10500-workers",
+"VAR",
+"complete in around six weeks"
+],
+[
+"ay-hindistan-abd-ticaret",
+"https://www.aninews.in/news/world/us/india-us-ink-historic-bilateral-trade-agreement-potentially-unlocks-30-trillion-us-market-for-indian-exports20261215025526/",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"ay-gambiya-secim",
+"https://www.afrobarometer.org/publication/gambians-want-democracy-a-new-constitution-and-a-two-term-limit-for-presidents/",
+"VAR",
+"On 5 December 2026, Adama Barrow defeated six opposition candidates"
+],
+[
+"ay-gambiya-secim",
+"https://www.afrobarometer.org/publication/gambians-want-democracy-a-new-constitution-and-a-two-term-limit-for-presidents/",
+"VAR",
+"overwhelming majority (86%) say presidents should be limited"
+],
+[
+"ay-gambiya-secim",
+"https://www.afrobarometer.org/publication/gambians-want-democracy-a-new-constitution-and-a-two-term-limit-for-presidents/",
+"VAR",
+"Seven in 10 Gambians (71%) say the country needs a new Constitution"
+],
+[
+"radar-pangram-tek-kelime",
+"https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+"VAR",
+"rated the original post as 100 percent AI-generated"
+],
+[
+"radar-pangram-tek-kelime",
+"https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+"VAR",
+"Replacing both mentions of \"Claude\" with \"Chrome\""
+],
+[
+"radar-pangram-tek-kelime",
+"https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+"VAR",
+"black box even to its own team"
+],
+[
+"radar-nejm-ai-hakem",
+"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"VAR",
+"cut the minimum number of outside reviews from two to one"
+],
+[
+"radar-nejm-ai-hakem",
+"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"VAR",
+"Starting in 2027, the medical journal NEJM AI"
+],
+[
+"radar-nejm-ai-hakem",
+"https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+"VAR",
+"Human editors decide whether to reject a paper"
+],
+[
+"radar-guney-kore-ai-telefon",
+"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"VAR",
+"about 1.17 million weekly users"
+],
+[
+"radar-guney-kore-ai-telefon",
+"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+"VAR",
+"decide for themselves when to hang up on an AI agent"
+],
+[
+"radar-esa-hera-asteroid",
+"https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+"VAR",
+"taken on the morning of 16 December, from a distance of 24.9 km"
+],
+[
+"radar-esa-hera-asteroid",
+"https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+"VAR",
+"deliberate 2022 impact of NASA's DART spacecraft"
+],
+[
+"radar-esa-hera-asteroid",
+"https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+"VAR",
+"second half of January the spacecraft will move back to deploy"
+],
+[
+"radar-claude-sun3-linux",
+"https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+"VAR",
+"Sun-3 UNIX workstations from the late 1980s"
+],
+[
+"radar-claude-sun3-linux",
+"https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+"VAR",
+"Motorola 68020 processor"
+],
+[
+"radar-claude-sun3-linux",
+"https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+"VAR",
+"Two patches were able to address some bit rot"
+],
+[
+"manset:galatasaray-ile-fenerbahce-arasinda-285-",
+"",
+"SAYI",
+"1141"
+],
+[
+"manset:galatasaray-ile-fenerbahce-arasinda-285-",
+"",
+"SAYI",
+"704"
 ]
 ]
 }
