@@ -438,7 +438,7 @@
         "Bütçeye 2,5 milyar avroya mal olan indirim yerine 6 Ocak'ta nisan sonuna kadar sürecek yakıt tavanı (Spritpreisdeckel) başlayacak; otoban istasyonları 35 sent ek ücret alabilecek. Acil olmayan depoları 6 Ocak'taki tavan fiyat uygulamasına göre planla."
       ],
       "de": [
-        "In Deutschland sind der rund 17 Cent starke Tankrabatt und die 12-Uhr-Regel zum Jahreswechsel ausgelaufen; der ADAC erwartet zum Jahresbeginn rund 20 Cent höhere Literpreise.",
+        "In Deutschland sind der rund 17 Cent starke Tankrabatt und die Mittagspreisregel zum Jahreswechsel ausgelaufen; der ADAC erwartet zum Jahresbeginn rund 20 Cent höhere Literpreise.",
         "Statt der 2,5 Milliarden Euro teuren Steuersenkung greift ab 6. Januar bis Ende April der Spritpreisdeckel, wobei Autobahntankstellen bis zu 35 Cent aufschlagen dürfen. Nicht dringende Tankstopps sollten die neuen Höchstpreise ab 6. Januar abwarten."
       ],
       "en": [
@@ -446,9 +446,9 @@
         "Replacing the €2.5 billion tax relief, a daily fuel price cap (Spritpreisdeckel) begins January 6 through the end of April, allowing autobahn stations a 35-cent surcharge. Drivers without urgent need should watch posted ceiling prices starting January 6."
       ],
       "etki": [
-        "2026'da E10 ortalama 1,99, dizel 2,07 avroydu; 6 Ocak'tan itibaren tavan fiyat devrede olacak.",
-        "2026 lagen E10 bei 1,99 und Diesel bei 2,07 Euro; ab 6. Januar gilt die neue Obergrenze.",
-        "2026 averaged €1.99 for E10 and €2.07 for diesel; price ceilings apply from January 6."
+        "Akaryakıt vergi indiriminin bitişi sürücü maliyetlerini artırıyor; 6 Ocak'tan itibaren tavan fiyat devrede olacak.",
+        "Das Ende des Tankrabatts verteuert das Tanken; ab 6. Januar gilt der Spritpreisdeckel.",
+        "Ending the fuel tax cut raises pump costs; price ceilings apply starting January 6."
       ],
       "kaynak": [
         [
@@ -671,6 +671,10 @@
           "AA",
           "https://www.aa.com.tr/tr/dunya/trumpin-ozel-temsilcisi-witkoff-rusya-ukrayna-esir-takasi-uzerinden-savasin-bitirilmesi-icin-calisacaklarini-acikladi/4177624"
         ]
+      ],
+      "hesap": [
+        "23.01",
+        "2301"
       ]
     },
     {
@@ -718,9 +722,9 @@
         "New Riester pension contracts closed in favor of the Altersvorsorgedepot, while 2020–2021 birth cohorts start receiving €10 monthly under Frühstartrente. Health and care contribution ceilings jumped from €5,812.50 to €6,375 and the childless care surcharge climbed from 0.6% to 0.9%; review your January payslip."
       ],
       "etki": [
-        "Minijob çalışanları artık yılda 7.596 avro kazanabilir; yüksek gelirlilerde prim kesintisi artar.",
-        "Minijobber dürfen nun 7.596 Euro im Jahr verdienen; Gutverdiener zahlen höhere Sozialbeiträge.",
-        "Minijob earners can now make €7,596 yearly, while higher earners face larger payroll deductions."
+        "Aylık Minijob sınırı yükselirken yüksek gelirlilerde sağlık ve bakım primi kesintileri artıyor.",
+        "Die höhere Minijob-Grenze bringt mehr Spielraum, während Gutverdiener höhere Sozialbeiträge zahlen.",
+        "The higher Minijob cap adds headroom, while higher earners face larger payroll deductions."
       ],
       "kaynak": [
         [
@@ -842,6 +846,10 @@
         [
           "Sözcü",
           "https://www.sozcu.com.tr/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-p395320"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/ekonomi/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-3939308"
         ]
       ]
     },
@@ -867,6 +875,10 @@
         [
           "Bloomberg HT",
           "https://www.bloomberght.com/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-3799316"
+        ],
+        [
+          "TRT Haber",
+          "https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html"
         ]
       ]
     },
@@ -902,21 +914,25 @@
       "rozet": "yerel",
       "mix": "de",
       "tr": [
-        "Studierendenwerk Aachen'in yemekhaneleri kış arası nedeniyle 4 Ocak 2027 Pazartesi günü yeniden açılıyor; ESStw ve Bistro Kackertstraße ise 5 Ocak dahil kapalı kalacak.",
-        "Kurum ayrıca BT hizmetlerine yönelik artan siber saldırılar yüzünden yurt başvuru portalının geçici olarak kapalı olduğunu duyurdu; eski AUTOLOAD kuponları 31 Ocak 2027'ye kadar kullanılabilecek."
+        "Studierendenwerk Aachen, BT hizmetlerine yönelik artan siber saldırılar nedeniyle yurt başvuru portalının 3 Ocak 2027 dahil kapalı kalacağını ve 4 Ocak'ta yeniden açılacağını duyurdu.",
+        "Öte yandan kaldırılan AUTOLOAD sistemine ait kuponlar ile kafeterya kuponları 31 Ocak 2027'ye kadar kurumun kahve barlarında kullanılabilecek; hediye kartları geçerliliğini koruyor."
       ],
       "de": [
-        "Die Mensen des Studierendenwerks Aachen öffnen nach der Betriebspause wieder am 4. Januar 2027; das ESStw und das Bistro Kackertstraße bleiben bis einschließlich 5. Januar geschlossen.",
-        "Wegen vermehrter Cyberangriffe auf IT-Dienste ist zudem das Wohnraum-Bewerberportal vorübergehend nicht erreichbar. Alte AUTOLOAD-Gutscheine lassen sich noch bis 31. Januar 2027 einlösen."
+        "Das Studierendenwerk Aachen hält sein Wohnheim-Bewerberportal wegen vermehrter Cyberangriffe bis einschließlich 3. Januar 2027 geschlossen; ab dem 4. Januar steht der Dienst wieder bereit.",
+        "Alte AUTOLOAD-Gutscheine sowie Cafeteria-Gutscheine können noch bis 31. Januar 2027 in den Kaffeebars eingelöst werden; reguläre Geschenkgutscheine behalten ihre Gültigkeit."
       ],
       "en": [
-        "Studierendenwerk Aachen dining halls reopen from winter break on January 4, 2027, while ESStw and Bistro Kackertstraße remain closed through January 5.",
-        "The housing applicant portal is also temporarily offline due to increased cyberattacks on IT services. Students should redeem legacy AUTOLOAD vouchers before January 31, 2027."
+        "Studierendenwerk Aachen closed its housing application portal through January 3, 2027, citing increased cyberattacks on IT services; access is scheduled to resume on January 4.",
+        "Legacy AUTOLOAD vouchers and cafeteria raffle coupons remain redeemable at campus coffee bars until January 31, 2027; standard gift vouchers remain valid."
       ],
       "kaynak": [
         [
           "Studierendenwerk Aachen",
-          "https://www.studierendenwerk-aachen.de/"
+          "https://www.studierendenwerk-aachen.de/bewerberportal-voruebergehend-nicht-erreichbar/"
+        ],
+        [
+          "Studierendenwerk Aachen",
+          "https://www.studierendenwerk-aachen.de/gutscheine-bis-31-januar-2027-einloesen/"
         ]
       ]
     },
@@ -975,7 +991,7 @@
       "mix": "tr",
       "onem": 1,
       "tr": [
-        "Van Yüzüncü Yıl Üniversitesi öğrencisi Rojin Kabaiş'in ölümüyle ilgili soruşturmada bugüne kadar 502 kişiden kan ve DNA örneği alındığı, ancak hiçbir eşleşme çıkmadığı bildirildi.",
+        "Van Yüzüncü Yıl Üniversitesi öğrencisi 21 yaşındaki Rojin Kabaiş'in ölümüyle ilgili soruşturmada bugüne kadar 502 kişiden kan ve DNA örneği alındığı, ancak hiçbir eşleşme çıkmadığı bildirildi.",
         "2024'te Van Gölü kıyısında cansız bulunan Kabaiş'in bedeninde iki farklı erkeğe ait DNA tespit edilmiş, dosya Faili Meçhul Suçları Araştırma Daire Başkanlığı'na verilmişti. Savcılıkta henüz bir cinayet şüphelisi bulunmuyor."
       ],
       "de": [
@@ -990,6 +1006,10 @@
         [
           "Diken",
           "https://www.diken.com.tr/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alinmis/"
+        ],
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016392/savciliktan-rojin-kabais-sorusturmasi-aciklamasi-502-kisiden-kan-ve-dna-ornegi-alindi-ancak-eslesme-tespit-edilemedi"
         ]
       ]
     },
@@ -1080,21 +1100,25 @@
       "rozet": "siyaset",
       "mix": "tr",
       "tr": [
-        "RTÜK üyesi İlhan Taşcı'nın paylaştığı 2026 verilerine göre muhalif çizgideki dört kanala (SZC TV, Halk TV, Koza TV, NOW TV) 18 yaptırımla 44.639.081 TL ceza kesildi.",
-        "Hükümete yakın ATV ve Beyaz TV'ye ise iki yaptırımla toplam 8.316.311 TL verildi; Netflix, Disney+, HBO Max, MUBI, Prime Video ve Spotify'a 11 yaptırımla 5.170.408 TL ceza uygulandı. Taşcı, otosansür ve medya çoğulculuğu uyarısı yaptı."
+        "RTÜK üyesi İlhan Taşcı'nın paylaştığı 2026 verilerine göre muhalif çizgideki dört kanala (SZC TV, Halk TV, Koza TV, NOW TV) 18 yaptırımla 44,6 milyon TL ceza kesildi.",
+        "Hükümete yakın ATV ve Beyaz TV'ye iki yaptırımla toplam 8,3 milyon TL verildi; Netflix, Disney+, HBO Max, MUBI, Prime Video ve Spotify'a 11 yaptırımla 5,1 milyon TL ceza uygulandı. Taşcı, otosansür ve medya çoğulculuğu uyarısı yaptı."
       ],
       "de": [
-        "Laut Zahlen des RTÜK-Mitglieds İlhan Taşcı verhängte die Medienaufsicht 2026 gegen vier kritische Sender (SZC TV, Halk TV, Koza TV, NOW TV) 18 Strafen über insgesamt 44.639.081 TL.",
-        "Auf die regierungsnahen Sender ATV und Beyaz TV entfielen zwei Strafen über 8.316.311 TL, auf Streamingdienste und Spotify elf Strafen über 5.170.408 TL. Taşcı warnte vor wachsender Selbstzensur."
+        "Laut Zahlen des RTÜK-Mitglieds İlhan Taşcı verhängte die Medienaufsicht 2026 gegen vier kritische Sender (SZC TV, Halk TV, Koza TV, NOW TV) 18 Strafen über rund 44,6 Millionen TL.",
+        "Auf die regierungsnahen Sender ATV und Beyaz TV entfielen zwei Strafen über 8,3 Millionen TL, auf Streamingdienste und Spotify elf Strafen über 5,1 Millionen TL. Taşcı warnte vor wachsender Selbstzensur."
       ],
       "en": [
-        "Data shared by RTÜK board member İlhan Taşcı show Türkiye's media regulator fined four critical channels (SZC TV, Halk TV, Koza TV, NOW TV) 44,639,081 TL across 18 sanctions in 2026.",
-        "Pro-government outlets ATV and Beyaz TV received 8,316,311 TL across two sanctions, while streaming platforms and Spotify drew 5,170,408 TL across 11 sanctions. Taşcı warned of narrowing media pluralism."
+        "Data shared by RTÜK board member İlhan Taşcı show Türkiye's media regulator fined four critical channels (SZC TV, Halk TV, Koza TV, NOW TV) 44.6 million TL across 18 sanctions in 2026.",
+        "Pro-government outlets ATV and Beyaz TV received 8.3 million TL across two sanctions, while streaming platforms and Spotify drew 5.1 million TL across 11 sanctions. Taşcı warned of narrowing media pluralism."
       ],
       "kaynak": [
         [
           "Diken",
           "https://www.diken.com.tr/rtukun-2026-karnesi-muhalif-tvlere-446-milyon-lira-hukumete-yakin-tvlere-83-milyon-lira-ceza/"
+        ],
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/turkiye/rtuk-un-2026-yaptirim-karnesi-sozcu-tv-halk-tv-koza-tv-ve-now-tv-ye-18-yaptirim-2569523"
         ]
       ],
       "gorsel": {
@@ -1104,7 +1128,7 @@
           "RTÜK-Bußgelder 2026",
           "RTÜK 2026 administrative fines"
         ],
-        "birim": "TL",
+        "birim": "M TL",
         "satir": [
           {
             "ad": [
@@ -1112,7 +1136,7 @@
               "4 kritische Sender",
               "4 critical channels"
             ],
-            "deger": 44639081,
+            "deger": 44.6,
             "vurgu": true
           },
           {
@@ -1121,7 +1145,7 @@
               "ATV und Beyaz TV",
               "ATV and Beyaz TV"
             ],
-            "deger": 8316311
+            "deger": 8.3
           },
           {
             "ad": [
@@ -1129,7 +1153,7 @@
               "Streamingdienste",
               "Streaming services"
             ],
-            "deger": 5170408
+            "deger": 5.1
           }
         ]
       }
@@ -1165,11 +1189,11 @@
       "mix": "tr",
       "tr": [
         "İstanbul'da bugün Galata Köprüsü'ndeki Filistin yürüyüşü nedeniyle Fatih ve Beyoğlu'nda çok sayıda cadde trafiğe kapatıldı.",
-        "Etkinlik bitene kadar T1 Kabataş–Bağcılar hattında Kabataş–Beyazıt, T5 hattında ise Küçükpazar–Eminönü istasyonları arasında tramvay seferi yapılmayacak. Sürücülere Atatürk Bulvarı ve Atatürk Köprüsü öneriliyor."
+        "Etkinlik bitene kadar T1 Kabataş ve Bağcılar hattında Kabataş ile Beyazıt, T5 hattında ise Küçükpazar ile Eminönü istasyonları arasında tramvay seferi yapılmayacak. Sürücülere Atatürk Bulvarı ve Atatürk Köprüsü öneriliyor."
       ],
       "de": [
         "Wegen des heutigen Palästina-Marschs auf der Galatabrücke in Istanbul bleiben zahlreiche Straßen in Fatih und Beyoğlu gesperrt.",
-        "Die Straßenbahnlinien T1 (Kabataş–Beyazıt) und T5 (Küçükpazar–Eminönü) pausieren bis zum Ende der Kundgebung. Autofahrer können über den Atatürk-Boulevard ausweichen."
+        "Die Straßenbahnlinien T1 (Kabataş ile Beyazıt) und T5 (Küçükpazar ile Eminönü) pausieren bis zum Ende der Kundgebung. Autofahrer können über den Atatürk-Boulevard ausweichen."
       ],
       "en": [
         "Several roads in Istanbul's Fatih and Beyoğlu districts are closed today for the Palestine solidarity march on Galata Bridge.",
@@ -1293,6 +1317,10 @@
         [
           "Diken",
           "https://www.diken.com.tr/aymnin-yeni-uyesi-sukran-dogan/"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/gundem/aym-uyeligine-sukran-dogan-secildi-3939125"
         ]
       ]
     },
@@ -1414,6 +1442,10 @@
         [
           "TNW",
           "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+        ],
+        [
+          "Schneier on Security",
+          "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
         ]
       ]
     },
@@ -1423,21 +1455,21 @@
       "rozet": "otomotiv",
       "mix": "en",
       "tr": [
-        "ABD Başkanı Trump'ın 30 Aralık'ta imzaladığı Bağlantılı Araç Güvenliği Yasası, Çin bağlantılı binek otomobillerin ABD'ye ithalatını, üretimini ve satışını en az 2042'ye kadar yasakladı.",
-        "Yasa ağır vasıta ve otobüs kısıtlamalarını 2032'ye uzatırken, 2029 sonuna kadar Çin ortaklık eşiğini %20'den %25'e çıkararak Mercedes-Benz'i muaf tuttu. Pekin GM ve diğer üreticileri toplantıya çağırarak tepki gösterdi."
+        "ABD Başkanı Donald Trump, ulusal güvenlik ve istihdam kaygılarını gerekçe göstererek Çinli binek otomobillerin ABD'de satışını en az 2042'ye kadar yasaklayan yasayı imzaladı.",
+        "Düzenleme Ticaret Bakanlığına yasağı süresiz uzatma yetkisi veriyor ve Çin menşeli ağır kamyon ile otobüs kısıtlarını 2032'ye kadar sürdürüyor."
       ],
       "de": [
-        "Das von Präsident Trump am 30. Dezember unterzeichnete Gesetz verbietet Import, Produktion und Verkauf chinesisch geprägter Pkw in den USA bis mindestens 2042.",
-        "Für Lkw und Busse gilt das Verbot bis 2032; eine angehobene Eigentumsschwelle von 25 % (statt 20 %) bis Ende 2029 nimmt Mercedes-Benz aus. Peking bestellte General Motors und andere Hersteller ein."
+        "US-Präsident Donald Trump unterzeichnete ein Gesetz, das chinesische Pkw aus Sorge vor Datensammlung und Arbeitsplatzverlusten mindestens bis 2042 vom US-Markt ausschließt.",
+        "Das Handelsministerium darf das Verbot unbegrenzt verlängern; Beschränkungen für chinesische schwere Lkw und Busse gelten bis 2032."
       ],
       "en": [
-        "On December 30, President Trump signed the Connected Vehicle Security Act banning the import, manufacture, and sale of Chinese-linked passenger cars in the US until at least 2042.",
-        "The law extends restrictions on heavy trucks and buses through 2032 while raising the minority-ownership threshold from 20% to 25% through 2029, exempting Mercedes-Benz. Beijing summoned GM and other automakers in protest."
+        "US President Donald Trump signed legislation barring Chinese passenger cars from the US market through at least 2042, citing national security data risks and domestic jobs.",
+        "The law lets the Commerce Department extend the ban indefinitely and keeps restrictions on Chinese heavy-duty trucks and buses in place until 2032."
       ],
       "kaynak": [
         [
-          "MLQ.ai",
-          "https://mlq.ai/news/trump-signs-connected-vehicle-security-act-barring-chinese-autos-from-us-until-2042/"
+          "The Japan Times",
+          "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/"
         ]
       ]
     },
@@ -1471,21 +1503,21 @@
       "rozet": "siyaset",
       "mix": "en",
       "tr": [
-        "Trump, Çevre Koruma Ajansı (EPA) Başkanı Lee Zeldin'i mevcut görevine ek olarak ABD'nin vekaleten BM Büyükelçisi olarak atadı.",
-        "Zeldin, 1 Ocak'ta Beyaz Saray Basın Sözcüsü olan Mike Waltz'ın yerini aldı ve X paylaşımında BM'den her kuruş ABD vergisinin hesabını soracaklarını söyledi."
+        "ABD Başkanı Trump, Çevre Koruma Ajansı (EPA) Başkanı Lee Zeldin'in Beyaz Saray sözcüsü olan Mike Waltz'un yerine vekaleten BM Büyükelçisi görevini de üstleneceğini açıkladı.",
+        "Yasa gereği vekalet görevi Senato onayı olmadan 210 günle sınırlı; 3 Ocak'ta Senato çoğunluğunun Demokratlara geçecek olması adaylık sürecini zorlaştıracak."
       ],
       "de": [
-        "Trump ernannte EPA-Chef Lee Zeldin zusätzlich zu seinem bisherigen Amt zum geschäftsführenden US-Botschafter bei den Vereinten Nationen.",
-        "Er folgt auf Mike Waltz, der am 1. Januar Sprecher des Weißen Hauses wird. Zeldin kündigte an, von der UN Rechenschaft über jeden Cent US-Steuergeldes zu fordern."
+        "US-Präsident Trump ernannte EPA-Chef Lee Zeldin zusätzlich zum geschäftsführenden UN-Botschafter; er folgt auf Mike Waltz, der neuer Sprecher des Weißen Hauses wird.",
+        "Ohne Senatsbestätigung ist das Übergangsmandat auf 210 Tage begrenzt, während die Demokraten ab dem 3. Januar die Senatsmehrheit übernehmen."
       ],
       "en": [
-        "Trump named EPA Administrator Lee Zeldin as acting US ambassador to the United Nations, a role he will hold alongside leading the environmental agency.",
-        "Zeldin replaces Mike Waltz, who becomes White House press secretary on January 1, and pledged to hold the UN accountable for every cent of US taxpayer money."
+        "President Trump named EPA Administrator Lee Zeldin to serve concurrently as acting US ambassador to the UN, replacing Mike Waltz as Waltz becomes White House press secretary.",
+        "Acting service is capped at 210 days without Senate confirmation, ahead of Democrats taking control of the Senate on January 3."
       ],
       "kaynak": [
         [
-          "ZDFheute",
-          "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html"
+          "CBS News",
+          "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
         ]
       ]
     },
@@ -1495,7 +1527,7 @@
       "rozet": "siyaset",
       "mix": "en",
       "tr": [
-        "Lübnan'daki BM Barış Gücü UNIFIL'in 1978'den beri süren görev süresi 31 Aralık'ta sona erdi; bir yıllık planlı çekilme 1 Ocak'ta başlıyor.",
+        "Lübnan'daki BM Barış Gücü UNIFIL'in 1978'den beri süren 48 yıllık görev süresi 31 Aralık'ta sona erdi; bir yıllık planlı çekilme 1 Ocak'ta başlıyor.",
         "Aynı BM özetinde Mozambik'in Niassa eyaletinde bir Katolik şapele saldırıda 34 kişinin öldürüldüğü ve Sudan'ın Gedaref kentindeki çatışmalarda yaklaşık 1.000 kişinin daha yerinden edildiği, bir Al Jazeera kameramanının dron saldırısında öldüğü açıklandı."
       ],
       "de": [
@@ -1511,6 +1543,10 @@
           "UN News",
           "https://news.un.org/en/story/2026/12/1169098"
         ]
+      ],
+      "hesap": [
+        "34",
+        "48"
       ]
     },
     {
@@ -1545,7 +1581,7 @@
       "onem": 1,
       "tr": [
         "SpaceX Super Intelligence, 220.000 NVIDIA GB300 GPU'da 11 günde eğitilen 1,8 trilyon parametreli Grok 5'i betada açtı; bağımsız Artificial Analysis Intelligence Index v5.1.1'de model 60 puan aldı.",
-        "Sıralamada Claude Opus 5.6 (max) 65, Fable 5.2 (max) 62 ve GPT-6.3 Astra (max) 61 ile önde. Grok 5 high ayarıyla aynı 60 puanı 2,98 dolar/görev maliyetle veriyor (max: 6,97 dolar); API fiyatı milyon token başına 2 dolar giriş, 6 dolar çıkış (betada %50 indirimli)."
+        "Sıralamada Claude Opus 5.6 (max) 65, Fable 5.2 (max) 62 ve GPT-6.3 Astra (max) 61 ile önde. Grok 5 high ayarıyla aynı 60 puanı 2,98 dolar/görev ile %57 daha ucuza veriyor (max: 6,97 dolar); API fiyatı milyon token başına 2 dolar giriş, 6 dolar çıkış (betada %50 indirimli)."
       ],
       "de": [
         "SpaceX Super Intelligence startete Grok 5 (1,8 Billionen Parameter, in elf Tagen auf 220.000 NVIDIA GB300 trainiert) in die Beta; im unabhängigen Artificial-Analysis-Index v5.1.1 erreicht es 60 Punkte.",
@@ -1662,8 +1698,8 @@
       ],
       "kaynak": [
         [
-          "MLQ.ai",
-          "https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/"
+          "Unite.AI",
+          "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/"
         ]
       ]
     },
@@ -1726,16 +1762,16 @@
       "rozet": "aiolcum",
       "mix": "en",
       "tr": [
-        "Alibaba, ardışık 100'den fazla düzenlemede piksel düzeyinde tutarlılık koruduğunu söylediği Qwen-Image-3.5 görsel modelini API üzerinden kullanıma açtı.",
-        "10 referans görsele kadar destek veren ve doğrudan şeffaf RGBA çıktı üreten model, 1K görsel başına 0,012 dolar, 2K için 0,024 dolar; yerel ağırlıklar ve bağımsız test sonuçları paylaşılmadı."
+        "Alibaba'nın API üzerinden açtığı Qwen-Image-3.5 görsel modeli, şirket iddiasına göre 100'ün üzerindeki ardışık düzenlemede ayrıntıları bozmuyor.",
+        "En fazla 10 referans fotoğrafı destekleyen ve şeffaf RGBA çıktı veren sistemin bedeli 1K için 0,012 dolar, 2K için 0,024 dolar; açık ağırlık yayımlanmadı."
       ],
       "de": [
-        "Alibaba stellte das Bildmodell Qwen-Image-3.5 per API vor, das laut Anbieter über mehr als 100 aufeinanderfolgende Bearbeitungen detailtreu bleibt.",
-        "Es verarbeitet bis zu zehn Referenzbilder und liefert direkt transparente RGBA-Dateien zu 0,012 Dollar (1K) bzw. 0,024 Dollar (2K); offene Gewichte oder unabhängige Tests fehlen bislang."
+        "Alibabas neues Bildmodell Qwen-Image-3.5 per API soll laut Anbieter selbst nach über 100 Bearbeitungsschritten Details exakt erhalten.",
+        "Bis zu zehn Referenzbilder und echte RGBA-Transparenz werden unterstützt; abgerechnet werden 0,012 Dollar (1K) bzw. 0,024 Dollar (2K), ohne offene Gewichte."
       ],
       "en": [
-        "Alibaba launched Qwen-Image-3.5 via API, claiming pixel-level consistency across over 100 consecutive edits and native RGBA transparency.",
-        "Accepting up to 10 reference images, international API pricing is $0.012 per 1K image and $0.024 per 2K image. Open weights and independent benchmarks were not released."
+        "Alibaba released Qwen-Image-3.5 via API, stating the model retains fine details across more than 100 chained edits.",
+        "Pricing stands at $0.012 per 1K render and $0.024 for 2K with transparent RGBA support and up to ten reference inputs; no weights or independent benchmarks were released."
       ],
       "kaynak": [
         [
@@ -1816,21 +1852,21 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "ABD kurumları ODNI, ONCD, NSA, CISA ve NIST, 30 Aralık'ta yayımladıkları ortak bildiride P-256 ve Ed25519 dahil geleneksel şifreleme algoritmalarından kuantum sonrası standartlara hızlandırılmış geçiş çağrısı yaptı.",
-        "2 Aralık bildirisine ek olarak yayımlanan metin DSA, eski Diffie-Hellman grupları ve P-384/P-521 dışındaki eliptik eğrilere dikkat çekti ve yüksek değerli sistemlerin önceliklendirilmesini, ulusal güvenlik sistemlerinde CNSA 2.0'a geçilmesini istedi."
+        "Beş ABD federal güvenlik ve standart kurumu (ODNI, ONCD, NSA, CISA, NIST), yapay zeka laboratuvarlarının geleneksel açık anahtarlı şifrelemede risk oluşturan yeni bulgular paylaştığını doğruladı.",
+        "Kurumlar DSA, eski Diffie-Hellman grupları ile P-256 ve Ed25519 gibi eliptik eğrilerden kuantum sonrası standartlara hızla geçilmesini istedi; Chrome 15 Mart 2027'den itibaren P-256 CA sertifikalarını engelleyecek."
       ],
       "de": [
-        "In einer Folgemitteilung vom 30. Dezember riefen ODNI, ONCD, NSA, CISA und NIST zu einem beschleunigten Wechsel von DSA, alten Diffie-Hellman-Gruppen sowie P-256 und Ed25519 auf Post-Quanten-Kryptografie auf.",
-        "Hintergrund sind neue mathematische Entdeckungen von KI-Laboren; kritische Systeme sollen priorisiert und nationale Sicherheitssysteme auf CNSA 2.0 umgestellt werden."
+        "Fünf US-Behörden (ODNI, ONCD, NSA, CISA, NIST) bestätigten neue mathematische Schwächen in verbreiteten Verschlüsselungsverfahren durch Erkenntnisse aus KI-Laboren.",
+        "Besonders DSA, ältere Diffie-Hellman-Gruppen sowie P-256 und Ed25519 sollen rasch auf Post-Quanten-Standards umgestellt werden; Chrome blockiert P-256-CA-Zertifikate ab dem 15. März 2027."
       ],
       "en": [
-        "In a December 30 follow-up to their December 2 advisory, ODNI, ONCD, NSA, CISA, and NIST urged accelerated migration off DSA, deprecated Diffie-Hellman groups, pairing-based crypto, and curves such as P-256 and Ed25519.",
-        "Citing frontier AI mathematical discoveries posing risk to public-key cryptography, the agencies urged prioritizing high-value systems and transitioning national security systems to CNSA 2.0."
+        "Five US federal agencies (ODNI, ONCD, NSA, CISA, NIST) confirmed AI lab discoveries pose risks to legacy public-key cryptography and urged faster post-quantum migration.",
+        "Officials flagged DSA, deprecated Diffie-Hellman groups, and curves like P-256 and Ed25519; Chrome plans to block ECDSA P-256 CA certificates starting March 15, 2027."
       ],
       "kaynak": [
         [
-          "NSA",
-          "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
         ]
       ]
     },
@@ -2126,6 +2162,10 @@
         [
           "Reclaim The Net",
           "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+        ],
+        [
+          "explainx.ai",
+          "https://explainx.ai/blog/california-ab-853-january-1-2027-ai-model-hosting-platforms-provenance-hugging-face-github"
         ]
       ]
     },
@@ -2177,6 +2217,10 @@
         [
           "The Guardian",
           "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        ],
+        [
+          "EU Insider",
+          "https://www.euinsider.eu/news/afd-siegmund-elected-saxony-anhalt-premier-2026"
         ]
       ],
       "gorsel": {
@@ -2236,29 +2280,29 @@
       "mix": "de",
       "onem": 1,
       "tr": [
-        "AB ve Hindistan'ın Aralık 2026'da imzaladığı serbest ticaret anlaşması gümrük vergilerinin %96,6'sını kaldırıyor veya indiriyor; Avrupalı ihracatçıların yılda 4 milyar avro tasarruf etmesi bekleniyor.",
-        "Mevcut ticaret hacmi 180 milyar avroyu ve 800.000 AB işini aşıyor; yürürlük için Avrupa Parlamentosu, AB Konseyi ve Hindistan onayı gerekiyor."
+        "AB ve Hindistan'ın 16 Aralık 2026'da Brüksel'de imzaladığı serbest ticaret anlaşması gümrük vergilerinin %96,6'sını kaldırıyor veya indiriyor; Avrupalı ihracatçılara yılda yaklaşık 4 milyar avro tasarruf öngörülüyor.",
+        "Ticaret hacmi yaklaşık 180 milyar avro; otomobil vergisi %110'dan 250.000 kotayla %10'a, şarap %150'den %20 ile %30 bandına, makine %44'ten sıfıra inecek. Yürürlük için Avrupa Parlamentosu ve Konsey onayı gerekiyor."
       ],
       "de": [
-        "Das im Dezember 2026 unterzeichnete Freihandelsabkommen zwischen EU und Indien streicht oder senkt 96,6 % der Zölle und soll EU-Exporteuren jährlich 4 Milliarden Euro sparen.",
-        "Der Handel liegt bereits über 180 Milliarden Euro und sichert 800.000 Arbeitsplätze; für das Inkrafttreten fehlen noch Zustimmungen von EU-Parlament, Rat und Indien."
+        "Das am 16. Dezember 2026 in Brüssel unterzeichnete Freihandelsabkommen zwischen EU und Indien streicht oder senkt Zölle auf 96,6 % der EU-Exporte und spart laut Kommission rund 4 Milliarden Euro jährlich.",
+        "Bei rund 180 Milliarden Euro Handelsvolumen fallen Autozölle von bis zu 110 auf 10 % (Quote 250.000), Weinzölle von 150 auf 20 bis 30 % und Maschinenzölle auf null; das EU-Parlament muss noch zustimmen."
       ],
       "en": [
-        "Signed in December 2026, the EU-India free trade agreement eliminates or reduces 96.6% of tariffs, projecting €4 billion in annual duty savings for European exporters.",
-        "Bilateral trade already tops €180 billion supporting 800,000 EU jobs; entry into force awaits European Parliament, Council, and Indian ratification."
+        "The EU and India signed a free trade agreement in Brussels on December 16, 2026, cutting or scrapping tariffs on 96.6% of EU exports and saving roughly €4 billion annually.",
+        "Covering about €180 billion in annual trade, Indian tariffs drop from up to 110% to 10% on cars (250,000 quota), 150% to 20% or 30% on wine, and up to 44% to zero on machinery; EU Parliament consent is pending."
       ],
       "kaynak": [
         [
-          "European Commission",
-          "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
+          "EU Insider",
+          "https://www.euinsider.eu/news/eu-india-free-trade-deal-signed-modi-brussels-2026"
         ]
       ],
       "gorsel": {
         "tip": "degisim",
         "baslik": [
-          "Hindistan'ın AB tarım-gıda vergileri",
-          "Indische Zölle auf EU-Agrarexporte",
-          "Indian tariffs on EU agri-food exports"
+          "Hindistan'ın AB gümrük vergileri",
+          "Indische Zölle auf EU-Exporte",
+          "Indian tariffs on EU exports"
         ],
         "birim": "%",
         "sutun": [
@@ -2276,47 +2320,47 @@
         "satir": [
           {
             "ad": [
-              "İçki",
-              "Spirituosen",
-              "Spirits"
-            ],
-            "once": 150,
-            "simdi": 40
-          },
-          {
-            "ad": [
-              "Şarap",
-              "Wein",
-              "Wines"
+              "Şarap (üst segment)",
+              "Wein (Premium)",
+              "Wine (premium)"
             ],
             "once": 150,
             "simdi": 20
           },
           {
             "ad": [
-              "Meyve suyu",
-              "Fruchtsäfte",
-              "Fruit juices"
+              "Otomobil (kotalı)",
+              "Pkw (Kontingent)",
+              "Cars (quota)"
             ],
-            "once": 55,
+            "once": 110,
+            "simdi": 10
+          },
+          {
+            "ad": [
+              "Makine",
+              "Maschinen",
+              "Machinery"
+            ],
+            "once": 44,
             "simdi": 0
           },
           {
             "ad": [
-              "Zeytinyağı",
-              "Olivenöl",
-              "Olive oil"
+              "Kimyasallar",
+              "Chemikalien",
+              "Chemicals"
             ],
-            "once": 45,
+            "once": 22,
             "simdi": 0
           },
           {
             "ad": [
-              "İşlenmiş gıda",
-              "Verarbeitete Ware",
-              "Processed food"
+              "İlaç",
+              "Pharma",
+              "Pharma"
             ],
-            "once": 30,
+            "once": 11,
             "simdi": 0
           }
         ]
@@ -2330,21 +2374,21 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "SpaceX, 21–22 Aralık'taki Starship Flight 16 görevinde tarihte ilk kez yörüngesel bir roketin iki kademesini de eksiksiz geri kazandı.",
-        "Super Heavy V3 iticisi fırlatma sonrası kule kollarıyla yakalandı; üst kademe 24 Starlink V3 uydusunu yerleştirdikten sonra yaklaşık 22 saat yörüngede kalıp 22 Aralık'ta Starbase'e döndü."
+        "SpaceX, 21 Aralık'ta fırlattığı Starship Flight 16 görevinin ardından 22 Aralık'ta üst kademeyi de kuleyle yakalayarak tarihte ilk kez yörüngesel bir roketin iki kademesini eksiksiz geri kazandı.",
+        "Super Heavy V3 iticisi kalkıştan sonra kule kollarıyla tutuldu; Ship 43 ise 24 Starlink V3 uydusunu yörüngeye bıraktı ve yaklaşık 22,5 saatlik uçuşun ardından Starbase'e döndü."
       ],
       "de": [
-        "Mit Starship Flight 16 am 21. und 22. Dezember gelang SpaceX erstmals die vollständige Bergung beider Stufen eines orbitalen Raketensystems.",
-        "Sowohl der Super-Heavy-V3-Booster als auch die Oberstufe nach Aussetzen von 24 Starlink-V3-Satelliten und rund 22 Stunden im Orbit wurden vom Startturm in Starbase aufgefangen."
+        "Nach dem Start von Starship Flight 16 am 21. Dezember fing SpaceX am 22. Dezember auch die Oberstufe auf und barg damit erstmals beide Stufen einer Orbitalrakete vollständig.",
+        "Der Super-Heavy-V3-Booster landete Minuten nach dem Start im Turm; Ship 43 setzte 24 Starlink-V3-Satelliten aus und kehrte nach rund 22,5 Stunden nach Starbase zurück."
       ],
       "en": [
-        "On Starship Flight 16 (December 21–22), SpaceX recovered an entire orbital launch system for the first time in history.",
-        "The Super Heavy V3 booster returned to Tower 2's chopsticks, and the upper stage deployed 24 Starlink V3 satellites before returning after roughly 22 hours in orbit."
+        "After launching Starship Flight 16 on December 21, SpaceX caught the upper stage on December 22, achieving the first full recovery of both stages of an orbital rocket.",
+        "The Version 3 Super Heavy booster returned to the tower arms after liftoff; Ship 43 deployed 24 Starlink V3 satellites before returning roughly 22.5 hours later."
       ],
       "kaynak": [
         [
-          "SpaceX",
-          "https://www.spacex.com/launches/starship-flight-16"
+          "Space.com",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
         ]
       ]
     },
@@ -2381,21 +2425,18 @@
       "mix": "tr",
       "onem": 1,
       "tr": [
-        "ABD'nin 120. Kongresi 3 Ocak'ta yemin ederek göreve başlıyor; Demokratlar hem Senato'da (54 artı 2 bağımsız) hem Temsilciler Meclisi'nde (260 sandalye) çoğunluğu devralıyor.",
-        "Yeni dönem Trump yönetiminin dış politika, Küba ve bütçe adımları üzerindeki denetimi doğrudan değiştirecek."
+        "ABD'nin 120. Kongresi 3 Ocak 2027'de göreve başlıyor; Kongre Siyah Grubu (CBC) yeni döneme 62 Temsilciler Meclisi ve 6 Senato üyesiyle toplam 68 kişilik rekor büyüklükle giriyor."
       ],
       "de": [
-        "Der 120. US-Kongress tritt am 3. Januar zusammen; die Demokraten übernehmen die Mehrheit in Senat (54 plus 2 Unabhängige) und Repräsentantenhaus (260 Sitze).",
-        "Das verändert die Kontrolle über Haushalts-, Kuba- und Außenpolitik der Trump-Regierung grundlegend."
+        "Der 120. US-Kongress nimmt am 3. Januar 2027 seine Arbeit auf; der Congressional Black Caucus startet mit rekordverdächtigen 68 Mitgliedern (62 im Repräsentantenhaus, sechs im Senat)."
       ],
       "en": [
-        "The 120th US Congress convenes January 3 as Democrats assume control of both the Senate (54 plus 2 independents) and House (260 seats).",
-        "The shift immediately alters legislative checks on Trump's budget, Cuba, and foreign policy."
+        "The 120th US Congress convenes on January 3, 2027, with the Congressional Black Caucus starting the term at a record 68 members (62 in the House and six in the Senate)."
       ],
       "kaynak": [
         [
-          "Britannica",
-          "https://www.britannica.com/topic/Members-of-the-120th-US-Congress"
+          "Congressional Black Caucus",
+          "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3260"
         ]
       ]
     },
@@ -2448,6 +2489,11 @@
           "Time and Date",
           "https://www.timeanddate.com/news/astronomy/quadrantid-meteor-shower-2027"
         ]
+      ],
+      "hesap": [
+        "04.30",
+        "04:30",
+        "0430"
       ]
     },
     {
@@ -2470,8 +2516,8 @@
       ],
       "kaynak": [
         [
-          "timeanddate.de",
-          "https://www.timeanddate.de/feiertage/deutschland/dreikoenigstag"
+          "TeachPie",
+          "https://www.teachpie.de/feiertage/tage/heilige-drei-koenige"
         ]
       ]
     },
@@ -2758,13 +2804,13 @@
       ],
       "puan": 8.6,
       "tr": [
-        "Cezaevine girmesine 34 gün kalan Theranos kurucusu Elizabeth Holmes, kuşkucu bir film ekibini her adımını kaydetmesi için yanına davet eder ve üç yıllık gergin bir takip başlar."
+        "Cezaevine girmesine günler kala Theranos kurucusu Elizabeth Holmes, kuşkucu bir film ekibini her adımını kaydetmesi için yanına davet eder ve üç yıllık gergin bir takip başlar."
       ],
       "de": [
-        "Kurz vor Haftantritt lädt Theranos-Gründerin Elizabeth Holmes ein skeptisches Kamerateam ein, ihren Alltag festzuhalten, woraus eine dreijährige Beobachtung entsteht."
+        "Kurz vor Haftantritt lädt Theranos-Gründerin Elizabeth Holmes ein skeptisches Kamerateam ein, ihren Alltag festzuhalten, woraus eine dreijährige Doku-Reise entsteht."
       ],
       "en": [
-        "Just 34 days before entering prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life, sparking a tense three-year journey."
+        "Shortly before entering prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to document her life, sparking a tense three-year journey."
       ],
       "kaynak": [
         [
@@ -3042,6 +3088,450 @@
           "https://www.justwatch.com/de/Serie/From"
         ]
       ]
+    },
+    {
+      "id": "aachen-aseag-sternsinger",
+      "bolum": "aachen",
+      "rozet": "ulasim",
+      "mix": "de",
+      "tr": [
+        "Aachen bölgesindeki otobüs işletmecisi ASEAG, Sternsinger geleneğine katılan çocuk ve gençlerin 2 Ocak ile 10 Ocak 2027 arasında tüm StädteRegion Aachen hatlarında ücretsiz seyahat edebileceğini duyurdu.",
+        "Bu yılki kampanya Guatemala odaklı sağlıklı çocuk beslenmesi temasıyla yaklaşık 80 ülkedeki yardım projelerine bağış topluyor."
+      ],
+      "de": [
+        "Die ASEAG lässt alle Sternsingerinnen und Sternsinger vom 2. bis einschließlich 10. Januar 2027 kostenlos in ihren Bussen in der gesamten StädteRegion Aachen mitfahren.",
+        "Die Aktion Dreikönigssingen steht diesmal unter dem Motto gesunder Kinderernährung mit Beispielland Guatemala und unterstützt Projekte in rund 80 Ländern."
+      ],
+      "en": [
+        "Aachen transit operator ASEAG is letting caroling children (Sternsinger) ride free on all buses across the StädteRegion Aachen from January 2 through January 10, 2027.",
+        "This year's fundraising campaign focuses on child nutrition in Guatemala and supports aid projects in roughly 80 countries worldwide."
+      ],
+      "kaynak": [
+        [
+          "ASEAG",
+          "https://www.aseag.de/aktuelles/detail/kostenlos-und-unkompliziert-unterwegs-sternsingerkinder-fahren-gratis-mit-der-aseag"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-a31-hagel",
+      "bolum": "almanya",
+      "rozet": "uyari",
+      "mix": "de",
+      "tr": [
+        "Batı Aşağı Saksonya'daki A31 otoyolunda şiddetli dolu ve buzlanma kısa sürede birden fazla ağır kazaya yol açtı; 44 yaşındaki bir sürücü yaşamını yitirdi, ikisi hayati tehlikeli olmak üzere birçok kişi yaralandı.",
+        "Geeste ve Wietmarschen arasındaki otoyol kesimi bir süre tamamen kapatıldıktan sonra akşam saatlerinde yeniden trafiğe açıldı."
+      ],
+      "de": [
+        "Heftige Hagelschauer und Glätte lösten auf der A31 im westlichen Niedersachsen binnen kurzer Zeit mehrere schwere Unfälle aus; ein 44-Jähriger starb, mehrere Menschen wurden teils lebensgefährlich verletzt.",
+        "Die Autobahn war zwischen Geeste und Wietmarschen zeitweise voll gesperrt und wurde am Abend wieder freigegeben."
+      ],
+      "en": [
+        "Heavy hail and black ice triggered multiple serious crashes on the A31 autobahn in western Lower Saxony, killing a 44-year-old and injuring several others, two critically.",
+        "Police shut the stretch between Geeste and Wietmarschen temporarily before reopening the highway in the evening."
+      ],
+      "kaynak": [
+        [
+          "ZDFheute",
+          "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-grossspenden-2026",
+      "bolum": "almanya",
+      "rozet": "siyaset",
+      "mix": "de",
+      "tr": [
+        "Almanya'daki siyasi partilerin büyük bağış gelirleri 2025'teki genel seçim yılında yaklaşık 22 milyon avro iken 2026'da sert düşüşle yaklaşık 5,5 milyon avroya geriledi.",
+        "CDU toplam büyük bağışlarda yine tüm rakiplerinin önünde ilk sırada yer aldı; seçim yılı etkisi farkın ana nedeni olarak gösterildi."
+      ],
+      "de": [
+        "Die Einnahmen der deutschen Parteien aus Großspenden sanken 2026 drastisch von rund 22 Millionen Euro im Bundestagswahljahr 2025 auf nur noch etwa 5,5 Millionen Euro.",
+        "Die CDU lag erneut vor allen anderen Parteien; Fachleute führen den Rückgang vor allem auf das fehlende Bundeswahljahr zurück."
+      ],
+      "en": [
+        "Major political donations reported by German parties fell sharply from roughly €22 million during the 2025 federal election year to around €5.5 million in 2026.",
+        "The CDU once again led all parties in large donations; analysts attribute much of the drop to the non-election calendar."
+      ],
+      "kaynak": [
+        [
+          "ZDFheute",
+          "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-galeria-insolvenz",
+      "bolum": "almanya",
+      "rozet": "ekonomi",
+      "mix": "de",
+      "tr": [
+        "Alman mağaza zinciri Galeria için altı yıldaki dördüncü iflas süreci 1 Ocak 2027'de resmen açılıyor; şirket yaklaşık 12.000 çalışanın maaş ödemelerini Federal İş Ajansından yeniden devralacak.",
+        "Mağazaların ve çevrim içi satışın sürdüğü belirtilirken birden fazla yatırımcı teklifi görüşülüyor; hangi şubelerin kalacağı ocak ayında netleşecek."
+      ],
+      "de": [
+        "Für die Warenhauskette Galeria beginnt am 1. Januar 2027 das vierte Insolvenzverfahren binnen sechs Jahren; das Unternehmen zahlt die Gehälter der rund 12.000 Beschäftigten wieder selbst.",
+        "Mehrere Investorenangebote liegen vor, während der Betrieb weiterläuft; über die Zukunft einzelner Filialen soll im Januar entschieden werden."
+      ],
+      "en": [
+        "German department store chain Galeria formally enters insolvency proceedings on January 1, 2027, its fourth filing in six years, resuming direct payroll payments for roughly 12,000 employees.",
+        "Stores continue operating while talks proceed with multiple bidders; decisions on individual branch closures are expected in January."
+      ],
+      "kaynak": [
+        [
+          "Staatsanzeiger BW",
+          "https://www.staatsanzeiger.de/nachrichten/wirtschaft/galeria-insolvenzverfahren-soll-zum-januar-2027-starten/"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-dwd-2026",
+      "bolum": "almanya",
+      "rozet": "iklim",
+      "mix": "de",
+      "tr": [
+        "Alman Hava Durumu Dairesinin (DWD) ön verilerine göre 2026 yılı ortalama 10,4 derece ile 1881'den bu yana en sıcak on yıl arasına girdi; haziranda 41,8 dereceyle ülke sıcaklık rekoru kırıldı.",
+        "Yıl 683 litre/m² yağışla ortalamanın %13 altında ve 2.009 güneşlenme saatiyle oldukça güneşli geçti; RKI verileri sıcaklığa bağlı 16.300 ölüm tahmin ediyor, 19 Ağustos'ta en az 20 hortum kaydedildi."
+      ],
+      "de": [
+        "Nach vorläufiger DWD-Bilanz zählt 2026 mit rund 10,4 Grad zu den zehn wärmsten Jahren seit 1881; am 27. Juni wurde mit 41,8 Grad ein neuer Deutschland-Rekord gemessen.",
+        "Mit 683 Litern Regen pro Quadratmeter (-13 %) und etwa 2.009 Sonnenstunden war das Jahr trocken und sonnig; das RKI schätzt 16.300 Hitzetote, am 19. August traten mindestens 20 Tornados auf."
+      ],
+      "en": [
+        "Preliminary German Weather Service (DWD) figures place 2026 among the ten warmest years since 1881 at roughly 10.4 °C, including a national heat record of 41.8 °C on June 27.",
+        "Rainfall fell 13% below baseline to 683 liters per square meter amid 2,009 sunshine hours; the RKI estimates 16,300 heat-related deaths, and at least 20 tornadoes struck on August 19."
+      ],
+      "kaynak": [
+        [
+          "Deutsche Börse / dpa-AFX",
+          "https://live.deutsche-boerse.com/nachrichten/Hitze-und-Rekorde---So-war-das-Wetter-2026-7aa4ce3e-27f4-4454-9b8b-96523e5d5cd9"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-vierschanzen-scharfenberg",
+      "bolum": "almanya",
+      "rozet": "spor",
+      "mix": "de",
+      "tr": [
+        "20 yaşındaki Alman kayakla atlamacı Anna-Fay Scharfenberg, Garmisch-Partenkirchen'deki kadınlar Dört Tepe Turnuvası yarışında üçüncü olarak Almanya kadınlarına tarihteki ilk podyumu kazandırdı.",
+        "İki atlayışta da 134 metreye ulaşan Scharfenberg, Norveçli Anna Odine Ström ve Sloven Nika Prevc'in ardından kürsüye çıktı; seri 2 Ocak'ta Innsbruck'ta sürecek."
+      ],
+      "de": [
+        "Die 20-jährige Anna-Fay Scharfenberg holte beim Silvesterspringen in Garmisch-Partenkirchen Platz drei und bescherte den deutschen Frauen den ersten Podestplatz bei einer Vierschanzentournee.",
+        "Mit zwei Sprüngen auf 134 Meter lag sie hinter Anna Odine Ström und Nika Prevc; die nächsten Stationen sind am 2. Januar Innsbruck und am 5. Januar Bischofshofen."
+      ],
+      "en": [
+        "Twenty-year-old Anna-Fay Scharfenberg placed third in Garmisch-Partenkirchen, securing German women their first ever podium finish at the Four Hills Tournament.",
+        "Jumping 134 meters twice behind Anna Odine Ström and Nika Prevc, she now heads to Innsbruck on January 2 and Bischofshofen on January 5."
+      ],
+      "kaynak": [
+        [
+          "thueringen.de / dpa",
+          "https://thueringen.de/dpa-meldungen/im-tv-statt-klopp-skisprung-talent-verzueckt-und-weint-414236"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-singapur-megaspeed",
+      "bolum": "hafta",
+      "tarih": "2026-12-28",
+      "rozet": "teknoloji",
+      "mix": "en",
+      "tr": [
+        "Singapur savcıları, Nvidia çipleri içeren 160 milyon dolardan fazla değerdeki sunucuların Çin'e yasa dışı aktarımı soruşturmasında bulut şirketi Megaspeed'e suç gelirleri yasası kapsamında iki dava açtı.",
+        "Bu adımlar, ABD'nin gelişmiş yapay zeka çiplerine uyguladığı ihracat kısıtlamaları nedeniyle Washington'da Nvidia CEO'su Jensen Huang'a yönelik incelemeleri de büyüttü."
+      ],
+      "de": [
+        "Die Staatsanwaltschaft in Singapur erhob gegen den Cloud-Anbieter Megaspeed zwei Anklagen wegen illegaler Weiterleitung von Servern mit Nvidia-Chips im Wert von über 160 Millionen Dollar.",
+        "Es sind die ersten Strafanzeigen im mutmaßlichen Chipschmuggel nach China und erhöhen den Druck auf Nvidia-Chef Jensen Huang in Washington."
+      ],
+      "en": [
+        "Singapore prosecutors filed two criminal charges against cloud firm Megaspeed over the illegal transfer of more than $160 million in servers containing Nvidia chips.",
+        "It marks the first criminal prosecution tied to suspected chip smuggling to China, drawing renewed scrutiny of Nvidia CEO Jensen Huang in Washington."
+      ],
+      "kaynak": [
+        [
+          "The Japan Times",
+          "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-banglades-hasina",
+      "bolum": "hafta",
+      "tarih": "2026-12-30",
+      "rozet": "dunya",
+      "mix": "en",
+      "tr": [
+        "Bangladeş, devrik Başbakan Şeyh Hasina'nın pazartesi günü Hindistan sınırından ülkeye dönüş girişiminin engellenmesinin ardından Hindistan Büyükelçisi Dinesh Trivedi'yi bakanlığa çağırarak protesto etti.",
+        "Pazartesi günü 14'e varan can kaybının yaşandığı şiddetli gösteriler sürerken Hasina'nın yasaklı partisi Avami Birliği 48 saatlik genel grev ilan etti; Dakka resmi iade talebini yineledi."
+      ],
+      "de": [
+        "Nach dem gestoppten Rückkehrversuch der gestürzten Ex-Premierministerin Sheikh Hasina bestellte Bangladesch den indischen Botschafter ein und kritisierte mutmaßliche Hilfe indischer Behörden.",
+        "Bei wochenlangen Unruhen starben am Montag bis zu 14 Menschen; die verbotene Awami-Liga rief zu einem 48-stündigen Streik auf, während Dhaka weiter die Auslieferung verlangt."
+      ],
+      "en": [
+        "Bangladesh summoned India's envoy to protest ousted former PM Sheikh Hasina's blocked December 28 border return attempt, accusing New Delhi of facilitating the event.",
+        "Deadly unrest linked to her return campaign killed as many as 14 people on Monday, as her banned Awami League called a 48-hour shutdown and Dhaka renewed extradition demands."
+      ],
+      "kaynak": [
+        [
+          "The Japan Times",
+          "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-tel-aviv-protesto",
+      "bolum": "hafta",
+      "tarih": "2026-12-27",
+      "rozet": "siyaset",
+      "mix": "en",
+      "tr": [
+        "İsrail'in yeni Başbakanı Gadi Eisenkot hükümetine karşı Tel Aviv'de düzenlenen üçüncü haftalık protestoda çatışmalar çıktı; polis 100 kişiyi gözaltına aldı, 74 kişi hastaneye kaldırıldı.",
+        "Ayalon Otoyolu yedi saat kapalı kaldı ve 23'ü polis olmak üzere çok sayıda kişi yaralandı; eski Başbakan Netanyahu gösteriye canlı bağlantıyla katıldı."
+      ],
+      "de": [
+        "Bei den dritten wöchentlichen Protesten gegen Israels neuen Regierungschef Gadi Eisenkot in Tel Aviv nahm die Polizei 100 Menschen fest; 74 Personen, darunter 23 Polizisten, kamen ins Krankenhaus.",
+        "Die Autobahn Ayalon war sieben Stunden blockiert; Ex-Premier Benjamin Netanjahu schaltete sich per Livestream zu und griff die neue Koalition scharf an."
+      ],
+      "en": [
+        "Violent clashes erupted at the third weekly Tel Aviv protest against PM Gadi Eisenkot's government, with police arresting 100 people and 74 taken to hospitals including 23 officers.",
+        "Nearly 2,000 officers reopened the Ayalon highway after a seven-hour blockade; former PM Benjamin Netanyahu addressed the crowd via livestream."
+      ],
+      "kaynak": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+        ]
+      ]
+    },
+    {
+      "id": "ay-libya-trablus-havalimani",
+      "bolum": "ay",
+      "tarih": "2026-12-24",
+      "rozet": "ulasim",
+      "mix": "en",
+      "tr": [
+        "Libya, 12 yılı aşkın kapanışın ardından 24 Aralık 2026'da Trablus Uluslararası Havalimanını yeniden ticari uçuşlara açtı; yenilenen Terminal 1 yıllık 6 milyon yolcu kapasitesine sahip.",
+        "Bingazi ve Sebha iç hatlarıyla başlayan operasyonun yanında Libya, Katar ve Türkiye ortaklığıyla kapasiteyi 20 milyona çıkaracak ikinci terminalin inşaatına başlandı."
+      ],
+      "de": [
+        "Nach über zwölf Jahren Schließung eröffnete Libyen am 24. Dezember 2026 den internationalen Flughafen von Tripolis wieder für den Linienverkehr; das neue Terminal 1 ist für 6 Millionen Fluggäste jährlich ausgelegt.",
+        "Der Betrieb startete mit Inlandsflügen nach Bengasi und Sabha; ein zweites Terminal mit Zielkapazität von 20 Millionen Passagieren entsteht mit libyscher, katarischer und türkischer Beteiligung."
+      ],
+      "en": [
+        "Libya reopened Tripoli International Airport to commercial flights on December 24, 2026, ending over 12 years of closure with a rebuilt Terminal 1 built for 6 million passengers annually.",
+        "Domestic routes to Benghazi and Sebha launched operations, while a second terminal targeting 20 million travelers began construction with Libyan, Qatari, and Turkish backing."
+      ],
+      "kaynak": [
+        [
+          "Travel Extra",
+          "https://www.travelextra.ie/libya-reopens-tripoli-international-airport-after-12-years/"
+        ]
+      ]
+    },
+    {
+      "id": "ay-poundland-kurtarildi",
+      "bolum": "ay",
+      "tarih": "2026-12-17",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "tr": [
+        "Kasım ayında kayyım sürecine giren İngiliz indirim perakendecisi Poundland, 17 Aralık'ta Adhan Group kurucu ortağı Salim Patel liderliğindeki yatırım aracı tarafından satın alınarak kurtarıldı.",
+        "Birleşik Krallık ve Man Adası'ndaki tüm mağazaları kapsayan anlaşma yaklaşık 10.500 çalışanın işini koruyor ve altı hafta içinde tamamlanması bekleniyor."
+      ],
+      "de": [
+        "Der britische Discounter Poundland wurde am 17. Dezember aus der Insolvenz gerettet; ein Investorenvehikel um Adhan-Group-Mitgründer Salim Patel übernimmt das Geschäft in Großbritannien und auf der Isle of Man.",
+        "Die Vereinbarung sichert rund 10.500 Arbeitsplätze und soll innerhalb von etwa sechs Wochen abgeschlossen werden."
+      ],
+      "en": [
+        "UK discount chain Poundland was rescued from administration on December 17 in a sale to an investment vehicle led by Adhan Group co-founder Salim Patel.",
+        "Covering operations across the UK and Isle of Man, the deal preserves roughly 10,500 jobs and is scheduled to close in about six weeks."
+      ],
+      "kaynak": [
+        [
+          "Nation.Cymru",
+          "https://nation.cymru/news/poundland-rescued-from-collapse-in-lifeline-for-10500-workers"
+        ]
+      ]
+    },
+    {
+      "id": "ay-hindistan-abd-ticaret",
+      "bolum": "ay",
+      "tarih": "2026-12-15",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "tr": [
+        "Hindistan Başbakanı Modi ve ABD Başkanı Trump, Miami'deki G20 zirvesi marjında 500 milyar doları aşan ikili ticaret anlaşmasının imzalanmasına tanıklık etti.",
+        "Anlaşma Hint ürünlerine ABD vergisini %25 yerine %17 ile sınırlarken hassas tarım sektörlerini muaf tutuyor; daha önce %50'ye çıkan karşılıklı tarifeler indirilecek."
+      ],
+      "de": [
+        "Indiens Premier Modi und US-Präsident Trump besiegelten am Rande des G20-Gipfels in Miami ein bilaterales Handelsabkommen im Umfang von über 500 Milliarden Dollar.",
+        "Der Pakt deckelt US-Zölle auf indische Exporte bei 17 statt 25 %, senkt frühere Gegenzölle von bis zu 50 % und schützt sensible Agrarbereiche."
+      ],
+      "en": [
+        "Indian PM Narendra Modi and US President Donald Trump witnessed the signing of a bilateral trade pact on the sidelines of the Miami G20 summit, touting over $500 billion in value.",
+        "The agreement caps US tariffs on Indian imports at 17% rather than 25%, cuts reciprocal rates that reached 50%, and shields sensitive agricultural sectors."
+      ],
+      "kaynak": [
+        [
+          "ANI News",
+          "https://www.aninews.in/news/world/us/india-us-ink-historic-bilateral-trade-agreement-potentially-unlocks-30-trillion-us-market-for-indian-exports20261215025526/"
+        ]
+      ]
+    },
+    {
+      "id": "ay-gambiya-secim",
+      "bolum": "ay",
+      "tarih": "2026-12-05",
+      "rozet": "siyaset",
+      "mix": "en",
+      "tr": [
+        "Gambiya'da 5 Aralık 2026'da yapılan başkanlık seçiminde mevcut lider Adama Barrow altı muhalif adayı geride bırakarak üçüncü ardışık dönemini kazandı.",
+        "Afrobarometer anketine göre halkın %86'sı devlet başkanlarının en fazla iki dönemle sınırlandırılmasını, %71'i ise yeni bir anayasa istiyor."
+      ],
+      "de": [
+        "Bei der Präsidentschaftswahl in Gambia am 5. Dezember 2026 sicherte sich Amtsinhaber Adama Barrow gegen sechs Gegenkandidaten eine dritte Amtszeit in Folge.",
+        "Laut Afrobarometer fordern jedoch 86 % der Befragten eine Begrenzung auf zwei Amtszeiten und 71 % eine neue Verfassung."
+      ],
+      "en": [
+        "Incumbent President Adama Barrow defeated six opposition candidates in The Gambia's December 5, 2026 election to secure a third consecutive term in office.",
+        "An Afrobarometer dispatch highlights tension over term limits, with 86% of Gambians favoring a two-term cap and 71% wanting a new constitution."
+      ],
+      "kaynak": [
+        [
+          "Afrobarometer",
+          "https://www.afrobarometer.org/publication/gambians-want-democracy-a-new-constitution-and-a-two-term-limit-for-presidents/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-pangram-tek-kelime",
+      "bolum": "radar",
+      "yer": "teknoloji",
+      "rozet": "yapay-zeka",
+      "mix": "en",
+      "tr": [
+        "Yapay zeka metin dedektörü Pangram, aynı metindeki iki 'Claude' kelimesi 'Chrome' ile değiştirilince %100 yapay zeka kararını %100 insana çevirdi.",
+        "Benzer şekilde tek bir virgül silmek de sonucu tersine döndürdü; şirketin CEO'su Max Spero dedektörün kendi ekipleri için bile kara kutu olduğunu kabul etti."
+      ],
+      "de": [
+        "Der KI-Textdetektor Pangram stufte denselben Beitrag als 100 % KI ein und nach dem Austausch von zweimal „Claude“ durch „Chrome“ als 100 % menschlich.",
+        "Schon das Löschen eines Kommas kippte das Urteil; CEO Max Spero räumte ein, das System sei selbst für das eigene Team eine Blackbox."
+      ],
+      "en": [
+        "AI text detector Pangram flipped its score on an identical post from 100% AI-generated to 100% human after replacing two mentions of 'Claude' with 'Chrome.'",
+        "Deleting a single comma likewise reversed verdicts, underscoring warnings that Pangram functions as a black box unsuited as standalone academic or legal proof."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-nejm-ai-hakem",
+      "bolum": "radar",
+      "yer": "teknoloji",
+      "rozet": "bilim",
+      "mix": "en",
+      "tr": [
+        "Tıp dergisi NEJM AI, 2027 itibarıyla dış hakem alt sınırını ikiden bire indirip makalelerde istatistik ve yöntem hatası aramak için standart yapay zeka kontrolü başlatıyor.",
+        "Editörler önce kendi incelemesini yapıp birden fazla lisanslı kurumsal yapay zeka kullanacak; nihai kabul veya ret kararı insanlarda kalacak."
+      ],
+      "de": [
+        "Die Fachzeitschrift NEJM AI senkt 2027 das Minimum externer Gutachter von zwei auf einen und macht KI-Prüfungen für Statistikfehler zum Standard der Begutachtung.",
+        "Herausgeber müssen jedes Manuskript zunächst selbst bewerten und mehrere lizenzierte KI-Systeme befragen; Entscheidungen bleiben vollständig beim Menschen."
+      ],
+      "en": [
+        "Starting in 2027, medical journal NEJM AI will cut its minimum outside peer reviewers from two to one and routinely deploy AI tools to flag statistical flaws.",
+        "Editors must evaluate papers themselves first and consult multiple licensed enterprise models that cannot train on submissions; humans keep final approval authority."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-guney-kore-ai-telefon",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "yapay-zeka",
+      "mix": "en",
+      "tr": [
+        "Güney Kore hükümeti, kamu çağrı merkezlerini zorlayan yapay zeka asistan aramalarına karşı memurlara hattı kapatma yetkisi veren acil kılavuz yayımladı.",
+        "Aralık başında yalnız Pickle uygulaması haftada yaklaşık 1,17 milyon kullanıcıya ulaştı; yapay zekayı kapatmak memurların performans puanını düşürmeyecek."
+      ],
+      "de": [
+        "Südkorea erlaubt Behördenmitarbeitern per Notfallleitlinie künftig, Anrufe von persönlichen KI-Agenten bei Wiederholung, Beleidigung oder fehlender Kennzeichnung zu beenden.",
+        "Allein die App Pickle verzeichnete Anfang Dezember rund 1,17 Millionen wöchentliche Nutzer; das Auflegen darf die Dienstbewertung nicht mindern."
+      ],
+      "en": [
+        "South Korea issued emergency guidelines letting public helpline staff hang up on personal AI agent calls that repeat, stall, insult staff, or fail to disclose AI identity.",
+        "Agent app Pickle alone surged to roughly 1.17 million weekly users by early December; ending such calls will not penalize employee ratings."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-esa-hera-asteroid",
+      "bolum": "radar",
+      "yer": "avrupa",
+      "rozet": "uzay",
+      "mix": "en",
+      "tr": [
+        "Avrupa Uzay Ajansının (ESA) Hera aracı, 16 Aralık'ta 24,9 kilometre mesafeden alttan güneş ışığı alan Didymos ve Dimorphos asteroitlerinin yeni monokrom görüntüsünü paylaştı.",
+        "Karede NASA'nın 2022 DART çarpmasının bıraktığı krater net biçimde görülüyor; araç ocak ayının ikinci yarısında iki küçük CubeSat uydusunu bırakmaya hazırlanıyor."
+      ],
+      "de": [
+        "Die ESA-Sonde Hera veröffentlichte ein am 16. Dezember aus 24,9 km Entfernung aufgenommenes Bild der von unten beleuchteten Asteroiden Didymos und Dimorphos.",
+        "Deutlich sichtbar ist der Krater des NASA-DART-Einschlags von 2022; in der zweiten Januarhälfte will Hera die beiden CubeSats Juventas und Milani aussetzen."
+      ],
+      "en": [
+        "ESA's Hera planetary defense probe released an underlit monochrome image of asteroids Didymos and Dimorphos captured December 16 from 24.9 kilometers away.",
+        "The crater from NASA's 2022 DART impact faces the camera directly; Hera plans to deploy its Juventas and Milani CubeSats during the second half of January."
+      ],
+      "kaynak": [
+        [
+          "ESA",
+          "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids"
+        ]
+      ]
+    },
+    {
+      "id": "radar-claude-sun3-linux",
+      "bolum": "radar",
+      "yer": "teknoloji",
+      "rozet": "acik-kaynak",
+      "mix": "en",
+      "tr": [
+        "Geliştirici Daniel Palmer, Anthropic'in Claude modeli yardımıyla 1980'lerin sonuna ait Motorola 68020 işlemcili Sun-3 iş istasyonları için Linux desteğini QEMU öykünücüsünde yeniden çalışır hale getirdi.",
+        "İki yama çekirdek çürümesini giderip seri port üzerinden kullanıcı alanına açılış sağlıyor; çalışma daha geniş m68k test çabasının parçası."
+      ],
+      "de": [
+        "Entwickler Daniel Palmer hat mithilfe von Claude die Linux-Unterstützung für Sun-3-Workstations der späten 1980er Jahre (Motorola 68020) unter QEMU wiederbelebt.",
+        "Mehrere Kernel-Patches beheben Bit-Rot bis zur seriellen Ausgabe und einem Boot in ein nolibc-Userspace im Rahmen breiterer m68k-Tests."
+      ],
+      "en": [
+        "Developer Daniel Palmer used Claude to resurrect Linux support for late-1980s Motorola 68020 Sun-3 workstations under QEMU emulation.",
+        "Submitted patches fix bit rot to restore serial output and booting into a nolibc user space as part of a broader m68k regression testing push."
+      ],
+      "kaynak": [
+        [
+          "Phoronix",
+          "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection"
+        ]
+      ]
     }
   ],
   "lab": [
@@ -3062,6 +3552,12 @@
       "tr": "Moonshot AI'ın açık ağırlıklı ve 1 milyon token bağlamlı ilk Flash modeli Kimi K3.2 Flash, görsel ve video girdisi desteğiyle Amazon Bedrock üzerinde tüm ticari AWS bölgelerinde açıldı.",
       "de": "Moonshot AIs offenes Modell Kimi K3.2 Flash mit 1 Mio. Token Kontext sowie Bild- und Videoeingabe steht nun auf Amazon Bedrock in allen kommerziellen AWS-Regionen bereit.",
       "en": "Moonshot AI's open-weight, multimodal Kimi K3.2 Flash with a 1M-token context window is now available across all commercial AWS Regions via Amazon Bedrock."
+    },
+    {
+      "url": "https://docs.x.ai/release-notes#ramp-limits",
+      "tr": "xAI sürüm notları ani kullanım artışlarında 429 slow_down hız sınırı, grok-build-0.1 ve grok-voice-transcribe-1.0 desteğinin bitişi, grok-imagine-image-quality emekliliği, Grok Voice 3.0 geçişi, özel moderasyon ve safety_identifier alanını listeliyor.",
+      "de": "Die xAI-Versionshinweise nennen 429-Ramp-Limits bei Lastspitzen, das Ende von grok-build-0.1 und grok-voice-transcribe-1.0, das Aus von grok-imagine-image-quality, Grok Voice 3.0 sowie eigene Moderationsregeln und safety_identifier.",
+      "en": "xAI's release notes list API ramp limits returning 429 slow_down, retirements of grok-build-0.1, grok-imagine-image-quality, and grok-voice-transcribe-1.0, Grok Voice 3.0 availability (deprecating 2.0), custom moderation, and safety_identifier."
     }
   ],
   "hn": [
@@ -3101,23 +3597,96 @@
       "en": "Scrollable-tiling Wayland compositor Niri 26.12 shipped with new keybinding features, remote access support, and ultra-wide monitor enhancements."
     }
   ],
-  "manset": [],
+  "manset": [
+    {
+      "url": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300",
+      "yer": "dunya",
+      "tr": "Avustralyalı eczane zinciri Chemist Warehouse, reddedilen çevrim içi ödeme verilerindeki sızıntı nedeniyle yaklaşık 4.300 müşterinin bilgisinin açığa çıktığını açıklayıp web sitesini kapattı.",
+      "de": "Die australische Apothekenkette Chemist Warehouse legte nach einem Datenleck bei abgelehnten Online-Zahlungen rund 4.300 Kundenkonten offen und nahm ihre Website offline.",
+      "en": "Australian pharmacy chain Chemist Warehouse shut its website after a breach of declined online payment attempts exposed personal details for about 4,300 customers."
+    },
+    {
+      "url": "https://thenextweb.com/news/france-titres-data-breach-passport-id-website",
+      "yer": "avrupa",
+      "tr": "Fransa, pasaport, kimlik ve ehliyet başvurularının yapıldığı France Titres portalını 2026'daki ikinci veri ihlali sonrası kapattı; saldırgan 70.000 belge kopyası iddia ediyor.",
+      "de": "Frankreich hat nach dem zweiten Datenleck des Jahres sein Portal France Titres für Pässe und Führerscheine abgeschaltet; ein Angreifer reklamiert 70.000 Ausweiskopien.",
+      "en": "France shut down its France Titres passport, ID, and driver's license portal after a second breach in 2026, with a hacker claiming 70,000 document copies."
+    },
+    {
+      "url": "https://www.enca.com/news/ex-panama-president-hit-10-year-jail-term-money-laundering",
+      "yer": "dunya",
+      "tr": "Kolombiya'da sığınma alan eski Panama Devlet Başkanı Ricardo Martinelli, Odebrecht rüşvet soruşturmasında gıyabında 10 yıl hapis ve 11 milyon dolar para cezasına çarptırıldı.",
+      "de": "Panamas früherer Präsident Ricardo Martinelli, der im Asyl in Kolumbien lebt, wurde im Odebrecht-Skandal in Abwesenheit zu zehn Jahren Haft und elf Millionen Dollar Strafe verurteilt.",
+      "en": "Former Panamanian President Ricardo Martinelli, living under asylum in Colombia, was sentenced in absentia to 10 years in prison and an $11 million fine over Odebrecht laundering."
+    },
+    {
+      "url": "https://www.zdfheute.de/panorama/crans-montana-brand-feuer-silvester-gedenken-tote-100.html",
+      "yer": "avrupa",
+      "tr": "İsviçre'nin Crans-Montana beldesinde 41 kişinin öldüğü ve 115 kişinin yaralandığı yılbaşı bar yangınının birinci yılında aileler ve Cumhurbaşkanı Ignazio Cassis anma düzenledi.",
+      "de": "Ein Jahr nach der Brandkatastrophe in Crans-Montana mit 41 Toten und 115 Verletzten gedachten Angehörige sowie Bundespräsident Ignazio Cassis der Opfer.",
+      "en": "Relatives and Swiss President Ignazio Cassis marked the first anniversary of the Crans-Montana New Year's bar fire that killed 41 people and injured 115."
+    },
+    {
+      "url": "https://www.trthaber.com/haber/ekonomi/gabarda-gunluk-petrol-uretiminde-rekor-kirildi-968670.html",
+      "yer": "turkiye",
+      "tr": "Enerji Bakanı Alparslan Bayraktar, 2026'da Gabar'daki günlük petrol üretiminin 86.600 varile ulaşarak rekor kırdığını ve kurulu elektrik gücünün 130.000 megavatı bulduğunu açıkladı.",
+      "de": "Energieminister Alparslan Bayraktar meldete für 2026 einen Förderrekord von 86.600 Barrel Öl täglich in Gabar sowie eine installierte Stromleistung von 130.000 Megawatt.",
+      "en": "Energy Minister Alparslan Bayraktar announced daily oil output in Gabar hit a record 86,600 barrels at year-end, with installed national power capacity reaching 130,000 megawatts."
+    },
+    {
+      "url": "https://t24.com.tr/ekonomi/dondurma-sektorunde-turkiye-ile-avrupa-arasindaki-carpici-fark-dort-sirketin-pazar-payi-tek-sirkete-denk-geliyor,1367118",
+      "yer": "turkiye",
+      "tr": "Rekabet Kurumunun endüstriyel dondurma sektörü inceleme raporunda, Türkiye'de tek bir lider şirketin pazar payının Avrupa'daki dört büyük rakibin toplamına denk geldiği vurgulandı.",
+      "de": "Der Sektorbericht der türkischen Wettbewerbsbehörde zum industriellen Speiseeismarkt hebt hervor, dass der Marktanteil des Marktführers dem von vier großen europäischen Wettbewerbern zusammen entspricht.",
+      "en": "Türkiye's Competition Authority published its industrial ice cream sector review, finding a single market leader matches the combined share of four major European competitors."
+    },
+    {
+      "url": "https://www.trthaber.com/haber/ekonomi/elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-968676.html",
+      "yer": "turkiye",
+      "tr": "Basit usul ve işletme hesabı mükellefleri için tüm faturalarda e-arşiv zorunluluğu 1 Ocak 2028'e ertelendi; 2027'de sınır vergiler dahil 5.000 TL olacak.",
+      "de": "Die Pflicht für Kleinbetriebe, alle Rechnungen als E-Archiv auszustellen, wurde auf den 1. Januar 2028 verschoben; 2027 gilt die Grenze ab 5.000 TL brutto.",
+      "en": "Türkiye delayed mandatory e-archive invoicing on all receipts for simplified-tax small businesses to January 1, 2028, setting a 5,000 TL tax-inclusive threshold throughout 2027."
+    },
+    {
+      "url": "https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-yeni-yil-mesajinda-erken-secim-cagrisi-artik-2027-secim-yili-olmalidir-2569505",
+      "yer": "turkiye",
+      "tr": "YENİ Parti Genel Başkanı Özgür Özel yeni yıl mesajında ekonomik kriz ve adalet eleştirisi yaparak 2027'nin erken seçim yılı olması çağrısını yineledi.",
+      "de": "Oppositionsführer Özgür Özel erneuerte in seiner Neujahrsbotschaft unter Verweis auf Wirtschaftskrise und Justizkritik die Forderung nach vorgezogenen Wahlen im Jahr 2027.",
+      "en": "Opposition leader Özgür Özel used his New Year's address to criticize economic pressures and judicial rulings, renewing his call for early elections in 2027."
+    },
+    {
+      "url": "https://www.evrensel.net/haber/6016400/galatasaray-ile-fenerbahce-arasinda-285-milyon-liralik-fark-tff-yeni-limitleri-acikladi",
+      "yer": "turkiye",
+      "tr": "TFF'nin ara transfer dönemi harcama limitlerinde Galatasaray 11,69 milyar TL ile ilk sırada yer alırken Fenerbahçe 11,41 milyar, Beşiktaş 7,04 milyar TL limit aldı.",
+      "de": "In den aktualisierten TFF-Ausgabenlimits für die Winterpause führt Galatasaray mit 11,69 Milliarden TL vor Fenerbahçe mit 11,41 Milliarden und Beşiktaş mit 7,04 Milliarden TL.",
+      "en": "Updated TFF winter spending caps place Galatasaray first at 11.69 billion TL, narrowly ahead of Fenerbahçe at 11.41 billion and Beşiktaş at 7.04 billion TL."
+    },
+    {
+      "url": "https://www.evrensel.net/haber/6016373/2026-da-deniz-guzergahlarinda-en-az-4-bin-400-gocmen-hayatini-kaybetti-veya-kayboldu",
+      "yer": "dunya",
+      "tr": "BMMYK, 2026'da altı ana deniz göç güzergahında en az 4.400 kişinin öldüğünü veya kaybolduğunu, Doğu Akdeniz'de 625 vaka ile 2014'ten beri rekor kırıldığını bildirdi.",
+      "de": "Das UNHCR meldete für 2026 mindestens 4.400 Tote oder Vermisste auf sechs großen Seerouten, darunter einen Rekordwert von 625 Fällen im östlichen Mittelmeer seit 2014.",
+      "en": "UNHCR reported at least 4,400 migrants died or went missing across six major sea routes in 2026, including 625 in the eastern Mediterranean, the highest since 2014."
+    },
+    {
+      "url": "https://www.ntv.com.tr/sporskor/alperen-2026nin-yilinin-en-iyi-avrupali-oyuncusu-secildi-1758202",
+      "yer": "turkiye",
+      "tr": "FIBA, Houston Rockets forması giyen 24 yaşındaki milli basketbolcu Alperen Şengün'ün NBA'de 2026 yılının en iyi Avrupalı oyuncusu seçildiğini duyurdu.",
+      "de": "Die FIBA kürte den 24-jährigen türkischen Nationalspieler Alperen Şengün von den Houston Rockets zum besten europäischen NBA-Spieler des Jahres 2026.",
+      "en": "FIBA named 24-year-old Turkish forward Alperen Şengün of the Houston Rockets as Europe's top NBA player for 2026."
+    },
+    {
+      "url": "https://www.haberturk.com/ekonomi/genel-kdv-uygulamalarinda-duzenleme-resmi-gazete-de-3939283",
+      "yer": "turkiye",
+      "tr": "Resmi Gazete'de yayımlanan KDV tebliğiyle afet bağışı istisnası 2028 sonuna uzatıldı ve indirimli oran iade sınırı 206.900 TL olarak güncellendi.",
+      "de": "Eine neue Mehrwertsteuer-Verordnung im türkischen Amtsblatt verlängert Steuerbefreiungen für Katastrophenspenden bis Ende 2028 und hebt die Erstattungsschwelle auf 206.900 TL.",
+      "en": "A VAT communiqué in Türkiye's Official Gazette extended disaster-donation exemptions through end-2028 and updated the reduced-rate refund threshold to 206,900 TL."
+    }
+  ],
   "disarida": [
-    {
-      "olay": "Gedenken an Opfer der Brandkatastrophe in Crans-Montana",
-      "neden": "Yeni yıl anma etkinliği, yeni karar veya gelişme içermiyor."
-    },
-    {
-      "olay": "Hagelschauer und Glätte - Mindestens ein Todesopfer bei Unfällen auf A31",
-      "neden": "Tekil trafik kazası; genel hava durumu uyarısı Lotta maddesinde yer alıyor."
-    },
     {
       "olay": "Cities across the world are welcoming 2027",
       "neden": "Yılbaşı kutlama görselleri, haber değeri sınırlı."
-    },
-    {
-      "olay": "Vierschanzentournee - Anna-Fay Scharfenberg springt in Garmisch aufs Podest",
-      "neden": "Tekil spor sonucu; bugünkü ana yarış takvim bölümünde."
     },
     {
       "olay": "Vorfall an Silvester: Straßburger Münster nach „Allahu Akbar“-Ruf evakuiert",
@@ -3146,6 +3715,38 @@
     {
       "olay": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos«",
       "neden": "Tankrabatt bitişi ve Spritpreisdeckel eylem maddesinde var."
+    },
+    {
+      "olay": "Hauseinsturz mit acht Toten: Wüst nimmt an Gedenkfeier in Leverkusen teil",
+      "neden": "Leverkusen'de sekiz ölümlü bina çöküşü hafta maddesinde var; anma töreni yeni karar içermiyor."
+    },
+    {
+      "olay": "Erzurum'daki otobüs kazasında hayatını kaybedenler son yolculuklarına uğurlanıyor",
+      "neden": "Erzurum otobüs kazası kriz maddesinde var; cenaze ve taziye mesajları ek veri içermiyor."
+    },
+    {
+      "olay": "Bus crash on highway in northeast Turkey kills 23 people",
+      "neden": "Erzurum otobüs kazası kriz maddesinde var."
+    },
+    {
+      "olay": "Silvester im EU-Ausland: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden",
+      "neden": "Yerel yılbaşı asayiş bilançosu; genel ulusal yasak haberine yeni yasal değişiklik eklemiyor."
+    },
+    {
+      "olay": "Überraschung nach 25 Jahren: \"Tagesschau\"-Moderatorin Susanne Holst hört auf",
+      "neden": "Televizyon sunucusu ayrılığı, magazin ve medya kulisi niteliğinde."
+    },
+    {
+      "olay": "Milli Piyango 1,5 milyon TL kazanan numaralar açıklandı",
+      "neden": "Şans oyunu çekiliş listesi, editoryal haber değeri yok."
+    },
+    {
+      "olay": "15-Jähriger steuert Auto gegen Baum - Totalschaden",
+      "neden": "Tekil yerel trafik kazası."
+    },
+    {
+      "olay": "„Was unser Land zusammenhält“ – Philipp Lahm hält Vortrag auf CDU-Klausur",
+      "neden": "Konuk konuşma duyurusu, somut politika kararı içermiyor."
     }
   ]
 }
