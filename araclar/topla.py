@@ -709,13 +709,16 @@ def chart(s,kiyas=None):
             if i==2:raise
             time.sleep(2)
     m=r["meta"];z=ZoneInfo(m["exchangeTimezoneName"]);c={D.fromtimestamp(t,z).date():x for t,x in zip(r["timestamp"],r["indicators"]["quote"][0]["close"]) if x}
-    a=D.fromtimestamp(m["regularMarketTime"],z);c[a.date()]=m["regularMarketPrice"];k=sorted(c);at=[]
+    a=D.fromtimestamp(m["regularMarketTime"],z);c[a.date()]=m["regularMarketPrice"]
+    if a.weekday()>4 and any(d.weekday()<5 for d in c):      # MSCI World'e hafta sonu da damga geliyor: cumartesi islem yok, son seans cuma
+        c={d:x for d,x in c.items() if d.weekday()<5}
+    k=sorted(c);at=[]
     # Fon serisinde endeksin dogrulamadigi tek gunluk sicrama veri hatasidir (or. XAIX 21.12.2026: +%10, ertesi gun -%8)
     if kiyas:
         e=lambda x,y:c[y]/c[x]-(ref(kiyas,y) or 1)/(ref(kiyas,x) or 1)
         at=[y for x,y,w in zip(k,k[1:],k[2:]) if abs(e(x,y))>.06 and abs(e(y,w))>.06 and e(x,y)*e(y,w)<0]
         for y in at:c.pop(y)
-    return dict(b=m.get("currency") or "puan",c=c,s=a.astimezone(B).strftime("%d.%m %H:%M"),at=at)
+    return dict(b=m.get("currency") or "puan",c=c,s=a.astimezone(B).strftime("%d.%m %H:%M") if a.date() in c else max(c).strftime("%d.%m kapanis"),at=at)
 def refs(c):
     L=max(c);m=L.month-1 or 12;y=L.year-(L.month==1);return L-H(1),L-H(7),date(y,m,min(L.day,calendar.monthrange(y,m)[1]))
 def ref(c,d,g=4):

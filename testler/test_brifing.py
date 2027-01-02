@@ -2,7 +2,7 @@
 Uzak depo gecici bir ciplak depodur; canli dallara hicbir sey yazilmaz."""
 import contextlib, io, json, os, subprocess, sys, tempfile, unittest
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from unittest import mock
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -484,6 +484,12 @@ class YeniBolumler(unittest.TestCase):
     def test_hafta_listesi_butun_gunlerden_en_yaygini_secer(s):
         G = [["2026-12-28", "4", f"Bugün olay numara {w} haberi", "u"] for w in "abc def ghi jkl".split()] + [["2026-12-24", "14", "Dutch court halts Meta glasses", "u"], ["2026-12-25", "9", "Dutch court orders Meta glasses stop", "u"], ["2026-12-10", "20", "Eski büyük gelişme", "u"]]
         R = T.gunluk_sec(G, "2026-12-21", "2026-12-28", 1, 60); s.assertEqual([(p[0], p[1]) for p in R], [("2026-12-24", "14"), ("2026-12-28", "4")])
+
+    def test_hafta_sonu_damgasi_son_seansi_gosterir(s):
+        g=lambda *t: int(datetime(*t, 20, tzinfo=timezone.utc).timestamp()); y = lambda son: json.dumps(dict(chart=dict(result=[dict(meta=dict(exchangeTimezoneName="America/New_York", regularMarketTime=son, regularMarketPrice=4671.02, currency=None),
+            timestamp=[g(2026, 12, 30), g(2026, 12, 31), son], indicators=dict(quote=[dict(close=[4708.5, 4671.0, 4671.02])]))])))
+        with mock.patch.object(T, "get", lambda u, *a: y(g(2027, 1, 2))): x = T.chart("^990100-USD-STRD"); s.assertEqual(str(max(x["c"])), "2026-12-31"); s.assertEqual(x["s"], "31.12 kapanis"); s.assertEqual(S.kapanis("MSCI_World", dict(tarih="2026-12-31", saat=x["s"]), "2027-01-02T19:55")[0], "31 Ara kapanışı"); s.assertEqual(x["c"][max(x["c"])], 4671.0)
+        with mock.patch.object(T, "get", lambda u, *a: y(g(2027, 1, 4))): s.assertEqual(str(max(T.chart("x")["c"])), "2027-01-04")
 
     def test_atom(s):
         import xml.etree.ElementTree as ET

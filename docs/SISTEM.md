@@ -581,6 +581,7 @@ Altı sayının beşi tam çıktı (16–28 dakikada, 103–118 madde). Her say�
 | `radar` ve `takvim` zayıf kalabiliyordu | `radar` altı sayının dördünde 0–2, `takvim` birinde 3 madde | `ASGARI`: `radar` 3, `takvim` 5; aday listesi |
 | Aynı olay aynı sayıda iki kez | 31 Aralık akşamı Küba | UYARI (`olay_yakin()`, `CIFT_ESIK`) |
 | Türkçe Vikipedi'nin 2027 sayfası 404 | Adreste sabit `'da` eki | `yilda()` |
+| Cumartesi MSCI World'e “bugün %0,00” yazılıyordu | Veri sağlayıcı hafta sonuna da kayıt koyuyor | Hafta sonu kaydı atılır, son seansın kapanış günü görünür (`chart()`) |
 | PoliticoEU 30 toplamadır 403 | | Çıkarıldı; 20 yeni akış GitHub'dan denenerek eklendi |
 
 **Yakalanmayan:** farklı sözcüklerle yazılmış aynı olay (2 Ocak: beyaz et ve tavuk üretimi) benzerlik ölçüsünün altında kalır; talimattaki “iki taraf tek maddede” kuralına bağlıdır. Benzerlik ölçüsü ara sıra komşu iki olayı da eşler (Fransa ve Yunanistan'ın sosyal medya yasası); sekiz maddelik pay bunun içindir.
