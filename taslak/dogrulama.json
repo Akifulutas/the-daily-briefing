@@ -1,6 +1,6 @@
 {
-"imza": "ffc0a0a530c1b131",
-"zaman": "2027-01-02T07:22",
+"imza": "a87575f2929ced6f",
+"zaman": "2027-01-02T07:24",
 "sonuc": [
 [
 "kriz-iran-saldiri",
@@ -757,24 +757,6 @@
 "https://www.drweb.de/bmw-mercedes-rueckruf-china-772000-autos/",
 "VAR",
 "30. Juni 2027"
-],
-[
-"aachen-pontstrasse",
-"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29747",
-"VAR",
-"im Januar 2027 am Ende der oberen Pontstraße"
-],
-[
-"aachen-pontstrasse",
-"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29747",
-"VAR",
-"nach rechts über die Saarstraße auf den Alleenring geführt"
-],
-[
-"aachen-pontstrasse",
-"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29747",
-"VAR",
-"Wüllnerstraße wird auf ihrer gesamten Länge im Zweirichtungsverkehr"
 ],
 [
 "aachen-aseag-sternsinger",
@@ -2801,13 +2783,13 @@
 [
 "ai-opus-lisans-tartisma",
 "https://news.ycombinator.com/item?id=51139671",
-"VAR",
+"YOK",
 "893 points by matt3210"
 ],
 [
 "ai-opus-lisans-tartisma",
 "https://news.ycombinator.com/item?id=51139671",
-"VAR",
+"YOK",
 "650 comments"
 ],
 [
@@ -2819,8 +2801,20 @@
 [
 "ai-opus-lisans-tartisma",
 "https://news.ycombinator.com/item?id=51139671",
-"VAR",
+"YOK",
 "AGENTS.md / CLAUDE.md"
+],
+[
+"ai-opus-lisans-tartisma",
+"",
+"SAYI",
+"650"
+],
+[
+"ai-opus-lisans-tartisma",
+"",
+"SAYI",
+"893"
 ],
 [
 "kisa-iran-ucus-bm",
@@ -2845,6 +2839,24 @@
 "https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586",
 "VAR",
 "At least 10 people were killed and another 10 wounded"
+],
+[
+"aachen-pontstrasse",
+"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29747",
+"VAR",
+"Wüllnerstraße wird auf ihrer gesamten Länge im Zweirichtungsverkehr"
+],
+[
+"aachen-pontstrasse",
+"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29747",
+"VAR",
+"im Januar 2027 am Ende der oberen Pontstraße"
+],
+[
+"aachen-pontstrasse",
+"https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29747",
+"VAR",
+"nach rechts über die Saarstraße auf den Alleenring geführt"
 ]
 ]
 }
