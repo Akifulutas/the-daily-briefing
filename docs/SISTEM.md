@@ -568,7 +568,7 @@ Altı sayının beşi tam çıktı (16–28 dakikada, 103–118 madde). Her say�
 
 | Bulgu | Ölçüm | Düzeltme |
 | --- | --- | --- |
-| 1 Ocak sabahı 109 madde yazılmıştı ama sayfaya kısa sayı çıktı, arşive girmedi | A 07:21'de durdu; kalan hatalar yalnız tanınmayan rozet ve “A / B” kaynak adıydı | `onar()` bu kusurları kendiliğinden düzeltir; `_dolu()` bırakılmış ama dolu sayıyı tam çıkarır; `SURE` 20'den 15'e indi |
+| 1 Ocak sabahı 109 madde yazılmıştı ama sayfaya kısa sayı çıktı, arşive girmedi | A 07:21'de durdu. 109 maddenin 105'i doğrulanmıştı; kalanlar 11 biçim kusuru (tanınmayan rozet, “A / B” kaynak adı) ve kaynağı tutmayan dört maddeydi | `onar()` bu kusurları kendiliğinden düzeltir; `_dolu()` bırakılmış ama dolu sayıyı tam çıkarır; `SURE` 20'den 15'e indi |
 | Yedekteki tam sayı döngünün ikinci turunda “(ara)” diye yayımlanabilirdi | `saatinde` her turda `tam` değişkenini yeniden hesaplıyordu | Ayrı `hazir` değişkeni |
 | Yayın çıkmayınca iş yeşil kalıyordu | | `::error::` ve çıkış 1; kısa sayıda `::warning::` |
 | Aynı olay yeni gelişme yazılmadan üst üste veriliyor | Sayı başına 20–32 madde | `tekrarlar()`, `yeni` alanı, en çok `TEKRAR_EN_COK = 8`; `olaylar.txt` içinde `<< onceki sayida` işareti (`onceki_olay()`) |

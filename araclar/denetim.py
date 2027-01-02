@@ -31,7 +31,7 @@ ROZET_ES = {k: v for v, ks in dict(bilim="iklim cevre arastirma doga", kultur="s
             .items() for k in ks.split()}
 def onar(I):
     """Yayini durduran ama anlami degistirmeyen bicim kusurlari: taninmayan rozet en yakinina cevrilir (yoksa kalkar), "A / B" adinda ilk ad kalir.
-    1 Ocak 2027 sabahi hazir sayilabilecek bir sayi yalniz bunlar yuzunden kisa sayiya dustu. Donen: yapilanlarin listesi; I yerinde degisir."""
+    1 Ocak 2027 sabahi 11 boyle kusur vardi, ajan bunlari duzeltirken durdu ve sayi kisa sayiya dustu. Donen: yapilanlarin listesi; I yerinde degisir."""
     R = []
     for h in I.get("haberler", []) if isinstance(I, dict) else []:
         if not isinstance(h, dict): continue
