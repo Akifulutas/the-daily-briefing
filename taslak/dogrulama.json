@@ -1,24 +1,12 @@
 {
-"imza": "218d19287a3877a6",
-"zaman": "2027-01-02T07:13",
+"imza": "7d469cb222797040",
+"zaman": "2027-01-02T07:18",
 "sonuc": [
-[
-"kriz-iran-saldiri",
-"https://www.diken.com.tr/trump-mucteba-hamaney-yuzde-50-belki-yuzde-70-oldu/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
-],
 [
 "kriz-iran-saldiri",
 "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
 "VAR",
 "resuming major military operations in the 10-month-old conflict"
-],
-[
-"kriz-iran-saldiri",
-"https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-"YOK",
-"explosions in Tehran, Mashhad, Tabriz"
 ],
 [
 "kriz-iran-saldiri",
@@ -76,6 +64,18 @@
 ],
 [
 "kriz-iran-saldiri",
+"https://www.diken.com.tr/trump-mucteba-hamaney-yuzde-50-belki-yuzde-70-oldu/",
+"VAR",
+"Yüzde 50, belki yüzde 70'e yüzde 30"
+],
+[
+"kriz-iran-saldiri",
+"https://www.diken.com.tr/trump-mucteba-hamaney-yuzde-50-belki-yuzde-70-oldu/",
+"VAR",
+"Ahmed Vahidi'nin hedef alındığını"
+],
+[
+"kriz-iran-saldiri",
 "https://www.haberturk.com/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti-3939543",
 "VAR",
 "eşi Fatma Celili ve oğlu Seccad Celili ile birlikte"
@@ -85,6 +85,30 @@
 "https://www.haberturk.com/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti-3939543",
 "VAR",
 "İran devlet televizyonu"
+],
+[
+"kriz-iran-saldiri",
+"https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+"VAR",
+"attempted to assassinate Iran's supreme leader"
+],
+[
+"kriz-iran-saldiri",
+"https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+"VAR",
+"temporarily withdrawn from Iran due to the security situation"
+],
+[
+"kriz-iran-saldiri",
+"https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+"VAR",
+"embassy is operating remotely"
+],
+[
+"kriz-iran-saldiri",
+"https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+"VAR",
+"hold talks in Tehran on Sunday with regional countries"
 ],
 [
 "kriz-iran-misilleme",
@@ -165,10 +189,10 @@
 "just days before Democrats take control of both chambers"
 ],
 [
-"kriz-iran-kongre",
-"",
-"SAYI",
-"48"
+"kriz-gazze",
+"https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "kriz-gazze",
@@ -204,43 +228,55 @@
 "kriz-ukrayna",
 "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
 "VAR",
-"began at 11:01 p.m. Kyiv time on Dec. 30, 2026"
+"total of 9,775 violations"
 ],
 [
 "kriz-ukrayna",
 "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
 "VAR",
-"expired at 11:01 p.m. on Jan. 1, 2027"
+"8,086 drone strikes, 1,615 shelling incidents"
 ],
 [
 "kriz-ukrayna",
 "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
 "VAR",
-"recorded a total of 9,775 violations"
+"92 assault operations"
 ],
 [
 "kriz-ukrayna",
 "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
 "VAR",
-"8,086 drone strikes, 1,615 shelling incidents, and 92 assault operations"
+"deaths of 16 civilians"
 ],
 [
 "kriz-ukrayna",
 "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
 "VAR",
-"deaths of 16 civilians, according to the General Staff. Another 44 civilians were injured"
+"44 civilians were injured"
 ],
 [
 "kriz-ukrayna",
 "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
 "VAR",
-"begin late in the evening Kyiv time on Jan. 5 and end on Jan. 7"
+"Jan. 5 and end on Jan. 7"
 ],
 [
 "kriz-ukrayna",
-"",
-"SAYI",
-"2301"
+"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html",
+"VAR",
+"4 bin 7 kez ihlal ettiğini"
+],
+[
+"kriz-ukrayna",
+"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html",
+"VAR",
+"5 bin 726 kez ihlal ettiğini"
+],
+[
+"kriz-ukrayna",
+"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html",
+"VAR",
+"6 Ocak'ta Moskova saatiyle"
 ],
 [
 "kriz-kuba",
@@ -448,21 +484,33 @@
 ],
 [
 "hayat-de-dyou",
-"https://d-you.gov.de/",
-"VAR",
-"Ausweisen und nachweisen – ab Januar 2027 digital"
+"https://borncity.com/news/d-you-wallet-deutschlands-digitale-brieftasche-startet-am-2-januar-2027/",
+"ESKI",
+"2026-12-11"
 ],
 [
 "hayat-de-dyou",
-"https://d-you.gov.de/",
+"https://borncity.com/news/d-you-wallet-deutschlands-digitale-brieftasche-startet-am-2-januar-2027/",
 "VAR",
-"Selektive Offenlegung"
+"soll am 2. Januar 2027 starten"
 ],
 [
 "hayat-de-dyou",
-"https://d-you.gov.de/",
+"https://borncity.com/news/d-you-wallet-deutschlands-digitale-brieftasche-startet-am-2-januar-2027/",
 "VAR",
-"Lokale Speicherung"
+"40 Partner aus Wirtschaft, Wissenschaft und Verwaltung"
+],
+[
+"hayat-de-dyou",
+"https://borncity.com/news/d-you-wallet-deutschlands-digitale-brieftasche-startet-am-2-januar-2027/",
+"VAR",
+"Die Daten liegen verschlüsselt auf dem Smartphone"
+],
+[
+"hayat-de-dyou",
+"https://borncity.com/news/d-you-wallet-deutschlands-digitale-brieftasche-startet-am-2-januar-2027/",
+"VAR",
+"Fernsperrung per Löschschlüssel"
 ],
 [
 "hayat-de-asgari-ucret",
@@ -489,10 +537,58 @@
 "633 Euro statt bisher 603 Euro"
 ],
 [
+"hayat-de-asgari-ucret",
+"https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/minijobverdienstgrenze-steigt-zum-1-januar-2027-7253226",
+"VAR",
+"von bisher 603 Euro auf 633 Euro"
+],
+[
+"hayat-de-asgari-ucret",
+"https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/minijobverdienstgrenze-steigt-zum-1-januar-2027-7253226",
+"VAR",
+"ab 2027 geltenden Mindestlohns von 14,60 Euro"
+],
+[
+"hayat-de-asgari-ucret",
+"https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/minijobverdienstgrenze-steigt-zum-1-januar-2027-7253226",
+"VAR",
+"etwa zehn Wochenstunden beziehungsweise rund 43 Stunden"
+],
+[
 "hayat-tr-kopru-zam",
-"https://www.diken.com.tr/otoyol-ve-kopru-gecis-ucretlerine-zam-geldi/",
+"https://www.ekonomim.com/ekonomi/osmangazi-koprusune-yeni-yil-zammi-2027-otomobil-minibus-ve-motosiklet-ucretleri-s1-haberi-941014",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
+],
+[
+"hayat-tr-kopru-zam",
+"https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+"VAR",
+"1 Ocak 2027 itibarıyla yeniden düzenlendi"
+],
+[
+"hayat-tr-kopru-zam",
+"https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+"VAR",
+"geçiş ücreti 75 TL, motosikletler için ise 32 TL"
+],
+[
+"hayat-tr-kopru-zam",
+"https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+"VAR",
+"Yavuz Sultan Selim Köprüsü'nde 1'inci sınıf araç geçiş ücreti 125 TL"
+],
+[
+"hayat-tr-kopru-zam",
+"https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+"VAR",
+"Osmangazi Köprüsü'nde 1'inci sınıf araçlar için 1290 TL"
+],
+[
+"hayat-tr-kopru-zam",
+"https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+"VAR",
+"1915 Çanakkale Köprüsü'nde ise 1'inci sınıf araçlar için 1290 TL"
 ],
 [
 "hayat-tr-iban-atm",
@@ -520,9 +616,21 @@
 ],
 [
 "hayat-tr-iban-atm",
-"https://www.sozcu.com.tr/iban-la-para-gonderenleri-ilgilendiriyor-atm-lerde-yeni-ucret-tarifesi-basladi-p395580",
-"YOK",
-"BSMV dahil değil"
+"https://www.sondakika.com/haber/haber-para-transferinde-yeni-donem-eft-fast-ve-havale-20580609/",
+"VAR",
+"sırasıyla 33,69 TL, 67,38 TL ve 482,58 TL"
+],
+[
+"hayat-tr-iban-atm",
+"https://www.sondakika.com/haber/haber-para-transferinde-yeni-donem-eft-fast-ve-havale-20580609/",
+"VAR",
+"10 bin 100 TL ve altındaki transferler"
+],
+[
+"hayat-tr-iban-atm",
+"https://www.sondakika.com/haber/haber-para-transferinde-yeni-donem-eft-fast-ve-havale-20580609/",
+"VAR",
+"sırasıyla 16,85 TL, 33,69 TL ve 241,29 TL"
 ],
 [
 "hayat-tr-beyaz-et",
@@ -547,6 +655,30 @@
 "https://www.ntv.com.tr/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-1758323",
 "VAR",
 "155,5 milyon adet hayvan"
+],
+[
+"hayat-tr-beyaz-et",
+"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
+"YOK",
+"yüzde 7,6'sına karşılık geliyor"
+],
+[
+"hayat-tr-beyaz-et",
+"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
+"YOK",
+"yalnızca yüzde 1,1'ine karşılık geliyor"
+],
+[
+"hayat-tr-beyaz-et",
+"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
+"YOK",
+"yaklaşık yüzde 2,6'sını oluşturuyor"
+],
+[
+"hayat-tr-beyaz-et",
+"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
+"YOK",
+"yaklaşık 155,5 milyon adet hayvan bulunduğunu"
 ],
 [
 "almanya-nrw-yilbasi",
@@ -617,12 +749,6 @@
 [
 "almanya-bmw-mercedes-geri",
 "https://www.drweb.de/bmw-mercedes-rueckruf-china-772000-autos/",
-"YOK",
-"BMW entfallen 687.952 Fahrzeuge, auf Mercedes 84.331"
-],
-[
-"almanya-bmw-mercedes-geri",
-"https://www.drweb.de/bmw-mercedes-rueckruf-china-772000-autos/",
 "VAR",
 "24. Februar 2027"
 ],
@@ -676,9 +802,51 @@
 ],
 [
 "turkiye-ito-enflasyon",
-"https://www.diken.com.tr/ito-istanbulun-2026-enflasyonu-yuzde-3298/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.evrensel.net/haber/6016482/ito-acikladi-istanbul-da-aralik-enflasyonu-yuzde-3298",
+"VAR",
+"aralıkta aylık yüzde 1,73, yıllık yüzde 32,98 arttı"
+],
+[
+"turkiye-ito-enflasyon",
+"https://www.evrensel.net/haber/6016482/ito-acikladi-istanbul-da-aralik-enflasyonu-yuzde-3298",
+"VAR",
+"yüzde 3,94 ile gıda"
+],
+[
+"turkiye-ito-enflasyon",
+"https://www.evrensel.net/haber/6016482/ito-acikladi-istanbul-da-aralik-enflasyonu-yuzde-3298",
+"VAR",
+"yüzde 58 ile eğitimde"
+],
+[
+"turkiye-ito-enflasyon",
+"https://www.evrensel.net/haber/6016482/ito-acikladi-istanbul-da-aralik-enflasyonu-yuzde-3298",
+"VAR",
+"Kasım ayında aylık enflasyon yüzde 1,09, yıllık enflasyon yüzde 32,32"
+],
+[
+"turkiye-ito-enflasyon",
+"https://www.birgun.net/haber/yurttas-2027-ye-zam-yagmuruyla-girdi-755249",
+"VAR",
+"yıllık enflasyon yüzde 32,98 oldu"
+],
+[
+"turkiye-ito-enflasyon",
+"https://www.birgun.net/haber/yurttas-2027-ye-zam-yagmuruyla-girdi-755249",
+"VAR",
+"aylık bazda yüzde 1,73 arttı"
+],
+[
+"turkiye-ito-enflasyon",
+"https://www.birgun.net/haber/yurttas-2027-ye-zam-yagmuruyla-girdi-755249",
+"VAR",
+"yüzde 3,94 ile gıdada ölçüldü"
+],
+[
+"turkiye-ito-enflasyon",
+"https://www.birgun.net/haber/yurttas-2027-ye-zam-yagmuruyla-girdi-755249",
+"VAR",
+"yüzde 58 ile eğitimde kaydedildi"
 ],
 [
 "turkiye-tcmb-temerrut",
@@ -771,6 +939,18 @@
 "Yüksek puanlı adayların başvurularının"
 ],
 [
+"turkiye-mucur-inceleme",
+"https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html",
+"VAR",
+"Mucur Belediyesinin memur alımına ilişkin iddiaların"
+],
+[
+"turkiye-mucur-inceleme",
+"https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html",
+"VAR",
+"Yüksek puanlı adayların başvurularının hangi gerekçeyle reddedildiği"
+],
+[
 "turkiye-konya-talha",
 "https://www.sozcu.com.tr/3-kisi-hayatini-kaybetmisti-talha-sitesinin-cokmesinde-yapi-denetim-sorumlusu-tutuklandi-p395530",
 "VAR",
@@ -843,12 +1023,6 @@
 "ban on Russian pipeline gas imports by Nov. 1 at the latest"
 ],
 [
-"avrupa-rus-lng-yasak",
-"https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
-"YOK",
-"Hungary and Slovakia filed legal challenges"
-],
-[
 "avrupa-firtina-eric",
 "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
 "VAR",
@@ -886,12 +1060,6 @@
 ],
 [
 "avrupa-ingiltere-tutun",
-"https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
-],
-[
-"avrupa-ingiltere-tutun",
 "https://www.aa.com.tr/tr/dunya/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasagi-yururluge-girdi/4178170",
 "VAR",
 "1 Ocak 2009 ve sonrasında doğanlara"
@@ -913,6 +1081,24 @@
 "https://www.aa.com.tr/tr/dunya/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasagi-yururluge-girdi/4178170",
 "VAR",
 "2025'te yüzde 9,8'e geriledi"
+],
+[
+"avrupa-ingiltere-tutun",
+"https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/",
+"VAR",
+"1 Ocak 2009 ve sonrası doğanlara ömür boyu sigara"
+],
+[
+"avrupa-ingiltere-tutun",
+"https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/",
+"VAR",
+"2 bin 500 sterline"
+],
+[
+"avrupa-ingiltere-tutun",
+"https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/",
+"VAR",
+"2025 verilerine göre yetişkinlerin yaklaşık yüzde 9,8'i"
 ],
 [
 "avrupa-ingiltere-goc",
@@ -966,13 +1152,13 @@
 "avrupa-fransa-sosyal-medya",
 "https://thenextweb.com/news/france-under-15-social-media-ban-macron-1-april",
 "VAR",
-"Greece was in the same position, and its own ban for under-15s started on Friday"
+"its own ban for under-15s started on Friday"
 ],
 [
 "avrupa-litvanya-ab",
 "https://europeanrelations.com/quick-brief/lithuania-takes-over-eu-council-presidency-with-security-and-enlargement-at-the-forefront/",
 "VAR",
-"assumes the rotating presidency of the Council of the European Union today, 1 January 2027"
+"rotating presidency of the Council of the European Union"
 ],
 [
 "avrupa-litvanya-ab",
@@ -1067,26 +1253,56 @@
 [
 "dunya-evergrande-iflas",
 "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"VAR",
+"YOK",
 "declared Hengda Real Estate Group bankrupt on Dec 31"
 ],
 [
 "dunya-evergrande-iflas",
 "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"VAR",
+"YOK",
 "1.2 trillion yuan"
 ],
 [
 "dunya-evergrande-iflas",
 "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"VAR",
+"YOK",
 "380 million yuan in cash"
 ],
 [
 "dunya-evergrande-iflas",
 "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"VAR",
+"YOK",
 "defaulted on debt in 2021 with liabilities of about US$300 billion"
+],
+[
+"dunya-evergrande-iflas",
+"",
+"SAYI",
+"12"
+],
+[
+"dunya-evergrande-iflas",
+"",
+"SAYI",
+"2021"
+],
+[
+"dunya-evergrande-iflas",
+"",
+"SAYI",
+"300"
+],
+[
+"dunya-evergrande-iflas",
+"",
+"SAYI",
+"31"
+],
+[
+"dunya-evergrande-iflas",
+"",
+"SAYI",
+"380"
 ],
 [
 "dunya-hindistan-uydu",
@@ -1150,24 +1366,6 @@
 ],
 [
 "dunya-unifil-cekilme",
-"https://www.evrensel.net/haber/6016518/unifil-lubnan-dan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz",
-"VAR",
-"sürecin 2027 sonuna kadar tamamlanacağını duyurdu"
-],
-[
-"dunya-unifil-cekilme",
-"https://www.evrensel.net/haber/6016518/unifil-lubnan-dan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz",
-"VAR",
-"BMGK, 18 Aralık'ta Fransa'nın hazırladığı"
-],
-[
-"dunya-unifil-cekilme",
-"https://www.evrensel.net/haber/6016518/unifil-lubnan-dan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz",
-"VAR",
-"19 Mart 1978'de UNIFIL'i kurdu"
-],
-[
-"dunya-unifil-cekilme",
 "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html",
 "VAR",
 "sürecin 2027 sonuna kadar tamamlanacağını duyurdu"
@@ -1183,6 +1381,24 @@
 "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html",
 "VAR",
 "19 Mart 1978'de UNIFIL'i kurdu"
+],
+[
+"dunya-unifil-cekilme",
+"https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
+"YOK",
+"safe and orderly drawdown and withdrawal"
+],
+[
+"dunya-unifil-cekilme",
+"https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
+"YOK",
+"to be completed by the end of 2027"
+],
+[
+"dunya-unifil-cekilme",
+"https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
+"YOK",
+"deployed since 1978"
 ],
 [
 "ai-grok-5",
@@ -1213,12 +1429,6 @@
 "https://artificialanalysis.ai/articles/grok-5",
 "VAR",
 "$2 input, $0.20 cached, $6 output / 1M tokens"
-],
-[
-"ai-grok-5",
-"https://artificialanalysis.ai/articles/grok-5",
-"YOK",
-"hallucination rate on AA-Omniscience at 6%"
 ],
 [
 "ai-grok-5",
@@ -1255,6 +1465,12 @@
 "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
 "VAR",
 "100 trillion tokens"
+],
+[
+"ai-grok-5",
+"https://artificialanalysis.ai/articles/grok-5",
+"VAR",
+"AA-Omniscience at 6%"
 ],
 [
 "ai-river-1",
@@ -1515,42 +1731,6 @@
 "fun.xcgnj.com"
 ],
 [
-"tek-last-shelf",
-"https://thelastshelf.org/",
-"VAR",
-"157 million books and papers"
-],
-[
-"tek-last-shelf",
-"https://thelastshelf.org/",
-"YOK",
-"26%of torrents are shared by just one person"
-],
-[
-"tek-last-shelf",
-"https://thelastshelf.org/",
-"YOK",
-"2,387,902books are kept by the 113 people"
-],
-[
-"tek-last-shelf",
-"",
-"SAYI",
-"113"
-],
-[
-"tek-last-shelf",
-"",
-"SAYI",
-"2387902"
-],
-[
-"tek-last-shelf",
-"",
-"SAYI",
-"26"
-],
-[
 "radar-polymarket-iran",
 "https://www.petervijeh.com/projects/iran-strike",
 "VAR",
@@ -1636,39 +1816,27 @@
 ],
 [
 "takvim-dart",
-"https://darts501.com/",
-"ILGISIZ",
-"One moment, please..."
-],
-[
-"takvim-dart",
-"https://darts501.com/",
-"YOK",
-"2nd January 2027 Semi-Finals"
-],
-[
-"takvim-dart",
-"https://darts501.com/",
-"YOK",
-"3rd January 2027 Final"
-],
-[
-"takvim-dart",
-"https://darts501.com/",
-"YOK",
-"£5,000,000"
-],
-[
-"takvim-dart",
-"https://darts501.com/",
-"YOK",
-"£1,000,000"
-],
-[
-"takvim-dart",
-"https://darts501.com/",
-"YOK",
+"https://www.sportinglife.com/darts/news/world-darts-results-luke-littler-will-face-luke-humphries-in-the-pdc-world-championship-semi-finals/236385",
+"VAR",
 "Alexandra Palace"
+],
+[
+"takvim-dart",
+"https://www.sportinglife.com/darts/news/world-darts-results-luke-littler-will-face-luke-humphries-in-the-pdc-world-championship-semi-finals/236385",
+"VAR",
+"£1million first prize"
+],
+[
+"takvim-dart",
+"https://www.sportinglife.com/darts/news/world-darts-results-luke-littler-will-face-luke-humphries-in-the-pdc-world-championship-semi-finals/236385",
+"VAR",
+"Saturday January 2"
+],
+[
+"takvim-dart",
+"https://www.sportinglife.com/darts/news/world-darts-results-luke-littler-will-face-luke-humphries-in-the-pdc-world-championship-semi-finals/236385",
+"VAR",
+"Sunday January 3"
 ],
 [
 "takvim-quadrantid",
@@ -1702,27 +1870,21 @@
 ],
 [
 "takvim-ces",
-"https://www.ces.tech/",
+"https://www.yankodesign.com/2027/01/01/heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas/",
 "VAR",
-"January 6-9"
+"January 6 through 9"
 ],
 [
 "takvim-ces",
-"https://www.ces.tech/",
+"https://www.yankodesign.com/2027/01/01/heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas/",
 "VAR",
-"Las Vegas, NV"
+"13 official venues"
 ],
 [
 "takvim-ces",
-"https://www.ces.tech/",
+"https://www.yankodesign.com/2027/01/01/heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas/",
 "VAR",
 "Cristiano Amon"
-],
-[
-"takvim-ces",
-"https://www.ces.tech/",
-"VAR",
-"13 venues"
 ],
 [
 "gh-nv-uefi-unlocker",
@@ -1789,12 +1951,6 @@
 "https://www.justwatch.com/de/Film/you-can-see-everything",
 "VAR",
 "You Can See Everything"
-],
-[
-"film-you-can-see-everything",
-"",
-"SAYI",
-"34"
 ],
 [
 "film-dune-part-two",
@@ -1893,36 +2049,6 @@
 "Diyarbakır to the Georgian capital of Tbilisi"
 ],
 [
-"hafta-kasmir-cig",
-"https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
-"YOK",
-"At least 65 people were killed after an avalanche"
-],
-[
-"hafta-kasmir-cig",
-"https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
-"YOK",
-"GG Sheikh village in the mountainous Gurez Valley"
-],
-[
-"hafta-kasmir-cig",
-"https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
-"YOK",
-"at least 20 people survived"
-],
-[
-"hafta-kasmir-cig",
-"https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
-"YOK",
-"heaviest in a decade"
-],
-[
-"hafta-kasmir-cig",
-"https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
-"YOK",
-"More than 20 people have died in separate snow-related incidents"
-],
-[
 "hafta-megaspeed-nvidia",
 "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
 "VAR",
@@ -1990,12 +2116,6 @@
 ],
 [
 "ay-resmi-gazete-atama",
-"https://www.diken.com.tr/resmi-gazetede-cok-sayida-atama-ve-gorevden-alma/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
-],
-[
-"ay-resmi-gazete-atama",
 "https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
 "VAR",
 "152 isim yeni görevlere atandı"
@@ -2019,25 +2139,37 @@
 "Orhan Tatar görevden alındı"
 ],
 [
-"kisa-virginia-siber",
+"ay-resmi-gazete-atama",
+"https://www.diken.com.tr/resmi-gazetede-cok-sayida-atama-ve-gorevden-alma/",
+"VAR",
+"96 aday da kuraya katıldıkları ilçelerde kaymakam oldu"
+],
+[
+"ay-resmi-gazete-atama",
+"https://www.diken.com.tr/resmi-gazetede-cok-sayida-atama-ve-gorevden-alma/",
+"VAR",
+"AFAD"
+],
+[
+"hafta-virginia-siber",
 "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
 "VAR",
 "Abigail Spanberger declared a state of emergency"
 ],
 [
-"kisa-virginia-siber",
+"hafta-virginia-siber",
 "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
 "VAR",
 "up to $12 million in emergency funding"
 ],
 [
-"kisa-virginia-siber",
+"hafta-virginia-siber",
 "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
 "VAR",
 "45-day emergency declaration"
 ],
 [
-"kisa-virginia-siber",
+"hafta-virginia-siber",
 "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
 "VAR",
 "3,000% increase in incident response calls"
@@ -2071,6 +2203,522 @@
 "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-saat-vererek-uyardi-izmir-in-23-ilcesi-icin-kuvvetli-yagis-alarmi-2569844",
 "VAR",
 "metrekareye 21-50 kilogram"
+],
+[
+"degisen-kasmir-cig",
+"https://ddnews.gov.in/en/at-least-28-people-dead-60-missing-after-gurez-avalanche-pm-modi-announces-ex-gratia/",
+"VAR",
+"Over 65 villagers are anticipated to have lost their lives"
+],
+[
+"degisen-kasmir-cig",
+"https://ddnews.gov.in/en/at-least-28-people-dead-60-missing-after-gurez-avalanche-pm-modi-announces-ex-gratia/",
+"VAR",
+"28 people have lost their lives, and 60 remain missing"
+],
+[
+"degisen-kasmir-cig",
+"https://ddnews.gov.in/en/at-least-28-people-dead-60-missing-after-gurez-avalanche-pm-modi-announces-ex-gratia/",
+"VAR",
+"ex-gratia payment of ₹2 lakh"
+],
+[
+"ay-meta-gozluk",
+"https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+"VAR",
+"immediate ban on the sale of Meta glasses in the Netherlands"
+],
+[
+"ay-meta-gozluk",
+"https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+"VAR",
+"training AI models"
+],
+[
+"ay-meta-gozluk",
+"https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+"VAR",
+"100,000 euros ($107,000) per day, starting Jan. 18"
+],
+[
+"ay-meta-gozluk",
+"https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+"VAR",
+"maximum of 10 million euros"
+],
+[
+"ay-meta-gozluk",
+"https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+"VAR",
+"vowed to appeal"
+],
+[
+"ay-meta-gozluk",
+"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+"VAR",
+"Meta glasses are banned in the Netherlands effective immediately"
+],
+[
+"ay-meta-gozluk",
+"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+"VAR",
+"General Data Protection Regulation"
+],
+[
+"hafta-cin-cip-yasa",
+"https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+"YOK",
+"become law without his signature"
+],
+[
+"hafta-cin-cip-yasa",
+"https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+"YOK",
+"track chips to prevent smuggling"
+],
+[
+"hafta-cin-cip-yasa",
+"https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+"YOK",
+"resolute countermeasures"
+],
+[
+"kisa-crans-montana",
+"https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
+"VAR",
+"41 people were killed and 115 injured"
+],
+[
+"kisa-crans-montana",
+"https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
+"VAR",
+"not been conducted since 2019"
+],
+[
+"kisa-crans-montana",
+"https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
+"VAR",
+"Seventeen people are under investigation"
+],
+[
+"kisa-crans-montana",
+"",
+"SAYI",
+"17"
+],
+[
+"kisa-rostock-feribot",
+"https://en.apa.az/europe/ferry-carrying-290-people-runs-aground-off-danish-coast-545628",
+"VAR",
+"250 passengers and around 40 crew members"
+],
+[
+"kisa-rostock-feribot",
+"https://en.apa.az/europe/ferry-carrying-290-people-runs-aground-off-danish-coast-545628",
+"VAR",
+"approximately 300 meters from the shore"
+],
+[
+"kisa-rostock-feribot",
+"https://en.apa.az/europe/ferry-carrying-290-people-runs-aground-off-danish-coast-545628",
+"VAR",
+"Gedser-Rostock route were suspended"
+],
+[
+"kisa-israil-ozel-rejim",
+"https://en.apa.az/asia/special-regime-imposed-across-israel-545735",
+"VAR",
+"special regime has been imposed across Israel"
+],
+[
+"kisa-israil-ozel-rejim",
+"https://en.apa.az/asia/special-regime-imposed-across-israel-545735",
+"VAR",
+"remain in force until at least 20:00 on January 3"
+],
+[
+"kisa-israil-ozel-rejim",
+"https://en.apa.az/asia/special-regime-imposed-across-israel-545735",
+"VAR",
+"only essential activities are permitted"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"YOK",
+"39-year-old man in Saterland"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"YOK",
+"31-year-old man died in Karstaedt"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"YOK",
+"nine people were rescued"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"YOK",
+"More than 1.5 million have signed a petition"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"",
+"SAYI",
+"15"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"",
+"SAYI",
+"31"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"",
+"SAYI",
+"39"
+],
+[
+"ay-wmo-elnino",
+"https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+"VAR",
+"strongest event since start of modern records in 1950"
+],
+[
+"ay-wmo-elnino",
+"https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+"VAR",
+"Near-100% likelihood of El Niño conditions through March 2027"
+],
+[
+"ay-wmo-elnino",
+"https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+"VAR",
+"3.6 °C above normal"
+],
+[
+"ay-wmo-elnino",
+"https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+"VAR",
+"49 million more people into acute food insecurity"
+],
+[
+"ay-who-mers-cin",
+"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+"VAR",
+"three laboratory-confirmed cases of Middle East respiratory syndrome"
+],
+[
+"ay-who-mers-cin",
+"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+"VAR",
+"including one death, in Urumqi"
+],
+[
+"ay-who-mers-cin",
+"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+"VAR",
+"367 contacts has been identified"
+],
+[
+"ay-who-mers-cin",
+"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+"VAR",
+"No secondary cases were reportedly identified"
+],
+[
+"ay-google-dec-ai",
+"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"VAR",
+"using over 40% fewer output tokens"
+],
+[
+"ay-google-dec-ai",
+"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"YOK",
+"Gemini Titanium, our frontier cybersecurity model"
+],
+[
+"ay-google-dec-ai",
+"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"VAR",
+"Nano Banana 3"
+],
+[
+"ay-google-dec-ai",
+"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"VAR",
+"MedGemma 2"
+],
+[
+"kariyer-deutschlandstipendium",
+"https://www.globaladmissions.com/scholarship/deutschlandstipendium",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"tek-ces-onizleme",
+"https://www.kbytechnologies.com/news-consumer/ces-2027-starts-6-january-keynote-and-press-event-times-in-uk-time",
+"VAR",
+"Samsung, AMD, Intel and LG all hold events"
+],
+[
+"tek-ces-onizleme",
+"https://www.kbytechnologies.com/news-consumer/ces-2027-starts-6-january-keynote-and-press-event-times-in-uk-time",
+"VAR",
+"Sony, Panasonic, Stellantis and Dreame"
+],
+[
+"tek-ces-onizleme",
+"https://www.kbytechnologies.com/news-consumer/ces-2027-starts-6-january-keynote-and-press-event-times-in-uk-time",
+"VAR",
+"Monday 4 January"
+],
+[
+"tek-ces-onizleme",
+"https://www.kbytechnologies.com/news-consumer/ces-2027-starts-6-january-keynote-and-press-event-times-in-uk-time",
+"VAR",
+"Tuesday 5 January"
+],
+[
+"kisa-tavuk-durdurma",
+"https://www.evrensel.net/haber/6016485/kanatli-hayvan-eti-ureticileri-uretimi-durdurdu-maliyetlere-ve-belirsiz-kazanca-tepki-gosterdi",
+"VAR",
+"yüzde 70'inden fazlasının karara katıldığı açıklandı"
+],
+[
+"kisa-tavuk-durdurma",
+"https://www.evrensel.net/haber/6016485/kanatli-hayvan-eti-ureticileri-uretimi-durdurdu-maliyetlere-ve-belirsiz-kazanca-tepki-gosterdi",
+"VAR",
+"Abdullah Koç"
+],
+[
+"almanya-glomas-siber",
+"https://rohtext.de/news/mutmasslicher-cyberangriff-glomas",
+"VAR",
+"möglichen Cyberangriff auf den Softwareanbieter GLOMAS"
+],
+[
+"almanya-glomas-siber",
+"https://rohtext.de/news/mutmasslicher-cyberangriff-glomas",
+"VAR",
+"Parlamentsdokumentation, den Bibliotheksdienst und das Lobbyregister ab"
+],
+[
+"almanya-glomas-siber",
+"https://rohtext.de/news/mutmasslicher-cyberangriff-glomas",
+"VAR",
+"Ersatzweg per E-Mail eingerichtet"
+],
+[
+"almanya-glomas-siber",
+"https://rohtext.de/news/mutmasslicher-cyberangriff-glomas",
+"VAR",
+"mehr als zehn deutschen Landesparlamenten eingesetzt"
+],
+[
+"almanya-glomas-siber",
+"https://rohtext.de/news/mutmasslicher-cyberangriff-glomas",
+"VAR",
+"PARDOK des Berliner Abgeordnetenhauses"
+],
+[
+"almanya-glomas-siber",
+"https://rohtext.de/news/mutmasslicher-cyberangriff-glomas",
+"YOK",
+"Landtags Baden-Württemberg nicht bestätigt"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.bbh-blog.de/allgemein/showdown-stromsteuersenkung-was-lieferanten-und-unternehmen-jetzt-tun-muessen/",
+"ESKI",
+"2026-12-09"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.lhm-energiesteuer.de/blog/energie-und-stromsteuer-aenderungen-2027",
+"VAR",
+"1 Euro je Megawattstunde, also 0,1 ct/kWh"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.lhm-energiesteuer.de/blog/energie-und-stromsteuer-aenderungen-2027",
+"VAR",
+"Netto sinkt die Steuer um 1,95 ct/kWh"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.lhm-energiesteuer.de/blog/energie-und-stromsteuer-aenderungen-2027",
+"VAR",
+"2.500 kWh (Haushalt)"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.lhm-energiesteuer.de/blog/energie-und-stromsteuer-aenderungen-2027",
+"VAR",
+"48,75 €"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.bbh-blog.de/allgemein/showdown-stromsteuersenkung-was-lieferanten-und-unternehmen-jetzt-tun-muessen/",
+"VAR",
+"20,50 Euro/MWh auf den europäischen Mindeststeuersatz von 1,00 Euro/MWh"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.bbh-blog.de/allgemein/showdown-stromsteuersenkung-was-lieferanten-und-unternehmen-jetzt-tun-muessen/",
+"VAR",
+"bis zu rund 2,3 ct/kWh"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.rabot.energy/magazin/energie-neuerungen/",
+"VAR",
+"21. Dezember wurde das Gesetz im Bundesgesetzblatt verkündet"
+],
+[
+"almanya-elektrik-vergisi",
+"https://www.rabot.energy/magazin/energie-neuerungen/",
+"VAR",
+"von 2,946 auf 3,621 ct/kWh netto"
+],
+[
+"kisa-kaliforniya-idam",
+"https://www.watson.ch/international/usa/347544961-plan-fuer-todesstrafen-scheitert-vor-gericht-in-kalifornien",
+"VAR",
+"382 Todesurteile in lebenslange Haft ohne Bewährung"
+],
+[
+"kisa-kaliforniya-idam",
+"https://www.watson.ch/international/usa/347544961-plan-fuer-todesstrafen-scheitert-vor-gericht-in-kalifornien",
+"VAR",
+"Drei der fünf beteiligten Richter stimmten"
+],
+[
+"kisa-kaliforniya-idam",
+"https://www.watson.ch/international/usa/347544961-plan-fuer-todesstrafen-scheitert-vor-gericht-in-kalifornien",
+"VAR",
+"167 Häftlingen mit nur einer Verurteilung"
+],
+[
+"kisa-louie-perez",
+"https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+"VAR",
+"Louie Pérez"
+],
+[
+"kisa-louie-perez",
+"https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+"VAR",
+"died at age 73"
+],
+[
+"kisa-louie-perez",
+"https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+"VAR",
+"cause of death was a stroke"
+],
+[
+"kisa-louie-perez",
+"https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+"VAR",
+"won four Grammys"
+],
+[
+"kisa-fransa-yilbasi-arac",
+"https://en.apa.az/europe/821-cars-set-on-fire-in-france-on-new-years-eve-545630",
+"VAR",
+"821 cars were set on fire in France"
+],
+[
+"kisa-fransa-yilbasi-arac",
+"https://en.apa.az/europe/821-cars-set-on-fire-in-france-on-new-years-eve-545630",
+"VAR",
+"decreased by 30%"
+],
+[
+"kisa-fransa-yilbasi-arac",
+"https://en.apa.az/europe/821-cars-set-on-fire-in-france-on-new-years-eve-545630",
+"VAR",
+"1,173 cars were burned"
+],
+[
+"kisa-fransa-yilbasi-arac",
+"https://en.apa.az/europe/821-cars-set-on-fire-in-france-on-new-years-eve-545630",
+"VAR",
+"detained 552 people"
+],
+[
+"kisa-fransa-yilbasi-arac",
+"https://en.apa.az/europe/821-cars-set-on-fire-in-france-on-new-years-eve-545630",
+"VAR",
+"93,000 police officers"
+],
+[
+"kisa-ab-endonezya",
+"https://jakartaglobe.id/news/indonesiaeu-trade-deal-kicks-in-on-new-years-day",
+"VAR",
+"scraps over 90% of tariffs"
+],
+[
+"kisa-ab-endonezya",
+"https://jakartaglobe.id/news/indonesiaeu-trade-deal-kicks-in-on-new-years-day",
+"VAR",
+"applying provisionally"
+],
+[
+"kisa-ab-endonezya",
+"https://jakartaglobe.id/news/indonesiaeu-trade-deal-kicks-in-on-new-years-day",
+"VAR",
+"increase of 6 billion euros"
+],
+[
+"kisa-hindistan-pakistan-nukleer",
+"https://www.mea.gov.in/press-releases?dtl/42126/India_and_Pakistan_exchange_list_of_Nuclear_Installations",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"kisa-papa-leo",
+"https://www.nacionale.com/en/articles/what-did-pope-leo-say-new-years-day-2027-worship-of-power-world-day-of-peace",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"kisa-roketsan-ihracat",
+"https://www.cnbce.com/savunma-sanayii/roketsan-2026da-ihracatta-1-milyar-dolari-asti-tayfun-blok-3-envantere-girdi-h45289",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"kisa-suriye-hava",
+"https://www.trthaber.com/haber/dunya/suriyenin-guney-hava-koridorlari-24-saatligine-ucuslara-kapatildi-968829.html",
+"VAR",
+"güney hava koridorlarının 24 saat"
+],
+[
+"kisa-suriye-hava",
+"https://www.trthaber.com/haber/dunya/suriyenin-guney-hava-koridorlari-24-saatligine-ucuslara-kapatildi-968829.html",
+"VAR",
+"saat 02.30'dan pazar saat 02.30'a kadar"
+],
+[
+"kisa-suriye-hava",
+"https://www.trthaber.com/haber/dunya/suriyenin-guney-hava-koridorlari-24-saatligine-ucuslara-kapatildi-968829.html",
+"VAR",
+"Şam Uluslararası Havalimanı'ndaki operasyonel faaliyetlerin askıya alınacağı"
+],
+[
+"kisa-suriye-hava",
+"https://www.trthaber.com/haber/dunya/suriyenin-guney-hava-koridorlari-24-saatligine-ucuslara-kapatildi-968829.html",
+"VAR",
+"Halep Uluslararası Havalimanı ve Deyrizor Uluslararası Havalimanı'ndaki"
 ]
 ]
 }
