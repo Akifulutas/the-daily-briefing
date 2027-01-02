@@ -3774,6 +3774,27 @@
         "Wer Coding-Agenten einsetzt, sollte Änderungen an AGENTS.md oder CLAUDE.md nach Sitzungen kurz prüfen.",
         "Teams running coding agents should inspect diffs to AGENTS.md and CLAUDE.md before merging sessions."
       ]
+    },
+    {
+      "id": "kisa-iran-ucus-bm",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "İran geriliminin son saatlerinde Emirates Dubai kalkışlı uçuşların check-in işlemlerini durdurdu, Ürdün ordusu yedi İran balistik füzesini düşürdüğünü açıkladı, Tahran acil BM Güvenlik Konseyi toplantısı istedi ve Irak'ta Haşdi Şabi'ye yönelik saldırılarda en az 10 kişinin öldüğü bildirildi."
+      ],
+      "de": [
+        "In den jüngsten Entwicklungen um den Iran setzte Emirates den Check-in für Abflüge ab Dubai aus, Jordanien meldete den Abschuss von sieben ballistischen Raketen, Teheran beantragte eine Dringlichkeitssitzung des UN-Sicherheitsrats und im Irak starben laut Volksmobilisierungseinheiten mindestens 10 Menschen."
+      ],
+      "en": [
+        "In the latest Iran developments, Emirates suspended check-in for Dubai departures, Jordan said it shot down seven Iranian ballistic missiles, Tehran requested an emergency UN Security Council meeting, and Iraq's Popular Mobilisation Forces reported at least 10 killed in strikes."
+      ],
+      "kaynak": [
+        [
+          "The Daily Star (Reuters/AFP)",
+          "https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586"
+        ]
+      ]
     }
   ],
   "lab": [
