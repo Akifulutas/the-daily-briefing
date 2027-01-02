@@ -1,6 +1,6 @@
 {
-"imza": "7d469cb222797040",
-"zaman": "2027-01-02T07:18",
+"imza": "2424fc4f51b9e7de",
+"zaman": "2027-01-02T07:20",
 "sonuc": [
 [
 "kriz-iran-saldiri",
@@ -658,27 +658,27 @@
 ],
 [
 "hayat-tr-beyaz-et",
-"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
-"YOK",
-"yüzde 7,6'sına karşılık geliyor"
+"https://www.cnnturk.com/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-3519861",
+"VAR",
+"yüzde 7,6'sına denk geliyor"
 ],
 [
 "hayat-tr-beyaz-et",
-"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
-"YOK",
-"yalnızca yüzde 1,1'ine karşılık geliyor"
+"https://www.cnnturk.com/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-3519861",
+"VAR",
+"yalnızca yüzde 1,1'ini oluşturuyor"
 ],
 [
 "hayat-tr-beyaz-et",
-"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
-"YOK",
-"yaklaşık yüzde 2,6'sını oluşturuyor"
+"https://www.cnnturk.com/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-3519861",
+"VAR",
+"yaklaşık yüzde 2,6'sına karşılık geliyor"
 ],
 [
 "hayat-tr-beyaz-et",
-"https://www.memurlar.net/haber/1189178/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi.html",
-"YOK",
-"yaklaşık 155,5 milyon adet hayvan bulunduğunu"
+"https://www.cnnturk.com/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-3519861",
+"VAR",
+"yaklaşık 155,5 milyon hayvan bulunduğu"
 ],
 [
 "almanya-nrw-yilbasi",
@@ -1132,6 +1132,12 @@
 ],
 [
 "avrupa-fransa-sosyal-medya",
+"https://cosororadio.co.uk/france-plans-fresh-push-to-ban-social-media-access-for-children-under-15/",
+"ESKI",
+"2026-12-17"
+],
+[
+"avrupa-fransa-sosyal-medya",
 "https://thenextweb.com/news/france-under-15-social-media-ban-macron-1-april",
 "VAR",
 "keep children under 15 off social media from 1 April"
@@ -1155,6 +1161,24 @@
 "its own ban for under-15s started on Friday"
 ],
 [
+"avrupa-fransa-sosyal-medya",
+"https://cosororadio.co.uk/france-plans-fresh-push-to-ban-social-media-access-for-children-under-15/",
+"VAR",
+"take effect as early as April 1, 2027"
+],
+[
+"avrupa-fransa-sosyal-medya",
+"https://cosororadio.co.uk/france-plans-fresh-push-to-ban-social-media-access-for-children-under-15/",
+"VAR",
+"children aged 13 and 14"
+],
+[
+"avrupa-fransa-sosyal-medya",
+"https://cosororadio.co.uk/france-plans-fresh-push-to-ban-social-media-access-for-children-under-15/",
+"VAR",
+"National Assembly in January"
+],
+[
 "avrupa-litvanya-ab",
 "https://europeanrelations.com/quick-brief/lithuania-takes-over-eu-council-presidency-with-security-and-enlargement-at-the-forefront/",
 "VAR",
@@ -1171,6 +1195,12 @@
 "https://europeanrelations.com/quick-brief/lithuania-takes-over-eu-council-presidency-with-security-and-enlargement-at-the-forefront/",
 "VAR",
 "2028-2034 budget"
+],
+[
+"avrupa-litvanya-ab",
+"https://www.pravda.com.ua/eng/news/2027/01/01/8070369/",
+"VAR",
+"On 1 January 2027, Lithuania began its six-month presidency"
 ],
 [
 "dunya-cin-oto-yasak",
@@ -1252,57 +1282,33 @@
 ],
 [
 "dunya-evergrande-iflas",
-"https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"YOK",
-"declared Hengda Real Estate Group bankrupt on Dec 31"
+"https://internationalfinance.com/real-estate/china-property-crisis-evergrande-unit-goes-bankrupt-country-garden-halts-debt-payments/",
+"VAR",
+"On December 31"
 ],
 [
 "dunya-evergrande-iflas",
-"https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"YOK",
-"1.2 trillion yuan"
+"https://internationalfinance.com/real-estate/china-property-crisis-evergrande-unit-goes-bankrupt-country-garden-halts-debt-payments/",
+"VAR",
+"declared the company bankrupt"
 ],
 [
 "dunya-evergrande-iflas",
-"https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"YOK",
-"380 million yuan in cash"
+"https://internationalfinance.com/real-estate/china-property-crisis-evergrande-unit-goes-bankrupt-country-garden-halts-debt-payments/",
+"VAR",
+"approximately 1.2 trillion yuan"
 ],
 [
 "dunya-evergrande-iflas",
-"https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-"YOK",
-"defaulted on debt in 2021 with liabilities of about US$300 billion"
+"https://internationalfinance.com/real-estate/china-property-crisis-evergrande-unit-goes-bankrupt-country-garden-halts-debt-payments/",
+"VAR",
+"just 380 million yuan"
 ],
 [
 "dunya-evergrande-iflas",
-"",
-"SAYI",
-"12"
-],
-[
-"dunya-evergrande-iflas",
-"",
-"SAYI",
-"2021"
-],
-[
-"dunya-evergrande-iflas",
-"",
-"SAYI",
-"300"
-],
-[
-"dunya-evergrande-iflas",
-"",
-"SAYI",
-"31"
-],
-[
-"dunya-evergrande-iflas",
-"",
-"SAYI",
-"380"
+"https://internationalfinance.com/real-estate/china-property-crisis-evergrande-unit-goes-bankrupt-country-garden-halts-debt-payments/",
+"VAR",
+"defaulted in 2021 on USD 300 billion of liabilities"
 ],
 [
 "dunya-hindistan-uydu",
@@ -1366,6 +1372,12 @@
 ],
 [
 "dunya-unifil-cekilme",
+"https://www.timesofisrael.com/un-peacekeeper-force-begins-orderly-year-long-withdrawal-from-lebanon/",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"dunya-unifil-cekilme",
 "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html",
 "VAR",
 "sürecin 2027 sonuna kadar tamamlanacağını duyurdu"
@@ -1381,24 +1393,6 @@
 "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html",
 "VAR",
 "19 Mart 1978'de UNIFIL'i kurdu"
-],
-[
-"dunya-unifil-cekilme",
-"https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
-"YOK",
-"safe and orderly drawdown and withdrawal"
-],
-[
-"dunya-unifil-cekilme",
-"https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
-"YOK",
-"to be completed by the end of 2027"
-],
-[
-"dunya-unifil-cekilme",
-"https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
-"YOK",
-"deployed since 1978"
 ],
 [
 "ai-grok-5",
@@ -2266,21 +2260,27 @@
 ],
 [
 "hafta-cin-cip-yasa",
-"https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
-"YOK",
+"https://uecn.org/us-allows-china-ai-chip-export-restrictions-to-become-law-without-presidential-signature/",
+"VAR",
 "become law without his signature"
 ],
 [
 "hafta-cin-cip-yasa",
-"https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
-"YOK",
-"track chips to prevent smuggling"
+"https://uecn.org/us-allows-china-ai-chip-export-restrictions-to-become-law-without-presidential-signature/",
+"VAR",
+"location-tracking safeguards to prevent chip diversion and smuggling"
 ],
 [
 "hafta-cin-cip-yasa",
-"https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
-"YOK",
-"resolute countermeasures"
+"https://uecn.org/us-allows-china-ai-chip-export-restrictions-to-become-law-without-presidential-signature/",
+"VAR",
+"take resolute countermeasures against the export restrictions"
+],
+[
+"hafta-cin-cip-yasa",
+"https://uecn.org/us-allows-china-ai-chip-export-restrictions-to-become-law-without-presidential-signature/",
+"VAR",
+"passed both chambers of the US Congress"
 ],
 [
 "kisa-crans-montana",
@@ -2299,12 +2299,6 @@
 "https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
 "VAR",
 "Seventeen people are under investigation"
-],
-[
-"kisa-crans-montana",
-"",
-"SAYI",
-"17"
 ],
 [
 "kisa-rostock-feribot",
@@ -2344,45 +2338,51 @@
 ],
 [
 "almanya-yilbasi-yasak-tartisma",
-"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
-"YOK",
-"39-year-old man in Saterland"
+"https://www.turkiyetoday.com/lifestyle/fireworks-accidents-kill-at-least-two-in-germany-during-new-years-celebrations-3235674",
+"VAR",
+"39-year-old man died from severe head injuries in Saterland"
 ],
 [
 "almanya-yilbasi-yasak-tartisma",
-"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
-"YOK",
-"31-year-old man died in Karstaedt"
+"https://www.turkiyetoday.com/lifestyle/fireworks-accidents-kill-at-least-two-in-germany-during-new-years-celebrations-3235674",
+"VAR",
+"aged 31, was killed in Karstaedt"
 ],
 [
 "almanya-yilbasi-yasak-tartisma",
-"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
-"YOK",
+"https://www.turkiyetoday.com/lifestyle/fireworks-accidents-kill-at-least-two-in-germany-during-new-years-celebrations-3235674",
+"VAR",
+"nine people were rescued from the building"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.turkiyetoday.com/lifestyle/fireworks-accidents-kill-at-least-two-in-germany-during-new-years-celebrations-3235674",
+"VAR",
+"More than 1.5 million people have signed a petition"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.newindianexpress.com/world/2027/Jan/01/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"VAR",
+"A 39-year-old man in Saterland"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.newindianexpress.com/world/2027/Jan/01/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"VAR",
+"A 31-year-old man died in Karstaedt"
+],
+[
+"almanya-yilbasi-yasak-tartisma",
+"https://www.newindianexpress.com/world/2027/Jan/01/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"VAR",
 "nine people were rescued"
 ],
 [
 "almanya-yilbasi-yasak-tartisma",
-"https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
-"YOK",
-"More than 1.5 million have signed a petition"
-],
-[
-"almanya-yilbasi-yasak-tartisma",
-"",
-"SAYI",
-"15"
-],
-[
-"almanya-yilbasi-yasak-tartisma",
-"",
-"SAYI",
-"31"
-],
-[
-"almanya-yilbasi-yasak-tartisma",
-"",
-"SAYI",
-"39"
+"https://www.newindianexpress.com/world/2027/Jan/01/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+"VAR",
+"More than 1.5 million have signed"
 ],
 [
 "ay-wmo-elnino",
@@ -2441,12 +2441,6 @@
 [
 "ay-google-dec-ai",
 "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-"YOK",
-"Gemini Titanium, our frontier cybersecurity model"
-],
-[
-"ay-google-dec-ai",
-"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
 "VAR",
 "Nano Banana 3"
 ],
@@ -2457,10 +2451,34 @@
 "MedGemma 2"
 ],
 [
+"ay-google-dec-ai",
+"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+"VAR",
+"Gemini Titanium is our frontier cybersecurity model"
+],
+[
 "kariyer-deutschlandstipendium",
-"https://www.globaladmissions.com/scholarship/deutschlandstipendium",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.rwth-aachen.de/cms/root/studium/im-studium/stipendien-foerderung/~bgts/bildungsfonds-deutschlandstipendium/",
+"VAR",
+"Deutschlandstipendium des Bundesministeriums für Bildung und Forschung"
+],
+[
+"kariyer-deutschlandstipendium",
+"https://www.rwth-aachen.de/cms/root/studium/im-studium/stipendien-foerderung/~bgts/bildungsfonds-deutschlandstipendium/",
+"VAR",
+"monatlich mit 300 Euro"
+],
+[
+"kariyer-deutschlandstipendium",
+"https://www.rwth-aachen.de/cms/root/studium/im-studium/stipendien-foerderung/~bgts/bildungsfonds-deutschlandstipendium/",
+"VAR",
+"Wintersemester 2009/2010"
+],
+[
+"kariyer-deutschlandstipendium",
+"https://www.rwth-aachen.de/cms/root/studium/im-studium/stipendien-foerderung/~bgts/bildungsfonds-deutschlandstipendium/",
+"VAR",
+"bietet ein ideelles Rahmenprogramm"
 ],
 [
 "tek-ces-onizleme",
@@ -2531,8 +2549,8 @@
 [
 "almanya-glomas-siber",
 "https://rohtext.de/news/mutmasslicher-cyberangriff-glomas",
-"YOK",
-"Landtags Baden-Württemberg nicht bestätigt"
+"VAR",
+"des Landtags Baden-Württemberg ist nicht bestätigt"
 ],
 [
 "almanya-elektrik-vergisi",
@@ -2680,21 +2698,75 @@
 ],
 [
 "kisa-hindistan-pakistan-nukleer",
-"https://www.mea.gov.in/press-releases?dtl/42126/India_and_Pakistan_exchange_list_of_Nuclear_Installations",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.azernews.az/region/270263.html",
+"VAR",
+"signed by India and Pakistan on December 31, 1988"
+],
+[
+"kisa-hindistan-pakistan-nukleer",
+"https://www.azernews.az/region/270263.html",
+"VAR",
+"every January 1 since 1992"
+],
+[
+"kisa-hindistan-pakistan-nukleer",
+"https://www.azernews.az/region/270263.html",
+"VAR",
+"list of 252 Indian nationals held in Pakistan"
+],
+[
+"kisa-hindistan-pakistan-nukleer",
+"https://www.azernews.az/region/270263.html",
+"VAR",
+"list of 487 Pakistani"
 ],
 [
 "kisa-papa-leo",
-"https://www.nacionale.com/en/articles/what-did-pope-leo-say-new-years-day-2027-worship-of-power-world-day-of-peace",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://jamaica-gleaner.com/article/world-news/20270102/pope-urges-peace-and-salvation-world-dominated-worship-power-new-years",
+"VAR",
+"60th World Day of Peace"
+],
+[
+"kisa-papa-leo",
+"https://jamaica-gleaner.com/article/world-news/20270102/pope-urges-peace-and-salvation-world-dominated-worship-power-new-years",
+"VAR",
+"neither the worship of power nor the acceleration of technological progress"
+],
+[
+"kisa-papa-leo",
+"https://jamaica-gleaner.com/article/world-news/20270102/pope-urges-peace-and-salvation-world-dominated-worship-power-new-years",
+"VAR",
+"right to life and religious freedom"
+],
+[
+"kisa-papa-leo",
+"https://www.indcatholicnews.com/news/56640",
+"VAR",
+"neither the worship of power nor the acceleration of technological progress"
+],
+[
+"kisa-papa-leo",
+"",
+"SAYI",
+"14"
 ],
 [
 "kisa-roketsan-ihracat",
-"https://www.cnbce.com/savunma-sanayii/roketsan-2026da-ihracatta-1-milyar-dolari-asti-tayfun-blok-3-envantere-girdi-h45289",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"https://www.haberler.com/haberler/roketsandan-ihracat-rekoru-2026da-1-milyar-dolar-20583638-haberi/",
+"VAR",
+"1 milyar doların üzerinde ihracatla tamamladı"
+],
+[
+"kisa-roketsan-ihracat",
+"https://www.haberler.com/haberler/roketsandan-ihracat-rekoru-2026da-1-milyar-dolar-20583638-haberi/",
+"VAR",
+"TAYFUN Blok-3 füzesini Türk Silahlı Kuvvetleri"
+],
+[
+"kisa-roketsan-ihracat",
+"https://www.haberler.com/haberler/roketsandan-ihracat-rekoru-2026da-1-milyar-dolar-20583638-haberi/",
+"VAR",
+"3 milyar dolarlık yatırım programını"
 ],
 [
 "kisa-suriye-hava",
@@ -2719,6 +2791,30 @@
 "https://www.trthaber.com/haber/dunya/suriyenin-guney-hava-koridorlari-24-saatligine-ucuslara-kapatildi-968829.html",
 "VAR",
 "Halep Uluslararası Havalimanı ve Deyrizor Uluslararası Havalimanı'ndaki"
+],
+[
+"ai-opus-lisans-tartisma",
+"https://news.ycombinator.com/item?id=51139671",
+"VAR",
+"893 points by matt3210"
+],
+[
+"ai-opus-lisans-tartisma",
+"https://news.ycombinator.com/item?id=51139671",
+"VAR",
+"650 comments"
+],
+[
+"ai-opus-lisans-tartisma",
+"https://news.ycombinator.com/item?id=51139671",
+"VAR",
+"Opus 5.5 is aggressively checking licenses"
+],
+[
+"ai-opus-lisans-tartisma",
+"https://news.ycombinator.com/item?id=51139671",
+"VAR",
+"AGENTS.md / CLAUDE.md"
 ]
 ]
 }
