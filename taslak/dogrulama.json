@@ -1,6 +1,6 @@
 {
-"imza": "2424fc4f51b9e7de",
-"zaman": "2027-01-02T07:20",
+"imza": "ffc0a0a530c1b131",
+"zaman": "2027-01-02T07:22",
 "sonuc": [
 [
 "kriz-iran-saldiri",
@@ -2746,9 +2746,15 @@
 ],
 [
 "kisa-papa-leo",
-"",
-"SAYI",
-"14"
+"https://www.indcatholicnews.com/news/56640",
+"VAR",
+"Pope Leo XIV celebrated the first Mass"
+],
+[
+"kisa-papa-leo",
+"https://jamaica-gleaner.com/article/world-news/20270102/pope-urges-peace-and-salvation-world-dominated-worship-power-new-years",
+"VAR",
+"Pope Leo XIV opened the new year"
 ],
 [
 "kisa-roketsan-ihracat",
@@ -2815,6 +2821,30 @@
 "https://news.ycombinator.com/item?id=51139671",
 "VAR",
 "AGENTS.md / CLAUDE.md"
+],
+[
+"kisa-iran-ucus-bm",
+"https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586",
+"VAR",
+"suspended check-in for flights departing from Dubai"
+],
+[
+"kisa-iran-ucus-bm",
+"https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586",
+"VAR",
+"shot down seven ballistic missiles fired by Iran"
+],
+[
+"kisa-iran-ucus-bm",
+"https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586",
+"VAR",
+"called on Saturday for an \"emergency meeting\" at the UN Security Council"
+],
+[
+"kisa-iran-ucus-bm",
+"https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586",
+"VAR",
+"At least 10 people were killed and another 10 wounded"
 ]
 ]
 }
