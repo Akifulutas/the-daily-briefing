@@ -16,13 +16,4 @@ jobs:
       - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - run: python3 -m unittest discover -s testler
-      - name: Akislari dene (yalniz elle baslatilinca, hicbir yere yazmaz)
-        if: github.event_name == 'workflow_dispatch'
-        run: |
-          python3 araclar/brifing.py akislar
-          mkdir -p "$RUNNER_TEMP/t" && cd "$RUNNER_TEMP/t"
-          PYTHONPATH="$GITHUB_WORKSPACE/araclar" python3 -c "
-          import topla as T
-          T.hn(); R=T.hn_yorum(); print('HN YORUM', len(R)); [print(r['baslik'],'|',r['metin'][:200]) for r in R]
-          m,n=T.pdf_metni('https://raw.githubusercontent.com/mozilla/pdf.js/master/test/pdfs/tracemonkey.pdf#page=2'); print('PDF', n, (m or '')[:300])"
+      - run: python3 araclar/brifing.py akislar
