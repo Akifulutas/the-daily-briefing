@@ -339,7 +339,49 @@
           "Kyiv Independent",
           "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/"
         ]
-      ]
+      ],
+      "gorsel": {
+        "tip": "zaman",
+        "baslik": [
+          "Yılbaşı ateşkes takvimi",
+          "Zeitplan der Feiertagsruhe",
+          "Holiday truce schedule"
+        ],
+        "olay": [
+          {
+            "tarih": "2026-12-30",
+            "metin": [
+              "Ateşkes başladı (23.01)",
+              "Beginn der Feuerpause",
+              "Truce began (11:01 p.m.)"
+            ]
+          },
+          {
+            "tarih": "2027-01-01",
+            "metin": [
+              "Süre doldu (9.775 ihlal)",
+              "Ende (9.775 Verstöße)",
+              "Expired (9,775 violations)"
+            ]
+          },
+          {
+            "tarih": "2027-01-05",
+            "metin": [
+              "Son aşama başlıyor",
+              "Letzte Phase beginnt",
+              "Final stage begins"
+            ]
+          },
+          {
+            "tarih": "2027-01-07",
+            "metin": [
+              "Planlanan bitiş",
+              "Geplantes Ende",
+              "Scheduled end"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "kriz-kuba",
@@ -556,7 +598,49 @@
           "Al Jazeera",
           "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war"
         ]
-      ]
+      ],
+      "gorsel": {
+        "tip": "degisim",
+        "baslik": [
+          "ABD'nin Kanada gümrük vergisi",
+          "US-Zölle gegen Kanada",
+          "US tariffs on Canada"
+        ],
+        "birim": "%",
+        "hane": 1,
+        "sutun": [
+          [
+            "Önce",
+            "Vorher",
+            "Before"
+          ],
+          [
+            "Yeni",
+            "Neu",
+            "New"
+          ]
+        ],
+        "satir": [
+          {
+            "ad": [
+              "Otomobil vergisi",
+              "Autozoll",
+              "Auto tariff"
+            ],
+            "once": 25,
+            "simdi": 35
+          },
+          {
+            "ad": [
+              "Etkin tarife oranı",
+              "Effektiver Zollsatz",
+              "Effective tariff"
+            ],
+            "once": 12.5,
+            "simdi": 17.5
+          }
+        ]
+      }
     },
     {
       "id": "degisen-anthropic-guvenlik",
@@ -716,7 +800,48 @@
           "Diken",
           "https://www.diken.com.tr/otoyol-ve-kopru-gecis-ucretlerine-zam-geldi/"
         ]
-      ]
+      ],
+      "gorsel": {
+        "tip": "degisim",
+        "baslik": [
+          "Türkiye köprü geçiş ücretleri",
+          "Brückenmaut in der Türkei",
+          "Turkish bridge toll fees"
+        ],
+        "birim": "TL",
+        "sutun": [
+          [
+            "Önce",
+            "Vorher",
+            "Before"
+          ],
+          [
+            "1 Oca 2027",
+            "1. Jan. 2027",
+            "Jan 1, 2027"
+          ]
+        ],
+        "satir": [
+          {
+            "ad": [
+              "İstanbul köprüleri",
+              "Istanbul-Brücken",
+              "Istanbul bridges"
+            ],
+            "once": 59,
+            "simdi": 75
+          },
+          {
+            "ad": [
+              "Osmangazi Köprüsü",
+              "Osmangazi-Brücke",
+              "Osmangazi Bridge"
+            ],
+            "once": 1170,
+            "simdi": 1290
+          }
+        ]
+      }
     },
     {
       "id": "hayat-tr-iban-atm",
@@ -991,7 +1116,45 @@
           "Diken",
           "https://www.diken.com.tr/ito-istanbulun-2026-enflasyonu-yuzde-3298/"
         ]
-      ]
+      ],
+      "gorsel": {
+        "tip": "rakamlar",
+        "baslik": [
+          "İstanbul 2026 enflasyon tablosu (İTO)",
+          "Inflation in Istanbul 2026 (İTO)",
+          "Istanbul 2026 inflation (İTO)"
+        ],
+        "birim": "%",
+        "satir": [
+          {
+            "ad": [
+              "Yıllık enflasyon",
+              "Jahresrate",
+              "Annual rate"
+            ],
+            "deger": 32.98,
+            "hane": 2
+          },
+          {
+            "ad": [
+              "Aralık aylık",
+              "Dezember monatlich",
+              "Dec monthly"
+            ],
+            "deger": 1.73,
+            "hane": 2
+          },
+          {
+            "ad": [
+              "Eğitim (yıllık)",
+              "Bildung (Jahr)",
+              "Education (YoY)"
+            ],
+            "deger": 58.09,
+            "hane": 2
+          }
+        ]
+      }
     },
     {
       "id": "turkiye-tcmb-temerrut",
@@ -1039,6 +1202,10 @@
         [
           "Evrensel",
           "https://www.evrensel.net/haber/6016552/kyk-yurdunda-zehirlenme-yaklasik-150-ogrenci-hastanelik-oldu"
+        ],
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/turkiye/kyk-yurdunda-toplu-zehirlenme-yaklasik-150-ogrenci-etkilendi-2569951"
         ]
       ]
     },
@@ -1111,6 +1278,10 @@
         [
           "Sözcü",
           "https://www.sozcu.com.tr/3-kisi-hayatini-kaybetmisti-talha-sitesinin-cokmesinde-yapi-denetim-sorumlusu-tutuklandi-p395530"
+        ],
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/turkiye/konya-daki-bina-faciasinda-yeni-tutuklama-yapi-denetim-sorumlusu-cezaevine-gonderildi-2569913"
         ]
       ]
     },
@@ -1209,6 +1380,10 @@
         [
           "Anadolu Ajansı",
           "https://www.aa.com.tr/tr/dunya/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasagi-yururluge-girdi/4178170"
+        ],
+        [
+          "Diken",
+          "https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/"
         ]
       ]
     },
@@ -1289,7 +1464,49 @@
           "The Next Web",
           "https://thenextweb.com/news/france-under-15-social-media-ban-macron-1-april"
         ]
-      ]
+      ],
+      "gorsel": {
+        "tip": "zaman",
+        "baslik": [
+          "15 yaş altı sosyal medya yasağı takvimi",
+          "Zeitplan für Social-Media-Verbot",
+          "Under-15 social media ban timeline"
+        ],
+        "olay": [
+          {
+            "tarih": "2027-01-01",
+            "metin": [
+              "Yunanistan'da yasak başladı",
+              "Verbot in Griechenland startet",
+              "Greece ban takes effect"
+            ]
+          },
+          {
+            "tarih": "2027-01-18",
+            "metin": [
+              "Fransa Meclisi görüşmesi",
+              "Beratung in Frankreichs Parlament",
+              "French Assembly debate"
+            ]
+          },
+          {
+            "tarih": "2027-04-01",
+            "metin": [
+              "Fransa hedef başlangıcı",
+              "Geplanter Start Frankreich",
+              "France target start"
+            ]
+          },
+          {
+            "tarih": "2027-08-01",
+            "metin": [
+              "Yüzde 6'ya varan cezalar",
+              "Bußgelder bis 6 Prozent",
+              "Fines up to 6 percent"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "avrupa-litvanya-ab",
@@ -1548,6 +1765,10 @@
         [
           "Evrensel",
           "https://www.evrensel.net/haber/6016518/unifil-lubnan-dan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz"
+        ],
+        [
+          "TRT Haber",
+          "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html"
         ]
       ]
     },
@@ -2734,6 +2955,256 @@
           "https://www.justwatch.com/de/Serie/From"
         ]
       ]
+    },
+    {
+      "id": "hafta-erzurum-otobus",
+      "bolum": "hafta",
+      "tarih": "2026-12-31",
+      "rozet": "afet",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Erzurum'un Tortum ilçesinde buzlu yoldan yaklaşık 50 metre şarampole yuvarlanan tur otobüsünde 23 kişi öldü, CBC'ye göre 26, Jerusalem Post'a göre 25 ile 26 kişi yaralandı.",
+        "31 Aralık saat 02.24'te bildirilen kazada araç Diyarbakır'dan Tiflis'e giden yedi otobüslük konvoydaydı; Vali Aydın Baruş kesin nedenin henüz belirlenmediğini, 20 kişinin olay yerinde hayatını kaybettiğini açıkladı."
+      ],
+      "de": [
+        "Bei einem Busunglück im Bezirk Tortum (Erzurum) stürzte ein Reisebus rund 50 Meter in eine Schlucht; 23 Menschen starben, laut CBC gab es 26 Verletzte (Jerusalem Post: 25 bis 26).",
+        "Der Bus war am frühen 31. Dezember im Konvoi von Diyarbakır nach Tiflis unterwegs; Gouverneur Aydın Baruş sprach von 20 Toten direkt am Unfallort, die genaue Ursache wird ermittelt."
+      ],
+      "en": [
+        "A tour bus plunged roughly 50 meters into a ravine on an icy highway in Erzurum's Tortum district early December 31, killing 23 people and injuring 26 according to CBC (25 to 26 per Jerusalem Post).",
+        "The coach belonged to a seven-bus convoy traveling from Diyarbakır to Tbilisi; Governor Aydın Baruş said 20 victims died at the scene while authorities investigate the cause."
+      ],
+      "kaynak": [
+        [
+          "CBC News",
+          "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855"
+        ],
+        [
+          "The Jerusalem Post",
+          "https://www.jpost.com/middle-east/article-920062"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-kasmir-cig",
+      "bolum": "hafta",
+      "tarih": "2026-12-31",
+      "rozet": "afet",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "Hindistan yönetimindeki Keşmir'in Gurez Vadisi'nde bir köyü gömen çığ felaketinde en az 65 kişi hayatını kaybetti.",
+        "Yetkililer GG Sheikh köyünde en az 20 kişinin sağ kurtulduğunu, son 10 yılın en ağır kar yağışının kurtarma çalışmalarını güçleştirdiğini ve bölgede ayrı kar olaylarında 20'den fazla kişinin daha öldüğünü bildirdi."
+      ],
+      "de": [
+        "Bei einem Lawinenabgang im Gurez-Tal im indisch kontrollierten Kaschmir kamen mindestens 65 Menschen ums Leben.",
+        "Das Dorf GG Sheikh wurde verschüttet; mindestens 20 Bewohner überlebten, während die schwersten Schneefälle seit einem Jahrzehnt die Bergung erschweren und über 20 weitere Menschen bei anderen Schneevorfällen starben."
+      ],
+      "en": [
+        "An avalanche that buried GG Sheikh village in the Gurez Valley of Indian-controlled Kashmir killed at least 65 people, Indian officials reported.",
+        "At least 20 villagers survived; the heaviest snowfall in a decade hampered recovery and caused more than 20 additional snow-related deaths across the region."
+      ],
+      "kaynak": [
+        [
+          "CTV News",
+          "https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-megaspeed-nvidia",
+      "bolum": "hafta",
+      "tarih": "2026-12-28",
+      "rozet": "hukuk",
+      "mix": "en",
+      "tr": [
+        "Singapur savcıları, Çin'e yönelik çip kaçakçılığı şüphesi kapsamında Megaspeed şirketine 160 milyon doları aşkın Nvidia çipli sunucu transferinden dava açtı.",
+        "Suç gelirleriyle ilgili iki suçlamayla karşılaşan bulut bilişim şirketi davası, ABD'de de ihracat kısıtlamaları nedeniyle yakından izleniyor."
+      ],
+      "de": [
+        "Die Staatsanwaltschaft in Singapur hat Megaspeed wegen des mutmaßlich illegalen Transfers von Servern mit Nvidia-Chips im Wert von über 160 Millionen Dollar angeklagt.",
+        "Das Verfahren mit zwei Anklagepunkten wegen Umgangs mit mutmaßlichen Taterträgen lenkt auch in Washington Aufmerksamkeit auf mögliche Verstöße gegen Exportkontrollen nach China."
+      ],
+      "en": [
+        "Singapore prosecutors charged cloud firm Megaspeed over the allegedly illegal transfer of more than $160 million in servers containing Nvidia chips.",
+        "Facing two charges over handling criminal proceeds, the case has drawn Washington scrutiny amid concerns over chip smuggling to China."
+      ],
+      "kaynak": [
+        [
+          "The Japan Times",
+          "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-ceylanpinar-kaza",
+      "bolum": "hafta",
+      "tarih": "2026-12-31",
+      "rozet": "afet",
+      "mix": "tr",
+      "tr": [
+        "Şanlıurfa'nın Ceylanpınar ilçesinde üç otomobilin çarpıştığı zincirleme kazada iki kişi hayatını kaybetti, yedi kişi yaralandı.",
+        "Ceylanpınar–Kızıltepe yolunun üçüncü kilometresinde 31 Aralık saat 16.15'te iki araç şarampole yuvarlandı; yaralılardan beşinin hayati tehlikesi bulunuyor."
+      ],
+      "de": [
+        "Bei einer Massenkarambolage mit drei Autos in Ceylanpınar (Provinz Şanlıurfa) starben zwei Menschen, sieben wurden verletzt.",
+        "Nach dem Unfall am 31. Dezember um 16:15 Uhr auf der Strecke nach Kızıltepe schwebten fünf Verletzte in Lebensgefahr."
+      ],
+      "en": [
+        "A three-car collision near Ceylanpınar in Şanlıurfa killed two people and injured seven on December 31.",
+        "Two vehicles rolled off the highway around 4:15 p.m., leaving five of the injured in critical condition."
+      ],
+      "kaynak": [
+        [
+          "Habertürk",
+          "https://www.haberturk.com/gundem/ceylanpinar-da-uc-otomobilin-carpistigi-kazada-2-kisi-oldu-7-kisi-yaralandi-3939288"
+        ]
+      ]
+    },
+    {
+      "id": "ay-bddk-kredi-karti",
+      "bolum": "ay",
+      "tarih": "2026-12-24",
+      "rozet": "odeme",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "BDDK, kredi kartı limitlerinin belgelenebilir gelirle uyumlu hâle getirilmesi için bankalara 1 Temmuz 2027'ye kadar süre tanıdı.",
+        "24 Aralık kararında kullanılmayan limitlerin azaltılmasına dair önceki hüküm kaldırıldı; 1 Nisan 2027'de sermaye yeterliliğinde yüzde 10 dönüşüm oranı uygulanacak ve 400.000 liraya kadarki limitlerde mevcut kurallar sürecek."
+      ],
+      "de": [
+        "Die türkische Bankenaufsicht BDDK räumte den Banken bis zum 1. Juli 2027 Zeit ein, Kreditkartenlimits an nachweisbares Einkommen anzupassen.",
+        "Der Beschluss vom 24. Dezember hob frühere Kürzungsregeln für ungenutzte Limits auf; ab 1. April 2027 gilt ein Umrechnungsfaktor von 10 Prozent, bis 400.000 Lira bleiben bisherige Verfahren bestehen."
+      ],
+      "en": [
+        "Turkey's banking regulator BDDK gave banks until July 1, 2027, to align credit card limits with verifiable income.",
+        "The December 24 decision repealed prior unused-limit reduction mandates, introduced a 10 percent capital-adequacy conversion factor starting April 1, 2027, and kept existing rules for limits up to 400,000 lira."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/bddk-dan-kredi-karti-limitlerinde-yeni-duzenleme-24-aralik-2026-p393446"
+        ]
+      ]
+    },
+    {
+      "id": "ay-ikinci-el-arac",
+      "bolum": "ay",
+      "tarih": "2026-12-25",
+      "rozet": "otomotiv",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Ticaret Bakanlığı, ikinci el araç satışında 6 aylık bekleme süresini 4 aya indirdi ve 6.000 kilometre şartını kaldırdı.",
+        "Resmî Gazete'de 25 Aralık'ta yayımlanan düzenleme ve üretici tavsiye fiyatı üstünde ilan yasağı 1 Temmuz 2027'ye kadar geçerli olacak."
+      ],
+      "de": [
+        "Das türkische Handelsministerium verkürzte die Haltefrist im Gebrauchtwagenhandel von 6 auf 4 Monate und strich die 6.000-Kilometer-Klausel.",
+        "Die am 25. Dezember veröffentlichte Regelung sowie das Verbot von Anzeigen über dem Listenpreis gelten bis zum 1. Juli 2027."
+      ],
+      "en": [
+        "Turkey's Trade Ministry cut the mandatory holding period for reselling new vehicles from 6 months to 4 months and dropped the 6,000-kilometer threshold.",
+        "Published December 25, both the rule and the ban on advertising above manufacturer recommended prices remain in force until July 1, 2027."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/resmi-gazete-arac-satisi-yonetmeligi-25-aralik-2026-p393471"
+        ]
+      ]
+    },
+    {
+      "id": "ay-resmi-gazete-atama",
+      "bolum": "ay",
+      "tarih": "2026-12-25",
+      "rozet": "siyaset",
+      "mix": "tr",
+      "tr": [
+        "Resmî Gazete'de 25 Aralık'ta yayımlanan kararnameyle 152 mülki idare amiri ve 96 kaymakam adayının görev yeri belirlendi, AFAD'da üst yönetim değişti.",
+        "AFAD'da üç yönetici (Deprem ve Risk Azaltma Genel Müdürü Orhan Tatar dahil) görevden alınırken dört yeni atama yapıldı."
+      ],
+      "de": [
+        "Mit einem Dekret im Amtsblatt vom 25. Dezember wurden 152 Verwaltungsbeamte sowie 96 Landratsanwärter neu zugeordnet und die Leitung der Katastrophenschutzbehörde AFAD umbesetzt.",
+        "Bei AFAD wurden drei Führungskräfte abberufen, darunter Orhan Tatar, und vier neu ernannt."
+      ],
+      "en": [
+        "A December 25 presidential decree reassigned 152 civil administrators and 96 district governor candidates while reshuffling leadership at disaster agency AFAD.",
+        "Three AFAD executives, including earthquake department head Orhan Tatar, were dismissed and four new appointees named."
+      ],
+      "kaynak": [
+        [
+          "NTV",
+          "https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126"
+        ],
+        [
+          "Diken",
+          "https://www.diken.com.tr/resmi-gazetede-cok-sayida-atama-ve-gorevden-alma/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-virginia-siber",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "Virginia Valisi Abigail Spanberger, artan yapay zeka destekli siber saldırılar nedeniyle 45 günlük acil durum ilan ederek 12 milyon dolarlık fon ve Ulusal Muhafız desteği açtı; Cloudflare aralık başından beri olay müdahale çağrılarının yüzde 3.000 arttığını bildirdi."
+      ],
+      "de": [
+        "Virginias Gouverneurin Abigail Spanberger rief wegen KI-gestützter Cyberangriffe einen 45-tägigen Notstand mit 12 Millionen Dollar und Nationalgarde aus; laut Cloudflare stiegen Notfallanfragen seit Monatsbeginn um 3.000 Prozent."
+      ],
+      "en": [
+        "Virginia Governor Abigail Spanberger declared a 45-day cyber emergency releasing $12 million and National Guard aid amid escalating AI-driven attacks, as Cloudflare reported a 3,000 percent surge in response calls."
+      ],
+      "kaynak": [
+        [
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-raul-castro",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "Eski Küba Devlet Başkanı 95 yaşındaki Raul Castro, 28 Aralık'taki ABD saldırısından sonra ilk kez konuşarak yeni yıl mesajında \"tüm engelleri aşacağız\" ifadesini kullandı."
+      ],
+      "de": [
+        "Der 95-jährige frühere kubanische Staatschef Raul Castro äußerte sich erstmals nach dem US-Angriff vom 28. Dezember und versicherte in seiner Neujahrsbotschaft, man werde alle Hindernisse überwinden."
+      ],
+      "en": [
+        "Former Cuban President Raul Castro, 95, broke silence after the December 28 US strike, promising in a televised New Year message that Cuba will overcome every obstacle."
+      ],
+      "kaynak": [
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/dunya/raul-castro-dan-abd-saldirisi-uzerine-ilk-aciklama-tum-engelleri-asacagiz-2569726"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-izmir-yagis",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "mix": "tr",
+      "tr": [
+        "Meteoroloji, İzmir'in 23 ilçesinde pazar saat 10.00'a kadar sürmesi beklenen metrekareye 21 ile 50 kilogram arası kuvvetli sağanak nedeniyle ani sel ve su baskını uyarısı yaptı."
+      ],
+      "de": [
+        "Die Meteorologiebehörde warnte in 23 Bezirken von İzmir vor Starkregen mit 21 bis 50 Kilogramm pro Quadratmeter bis Sonntag um 10 Uhr sowie vor Sturzfluten."
+      ],
+      "en": [
+        "Turkish meteorologists issued flash-flood warnings across 23 İzmir districts for heavy rain of 21 to 50 kilograms per square meter lasting until Sunday at 10:00 a.m."
+      ],
+      "kaynak": [
+        [
+          "Cumhuriyet",
+          "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-saat-vererek-uyardi-izmir-in-23-ilcesi-icin-kuvvetli-yagis-alarmi-2569844"
+        ]
+      ]
     }
   ],
   "lab": [
@@ -2750,7 +3221,29 @@
       "en": "Google DeepMind introduced dedicated cryptanalysis safeguards on December 27 for Gemini Carbon and Neon amid post-quantum encryption concerns."
     }
   ],
-  "hn": [],
+  "hn": [
+    {
+      "id": "51146184",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "tr": "Mühendislik notu: localhost otomatik alt alan adlarının tamamı 127.0.0.1 adresine çözülür ve tarayıcılar HTTPS olmasa bile bu adresleri güvenli saydığı için /etc/hosts ayarına gerek kalmaz.",
+      "de": "Entwicklertipp: Alle automatischen Subdomains von localhost lösen auf 127.0.0.1 auf und gelten im Browser auch ohne HTTPS als sicher, was Einträge in /etc/hosts erspart.",
+      "en": "Developer tip: automatic localhost subdomains all resolve to 127.0.0.1 and are treated as secure contexts by browsers without HTTPS, removing the need to edit /etc/hosts."
+    },
+    {
+      "id": "51140369",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "tr": "Bir mühendislik yazısında, yapay zekanın bütün meslekleri yok edeceği iddialarına itiraz edilerek pek çok işin yalnız zekaya değil insani güvene ve fiziksel altyapıya dayandığı savunuluyor.",
+      "de": "Ein Ingenieuressay widerspricht der These vom vollständigen Jobverlust durch KI und betont, viele Berufe ruhten auf menschlichem Vertrauen statt bloßer Intelligenz.",
+      "en": "An engineering essay pushes back against claims that AI will erase all jobs, arguing many professions endure through human trust and physical realities beyond raw intelligence."
+    },
+    {
+      "id": "51151577",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "tr": "Internet Archive, 1931 tarihli The Joy of Cooking ve The Waves dahil kamu malına giren 50 eseri erişilebilir EPUB biçiminde yayımladı.",
+      "de": "Das Internet Archive stellt 50 neu gemeinfreie Werke von 1931, darunter The Joy of Cooking und The Waves, als barrierefreie EPUB-Dateien bereit.",
+      "en": "The Internet Archive published 50 newly public-domain 1931 works, including The Joy of Cooking and The Waves, as accessible EPUB editions."
+    }
+  ],
   "manset": [],
   "disarida": [
     {
@@ -2776,6 +3269,14 @@
     {
       "olay": "Brasilien: Ehefrau von verstorbenem Torwart erhebt Vorwürfe gegen Bootsführer",
       "neden": "Spor dünyasından bireysel adli iddia."
+    },
+    {
+      "olay": "Filenin Sultanları dünyanın en iyileri arasında",
+      "neden": "Spor sıralama haberi; günlük yaşam veya politika etkisi yok."
+    },
+    {
+      "olay": "MHP'den Devlet Bahçeli'ye doğum günü kutlaması",
+      "neden": "Rutin siyasi protokol kutlaması; karar veya yeni gelişme yok."
     }
   ]
 }
