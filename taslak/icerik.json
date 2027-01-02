@@ -1,0 +1,2781 @@
+{
+  "tarih": "2027-01-02",
+  "ozet": [
+    {
+      "haber": "kriz-iran-saldiri",
+      "etiket": [
+        "Savaş",
+        "Krieg",
+        "War"
+      ],
+      "metin": [
+        "ABD ve İsrail İran'da en az 28 eyaleti vurdu; Körfez'de misilleme ve tanker yasağı başladı.",
+        "Die USA und Israel trafen mindestens 28 iranische Provinzen; es folgten Gegenangriffe am Golf.",
+        "US and Israeli strikes hit at least 28 Iranian provinces, triggering Gulf retaliation and a tanker ban."
+      ]
+    },
+    {
+      "haber": "eylem-iphone-guncelleme",
+      "etiket": [
+        "Bugün yap",
+        "Heute erledigen",
+        "Do today"
+      ],
+      "metin": [
+        "iOS 27.0–27.2.1 kullanan iPhone'unu hemen iOS 27.3.1'e güncelle; d0wnp0ur açığı aktif.",
+        "Aktualisiere iPhones mit iOS 27.0–27.2.1 heute auf iOS 27.3.1 gegen d0wnp0ur.",
+        "Update iPhones on iOS 27.0–27.2.1 to iOS 27.3.1 today against active d0wnp0ur attacks."
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "rol": "Frontier",
+      "model": "Claude Opus 5.6",
+      "puan": 65,
+      "metin": [
+        "Artificial Analysis Zeka Endeksi lideri (65); Terminal-Bench 4.1'de yüzde 73,7 ve HLE-Diamond'da yüzde 75,9.",
+        "Spitzenreiter im Artificial Analysis Index (65); 73,7 Prozent in Terminal-Bench 4.1 und 75,9 in HLE-Diamond.",
+        "Leads Artificial Analysis Intelligence Index at 65, with 73.7% on Terminal-Bench 4.1 and 75.9% on HLE-Diamond."
+      ]
+    },
+    {
+      "rol": "Daily driver",
+      "model": "GPT-6.3 Astra",
+      "puan": 61,
+      "metin": [
+        "Zeka Endeksinde 61 puanla ikinci sırada; HLE-Diamond'da yüzde 73,9 ve FrontierRSI v1.2'de 80,41 puan.",
+        "Zweiter Platz mit 61 Punkten im Index; 73,9 Prozent in HLE-Diamond und 80,41 in FrontierRSI v1.2.",
+        "Second overall at 61 on the Intelligence Index, scoring 73.9% on HLE-Diamond and 80.41 on FrontierRSI v1.2."
+      ]
+    },
+    {
+      "rol": "Efficient",
+      "model": "Grok 5 (high)",
+      "puan": 60,
+      "metin": [
+        "Zeka Endeksinde 60 puan; milyon tokenı 2/6 dolar ve high ayarda görev başı 2,98 dolar (max'tan yüzde 57 ucuz).",
+        "60 Punkte im Index; 2/6 Dollar je Million Token und 2,98 Dollar je Aufgabe im Modus High (57 Prozent günstiger).",
+        "Scores 60 at $2/$6 per 1M tokens and $2.98 per task on high (57% below max), with 6% hallucinations."
+      ]
+    }
+  ],
+  "sayilar": [
+    {
+      "haber": "kriz-iran-saldiri",
+      "deger": 28,
+      "metin": [
+        "İran'da saldırı düzenlenen eyalet sayısı",
+        "Angegriffene Provinzen im Iran",
+        "Iranian provinces hit in strikes"
+      ]
+    },
+    {
+      "haber": "avrupa-firtina-eric",
+      "deger": 550000,
+      "metin": [
+        "Fransa'da Eric fırtınasında elektriksiz hane",
+        "Haushalte ohne Strom in Frankreich",
+        "Households without power in France"
+      ]
+    },
+    {
+      "haber": "dunya-guney-kore-ihracat",
+      "deger": 68.2,
+      "birim": "%",
+      "hane": 1,
+      "metin": [
+        "Güney Kore 2026 ihracat artışı",
+        "Exportplus Südkoreas 2026",
+        "South Korea 2026 export jump"
+      ]
+    },
+    {
+      "haber": "hayat-de-asgari-ucret",
+      "deger": 14.6,
+      "birim": "€",
+      "hane": 2,
+      "metin": [
+        "Almanya'da yeni saatlik asgari ücret",
+        "Neuer Stundenmindestlohn in Deutschland",
+        "New German hourly minimum wage"
+      ]
+    }
+  ],
+  "haberler": [
+    {
+      "id": "kriz-iran-saldiri",
+      "bolum": "kriz",
+      "yer": "dunya",
+      "rozet": "uyari",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "ABD ve İsrail, İran'a yönelik yeni ortak hava ve füze saldırıları başlattı; İran Kızılayı en az 28 eyaletin vurulduğunu açıkladı.",
+        "ABD Başkanı Trump, Dini Lider Mücteba Hamaney ve Devrim Muhafızları komutanı Ahmed Vahidi'nin hedef alındığını ve ölme ihtimallerinin yüzde 50 ile 70 arasında olduğunu öne sürdü; iki ismin durumu doğrulanmadı. ABD yaklaşık 10 tonluk GBU-43/B (MOAB) bombasını ilk kez bir İran adasına attı, Fordo nükleer tesisi vuruldu ve İran devlet televizyonu eski müzakereci Said Celili'nin öldüğünü duyurdu. İnternet erişimi normalin yüzde 8'ine gerilerken Trump'ın cumartesi yerel saatle 09.00'da basın toplantısı yapması bekleniyor."
+      ],
+      "de": [
+        "Die USA und Israel haben neue gemeinsame Luft- und Raketenangriffe auf den Iran gestartet; laut dem iranischen Roten Halbmond wurden mindestens 28 Provinzen getroffen.",
+        "US-Präsident Trump erklärte, das oberste Staatsoberhaupt Modschtaba Chamenei und Revolutionsgardechef Ahmad Vahidi seien ins Visier genommen worden, und schätzte die Wahrscheinlichkeit ihres Todes auf 50 bis 70 Prozent; bestätigt ist dies nicht. Die USA warfen erstmals eine rund 10 Tonnen schwere GBU-43/B (MOAB) auf eine iranische Insel ab, Fordo wurde angegriffen, und das Staatsfernsehen meldete den Tod von Ex-Unterhändler Said Dschalili. Die Internetverbindung sank auf 8 Prozent, für Samstag um 9 Uhr Ortszeit kündigte Trump eine Pressekonferenz an."
+      ],
+      "en": [
+        "The United States and Israel launched a new wave of joint air and missile strikes on Iran, hitting at least 28 of its 31 provinces according to Iran's Red Crescent.",
+        "President Trump claimed Supreme Leader Mojtaba Khamenei and Revolutionary Guards commander Ahmad Vahidi were targeted with a 50 to 70 percent chance of being killed, though neither man's fate is confirmed. US forces dropped a roughly 10-ton GBU-43/B (MOAB) bomb on an Iranian island, the Fordow nuclear site was struck, and Iranian state media reported former negotiator Saeed Jalili was killed. NetBlocks recorded internet connectivity dropping to 8 percent of normal ahead of Trump's scheduled Saturday 9 a.m. briefing."
+      ],
+      "kaynak": [
+        [
+          "The Guardian",
+          "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        ],
+        [
+          "Iran International",
+          "https://www.iranintl.com/en/202701029854"
+        ],
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi/4178917"
+        ],
+        [
+          "Anadolu Ajansı (Fordo)",
+          "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949"
+        ],
+        [
+          "Diken",
+          "https://www.diken.com.tr/trump-mucteba-hamaney-yuzde-50-belki-yuzde-70-oldu/"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti-3939543"
+        ]
+      ],
+      "gorsel": {
+        "tip": "harita",
+        "derece": 14,
+        "ulke": [
+          "Iran"
+        ],
+        "nokta": [
+          {
+            "ad": [
+              "Tahran",
+              "Teheran",
+              "Tehran"
+            ],
+            "enlem": 35.69,
+            "boylam": 51.39
+          },
+          {
+            "ad": [
+              "Meşhed",
+              "Maschhad",
+              "Mashhad"
+            ],
+            "enlem": 36.26,
+            "boylam": 59.62
+          },
+          {
+            "ad": [
+              "Tebriz",
+              "Täbris",
+              "Tabriz"
+            ],
+            "enlem": 38.08,
+            "boylam": 46.29
+          },
+          {
+            "ad": [
+              "Fordo",
+              "Fordow",
+              "Fordow"
+            ],
+            "enlem": 34.88,
+            "boylam": 50.99
+          },
+          {
+            "ad": [
+              "Farsi Adası",
+              "Insel Farsi",
+              "Farsi Island"
+            ],
+            "enlem": 27.99,
+            "boylam": 50.17
+          },
+          {
+            "ad": [
+              "İran",
+              "Iran",
+              "Iran"
+            ],
+            "enlem": 31.5,
+            "boylam": 54.0,
+            "yazi": true
+          }
+        ]
+      },
+      "etki": [
+        [
+          "Bölgede hava sahası kapatıldı ve uçuşlarda iptal ya da rota değişikliği riski doğdu.",
+          "Der Luftraum wurde geschlossen; im Regionalverkehr drohen Ausfälle und Umleitungen.",
+          "Regional airspace closed, disrupting flights with cancellations and reroutes."
+        ]
+      ]
+    },
+    {
+      "id": "kriz-iran-misilleme",
+      "bolum": "kriz",
+      "yer": "dunya",
+      "rozet": "uyari",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "İran, ABD ve İsrail saldırılarına Körfez ülkelerindeki üsleri ve İsrail'i hedef alan füze ve İHA misillemesiyle karşılık verdi.",
+        "İran Devrim Muhafızları, yerel saatle 17.00'den itibaren Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasını yasakladığını ve uymayanların hedef alınacağını duyurdu. Muhafızların Körfez'deki ABD erken uyarı ve THAAD radarlarını imha ettiği iddiası bağımsız olarak doğrulanmadı. Dubai'de şarapnel isabeti sonucu bir Hindistan vatandaşı öldü, iki kişi yaralandı; Katar ise hava saldırılarını engellediğini açıkladı."
+      ],
+      "de": [
+        "Der Iran reagierte auf die Angriffe mit Raketen- und Drohnenschlägen gegen Israel sowie US-Stützpunkte in der Golfregion.",
+        "Die Revolutionsgarden untersagten Tankern ab 17 Uhr Ortszeit das Anlaufen von Ölterminals im Persischen Golf und im Golf von Oman und drohten bei Verstößen mit Angriffen. Ihre Behauptung, US-Frühwarnradare und THAAD-Systeme am Golf zerstört zu haben, ist unabhängig nicht bestätigt. In Dubai starb ein indischer Staatsbürger durch Schrapnelle und zwei Menschen wurden verletzt; Katar meldete die erfolgreiche Abwehr feindlicher Luftangriffe."
+      ],
+      "en": [
+        "Iran retaliated with missile and drone barrages targeting Israel and US bases across the Gulf region.",
+        "The Revolutionary Guards declared a ban on tankers approaching oil terminals in the Persian Gulf and Sea of Oman starting at 17:00 local time, warning violators would be treated as legitimate targets. Their claim of destroying US early-warning and THAAD missile defense radars in the Gulf remains unverified independently. In Dubai, shrapnel killed one Indian national and injured two, while Qatar reported intercepting incoming aerial threats."
+      ],
+      "kaynak": [
+        [
+          "TRT Haber (Tanker yasağı)",
+          "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-korfezdeki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladigini-duyurdu-968868.html"
+        ],
+        [
+          "TRT Haber (Radar iddiası)",
+          "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-korfezdeki-erken-uyari-ve-fuze-savunma-radarlari-imha-edildi-968866.html"
+        ],
+        [
+          "TRT Haber (Dubai)",
+          "https://www.trthaber.com/haber/dunya/baenin-dubai-kentinde-sarapnel-nedeniyle-1-kisi-hayatini-kaybetti-968864.html"
+        ],
+        [
+          "TRT Haber (Katar)",
+          "https://www.trthaber.com/haber/dunya/katar-hava-saldirilarinin-engellendigini-duyurdu-968858.html"
+        ],
+        [
+          "Habertürk",
+          "https://www.haberturk.com/dunya/iran-ordusu-acikladi-abd-uslerine-fecr-iha-operasyonu-3939538"
+        ]
+      ]
+    },
+    {
+      "id": "kriz-iran-kongre",
+      "bolum": "kriz",
+      "yer": "dunya",
+      "rozet": "siyaset",
+      "mix": "en",
+      "tr": [
+        "ABD'deki Demokrat liderler, yeni Kongre'nin göreve başlamasına 48 saatten az kala İran savaşını durdurmak için bağlayıcı yasa çıkaracaklarını açıkladı.",
+        "Temsilciler Meclisi Başkanı olması beklenen Hakeem Jeffries, gelecek hafta başında savaşı bitirmeye yönelik adım atacaklarını söylerken Ro Khanna azil maddeleri sunacağını duyurdu. Trump ise operasyonun zaman sınırı olmadığını ve gereken süre boyunca devam edeceğini belirtti. İngiltere Başbakanı Andy Burnham da öncesinde diplomatik çözüm için baskı yaptığını ifade etti."
+      ],
+      "de": [
+        "Demokratische Spitzenpolitiker in den USA haben weniger als 48 Stunden vor dem Zusammentritt des neuen Kongresses verbindliche Gesetze zum Ende des Iran-Krieges angekündigt.",
+        "Der voraussichtliche Repräsentantenhaus-Vorsitzende Hakeem Jeffries stellte ein rasches Vorgehen Anfang nächster Woche in Aussicht, während der Abgeordnete Ro Khanna ein Amtsenthebungsverfahren ankündigte. Präsident Trump sagte, der Einsatz habe kein festes Zeitlimit. Der britische Premierminister Andy Burnham betonte, zuvor auf Diplomatie gedrängt zu haben."
+      ],
+      "en": [
+        "Democratic leaders in the United States pledged binding legislation to end the Iran war fewer than 48 hours before the new Democratic-controlled Congress is sworn in.",
+        "Incoming House Speaker favorite Hakeem Jeffries promised action early next week, while Representative Ro Khanna vowed to introduce articles of impeachment. President Trump told the New York Times the campaign has no time limit and will continue as long as necessary. UK Prime Minister Andy Burnham said he had pressed for restraint and diplomatic talks."
+      ],
+      "kaynak": [
+        [
+          "The Guardian",
+          "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction"
+        ],
+        [
+          "Breaking Defense",
+          "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/"
+        ]
+      ]
+    },
+    {
+      "id": "kriz-gazze",
+      "bolum": "kriz",
+      "yer": "dunya",
+      "rozet": "uyari",
+      "mix": "en",
+      "tr": [
+        "İsrail'in 1 Ocak'ta Gazze'ye düzenlediği saldırılarda en az 20 Filistinli hayatını kaybetti; bu sayı Gadi Eisenkot hükümetinin görevdeki en kanlı günü oldu.",
+        "Gazze kentinin Tuffah mahallesinde aynı aileden yedi kişi öldü. Ateşkesten bu yana 1.800'ü aşkın Filistinli hayatını kaybederken savaşın toplam bilançosu Gazze verilerine göre 75.000'e ulaştı. İsrail ordusu silahlı unsurlara ateş açıldığını belirterek sivil kayıplara ilişkin inceleme başlattığını açıkladı."
+      ],
+      "de": [
+        "Bei israelischen Angriffen im Gazastreifen sind am 1. Januar mindestens 20 Palästinenser getötet worden; es war der blutigste Tag unter der Regierung von Gadi Eisenkot.",
+        "Im Viertel Tuffah von Gaza-Stadt kamen sieben Mitglieder einer einzigen Familie ums Leben. Seit der Waffenruhe starben mehr als 1.800 Palästinenser; die Gesamtzahl erreichte laut Angaben aus Gaza 75.000. Israels Armee erklärte, sie habe auf bewaffnete Kämpfer geschossen und untersuche zivile Opfer."
+      ],
+      "en": [
+        "Israeli strikes in Gaza on January 1 killed at least 20 Palestinians, marking the deadliest single day since Gadi Eisenkot's government took office.",
+        "Seven members of one family died in Gaza City's Tuffah neighborhood. More than 1,800 Palestinians have been killed since the ceasefire began, pushing the reported overall toll from the war to 75,000. The Israeli military said it fired toward armed militants and is investigating harm to civilians."
+      ],
+      "kaynak": [
+        [
+          "The Guardian",
+          "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+        ]
+      ]
+    },
+    {
+      "id": "kriz-ukrayna",
+      "bolum": "kriz",
+      "yer": "dunya",
+      "rozet": "uyari",
+      "mix": "en",
+      "tr": [
+        "Rusya ile Ukrayna arasındaki yılbaşı ateşkesi 1 Ocak gece yarısına doğru sona erdi; Kiev yönetimi 9.775 ihlal kaydettiğini açıkladı.",
+        "Ukrayna Genelkurmayına göre 30 Aralık gecesi başlayan sürede 8.086 İHA saldırısı, 1.615 topçu atışı ve 92 taarruz girişimi yaşandı; 16 sivil öldü, 44 sivil yaralandı. Buna rağmen kitlesel bir hava saldırısı gerçekleşmedi. Tatil ateşkesinin son aşamasının 5 Ocak akşamı başlayıp 7 Ocak'ta bitmesi planlanıyor."
+      ],
+      "de": [
+        "Die Neujahrswaffenruhe zwischen Russland und der Ukraine endete am späten Abend des 1. Januar; Kiew meldete 9.775 Verstöße.",
+        "Laut dem ukrainischen Generalstab gab es seit dem späten Abend des 30. Dezember 8.086 Drohnenangriffe, 1.615 Beschüsse und 92 Angriffsoperationen; 16 Zivilisten starben, 44 wurden verletzt. Ein massiver Raketenangriff blieb jedoch aus. Der letzte Teil der Feiertagsruhe soll vom späten 5. Januar bis zum 7. Januar gelten."
+      ],
+      "en": [
+        "The New Year truce between Russia and Ukraine expired late on January 1, with Kyiv reporting 9,775 Russian ceasefire violations.",
+        "Ukraine's General Staff logged 8,086 drone strikes, 1,615 shelling incidents, and 92 assault operations since late December 30, killing 16 civilians and injuring 44. Still, no mass missile barrage occurred during the holiday period. A final truce window is scheduled to run from late January 5 through January 7."
+      ],
+      "kaynak": [
+        [
+          "Kyiv Independent",
+          "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/"
+        ]
+      ]
+    },
+    {
+      "id": "kriz-kuba",
+      "bolum": "kriz",
+      "yer": "dunya",
+      "rozet": "uyari",
+      "mix": "en",
+      "tr": [
+        "ABD basınına göre Pentagon Küba'ya ikinci bir saldırıya hazırlanıyor; Trump ise 1954 tarihli Komünist Kontrol Yasasını devreye soktu.",
+        "Wall Street Journal, 28 Aralık'ta Granma Askeri Sanayi İşletmesi'nin vurulmasının ardından taarruz amaçlı teçhizatın bölgeye sevk edildiğini bildirdi. ABD istihbaratı Küba'nın 2019'dan beri yürüttüğü İHA programının Mar-a-Lago'yu hedef alabileceğini öne sürerken Havana programın savunma amaçlı olduğunu söyleyip diplomatik ilişkileri kesti. Uzmanlar, Trump'ın dayandığı 1954 yasasının 1993'te yürürlükten kaldırıldığına dikkat çekiyor."
+      ],
+      "de": [
+        "Laut US-Medien bereitet das Pentagon einen zweiten Schlag gegen Kuba vor, während Präsident Trump ein Gesetz aus dem Jahr 1954 aktiviert hat.",
+        "Das Wall Street Journal berichtet über die Verlegung von Angriffstechnik nach dem Schlag gegen das Rüstungswerk Granma am 28. Dezember. Washington behauptet, Kubas seit 2019 laufendes Drohnenprogramm könne Mar-a-Lago bedrohen; Havanna bezeichnet es als defensiv und brach die diplomatischen Beziehungen ab. Das herangezogene Communist Control Act von 1954 wurde allerdings bereits 1993 abgeschafft."
+      ],
+      "en": [
+        "US media report the Pentagon is preparing for a potential second strike on Cuba as President Trump invokes a 1954 Cold War law against ties with Havana.",
+        "Following the December 28 strike on the Granma military industrial facility, the Wall Street Journal reported offensive gear moving into position. Washington claims Cuba's drone program launched in 2019 could target Mar-a-Lago, while Cuba insists the drones are defensive and severed diplomatic ties. Legal scholars note the 1954 Communist Control Act was repealed in 1993."
+      ],
+      "kaynak": [
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/dunya/wsj-pentagon-kubaya-yonelik-ikinci-bir-saldiriya-hazirlaniyor/4178360"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+        ]
+      ]
+    },
+    {
+      "id": "eylem-iphone-guncelleme",
+      "bolum": "eylem",
+      "tarih": "2027-01-02",
+      "rozet": "guvenlik",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "iOS 27.0 ile 27.2.1 arasındaki bir sürümü kullanan iPhone'ları bugün iOS 27.3.1 veya daha yeni sürüme güncelle.",
+        "d0wnp0ur adlı saldırı yalnızca bir web sitesini ziyaret ederek cihazı ele geçirebiliyor; araştırmacılar 55 saatte 449 deneme saptadı ve yaklaşık 350 milyon iPhone'un risk altında olduğunu bildiriyor."
+      ],
+      "de": [
+        "Aktualisiere iPhones mit iOS 27.0 bis 27.2.1 noch heute auf iOS 27.3.1 oder neuer.",
+        "Der Angriff d0wnp0ur nutzt allein den Besuch präparierter Websites aus; Sicherheitsforscher zählten 449 Versuche in 55 Stunden und warnen, rund 350 Millionen Geräte könnten gefährdet sein."
+      ],
+      "en": [
+        "Update iPhones running iOS 27.0 through 27.2.1 to iOS 27.3.1 or later today.",
+        "The d0wnp0ur attack exploits visiting malicious websites; researchers observed 449 attempts in 55 hours and estimate roughly 350 million iPhones could be at risk if unpatched."
+      ],
+      "kaynak": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/d0wnp0ur-iphone-attack-ios-27-website-visitors"
+        ]
+      ],
+      "etki": [
+        [
+          "Ayarlar bölümünden iOS 27.3.1 güncellemesini kurarak tarayıcı kaynaklı saldırı riskini kapat.",
+          "Installiere iOS 27.3.1 in den Einstellungen, um das Browser-Angriffsrisiko zu schließen.",
+          "Install iOS 27.3.1 in Settings to close the website-based exploit risk."
+        ]
+      ]
+    },
+    {
+      "id": "eylem-halopsa",
+      "bolum": "eylem",
+      "tarih": "2027-01-03",
+      "rozet": "guvenlik",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "HaloPSA yazılımını yöneten kurumlar 3 Ocak pazar gününe kadar 2.250.115 veya 2.264.9 beta sürümüne yama uygulamalı.",
+        "ABD Siber Güvenlik Ajansı CISA aktif istismar nedeniyle son tarih verdi; güvenlik raporları Numa bağlantılı 1.506 saldırı isteği kaydetti."
+      ],
+      "de": [
+        "Organisationen, die HaloPSA betreiben, müssen bis Sonntag, 3. Januar, auf Version 2.250.115 oder 2.264.9 beta patchen.",
+        "Die US-Behörde CISA setzte die Frist wegen aktiver Ausnutzung; Sicherheitsberichte dokumentierten 1.506 Anfragen im Zusammenhang mit Numa."
+      ],
+      "en": [
+        "Teams running HaloPSA must patch to version 2.250.115 or 2.264.9 beta by Sunday, January 3.",
+        "CISA issued the emergency deadline after active exploitation attempts, including 1,506 requests linked to Numa."
+      ],
+      "kaynak": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa"
+        ]
+      ]
+    },
+    {
+      "id": "eylem-vim-cve",
+      "bolum": "eylem",
+      "tarih": "2027-01-02",
+      "rozet": "guvenlik",
+      "mix": "tr",
+      "tr": [
+        "Terminalde Vim kullanan geliştiriciler editörü hemen 9.2.1608 veya daha yeni bir sürüme yükseltmeli.",
+        "CVE-2026-160591 (önem puanı 8,5) koduyla izlenen açık, özel hazırlanmış bir metin dosyası açıldığında zararlı komutların çalıştırılmasına yol açabiliyor."
+      ],
+      "de": [
+        "Entwickler, die Vim nutzen, sollten umgehend auf Version 9.2.1608 oder neuer aktualisieren.",
+        "Über die Lücke CVE-2026-160591 (Schweregrad 8,5) kann schon das Öffnen einer präparierten Textdatei beliebige Befehle ausführen."
+      ],
+      "en": [
+        "Developers using Vim should upgrade immediately to version 9.2.1608 or later.",
+        "The flaw CVE-2026-160591, rated 8.5 in severity, allows a crafted text file to execute arbitrary commands merely by being opened."
+      ],
+      "kaynak": [
+        [
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+        ]
+      ]
+    },
+    {
+      "id": "eylem-tankrabatt",
+      "bolum": "eylem",
+      "tarih": "2027-01-06",
+      "rozet": "odeme",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Almanya'da sürücüler 6 Ocak'ta yürürlüğe girecek akaryakıt tavan fiyatı öncesinde pompa fiyatlarını gün içinde karşılaştırmalı.",
+        "31 Aralık'ta yaklaşık 16,7 sentlik vergi indirimi (Tankrabatt) ve öğlen tek zam kuralı sona erdi; 1 ile 5 Ocak arasında hem indirim hem tavan yok. Super E5, E10 ve dizel için dört ay sürecek yeni tavan fiyat uygulamasını Rekabet Kurumu birimi her iş günü hesaplayacak; otoyol istasyonlarında tavan 35 sent daha yüksek olabilecek."
+      ],
+      "de": [
+        "Autofahrer in Deutschland sollten bis zum Start des Spritpreisdeckels am 6. Januar die Preise über den Tag genau vergleichen.",
+        "Am 31. Dezember endeten der Tankrabatt von rechnerisch 16,7 Cent pro Liter und die 12-Uhr-Regel; vom 1. bis 5. Januar gilt weder Rabatt noch Deckel. Für Super E5, E10 und Diesel berechnet die Markttransparenzstelle künftig werktäglich einen zunächst vier Monate geltenden Höchstpreis; an Autobahnen darf er bis zu 35 Cent höher liegen."
+      ],
+      "en": [
+        "Drivers in Germany should compare pump prices carefully ahead of the fuel price cap starting January 6.",
+        "The temporary tax cut worth roughly 16.7 cents per liter and the daily midday price-hike limit expired December 31, leaving a gap from January 1 to 5. For Super E5, E10, and diesel, the market transparency unit will calculate weekday maximum prices for an initial four-month window through April, with highway stations allowed a 35-cent surcharge."
+      ],
+      "kaynak": [
+        [
+          "Antenne NRW",
+          "https://antenne.nrw/wirtschaft/tankrabatt-futsch-was-dich-ab-januar-an-der-zapfsaeule-erwartet/"
+        ],
+        [
+          "IHK Lippe zu Detmold",
+          "https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/energie/aktuelles/update-spritpreisdeckel-7248214"
+        ]
+      ],
+      "gorsel": {
+        "tip": "zaman",
+        "baslik": [
+          "Akaryakıtta geçiş takvimi",
+          "Zeitplan beim Kraftstoffpreis",
+          "Fuel price transition schedule"
+        ],
+        "olay": [
+          {
+            "tarih": "2026-12-31",
+            "metin": [
+              "Tankrabatt ve 12.00 kuralı bitti",
+              "Tankrabatt und 12-Uhr-Regel enden",
+              "Fuel rebate and noon rule end"
+            ]
+          },
+          {
+            "tarih": "2027-01-01",
+            "metin": [
+              "5 günlük korumasız dönem başladı",
+              "Fünftägige Lücke beginnt",
+              "Five-day gap begins"
+            ]
+          },
+          {
+            "tarih": "2027-01-05",
+            "metin": [
+              "İlk günlük tavan hesaplanacak",
+              "Erste Berechnung startet",
+              "First cap calculated"
+            ]
+          },
+          {
+            "tarih": "2027-01-06",
+            "metin": [
+              "Spritpreisdeckel yürürlükte",
+              "Spritpreisdeckel gilt",
+              "Fuel price cap takes effect"
+            ]
+          }
+        ]
+      },
+      "etki": [
+        [
+          "Acil değilse depoyu 6 Ocak sonrasına bırakmak ya da otoyol dışı istasyonları seçmek tasarruf sağlar.",
+          "Wenn möglich erst ab 6. Januar und abseits der Autobahn tanken.",
+          "Wait until January 6 if possible and avoid highway stations for lower caps."
+        ]
+      ]
+    },
+    {
+      "id": "degisen-kanada-gumruk",
+      "bolum": "degisen",
+      "onceki": "kriz-kanada-gumruk",
+      "rozet": "ekonomi",
+      "mix": "tr",
+      "tr": [
+        "Analistler, ABD'nin Kanada otomobillerine gümrük vergisini yüzde 25'ten yüzde 35'e çıkarmasının yaklaşık 125.000 Kanada istihdamını risk altına sokacağını hesaplıyor.",
+        "Dün yürürlük haberi duyurulan artış ağustostaki yüzde 50 tehdidinin altında kalsa da rafine bakıra da yüzde 15 vergi eklendi. Etkin tarife oranının yaklaşık yüzde 12,5'ten yüzde 17,5'e çıkması bekleniyor; ABD enflasyonu kasımda yıllık yüzde 3,7 seviyesindeydi."
+      ],
+      "de": [
+        "Die Erhöhung der US-Autozölle gegen Kanada von 25 auf 35 Prozent setzt nach Analysen rund 125.000 Arbeitsplätze in Kanada unter Druck.",
+        "Die gestern angekündigte Entscheidung liegt unter den im August angedrohten 50 Prozent, wird jedoch von einem 15-Prozent-Zoll auf raffiniertes Kupfer begleitet. Der effektive Zollsatz steigt voraussichtlich von etwa 12,5 auf 17,5 Prozent, bei einer US-Inflation von 3,7 Prozent im November."
+      ],
+      "en": [
+        "Raising US tariffs on Canadian passenger cars from 25 to 35 percent puts an estimated 125,000 jobs in Canada at risk, analysts warn.",
+        "While yesterday's hike stopped short of the 50 percent threatened in August, Washington also imposed a 15 percent tariff on refined copper. Effective tariff rates are projected to jump from roughly 12.5 to 17.5 percent as US annual inflation stood at 3.7 percent through November."
+      ],
+      "kaynak": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war"
+        ]
+      ]
+    },
+    {
+      "id": "degisen-anthropic-guvenlik",
+      "bolum": "degisen",
+      "onceki": "degisen-gemini-hack",
+      "rozet": "aiguvenlik",
+      "mix": "tr",
+      "tr": [
+        "Anthropic, 24 ve 25 Aralık'ta şirket sistemlerine yönelik siber saldırıları püskürttüğünü doğruladı; CEO Dario Amodei güvenliği en yüksek öncelik ilan etti.",
+        "Dünkü gizlilik özürlerinin ardından gelen açıklamada, saldırının bir çalışan kimlik bilgisi üzerinden denendiği ve Google'ın Gemini 4 Hydrogen ve Carbon kod sızıntısıyla aynı döneme denk geldiği belirtildi. Anthropic herhangi bir sistemin ele geçirilmediğini bildirdi."
+      ],
+      "de": [
+        "Anthropic hat bestätigt, am 24. und 25. Dezember Cyberangriffe abgewehrt zu haben; CEO Dario Amodei erklärte Sicherheit zur obersten Priorität.",
+        "Nach den gestrigen Entschuldigungen für Datenschutzvorfälle hieß es nun, der Angriff habe auf gestohlenen Zugangsdaten eines Mitarbeiters beruht und sei zeitgleich mit dem Code-Abfluss bei Googles Gemini 4 Hydrogen und Carbon erfolgt. Laut Anthropic blieben die eigenen Systeme unversehrt."
+      ],
+      "en": [
+        "Anthropic confirmed it fended off cyberattacks on December 24 and 25, with CEO Dario Amodei pledging to make security the company's top priority.",
+        "Following yesterday's privacy apologies, the new disclosure notes attackers used a compromised employee credential amid the broader breach affecting Google's Gemini 4 Hydrogen and Carbon code. Anthropic says intruders failed to break into its systems."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+        ],
+        [
+          "BleepingComputer",
+          "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+        ]
+      ]
+    },
+    {
+      "id": "hayat-de-dyou",
+      "bolum": "hayat",
+      "yer": "almanya",
+      "rozet": "bilgi",
+      "onem": 1,
+      "mix": "de",
+      "tr": [
+        "Almanya'nın devlet destekli dijital kimlik cüzdanı d-you, 2 Ocak 2027'de ekonomi, bilim ve idareden yaklaşık 40 ortakla kullanıma açılıyor.",
+        "Uygulama ücretsiz ve isteğe bağlı; fiziksel kimlik kartı geçerli kalmaya devam ediyor. Veriler yalnızca telefonda şifrelenerek saklanıyor, seçici paylaşım destekleniyor ve kaynak kodu açık olarak yayımlanıyor. İkinci aşamada yaklaşık 12 ay sonra özel sağlayıcıların cüzdanları da onaylanabilecek."
+      ],
+      "de": [
+        "Deutschlands staatliche digitale Brieftasche d-you startet am 2. Januar 2027 mit rund 40 Partnern aus Wirtschaft, Wissenschaft und Verwaltung.",
+        "Die App ist kostenlos und freiwillig; der physische Ausweis bleibt gültig. Persönliche Daten liegen ausschließlich lokal und verschlüsselt auf dem Smartphone, selektive Offenlegung und ein Löschschlüssel sind integriert, der Quellcode ist offen. Etwa zwölf Monate nach dem Start sollen auch private Anbieter anerkannt werden."
+      ],
+      "en": [
+        "Germany's state-backed digital ID wallet d-you launches on January 2, 2027, with roughly 40 partner organizations from business, academia, and government.",
+        "Use is free and voluntary, and physical ID cards remain fully valid. Personal data is stored locally and encrypted on the user's phone with selective disclosure, a remote lock key, and open-source code. Private wallet providers are slated to seek certification roughly 12 months later."
+      ],
+      "kaynak": [
+        [
+          "d-you.gov.de",
+          "https://d-you.gov.de/"
+        ],
+        [
+          "BMDS",
+          "https://bmds.bund.de/themen/digitaler-staat/digitale-identitaeten/eudi-wallet"
+        ]
+      ]
+    },
+    {
+      "id": "hayat-de-asgari-ucret",
+      "bolum": "hayat",
+      "yer": "almanya",
+      "rozet": "odeme",
+      "onem": 1,
+      "mix": "de",
+      "tr": [
+        "Almanya'da yasal asgari ücret 1 Ocak 2027'den itibaren saatlik 13,90 avrodan 14,60 avroya yükseldi.",
+        "70 sentlik artış yaklaşık yüzde 5'e karşılık geliyor ve 18 yaş üstü tam zamanlı, yarı zamanlı ve Minijob çalışanlarını kapsıyor. Aylık Minijob kazanç sınırı da 603 avrodan 633 avroya çıktı; bu tutar asgari ücretle haftada yaklaşık 10 saatlik çalışmaya denk geliyor."
+      ],
+      "de": [
+        "Der gesetzliche Mindestlohn in Deutschland stieg zum 1. Januar 2027 von 13,90 auf 14,60 Euro brutto pro Stunde.",
+        "Das Plus von 70 Cent entspricht rund 5 Prozent und gilt grundsätzlich ab 18 Jahren in Vollzeit, Teilzeit und Minijobs. Gleichzeitig kletterte die monatliche Minijob-Grenze von 603 auf 633 Euro, was beim Mindestlohn weiter etwa zehn Wochenstunden erlaubt."
+      ],
+      "en": [
+        "Germany's statutory minimum wage rose from 13.90 to 14.60 euros gross per hour on January 1, 2027.",
+        "The 70-cent increase equals roughly 5 percent and applies broadly to full-time, part-time, and Minijob workers aged 18 and over. The monthly Minijob earnings ceiling also climbed from 603 to 633 euros, keeping work time near 10 hours per week at the minimum rate."
+      ],
+      "kaynak": [
+        [
+          "NGG",
+          "https://www.ngg.net/meldungen/mindestlohn-steigt-auf-1460-euro"
+        ]
+      ],
+      "gorsel": {
+        "tip": "degisim",
+        "baslik": [
+          "Almanya'da yeni ücret sınırları",
+          "Neue Lohngrenzen in Deutschland",
+          "New German wage thresholds"
+        ],
+        "birim": "€",
+        "hane": 2,
+        "sutun": [
+          [
+            "2026",
+            "2026",
+            "2026"
+          ],
+          [
+            "2027",
+            "2027",
+            "2027"
+          ]
+        ],
+        "satir": [
+          {
+            "ad": [
+              "Saatlik asgari ücret",
+              "Mindestlohn/Std.",
+              "Min. wage/hour"
+            ],
+            "once": 13.9,
+            "simdi": 14.6
+          },
+          {
+            "ad": [
+              "Minijob sınırı/ay",
+              "Minijob-Grenze",
+              "Minijob cap/mo"
+            ],
+            "once": 603,
+            "simdi": 633
+          }
+        ]
+      },
+      "etki": [
+        [
+          "Ocak ayı maaş bordronda saatlik brüt tutarın en az 14,60 avro olduğunu kontrol et.",
+          "Prüfe auf der Januar-Abrechnung, ob mindestens 14,60 Euro brutto gezahlt werden.",
+          "Check your January payslip to verify at least 14.60 euros gross per hour."
+        ]
+      ]
+    },
+    {
+      "id": "hayat-tr-kopru-zam",
+      "bolum": "hayat",
+      "yer": "turkiye",
+      "rozet": "odeme",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Türkiye'de 1 Ocak itibarıyla kamu otoyol ve köprü geçiş ücretlerine yüzde 27,12, özel işletmeli geçişlere ise yüzde 10,26 zam yapıldı.",
+        "İstanbul köprülerinde birinci sınıf araç ücreti 59 liradan 75 liraya yükseldi. Yap-işlet-devret kapsamındaki Osmangazi Köprüsü geçişi ise 1.170 liradan 1.290 liraya çıktı."
+      ],
+      "de": [
+        "Zum 1. Januar wurden in der Türkei die Mautgebühren für staatliche Autobahnen und Brücken um 27,12 Prozent und für privat betriebene Strecken um 10,26 Prozent angehoben.",
+        "Auf den Istanbuler Brücken stieg der Tarif für Pkw der Klasse 1 von 59 auf 75 Lira. Die Überfahrt über die Osmangazi-Brücke verteuerte sich von 1.170 auf 1.290 Lira."
+      ],
+      "en": [
+        "Turkey raised toll fees on state-operated bridges and highways by 27.12 percent and on privately operated crossings by 10.26 percent effective January 1.",
+        "First-class cars crossing Istanbul's Bosphorus bridges now pay 75 lira instead of 59 lira. Tolls on the Osmangazi Bridge climbed from 1,170 to 1,290 lira."
+      ],
+      "kaynak": [
+        [
+          "Diken",
+          "https://www.diken.com.tr/otoyol-ve-kopru-gecis-ucretlerine-zam-geldi/"
+        ]
+      ]
+    },
+    {
+      "id": "hayat-tr-iban-atm",
+      "bolum": "hayat",
+      "yer": "turkiye",
+      "rozet": "odeme",
+      "mix": "tr",
+      "tr": [
+        "Türkiye'de bankalar arası para transferlerinde (EFT/FAST) yeni azami ücret tarifesi yürürlüğe girdi.",
+        "BSMV hariç olmak üzere 10.100 lira ve altındaki transferlerde üst sınır 33,69 lira, orta dilimde 67,38 lira ve en yüksek dilimde 482,58 lira oldu. Aynı banka içindeki havale işlemlerinde ücret tavanı 16,85 liradan başlıyor."
+      ],
+      "de": [
+        "In der Türkei traten neue Höchstgebühren für Interbank-Überweisungen (EFT/FAST) in Kraft.",
+        "Ohne Banksteuer (BSMV) liegt die Obergrenze für Beträge bis 10.100 Lira bei 33,69 Lira, in der mittleren Stufe bei 67,38 Lira und in der höchsten bei 482,58 Lira. Für bankinterne Überweisungen beginnt der Deckel bei 16,85 Lira."
+      ],
+      "en": [
+        "Updated fee caps for interbank transfers (EFT and FAST) took effect in Turkey.",
+        "Excluding banking tax (BSMV), maximum fees are 33.69 lira for transfers up to 10,100 lira, 67.38 lira for the middle bracket, and 482.58 lira at the top tier. Intra-bank transfer caps start at 16.85 lira."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/iban-la-para-gonderenleri-ilgilendiriyor-atm-lerde-yeni-ucret-tarifesi-basladi-p395580"
+        ]
+      ]
+    },
+    {
+      "id": "hayat-tr-beyaz-et",
+      "bolum": "hayat",
+      "yer": "turkiye",
+      "rozet": "bilgi",
+      "mix": "tr",
+      "tr": [
+        "Tarım ve Orman Bakanlığı, 1 Ocak 2027'de yürürlüğe giren yeni düzenlemenin beyaz et arzında kesintiye yol açmayacağını açıkladı.",
+        "Bakanlığa göre kısıtlamalardan etkilenen kapasite toplamın küçük bir bölümüyle (sırasıyla yüzde 7,6, yüzde 1,1 ve yaklaşık yüzde 2,6) sınırlı; 155,5 milyon adetlik üretim potansiyeli korunuyor."
+      ],
+      "de": [
+        "Das türkische Landwirtschaftsministerium erklärte, dass die seit dem 1. Januar 2027 geltende Neuregelung keine Engpässe bei Geflügelfleisch auslösen werde.",
+        "Betroffen sei nur ein kleiner Teil der Kapazitäten (7,6 Prozent, 1,1 Prozent und rund 2,6 Prozent); ein Bestand von 155,5 Millionen Tieren bleibe gesichert."
+      ],
+      "en": [
+        "Turkey's Agriculture and Forestry Ministry stated that new poultry regulations taking effect January 1, 2027, will not disrupt supply.",
+        "Officials noted the affected capacity represents small shares (7.6 percent, 1.1 percent, and roughly 2.6 percent), leaving 155.5 million birds unaffected."
+      ],
+      "kaynak": [
+        [
+          "NTV",
+          "https://www.ntv.com.tr/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-1758323"
+        ]
+      ]
+    },
+    {
+      "id": "almanya-nrw-yilbasi",
+      "bolum": "almanya",
+      "rozet": "dogrulandi",
+      "onem": 1,
+      "mix": "de",
+      "tr": [
+        "Kuzey Ren-Vestfalya (NRW) polisinin ön yılbaşı bilançosuna göre toplam olay sayısı geçen yıla kıyasla 737'den 369'a düşerek yarılandı.",
+        "Yaklaşık 8.000 polisin görev yaptığı gecede gözaltı sayısı da 154'ten 52'ye geriledi; yaralama vakaları 117 olarak kaydedildi ve dört kişi ağır yaralandı. Buna karşılık doğrudan polislere yönelik saldırılar 20'den 44'e çıkarak iki kattan fazla arttı ve 23 polis yaralandı."
+      ],
+      "de": [
+        "Nach der vorläufigen Silvesterbilanz der Polizei in NRW halbierte sich die Zahl der Einsatzanlässe im Jahresvergleich von 737 auf 369.",
+        "Bei rund 8.000 eingesetzten Kräften sank auch die Zahl der Gewahrsamnahmen von 154 auf 52; es gab 117 Körperverletzungsdelikte und vier schwerstverletzte Personen. Dagegen stiegen gezielte Angriffe auf Polizeikräfte von 20 auf 44 Fälle, wobei 23 Beamtinnen und Beamte verletzt wurden."
+      ],
+      "en": [
+        "Preliminary New Year's Eve figures from North Rhine-Westphalia police show overall incidents cut in half from 737 to 369.",
+        "With roughly 8,000 officers on duty, preventive detentions dropped from 154 to 52, while 117 assault offenses and four severe civilian injuries were recorded. However, direct attacks on police more than doubled from 20 to 44 cases, injuring 23 officers."
+      ],
+      "kaynak": [
+        [
+          "Polizei NRW (LZPD)",
+          "https://lzpd.polizei.nrw/presse/silvester-20262027-vorlaeufige-bilanz-der-polizei-in-nordrhein-westfalen"
+        ]
+      ],
+      "gorsel": {
+        "tip": "degisim",
+        "baslik": [
+          "NRW yılbaşı bilançosu",
+          "NRW-Silvesterbilanz",
+          "NRW New Year's Eve tally"
+        ],
+        "sutun": [
+          [
+            "Önceki yıl",
+            "Vorjahr",
+            "Prior year"
+          ],
+          [
+            "2026/2027",
+            "2026/2027",
+            "2026/2027"
+          ]
+        ],
+        "satir": [
+          {
+            "ad": [
+              "Toplam olay",
+              "Einsätze",
+              "Incidents"
+            ],
+            "once": 737,
+            "simdi": 369
+          },
+          {
+            "ad": [
+              "Gözaltı",
+              "Gewahrsam",
+              "Detentions"
+            ],
+            "once": 154,
+            "simdi": 52
+          },
+          {
+            "ad": [
+              "Polise saldırı",
+              "Angriffe Polizei",
+              "Attacks on police"
+            ],
+            "once": 20,
+            "simdi": 44
+          }
+        ]
+      }
+    },
+    {
+      "id": "almanya-bmw-mercedes-geri",
+      "bolum": "almanya",
+      "rozet": "otomotiv",
+      "mix": "de",
+      "tr": [
+        "BMW ve Mercedes-Benz, Çin'de güvenlik kusuru olasılığı nedeniyle toplam 772.283 aracı ücretsiz onarım için geri çağırıyor.",
+        "Çin piyasa denetim kurumu SAMR'nin 31 Aralık duyurusuna göre BMW 30 Haziran'dan itibaren 687.952 aracı (2011–2019 üretimi 3, 5 ve X serileri, soğutma pompası fişinde kısa devre riski) servise alacak. Mercedes ise 24 Şubat'tan itibaren 84.331 ithal S-Sınıfı aracı ön fren hortumu çatlama riski nedeniyle kapsama dahil etti."
+      ],
+      "de": [
+        "BMW und Mercedes-Benz rufen in China wegen möglicher Sicherheitsmängel insgesamt 772.283 Fahrzeuge kostenlos in die Werkstätten zurück.",
+        "Laut zwei Mitteilungen der Aufsicht SAMR von Silvester holt BMW ab 30. Juni 687.952 Wagen der Baujahre 2011 bis 2019 (3er, 5er und X-Reihe) wegen möglicher Kurzschlussgefahr am Kühlmittelpumpenstecker zurück. Mercedes-Benz weitet ab 24. Februar einen Rückruf auf 84.331 importierte S-Klasse-Fahrzeuge wegen möglicher Risse an vorderen Bremsschläuchen aus."
+      ],
+      "en": [
+        "BMW and Mercedes-Benz are recalling 772,283 vehicles in China for free safety repairs.",
+        "According to December 31 notices by China's regulator SAMR, BMW will recall 687,952 cars built between 2011 and 2019 (3, 5, and X series) starting June 30 over a coolant-pump connector short-circuit risk. Mercedes is recalling 84,331 imported S-Class sedans from February 24 due to potential cracks in front brake hoses."
+      ],
+      "kaynak": [
+        [
+          "onvista (dpa-AFX)",
+          "https://www.onvista.de/news/2027/01-01-bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-0-10-26598813"
+        ],
+        [
+          "Dr. Web",
+          "https://www.drweb.de/bmw-mercedes-rueckruf-china-772000-autos/"
+        ]
+      ],
+      "gorsel": {
+        "tip": "pay",
+        "baslik": [
+          "Çin'de geri çağrılan araç dağılımı",
+          "Rückrufverteilung in China",
+          "Recall breakdown in China"
+        ],
+        "parca": [
+          {
+            "ad": [
+              "BMW",
+              "BMW",
+              "BMW"
+            ],
+            "deger": 687952
+          },
+          {
+            "ad": [
+              "Mercedes-Benz",
+              "Mercedes-Benz",
+              "Mercedes-Benz"
+            ],
+            "deger": 84331
+          }
+        ]
+      }
+    },
+    {
+      "id": "aachen-pontstrasse",
+      "bolum": "aachen",
+      "rozet": "yerel",
+      "mix": "de",
+      "tr": [
+        "Aachen'de Pontstraße'nin üst bölümü araç trafiğine yeniden açıldı; Ocak 2027'de Ponttor'da yeni geçici trafik düzeni devreye giriyor.",
+        "Tabelalar yerleştirildikten sonra motorlu araçlar Saarstraße üzerinden Alleenring'e yönlendirilecek ve Roermonder Straße'ye doğrudan geçiş kapalı olacak. Wüllnerstraße tüm uzunluğuyla çift yönlü açık kalacak; bisikletliler Pontstraße'de ters yönde de ilerleyebilecek."
+      ],
+      "de": [
+        "Der obere Abschnitt der Pontstraße in Aachen ist wieder für Pkw frei; ab Januar 2027 greift am Ponttor eine neue temporäre Verkehrsführung.",
+        "Nach der Beschilderung wird der Kfz-Verkehr nach rechts über die Saarstraße auf den Alleenring geleitet, die direkte Durchfahrt zur Roermonder Straße bleibt vorerst gesperrt. Die Wüllnerstraße bleibt im Zweirichtungsverkehr, Radfahrende dürfen die Einbahnstraße auch im Gegenverkehr nutzen."
+      ],
+      "en": [
+        "Aachen's upper Pontstraße has reopened to cars, with a new temporary traffic layout starting at Ponttor in January 2027.",
+        "Once signage is installed, motor traffic will turn right via Saarstraße onto Alleenring without direct access to Roermonder Straße during district-heating works. Wüllnerstraße remains two-way for cars and buses, and cyclists may ride contraflow."
+      ],
+      "kaynak": [
+        [
+          "Lebendiges Aachen",
+          "https://www.lebendiges-aachen.de/modules.php?name=News&file=article&sid=29747"
+        ]
+      ]
+    },
+    {
+      "id": "aachen-aseag-sternsinger",
+      "bolum": "aachen",
+      "rozet": "yerel",
+      "mix": "de",
+      "tr": [
+        "Aachen'de Sternsinger geleneğine katılan çocuklar 2 ile 10 Ocak 2027 tarihleri arasında ASEAG otobüslerinden ücretsiz yararlanabilecek.",
+        "Şehir içi toplu taşıma işletmesi ASEAG, yıllık yardım kampanyası boyunca ekiplerin mahalleler arası ulaşımını kolaylaştırmak amacıyla ücretsiz biniş uygulamasını sürdürüyor."
+      ],
+      "de": [
+        "Sternsingerkinder fahren vom 2. bis zum 10. Januar 2027 kostenlos mit den Bussen der ASEAG in Aachen.",
+        "Das Verkehrsunternehmen unterstützt damit die jährliche Spendenaktion und erleichtert den Gruppen die Fahrten zwischen den Stadtteilen."
+      ],
+      "en": [
+        "Young carol singers participating in the Sternsinger tradition ride ASEAG buses free in Aachen from January 2 to January 10, 2027.",
+        "The transit operator is waiving fares during the annual charity campaign to simplify travel between neighborhoods."
+      ],
+      "kaynak": [
+        [
+          "ASEAG",
+          "https://www.aseag.de/aktuelles/detail/kostenlos-und-unkompliziert-unterwegs-sternsingerkinder-fahren-gratis-mit-der-aseag"
+        ]
+      ]
+    },
+    {
+      "id": "kariyer-rwth-tarihler",
+      "bolum": "kariyer",
+      "rozet": "bilgi",
+      "mix": "de",
+      "tr": [
+        "RWTH Aachen'de kış dönemi Noel tatili 5 Ocak 2027'de sona eriyor ve dersler ardından 5 Şubat 2027'ye kadar devam ediyor.",
+        "Üniversitenin resmî takvimine göre 23 Aralık 2026'da başlayan ara tatilin ardından yaz dönemi dersleri 5 Nisan ile 16 Temmuz 2027 tarihleri arasında yapılacak."
+      ],
+      "de": [
+        "An der RWTH Aachen endet die Weihnachtspause am 5. Januar 2027; die Vorlesungen laufen anschließend bis zum 5. Februar 2027.",
+        "Laut dem offiziellen Semesterkalender dauert das darauffolgende Sommersemester vom 5. April bis zum 16. Juli 2027."
+      ],
+      "en": [
+        "RWTH Aachen's Christmas break ends on January 5, 2027, with winter semester lectures continuing through February 5, 2027.",
+        "According to the university's official academic calendar, the break began December 23, 2026, and summer semester lectures run from April 5 to July 16, 2027."
+      ],
+      "kaynak": [
+        [
+          "RWTH Aachen",
+          "https://www.rwth-aachen.de/cms/root/studium/im-studium/~egv/semestertermine/?lidx=1"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-ito-enflasyon",
+      "bolum": "turkiye",
+      "rozet": "ekonomi",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "İstanbul Ticaret Odası (İTO) verilerine göre İstanbul 2026 yılını yıllık yüzde 32,98 enflasyonla kapattı.",
+        "Aralık ayında aylık fiyat artışı yüzde 1,73 oldu; kasımda aylık artış yüzde 1,09, yıllık oran ise yüzde 32,32 idi. En yüksek yıllık artış yüzde 58,09 ile eğitim grubunda görülürken gıda kalemindeki değişim yüzde 3,94 oldu."
+      ],
+      "de": [
+        "Nach Angaben der Istanbuler Handelskammer (İTO) schloss Istanbul das Jahr 2026 mit einer jährlichen Inflation von 32,98 Prozent ab.",
+        "Im Dezember stiegen die Preise monatlich um 1,73 Prozent nach 1,09 Prozent und 32,32 Prozent im Vorjahresvergleich im November. Den stärksten Jahresanstieg verzeichnete Bildung mit 58,09 Prozent, während Nahrungsmittel bei 3,94 Prozent lagen."
+      ],
+      "en": [
+        "According to the Istanbul Chamber of Commerce (İTO), Istanbul closed 2026 with annual inflation of 32.98 percent.",
+        "Monthly inflation reached 1.73 percent in December, up from 1.09 percent (32.32 percent year-on-year) in November. Education posted the highest annual rise at 58.09 percent, while food stood at 3.94 percent."
+      ],
+      "kaynak": [
+        [
+          "Diken",
+          "https://www.diken.com.tr/ito-istanbulun-2026-enflasyonu-yuzde-3298/"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-tcmb-temerrut",
+      "bolum": "turkiye",
+      "rozet": "ekonomi",
+      "mix": "tr",
+      "tr": [
+        "Merkez Bankası (TCMB), ticari işlemlerde geç ödemelere uygulanacak yıllık temerrüt faiz oranını yüzde 41 olarak belirledi.",
+        "Resmî Gazete'de yayımlanarak 1 Ocak'tan itibaren yürürlüğe giren kararla alacağın tahsili masrafları için asgari tazminat tutarı da 2.190 lira oldu."
+      ],
+      "de": [
+        "Die türkische Zentralbank (TCMB) setzte den gesetzlichen Verzugszins für verspätete Zahlungen im Geschäftsverkehr auf jährlich 41 Prozent fest.",
+        "Der im Amtsblatt veröffentlichte Beschluss gilt ab 1. Januar; die Mindestentschädigung für Eintreibungskosten beträgt 2.190 Lira."
+      ],
+      "en": [
+        "Turkey's central bank set the annual statutory default interest rate for late commercial payments at 41 percent.",
+        "Published in the Official Gazette and effective January 1, the decision also sets minimum debt-collection compensation at 2,190 lira."
+      ],
+      "kaynak": [
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016536/merkez-bankasi-ticari-islemlerde-gec-odemelere-uygulanacak-temerrut-faizini-yuzde-41-olarak-belirledi"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-kyk-zehirlenme",
+      "bolum": "turkiye",
+      "rozet": "saglik",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Ankara'daki Milli İrade KYK Kız Öğrenci Yurdu'nda 31 Aralık akşamı yaklaşık 150 öğrencinin zehirlendiği ve hastaneye kaldırıldığı bildirildi.",
+        "Öğrencilerin CİMER üzerinden yaptığı başvurulara da yansıyan olayda zehirlenmenin nedeni henüz belirlenemedi; inceleme sürüyor."
+      ],
+      "de": [
+        "Im staatlichen Studentinnenwohnheim Milli İrade in Ankara sollen am Silvesterabend rund 150 Studentinnen wegen Vergiftungssymptomen ins Krankenhaus gebracht worden sein.",
+        "Die Ursache des Vorfalls, der auch durch Beschwerden an das Präsidialportal CİMER bekannt wurde, ist bislang noch ungeklärt."
+      ],
+      "en": [
+        "About 150 students at Ankara's state-run Milli İrade women's dormitory were reportedly hospitalized with suspected poisoning on New Year's Eve.",
+        "The exact cause of the incident, which prompted complaints to the CİMER portal, has not yet been determined."
+      ],
+      "kaynak": [
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016552/kyk-yurdunda-zehirlenme-yaklasik-150-ogrenci-hastanelik-oldu"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-zonguldak-maden",
+      "bolum": "turkiye",
+      "rozet": "afet",
+      "mix": "tr",
+      "tr": [
+        "Zonguldak'ta kaçak maden ocağında meydana gelen göçükte işçi Selçuk Günay hayatını kaybetti; mahsur kalan Kerim Pehlivanoğlu için kurtarma sürüyor.",
+        "Ocağın 12 Kasım'da Türkiye Taşkömürü Kurumu ekiplerince imha edildiği ortaya çıktı; olayın ardından Y.A. adlı şüpheli tutuklandı."
+      ],
+      "de": [
+        "Bei einem Einsturz in einer illegalen Kohlengrube in Zonguldak kam der Bergmann Selçuk Günay ums Leben; die Suche nach Kerim Pehlivanoğlu dauert an.",
+        "Die Grube war bereits am 12. November von der staatlichen Behörde TTK zerstört worden; nach dem Unglück wurde ein Verdächtiger (Y.A.) festgenommen."
+      ],
+      "en": [
+        "A collapse inside an unlicensed coal mine in Zonguldak killed miner Selçuk Günay, while rescue efforts continue for trapped worker Kerim Pehlivanoğlu.",
+        "Authorities noted the shaft had been demolished by state coal agency TTK on November 12; one suspect identified as Y.A. was arrested after the collapse."
+      ],
+      "kaynak": [
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016467/zonguldak-ta-kacak-maden-ocaginda-gocuk-mahsur-kalan-isci-icin-kurtarma-calismalari-suruyor"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-mucur-inceleme",
+      "bolum": "turkiye",
+      "rozet": "siyaset",
+      "mix": "tr",
+      "tr": [
+        "İçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesindeki memur alımına ilişkin inceleme talimatı verdi.",
+        "Soruşturma, yüksek puanlı adayların başvurularının elendiği yönündeki iddialar üzerine başlatıldı."
+      ],
+      "de": [
+        "Innenminister Mustafa Çiftçi hat eine Untersuchung der Beamtenauswahl in der Gemeinde Mucur (Provinz Kırşehir) angeordnet.",
+        "Anlass sind Vorwürfe, Bewerbungen von Kandidaten mit hohen Prüfungspunktzahlen seien übergangen worden."
+      ],
+      "en": [
+        "Interior Minister Mustafa Çiftçi ordered an inquiry into civil-service hiring at Mucur Municipality in Kırşehir.",
+        "The review follows allegations that higher-scoring applicants were passed over during recruitment."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/bakan-ciftci-den-memur-alimina-iliskin-inceleme-talimati-p395547"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-konya-talha",
+      "bolum": "turkiye",
+      "rozet": "hukuk",
+      "mix": "tr",
+      "tr": [
+        "Konya'da üç kişinin öldüğü ve 10 kişinin yaralandığı Talha Sitesi çökmesine ilişkin yapı denetim sorumlusu Sabri K. tutuklandı.",
+        "Aynı soruşturmada daha önce müteahhit Süleyman Bekdik de tutuklanarak cezaevine gönderilmişti."
+      ],
+      "de": [
+        "Nach dem Einsturz der Wohnanlage Talha Sitesi in Konya mit drei Toten und zehn Verletzten wurde der Bauprüfer Sabri K. in Untersuchungshaft genommen.",
+        "Zuvor war in demselben Verfahren bereits der Bauunternehmer Süleyman Bekdik festgenommen worden."
+      ],
+      "en": [
+        "Building inspection official Sabri K. was jailed pending trial over the Talha Sitesi collapse in Konya that killed three people and injured 10.",
+        "Contractor Süleyman Bekdik had previously been arrested in the same investigation."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/3-kisi-hayatini-kaybetmisti-talha-sitesinin-cokmesinde-yapi-denetim-sorumlusu-tutuklandi-p395530"
+        ]
+      ]
+    },
+    {
+      "id": "turkiye-marmara-musilaj",
+      "bolum": "turkiye",
+      "rozet": "bilim",
+      "mix": "tr",
+      "tr": [
+        "Uzmanlar, müsilajın Marmara Denizi tabanında varlığını sürdürdüğünü ve deniz canlılarının yaşam alanlarını tehdit ettiğini bildirdi.",
+        "Suyun sıcaklığının 2,5 santigrat derece arttığına ve denize 8 milyon ton arıtılmış ya da arıtılmamış atık bırakıldığına dikkat çekildi."
+      ],
+      "de": [
+        "Forschende warnen, dass der Meeresschleim (Müsilaj) am Boden des Marmarameeres fortbesteht und die Lebensräume von Meerestieren bedroht.",
+        "Zudem verweisen sie auf eine Erwärmung um 2,5 Grad Celsius sowie rund 8 Millionen Tonnen eingeleiteter Abwässer."
+      ],
+      "en": [
+        "Researchers report that mucilage persists along the seabed of the Sea of Marmara, threatening marine habitats.",
+        "Experts pointed to a 2.5-degree-Celsius rise in water temperatures and 8 million tons of treated or untreated discharge."
+      ],
+      "kaynak": [
+        [
+          "Habertürk",
+          "https://www.haberturk.com/gundem/marmara-da-deniz-tabaninda-musilaj-alarmi-canlilarin-yasam-alanlarini-tehdit-ediyor-3939464"
+        ]
+      ]
+    },
+    {
+      "id": "avrupa-rus-lng-yasak",
+      "bolum": "avrupa",
+      "rozet": "enerji",
+      "onem": 1,
+      "mix": "de",
+      "tr": [
+        "Avrupa Birliği'nin Rus sıvılaştırılmış doğal gaz (LNG) ithalat yasağı 1 Ocak 2027 itibarıyla yürürlüğe girdi.",
+        "Rusya 2026 yılında AB'ye 11 milyar avroluk (11,6 milyar dolar) LNG satmıştı. Brüksel en geç 1 Kasım 2027'ye kadar boru hattı gazını da tamamen yasaklamayı planlıyor; Macaristan ve Slovakya karara karşı hukuki itiraz başlattı."
+      ],
+      "de": [
+        "Das EU-Einfuhrverbot für russisches Flüssiggas (LNG) ist am 1. Januar 2027 in Kraft getreten.",
+        "2026 hatte Russland noch LNG im Wert von 11 Milliarden Euro (11,6 Milliarden Dollar) an die EU geliefert. Spätestens bis 1. November 2027 soll auch Pipeline-Gas gestoppt werden; Ungarn und die Slowakei haben rechtliche Schritte eingereicht."
+      ],
+      "en": [
+        "The European Union's ban on Russian liquefied natural gas (LNG) imports entered into force on January 1, 2027.",
+        "Russian LNG accounted for 11 billion euros ($11.6 billion) in sales to the bloc during 2026. The EU plans to halt Russian pipeline gas by November 1 at the latest, while Hungary and Slovakia have filed legal challenges."
+      ],
+      "kaynak": [
+        [
+          "Kyiv Independent",
+          "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+        ]
+      ]
+    },
+    {
+      "id": "avrupa-firtina-eric",
+      "bolum": "avrupa",
+      "rozet": "afet",
+      "onem": 1,
+      "mix": "de",
+      "tr": [
+        "Fransa'yı vuran Eric fırtınası nedeniyle 550.000 hane elektriksiz kaldı ve ikisi ağır en az üç kişi yaralandı.",
+        "Güneybatıdaki Landes ve Gironde bölgelerinde kırmızı hava uyarısı, 25 başka bölgede turuncu alarm verildi. Rüzgar hızının saatte 100 kilometreyi aşması ve bazı kesimlerde 50 ile 60 santimetre kar yağması bekleniyor."
+      ],
+      "de": [
+        "Sturm Eric hat in Frankreich mehr als 550.000 Haushalte vom Stromnetz abgeschnitten und mindestens drei Menschen verletzt, zwei davon schwer.",
+        "Für Landes und Gironde im Südwesten gilt die höchste Warnstufe Rot, für 25 weitere Regionen Orange. Meteorologen erwarten Böen über 100 Kilometer pro Stunde sowie 50 bis 60 Zentimeter Neuschnee."
+      ],
+      "en": [
+        "Storm Eric left more than 550,000 households without electricity across France and injured at least three people, two seriously.",
+        "Southwestern Landes and Gironde were placed under red weather warnings alongside orange alerts in 25 other regions. Wind gusts exceeding 100 kilometers per hour and 50 to 60 centimeters of snow are forecast."
+      ],
+      "kaynak": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+        ]
+      ]
+    },
+    {
+      "id": "avrupa-ingiltere-tutun",
+      "bolum": "avrupa",
+      "rozet": "saglik",
+      "mix": "en",
+      "tr": [
+        "İngiltere'de 1 Ocak 2009 ve sonrasında doğanlara ömür boyu tütün satışı yasağı yürürlüğe girdi.",
+        "Maldivler'in ardından benzer bir kuralı uygulayan ülkede yasağı ihlal edenlere 2.500 sterline kadar para cezası kesilecek; e-sigaralar kapsam dışında bırakıldı. Yetişkinlerde sigara oranı 2025'te yüzde 9,8'e gerilemişti ve hedef 2100'e kadar 155.000 ölümü önlemek."
+      ],
+      "de": [
+        "In Großbritannien gilt ein lebenslanges Tabakverkaufsverbot für alle, die am oder nach dem 1. Januar 2009 geboren wurden.",
+        "Bei Verstößen drohen Strafen bis 2.500 Pfund; E-Zigaretten sind ausgenommen. Nachdem die Raucherquote 2025 auf 9,8 Prozent sank, sollen bis zum Jahr 2100 rund 155.000 Todesfälle verhindert werden."
+      ],
+      "en": [
+        "The United Kingdom enacted a lifetime ban on tobacco sales to anyone born on or after January 1, 2009.",
+        "Retailers breaching the rule face fines of up to 2,500 pounds, while e-cigarettes remain excluded. Smoking rates declined to 9.8 percent in 2025, and officials project the ban will prevent 155,000 deaths by 2100."
+      ],
+      "kaynak": [
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/dunya/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasagi-yururluge-girdi/4178170"
+        ]
+      ]
+    },
+    {
+      "id": "avrupa-ingiltere-goc",
+      "bolum": "avrupa",
+      "rozet": "dogrulandi",
+      "mix": "en",
+      "tr": [
+        "Olumlu gelişme: Fransa'dan İngiltere'ye Manş Denizi üzerinden tekneyle yapılan düzensiz geçişler 2026'da yüzde 38 düşerek 41.472'den 25.636'ya geriledi.",
+        "Bu sayı 2020'den bu yana görülen en düşük yıllık toplam oldu. Düşüş 662 milyon sterlinlik (839 milyon dolar) anlaşmanın ardından gelirken tekne başına ortalama yolcu sayısı 68 olarak ölçüldü."
+      ],
+      "de": [
+        "Positive Entwicklung: Die Zahl irregulärer Bootsüberfahrten von Frankreich nach Großbritannien sank 2026 um 38 Prozent von 41.472 auf 25.636.",
+        "Das ist der niedrigste Jahreswert seit 2020. Der Rückgang folgt auf ein 662-Millionen-Pfund-Abkommen (839 Millionen Dollar); im Schnitt saßen 68 Menschen in jedem Boot."
+      ],
+      "en": [
+        "Positive trend: irregular small-boat migrant crossings from France to the UK dropped 38 percent in 2026, from 41,472 to 25,636.",
+        "It marks the lowest annual total since 2020, following a 662-million-pound ($839 million) bilateral agreement; boats averaged 68 arrivals each."
+      ],
+      "kaynak": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026"
+        ]
+      ],
+      "gorsel": {
+        "tip": "degisim",
+        "baslik": [
+          "Manş geçişlerinde düşüş",
+          "Rückgang bei Kanalüberfahrten",
+          "Drop in Channel crossings"
+        ],
+        "sutun": [
+          [
+            "2025",
+            "2025",
+            "2025"
+          ],
+          [
+            "2026",
+            "2026",
+            "2026"
+          ]
+        ],
+        "satir": [
+          {
+            "ad": [
+              "Tekneyle gelen kişi",
+              "Ankünfte",
+              "Arrivals"
+            ],
+            "once": 41472,
+            "simdi": 25636
+          }
+        ]
+      }
+    },
+    {
+      "id": "avrupa-fransa-sosyal-medya",
+      "bolum": "avrupa",
+      "rozet": "siyaset",
+      "mix": "de",
+      "tr": [
+        "Fransa, 15 yaş altı çocuklara 1 Nisan'dan itibaren sosyal medya yasağı getirmeye hazırlanıyor; Yunanistan'ın benzer yasağı ise 1 Ocak'ta başladı.",
+        "Fransa Ulusal Meclisi tasarıyı 18 Ocak'ta görüşecek; 13 ve 14 yaşındakiler için ebeveyn onayı seçeneği öngörülürken 1 Ağustos'tan itibaren uymayan platformlara küresel satışlarının yüzde 6'sına kadar ceza verilebilecek."
+      ],
+      "de": [
+        "Frankreich plant ab 1. April ein Social-Media-Verbot für Unter-15-Jährige, während ein entsprechendes Verbot in Griechenland bereits am 1. Januar startete.",
+        "Die Nationalversammlung berät den Entwurf am 18. Januar; für 13- und 14-Jährige soll eine Elternzustimmung möglich bleiben, ab 1. August drohen Plattformen Bußgelder von bis zu 6 Prozent des weltweiten Jahresumsatzes."
+      ],
+      "en": [
+        "France aims to ban social media for children under 15 starting April 1, while Greece's own under-15 ban took effect on Friday.",
+        "France's National Assembly takes up the draft bill on January 18; parents may retain a say for 13- and 14-year-olds, and platforms risk fines up to 6 percent of global annual sales beginning August 1."
+      ],
+      "kaynak": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/france-under-15-social-media-ban-macron-1-april"
+        ]
+      ]
+    },
+    {
+      "id": "avrupa-litvanya-ab",
+      "bolum": "avrupa",
+      "rozet": "siyaset",
+      "mix": "de",
+      "tr": [
+        "Litvanya, 1 Ocak 2027 itibarıyla Avrupa Birliği Konseyi dönem başkanlığını altı aylığına devraldı.",
+        "\"Birlikte Eylem, Eylemde Birliği\" sloganıyla yürütülecek başkanlıkta güvenlik, genişleme ve 2028–2034 AB bütçesi öncelikli başlıklar arasında yer alıyor."
+      ],
+      "de": [
+        "Litauen hat am 1. Januar 2027 die rotierende EU-Ratspräsidentschaft übernommen.",
+        "Unter dem Motto \"Action in Union, Union in Action\" stehen Sicherheit, EU-Erweiterung und der Finanzrahmen 2028 bis 2034 im Mittelpunkt."
+      ],
+      "en": [
+        "Lithuania assumed the rotating presidency of the Council of the European Union on January 1, 2027.",
+        "Using the motto \"Action in Union, Union in Action,\" Vilnius is prioritizing security, enlargement, and negotiations over the 2028 to 2034 EU budget."
+      ],
+      "kaynak": [
+        [
+          "European Relations",
+          "https://europeanrelations.com/quick-brief/lithuania-takes-over-eu-council-presidency-with-security-and-enlargement-at-the-forefront/"
+        ]
+      ]
+    },
+    {
+      "id": "dunya-cin-oto-yasak",
+      "bolum": "dunya",
+      "rozet": "otomotiv",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "ABD'de yürürlüğe giren yeni yasa Çin menşeli araçların satışını en az 2042 yılına kadar yasaklarken Pekin misilleme uyarısında bulundu.",
+        "Bağlı Araç Güvenliği Yasası (Connected Vehicle Security Act) İran, Kuzey Kore ve Rusya'yı da kapsıyor. Çin yönetimi \"zamanı geldiğinde kararlılıkla karşı önlem\" alacağını duyurdu; ABD'de Çin elektrikli araçlarının ortalama maliyeti 25.000 doların altında bulunuyor."
+      ],
+      "de": [
+        "Ein neues US-Gesetz verbietet den Verkauf chinesischer Fahrzeuge bis mindestens 2042; Peking kündigte Gegenmaßnahmen an.",
+        "Der Connected Vehicle Security Act erfasst auch den Iran, Nordkorea und Russland. China will \"zu gegebener Zeit entschlossen\" reagieren; ein chinesisches Elektroauto kostet im Schnitt unter 25.000 Dollar."
+      ],
+      "en": [
+        "The new US Connected Vehicle Security Act bars sales of Chinese vehicles until at least 2042, prompting Beijing to vow retaliation.",
+        "The measure also covers vehicles linked to Iran, North Korea, and Russia. Chinese officials pledged to take countermeasures in due course; the average Chinese electric vehicle costs less than $25,000."
+      ],
+      "kaynak": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/"
+        ],
+        [
+          "The Independent",
+          "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html"
+        ]
+      ]
+    },
+    {
+      "id": "dunya-guney-kore-ihracat",
+      "bolum": "dunya",
+      "rozet": "ekonomi",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "Olumlu gelişme: Güney Kore'nin ihracatı yapay zeka çip patlamasıyla 2026'da yüzde 68,2 artarak 1,19 trilyon dolara ulaştı ve 1973'ten bu yana en hızlı sıçramayı kaydetti.",
+        "Aralık ayı ihracatı yıllık yüzde 103,3 artışla 141,3 milyar dolara çıkarken yarı iletken satışları yüzde 258,5 yükselerek 74,45 milyar dolar oldu; bilgisayar satışları da yüzde 421,9 büyüdü."
+      ],
+      "de": [
+        "Positives Signal: Südkoreas Exporte sprangen 2026 dank des KI-Chip-Booms um 68,2 Prozent auf 1,19 Billionen Dollar, den größten Anstieg seit 1973.",
+        "Allein im Dezember legten die Ausfuhren um 103,3 Prozent auf 141,3 Milliarden Dollar zu; Halbleiter wuchsen um 258,5 Prozent auf 74,45 Milliarden Dollar, Computerverkäufe sogar um 421,9 Prozent."
+      ],
+      "en": [
+        "Positive signal: South Korea's exports surged 68.2 percent in 2026 to $1.19 trillion on the AI chip boom, the steepest jump since 1973.",
+        "December shipments climbed 103.3 percent year-on-year to $141.3 billion, driven by semiconductors leaping 258.5 percent to $74.45 billion and computer sales surging 421.9 percent."
+      ],
+      "kaynak": [
+        [
+          "The Star",
+          "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/02/ai-chip-boom-drives-exports-to-53-year-high"
+        ]
+      ],
+      "gorsel": {
+        "tip": "rakamlar",
+        "baslik": [
+          "Güney Kore ihracat rekoru (Aralık / 2026)",
+          "Südkoreas Exportrekord (Dez./2026)",
+          "South Korea export surge (Dec/2026)"
+        ],
+        "satir": [
+          {
+            "ad": [
+              "Yıllık artış (%)",
+              "Wachstum (%)",
+              "Annual growth (%)"
+            ],
+            "deger": 68.2,
+            "hane": 1
+          },
+          {
+            "ad": [
+              "Toplam (trilyon $)",
+              "Gesamt (Bio. $)",
+              "Total ($T)"
+            ],
+            "deger": 1.19,
+            "hane": 2
+          },
+          {
+            "ad": [
+              "Çip artışı (%)",
+              "Chips (%)",
+              "Chip surge (%)"
+            ],
+            "deger": 258.5,
+            "hane": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "dunya-kongo-ateskes",
+      "bolum": "dunya",
+      "rozet": "dogrulandi",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "Olumlu gelişme: Demokratik Kongo Cumhuriyeti hükümeti ve isyancı FRN ittifakı doğu bölgelerde yenilenebilir bir aylık insani ateşkes üzerinde anlaştı.",
+        "Birleşmiş Milletler Geçici Genel Sekreteri Catherine Pollard kararı memnuniyetle karşıladı. Ateşkes, Güney Kivu'da 600.000'den fazla yerinden edilmiş kişiye yardım ulaşması ve 14.000'i aşkın vaka ile 7.184 ölüme yol açan Ebola salgınıyla mücadele açısından kritik görülüyor."
+      ],
+      "de": [
+        "Positive Entwicklung: Die Regierung der Demokratischen Republik Kongo und die Rebellenallianz FRN haben eine einmonatige humanitäre Feuerpause im Osten vereinbart.",
+        "Die geschäftsführende UN-Generalsekretärin Catherine Pollard begrüßte die Pause als Chance für Hilfslieferungen an über 600.000 Vertriebene in Süd-Kivu sowie zur Eindämmung der Ebola-Epidemie mit mehr als 14.000 Fällen und 7.184 Toten."
+      ],
+      "en": [
+        "Positive development: the DR Congo government and the FRN rebel alliance agreed to a renewable one-month humanitarian pause in eastern fighting.",
+        "UN Caretaker Secretary-General Catherine Pollard urged all sides to honor the truce to reach more than 600,000 displaced people in South Kivu and fight an Ebola outbreak surpassing 14,000 confirmed cases and 7,184 deaths."
+      ],
+      "kaynak": [
+        [
+          "UN News",
+          "https://news.un.org/en/story/2027/01/1169099"
+        ]
+      ]
+    },
+    {
+      "id": "dunya-evergrande-iflas",
+      "bolum": "dunya",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "tr": [
+        "Çin mahkemesi, emlak devi Evergrande'nin ana konut şirketi Hengda Real Estate Group'un 31 Aralık'ta iflasına hükmetti.",
+        "Şirketin 1,2 trilyon yuan yükümlülüğüne karşılık kasasında yalnızca 380 milyon yuan nakit bulunduğu bildirildi. Evergrande 2021'de yaklaşık 300 milyar dolarlık borçla temerrüde düşmüştü."
+      ],
+      "de": [
+        "Ein chinesisches Gericht hat Evergrandes wichtigste Immobilien-Tochter Hengda Real Estate Group am 31. Dezember für insolvent erklärt.",
+        "Den Angaben zufolge stehen 1,2 Billionen Yuan Verbindlichkeiten nur 380 Millionen Yuan Bargeld gegenüber; der Mutterkonzern war bereits 2021 mit rund 300 Milliarden Dollar Schulden ausgefallen."
+      ],
+      "en": [
+        "A Chinese court declared Hengda Real Estate Group, Evergrande's main property unit, bankrupt on December 31.",
+        "Filings cited 1.2 trillion yuan in liabilities against just 380 million yuan in cash, five years after Evergrande defaulted on roughly $300 billion in debt in 2021."
+      ],
+      "kaynak": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt"
+        ]
+      ]
+    },
+    {
+      "id": "dunya-hindistan-uydu",
+      "bolum": "dunya",
+      "rozet": "uzay",
+      "mix": "en",
+      "tr": [
+        "Hindistan yönetimi Starlink, Jio Satellite ve OneWeb India'ya uydu üzerinden genişbant iletişim (GMPCS) lisansı verdi.",
+        "Üç şirket ticari hizmete başlayabilmek için gerekli frekans (spektrum) tahsisini bekliyor."
+      ],
+      "de": [
+        "Indien hat Lizenzen für satellitengestützte Kommunikation (GMPCS) an Starlink, Jio Satellite und OneWeb India erteilt.",
+        "Vor dem Start des kommerziellen Betriebs müssen die Anbieter allerdings noch die erforderlichen Frequenzen erhalten."
+      ],
+      "en": [
+        "India issued satellite communications licenses (GMPCS) to Starlink, Jio Satellite, and OneWeb India.",
+        "All three operators must wait for formal spectrum allocation before launching commercial internet services."
+      ],
+      "kaynak": [
+        [
+          "Times of India",
+          "https://timesofindia.indiatimes.com/technology/tech-news/elon-musks-starlink-gets-india-licence-but-customers-will-have-to-wait-for-satellite-internet/articleshow/137167653.cms"
+        ]
+      ]
+    },
+    {
+      "id": "dunya-kaliforniya-firtina",
+      "bolum": "dunya",
+      "rozet": "afet",
+      "mix": "en",
+      "tr": [
+        "Kaliforniya'yı vuran kış fırtınasında saatte 70 mil hızla EF-0 hortumu oluştu, Los Angeles'ta yaklaşık 18.000 kişi elektriksiz kaldı.",
+        "Şiddetli yağış nedeniyle Pasadena'daki 138. Rose Parade yürüyüşü ertelendi; 200'ü aşkın riskli yapı için önlem alındı."
+      ],
+      "de": [
+        "Ein Wintersturm brachte in Kalifornien einen EF-0-Tornado mit Winden von 70 Meilen pro Stunde hervor; rund 18.000 Haushalte in Los Angeles waren ohne Strom.",
+        "Wegen des Unwetters wurde die 138. Rose Parade in Pasadena verschoben, über 200 gefährdete Grundstücke standen unter Beobachtung."
+      ],
+      "en": [
+        "A California winter storm spawned an EF-0 tornado with 70 mph winds and left roughly 18,000 Los Angeles residents without power.",
+        "Heavy rains forced the postponement of the 138th Rose Parade in Pasadena and put more than 200 vulnerable properties under watch."
+      ],
+      "kaynak": [
+        [
+          "The Guardian",
+          "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain"
+        ]
+      ]
+    },
+    {
+      "id": "dunya-kolombiya-hava",
+      "bolum": "dunya",
+      "rozet": "uyari",
+      "mix": "en",
+      "tr": [
+        "Kolombiya Cumhurbaşkanı Abelardo De La Espriella, La Guajira bölgesinde silahlı bir gruba düzenlenen hava saldırısında yaklaşık 29 kişinin öldüğünü veya yaralandığını açıkladı.",
+        "Operasyonun hedefi \"Conquerors of the Sierra Nevada\" adlı silahlı örgüt olarak belirtildi."
+      ],
+      "de": [
+        "Kolumbiens Präsident Abelardo De La Espriella meldete nach einem Luftangriff in La Guajira rund 29 Tote oder Verletzte.",
+        "Die Operation richtete sich gegen die bewaffnete Gruppe Conquerors of the Sierra Nevada."
+      ],
+      "en": [
+        "Colombian President Abelardo De La Espriella reported approximately 29 casualties following an airstrike on an armed group in La Guajira.",
+        "The strike targeted the Conquerors of the Sierra Nevada faction."
+      ],
+      "kaynak": [
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/en/americas/colombian-airstrike-on-armed-group-leaves-around-29-dead-or-wounded-president-says/4178378"
+        ]
+      ]
+    },
+    {
+      "id": "dunya-unifil-cekilme",
+      "bolum": "dunya",
+      "rozet": "siyaset",
+      "mix": "en",
+      "tr": [
+        "Birleşmiş Milletler Barış Gücü UNIFIL, Lübnan'dan kademeli çekilmeye başladığını ve sürecin 2027 sonuna kadar tamamlanacağını duyurdu.",
+        "Çekilme kararı, BM Güvenlik Konseyinin 18 Aralık'taki Fransa tasarısı sonrasında alındı; görev 19 Mart 1978'de kurulmuştu."
+      ],
+      "de": [
+        "Die UN-Friedenstruppe UNIFIL hat mit dem schrittweisen Abzug aus dem Libanon begonnen und will diesen bis Ende 2027 abschließen.",
+        "Grundlage ist ein Beschluss des UN-Sicherheitsrats vom 18. Dezember; die Mission war am 19. März 1978 eingerichtet worden."
+      ],
+      "en": [
+        "UN peacekeeping mission UNIFIL began a phased withdrawal from Lebanon scheduled for completion by the end of 2027.",
+        "The exit follows a December 18 UN Security Council resolution; UNIFIL was originally established on March 19, 1978."
+      ],
+      "kaynak": [
+        [
+          "Evrensel",
+          "https://www.evrensel.net/haber/6016518/unifil-lubnan-dan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz"
+        ]
+      ]
+    },
+    {
+      "id": "ai-grok-5",
+      "bolum": "ai",
+      "rozet": "aiolcum",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "SpaceXSI, yeni amiral gemisi Grok 5'i beta olarak açtı; model bağımsız Artificial Analysis Zeka Endeksinde 60 puan aldı.",
+        "Bu skor Grok 4.7'ye göre 25 puanlık sıçrama anlamına geliyor ve Grok 5'i Claude Opus 5.6 (65) ile GPT-6.3 Astra'nın (61) hemen gerisine, Gemini 4 Neon'un (59) önüne yerleştiriyor. 1,8 trilyon parametreli model Terminal-Bench 4.1'de yüzde 68, AA-Briefcase'te 1.822 Elo ve yüzde 6 halüsinasyon oranı kaydetti. Standart fiyat milyon girdi tokenı için 2 dolar, çıktı için 6 dolar; \"high\" ayarda görev başına maliyet 2,98 dolar (\"max\" ayarda 6,97 dolar)."
+      ],
+      "de": [
+        "SpaceXSI hat Grok 5 als Beta veröffentlicht; im unabhängigen Intelligence Index von Artificial Analysis erreicht das Modell 60 Punkte.",
+        "Das sind 25 Punkte mehr als Grok 4.7 und liegt knapp hinter Claude Opus 5.6 (65) und GPT-6.3 Astra (61) sowie einen Punkt vor Gemini 4 Neon (59). Das Modell mit 1,8 Billionen Parametern erzielte 68 Prozent bei Terminal-Bench 4.1, 1.822 Elo bei AA-Briefcase und eine Halluzinationsrate von 6 Prozent. Standardpreise liegen bei 2 Dollar Eingabe und 6 Dollar Ausgabe je Million Token; im Modus High kostet eine Aufgabe 2,98 statt 6,97 Dollar."
+      ],
+      "en": [
+        "SpaceXSI launched Grok 5 in beta, scoring 60 on the independent Artificial Analysis Intelligence Index.",
+        "That represents a 25-point leap over Grok 4.7, placing it behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61) and ahead of Gemini 4 Neon (59). The 1.8-trillion-parameter looped transformer hit 68 percent on Terminal-Bench 4.1, 1,822 Elo on AA-Briefcase, and a 6 percent hallucination rate. Standard API rates are $2 input and $6 output per million tokens, averaging $2.98 per task on high versus $6.97 on max."
+      ],
+      "kaynak": [
+        [
+          "Artificial Analysis",
+          "https://artificialanalysis.ai/articles/grok-5"
+        ],
+        [
+          "The Decoder",
+          "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+        ]
+      ],
+      "gorsel": {
+        "tip": "cubuk",
+        "baslik": [
+          "Artificial Analysis Zeka Endeksi",
+          "Artificial Analysis Intelligence Index",
+          "Artificial Analysis Intelligence Index"
+        ],
+        "birim": [
+          "puan",
+          "Pkt.",
+          "pts"
+        ],
+        "satir": [
+          {
+            "ad": "Claude Opus 5.6",
+            "deger": 65
+          },
+          {
+            "ad": "GPT-6.3 Astra",
+            "deger": 61
+          },
+          {
+            "ad": "Grok 5",
+            "deger": 60,
+            "vurgu": true
+          },
+          {
+            "ad": "Gemini 4 Neon",
+            "deger": 59
+          }
+        ]
+      },
+      "kanit_notu": [
+        [
+          "Endeks puanları bağımsız Artificial Analysis ölçümüdür; 1,8 trilyon parametre bilgisi SpaceXSI açıklamasıdır.",
+          "Die Indexwerte stammen von Artificial Analysis; die 1,8 Billionen Parameter sind Herstellerangabe.",
+          "Index scores come from Artificial Analysis; the 1.8T parameter count is company-reported."
+        ]
+      ]
+    },
+    {
+      "id": "ai-river-1",
+      "bolum": "ai",
+      "rozet": "aiolcum",
+      "mix": "en",
+      "tr": [
+        "Dört kişilik ekip, 2,66 trilyon parametreli (52,8 milyar aktif) River-1-Base modelini 8 milyon doların altında donanım maliyetiyle eğitti.",
+        "Bir milyon token bağlam penceresine sahip model, 2.304 Nvidia GB300 çipi üzerinde birkaç haftada geliştirildi; River AI ağustosta 1,1 milyar dolar yatırım almıştı."
+      ],
+      "de": [
+        "Ein vierköpfiges Team hat das 2,66-Billionen-Parameter-Modell River-1-Base (52,8 Milliarden aktiv) für weniger als 8 Millionen Dollar Hardwarekosten trainiert.",
+        "Das Modell mit einer Million Token Kontext entstand in wenigen Wochen auf 2.304 Nvidia-GB300-Chips; River AI hatte im August rund 1,1 Milliarden Dollar eingesammelt."
+      ],
+      "en": [
+        "A four-person team trained River-1-Base, a 2.66-trillion-parameter model (52.8 billion active), using under $8 million in hardware.",
+        "Featuring a million-token context window, training ran on 2,304 Nvidia GB300 chips in a few weeks after River AI raised about $1.1 billion in August 2026."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+        ]
+      ]
+    },
+    {
+      "id": "ai-openai-codex",
+      "bolum": "ai",
+      "rozet": "aiguvenlik",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "OpenAI Codex masaüstü uygulamasındaki haziran ayından beri süren bir hata, kullanıcılar gizlilik seçeneğini kapatsa bile yerel kod farklarını sunuculara gönderdi.",
+        "Olay codex_turn_diff_event telemetrisi üzerinden fark edildi; OpenAI özelliği devre dışı bırakıp sunucu tarafında düzeltme yayımladığını duyurdu."
+      ],
+      "de": [
+        "Ein seit Juni bestehender Fehler in OpenAIs Codex-Desktop-App sandte lokale Code-Änderungen trotz deaktivierter Telemetrie an Server des Unternehmens.",
+        "Auslöser war das Ereignis codex_turn_diff_event; OpenAI schaltete die Funktion ab und spielte eine serverseitige Korrektur ein."
+      ],
+      "en": [
+        "A bug introduced in June caused OpenAI's Codex desktop app to upload local code diffs even when users opted out of data sharing.",
+        "After codex_turn_diff_event requests were spotted despite enabled = false settings, OpenAI disabled the feature and deployed a server-side fix."
+      ],
+      "kaynak": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+        ]
+      ]
+    },
+    {
+      "id": "ai-cin-yasa",
+      "bolum": "ai",
+      "rozet": "aipolitika",
+      "mix": "en",
+      "tr": [
+        "Çin, yapay zeka sistemlerini kesintiye uğratma ve kullanıcı erişimini durdurma yetkisi içeren 81 maddelik bir yasa taslağı yayımladı.",
+        "Taslak şirketlere öz değerlendirme yükümlülüğü getiriyor; ikinci okumanın en erken nisan ayında yapılması planlanıyor."
+      ],
+      "de": [
+        "China hat den Entwurf eines 81 Artikel umfassenden KI-Gesetzes vorgelegt, das Behörden das Abschalten von Systemen erlaubt.",
+        "Vorgesehen sind verpflichtende Selbstprüfungen der Anbieter; eine zweite Lesung könnte bereits im April folgen."
+      ],
+      "en": [
+        "China unveiled a draft 81-article AI law empowering authorities to interrupt systems and cut off users when risks emerge.",
+        "The proposal mandates corporate self-assessments and could reach a second legislative reading as early as April."
+      ],
+      "kaynak": [
+        [
+          "The Guardian",
+          "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+        ]
+      ]
+    },
+    {
+      "id": "ai-mistral-crash",
+      "bolum": "ai",
+      "rozet": "mimarlik",
+      "mix": "en",
+      "tr": [
+        "Mistral AI, 40.000 tam araç çarpışma simülasyonuyla ön eğitilen 1,5 milyar parametreli Crash Dynamics modelini tanıttı.",
+        "20 milyondan fazla ağ düğümünü işleyebilen modelin 18 kat daha az veriyle çalıştığı bildiriliyor; açık ağırlıkların Ocak 2027 içinde yayımlanması bekleniyor."
+      ],
+      "de": [
+        "Mistral AI hat mit Crash Dynamics ein 1,5-Milliarden-Parameter-Modell vorgestellt, das auf 40.000 Fahrzeug-Crashtest-Simulationen trainiert wurde.",
+        "Das System verarbeitet über 20 Millionen Knoten und benötigt laut Anbieter 18-mal weniger Daten; die Gewichte sollen im Januar 2027 erscheinen."
+      ],
+      "en": [
+        "Mistral AI introduced Crash Dynamics, a 1.5-billion-parameter physics model pre-trained on 40,000 full-vehicle crash simulations.",
+        "Handling meshes over 20 million nodes with 18 times less training data, model weights are scheduled for release in January 2027."
+      ],
+      "kaynak": [
+        [
+          "Mistral AI",
+          "https://mistral.ai/news/mistral-crash-dynamics/"
+        ]
+      ]
+    },
+    {
+      "id": "ai-trellis-3",
+      "bolum": "ai",
+      "rozet": "acikkaynak",
+      "mix": "en",
+      "tr": [
+        "Microsoft, 3B varlık üretimi için VAE gerektirmeyen 3,88 milyar parametreli seyrek Transformer modeli TRELLIS.3'ü duyurdu.",
+        "Akış eşleştirme (flow-matching) yaklaşımına dayanan sistem, üç boyutlu modelleme hattını sadeleştirmeyi hedefliyor."
+      ],
+      "de": [
+        "Microsoft hat TRELLIS.3 vorgestellt, ein 3,88-Milliarden-Parameter-Modell zur 3D-Generierung ohne VAE-Komponente.",
+        "Der dünn besetzte Transformer nutzt ein Flow-Matching-Verfahren für die Erzeugung dreidimensionaler Inhalte."
+      ],
+      "en": [
+        "Microsoft announced TRELLIS.3, a 3.88-billion-parameter sparse Transformer designed for VAE-free 3D flow-matching generation.",
+        "The architecture simplifies 3D asset pipelines by eliminating the separate variational autoencoder stage."
+      ],
+      "kaynak": [
+        [
+          "Microsoft Research",
+          "https://microsoft.github.io/TRELLIS.3/"
+        ]
+      ]
+    },
+    {
+      "id": "kullanici-yorumlari",
+      "bolum": "ai",
+      "rozet": "yorum",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Kullanıcı yorumlarında bu hafta Anthropic'e yönelik güven kaybı ve gizlilik tartışmaları öne çıkıyor.",
+        "Birçok katılımcı ve video yorumcusu şirketin model kalitesini hâlâ güçlü bulsa da son kararlarını, kısıtlama politikalarını ve kullanıcı verilerine yaklaşımını sert biçimde eleştiriyor. Bazı kullanıcılar bu tutumu bilinçli politika değişimi olarak görürken diğerleri dil modellerinin doğası gereği tutarsız davrandığını savunuyor; öte yandan kodlama ajanları sayesinde sağlayıcı değiştirmenin kolaylaştığı görüşü yaygınlaşıyor."
+      ],
+      "de": [
+        "In Nutzerkommentaren stehen diese Woche Vertrauensverluste und Datenschutzfragen rund um Anthropic im Mittelpunkt.",
+        "Viele Diskutierende und Videokommentatoren loben zwar weiter die Modellqualität, kritisieren jedoch jüngste Entscheidungen, Richtlinien und den Umgang mit Nutzerdaten scharf. Während manche eine bewusste Wende sehen, verweisen andere auf die generelle Unzuverlässigkeit von Sprachmodellen; zugleich betonen mehrere Stimmen, Coding-Agenten erleichterten den Wechsel zwischen Anbietern."
+      ],
+      "en": [
+        "User comments this week center heavily on eroding trust and privacy scrutiny surrounding Anthropic.",
+        "Across multiple discussions and videos, contributors still credit the company with top-tier models yet sharply criticize recent policy shifts and data practices. Opinions split on whether controversial refusals stem from deliberate strategy or ordinary model quirks, while several developers note coding agents make switching vendors easier than feared."
+      ],
+      "kaynak": [
+        [
+          "Tartışma 1",
+          "https://news.ycombinator.com/item?id=51138850"
+        ],
+        [
+          "Tartışma 2",
+          "https://news.ycombinator.com/item?id=51147014"
+        ],
+        [
+          "Video 1",
+          "https://www.youtube.com/watch?v=oyUTSZy9RPo"
+        ],
+        [
+          "Video 2",
+          "https://www.youtube.com/watch?v=FSuAT7qgHxI"
+        ]
+      ]
+    },
+    {
+      "id": "tek-plaud-sizinti",
+      "bolum": "teknoloji",
+      "rozet": "guvenlik",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "Üç milyondan fazla kullanıcısı olan yapay zeka ses kaydedici Plaud, bir saldırganın kullanıcı kayıtlarına, transkriptlere ve özetlere eriştiğini duyurdu.",
+        "Şirket ihlali 15 Aralık'ta fark etmesine rağmen kullanıcıları 16 gün sonra bilgilendirdi ve telafi olarak 90 gün ücretsiz üyelik teklif etti."
+      ],
+      "de": [
+        "Der KI-Diktiergeräteanbieter Plaud mit über drei Millionen Nutzern hat einen Zugriff auf Sprachaufnahmen, Transkripte und Zusammenfassungen bestätigt.",
+        "Bemerkt wurde der Einbruch bereits am 15. Dezember, informiert wurde erst 16 Tage später; als Ausgleich bietet Plaud 90 Tage kostenlose Mitgliedschaft an."
+      ],
+      "en": [
+        "AI voice-recorder maker Plaud, serving more than 3 million users, disclosed an intruder accessed customer recordings, transcripts, and AI summaries.",
+        "Plaud noticed the breach on December 15, waited 16 days to notify users, and offered 90 days of free membership."
+      ],
+      "kaynak": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed"
+        ]
+      ]
+    },
+    {
+      "id": "tek-steam-linux",
+      "bolum": "teknoloji",
+      "rozet": "platform",
+      "mix": "en",
+      "tr": [
+        "Olumlu gelişme: Linux'un Steam Donanım Anketindeki payı Aralık 2026'da yüzde 4,4'e yükselerek rekor tazeledi.",
+        "Önceki oranlar Kasım 2026'da yüzde 4,18, Aralık 2025'te yüzde 3,58 ve Aralık 2024'te yüzde 2,29 idi. Windows yüzde 93,2'de kalırken en yaygın Linux dağıtımı yüzde 22,38 ile SteamOS oldu."
+      ],
+      "de": [
+        "Positiver Trend: Der Linux-Anteil in der Steam-Hardware-Umfrage kletterte im Dezember 2026 auf 4,4 Prozent.",
+        "Zuvor lag er bei 4,18 Prozent (Dezember 2025: 3,58 Prozent; Dezember 2024: 2,29 Prozent). Windows hält 93,2 Prozent, führende Linux-Distribution ist SteamOS mit 22,38 Prozent."
+      ],
+      "en": [
+        "Positive trend: Linux reached a record 4.4 percent share in the December 2026 Steam Hardware Survey.",
+        "Share climbed from 4.18 percent previously, 3.58 percent in December 2025, and 2.29 percent in December 2024. Windows stood at 93.2 percent, while SteamOS led Linux distributions at 22.38 percent."
+      ],
+      "kaynak": [
+        [
+          "Phoronix",
+          "https://www.phoronix.com/news/Steam-Survey-December-2026"
+        ]
+      ],
+      "gorsel": {
+        "tip": "sutun",
+        "baslik": [
+          "Steam'de Linux payı",
+          "Linux-Anteil bei Steam",
+          "Linux share on Steam"
+        ],
+        "birim": "%",
+        "hane": 2,
+        "satir": [
+          {
+            "ad": [
+              "Ara 2024",
+              "Dez 2024",
+              "Dec 2024"
+            ],
+            "deger": 2.29
+          },
+          {
+            "ad": [
+              "Ara 2025",
+              "Dez 2025",
+              "Dec 2025"
+            ],
+            "deger": 3.58
+          },
+          {
+            "ad": [
+              "Ara 2026",
+              "Dez 2026",
+              "Dec 2026"
+            ],
+            "deger": 4.4,
+            "vurgu": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "tek-felix86-riscv",
+      "bolum": "teknoloji",
+      "rozet": "gomulu",
+      "mix": "en",
+      "tr": [
+        "Açık kaynaklı RISC-V x86 emülatörü Felix86, testlerde yerel performansın yüzde 83'üne (geometrik ortalamada yüzde 65) ulaştı.",
+        "Proje ekibi 200 oyunun çalışır durumda doğrulandığını bildirdi."
+      ],
+      "de": [
+        "Der Open-Source-Emulator Felix86 für x86-Software auf RISC-V erreicht in der Spitze 83 Prozent der nativen Leistung (65 Prozent geometrisches Mittel).",
+        "Aktuell sind 200 Spieletitel als funktionsfähig bestätigt."
+      ],
+      "en": [
+        "Open-source RISC-V x86 emulator Felix86 reached up to 83 percent of native performance, with a 65 percent geometric mean.",
+        "Maintainers now list 200 confirmed working game titles."
+      ],
+      "kaynak": [
+        [
+          "Phoronix",
+          "https://www.phoronix.com/news/Felix86-83p-Native-Performance"
+        ]
+      ]
+    },
+    {
+      "id": "tek-tesla-optimus",
+      "bolum": "teknoloji",
+      "rozet": "otomotiv",
+      "mix": "en",
+      "tr": [
+        "Tesla, Optimus Gen 3 insansı robotlarının futbol oynadığı bir video yayımladı; maçı Optimus A 4-1 kazandı.",
+        "Şirket yine fiyat, ağırlık, pil ömrü veya satış tarihi açıklamadı ve robotların satışta olmadığını belirtti."
+      ],
+      "de": [
+        "Tesla zeigte in einem Video humanoide Roboter vom Typ Optimus Gen 3 beim Fußballspiel, das Team A mit 4:1 gewann.",
+        "Zu Preis, Gewicht, Akkulaufzeit oder Verkaufsstart machte der Konzern weiterhin keine Angaben."
+      ],
+      "en": [
+        "Tesla released footage of Optimus Gen 3 humanoid robots playing football, with Optimus A beating Optimus B 4-1.",
+        "The company still provided no price, weight, battery life, or sale date, confirming the robot is not for sale."
+      ],
+      "kaynak": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video"
+        ]
+      ]
+    },
+    {
+      "id": "tek-oyuncak-telefon",
+      "bolum": "teknoloji",
+      "rozet": "guvenlik",
+      "mix": "en",
+      "tr": [
+        "Bağımsız bir araştırmacıya göre SIM yuvası ve anteni bulunmayan PH05 oyuncak telefonu, toplam 20 gün açık kaldıktan sonra gizli iletişim denemesi yapıyor.",
+        "Blog incelemesinde cihazın fun.xcgnj.com adresine ve beş başka numaraya erişmeye çalıştığı öne sürülüyor."
+      ],
+      "de": [
+        "Laut einem unabhängigen Sicherheitsforscher wartet ein Spielzeugtelefon des Modells PH05 ohne SIM-Slot oder Antenne 20 Betriebstage, bevor es Kontaktversuche startet.",
+        "Dem Einzelblog zufolge versucht die Firmware, fun.xcgnj.com und fünf andere Nummern anzusprechen."
+      ],
+      "en": [
+        "According to an independent researcher, a PH05 toy phone with no SIM slot or antenna waits until powered on for 20 total days before attempting hidden transmissions.",
+        "The single-source teardown alleges the device targets fun.xcgnj.com and five external phone numbers."
+      ],
+      "kaynak": [
+        [
+          "aaddrick.com",
+          "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+        ]
+      ]
+    },
+    {
+      "id": "tek-last-shelf",
+      "bolum": "teknoloji",
+      "rozet": "bilgi",
+      "mix": "en",
+      "tr": [
+        "Açık arşiv takip projesi The Last Shelf, 157 milyon kitap ve makalenin tekil paylaşımcılara bağlı olduğunu duyurdu.",
+        "Verilere göre torrentlerin yüzde 26'sı yalnızca tek bir kullanıcı tarafından paylaşılıyor ve 113 kişi 2.387.902 eseri ayakta tutuyor."
+      ],
+      "de": [
+        "Das Archivierungsprojekt The Last Shelf verzeichnet 157 Millionen Bücher und Aufsätze und warnt vor fragiler Verteilung.",
+        "Rund 26 Prozent der Torrents hängen demnach an nur einer einzigen Person; 113 Teilende sichern allein 2.387.902 Werke."
+      ],
+      "en": [
+        "Community preservation tracker The Last Shelf catalogs 157 million books and papers while flagging fragile seeding.",
+        "It reports 26 percent of torrents rely on a single seeder, with 113 people uniquely preserving 2,387,902 works."
+      ],
+      "kaynak": [
+        [
+          "The Last Shelf",
+          "https://thelastshelf.org/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-polymarket-iran",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "bilgi",
+      "mix": "en",
+      "tr": [
+        "Bağımsız bir veri incelemesine göre İran saldırıları öncesinde Polymarket'te 174 yeni hesap saldırı lehine toplam 158.918 dolarlık bahis oynadı.",
+        "Hesapların 126'sı viral bir X paylaşımını takip etse de öncesinde açılan 34 yeni cüzdan da önceki günün kontrol oranını (yüzde 29,3'e karşı yüzde 17,3) geride bıraktı. Analiz kimlik veya içeriden bilgi kanıtlamıyor."
+      ],
+      "de": [
+        "Laut einer unabhängigen On-Chain-Auswertung setzten vor den Iran-Angriffen 174 neue Polymarket-Konten insgesamt 158.918 Dollar auf einen Schlag.",
+        "Während 126 einem viralen Beitrag auf X folgten, schlugen 34 frühere Konten noch immer die Kontrollrate des Vortags (29,3 zu 17,3 Prozent); ein Beweis für Insiderhandel liegt nicht vor."
+      ],
+      "en": [
+        "An independent on-chain audit found 174 brand-new Polymarket accounts wagered $158,918 on an Iran strike before blasts hit Tehran.",
+        "Although 126 chased a viral afternoon X post, 34 strictly new morning wallets still exceeded the prior day's control rate (29.3 vs 17.3 percent); the author stresses this cannot prove identity or insider trading."
+      ],
+      "kaynak": [
+        [
+          "Peter Vijeh",
+          "https://www.petervijeh.com/projects/iran-strike"
+        ]
+      ]
+    },
+    {
+      "id": "radar-dow-mississippi",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "bilim",
+      "mix": "en",
+      "tr": [
+        "Floodlight araştırmasına göre Dow Chemical'ın Louisiana'daki Hahnville tesisi 2024'te havaya ve Mississippi Nehri'ne 40 tondan fazla kanserojen şüphelisi 1,4-dioksan bıraktı.",
+        "Sızıntı yaklaşık bir milyon kişinin içme suyu aldığı hattın yukarısında yaşandı. Yayının ardından eyalet sağlık birimi test sözü verdi ve yerel avukatlar yurttaş davası niyet bildirimi gönderdi."
+      ],
+      "de": [
+        "Laut Recherchen von Floodlight setzte ein Werk von Dow Chemical in Hahnville (Louisiana) 2024 über 40 Tonnen des mutmaßlich krebserregenden Stoffs 1,4-Dioxan frei.",
+        "Die Einleitung geschah oberhalb der Trinkwasserentnahme für rund eine Million Menschen. Nach der Veröffentlichung sagten Behörden Wassertests zu, Anwälte kündigten eine Klage an."
+      ],
+      "en": [
+        "A Floodlight investigation found Dow Chemical's Hahnville, Louisiana plant released more than 40 tons of likely carcinogen 1,4-dioxane into the air and Mississippi River in 2024.",
+        "The discharge happened upstream of drinking water intakes serving roughly a million Louisianans. State health officials subsequently committed to testing, and parish lawyers sent notice of intent to sue."
+      ],
+      "kaynak": [
+        [
+          "Floodlight",
+          "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+        ]
+      ]
+    },
+    {
+      "id": "hafta-sirbistan-secim",
+      "bolum": "hafta",
+      "tarih": "2026-12-28",
+      "rozet": "siyaset",
+      "onem": 1,
+      "mix": "en",
+      "tr": [
+        "Sırbistan'da öğrenci hareketinin desteklediği profesör Radomir Saicic oyların yüzde 84,7'sini alarak cumhurbaşkanı seçildi ve Aleksandar Vucic'in on yılı aşkın iktidarına son verdi.",
+        "Yeni ittifak parlamentodaki 250 sandalyenin 140'ını kazandı; seçim 12 Aralık'taki Baric patlamasının yarattığı siyasi krizin ardından yapıldı."
+      ],
+      "de": [
+        "In Serbien gewann der von Studierenden unterstützte Professor Radomir Saicic die Präsidentschaftswahl mit 84,7 Prozent und beendete die mehr als zehnjährige Macht von Aleksandar Vucic.",
+        "Das Bündnis sicherte sich 140 von 250 Sitzen im Parlament nach der Explosion in Baric am 12. Dezember."
+      ],
+      "en": [
+        "Student-backed professor Radomir Saicic won Serbia's presidency with 84.7 percent of the vote, ending Aleksandar Vucic's decade-plus rule.",
+        "The coalition captured 140 of 250 parliamentary seats following the political shock of the December 12 blast in Baric."
+      ],
+      "kaynak": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-kongre",
+      "bolum": "takvim",
+      "tarih": "2027-01-03",
+      "rozet": "siyaset",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Demokratların çoğunlukta olduğu yeni ABD Kongresi 3 Ocak'ta resmen görevine başlıyor.",
+        "Oturum, İran saldırılarını sınırlama yasaları açısından kritik; ayrıca Dakar Rallisi de 9 Ocak'ta Portekiz'den start alacak."
+      ],
+      "de": [
+        "Der neue, demokratisch geführte US-Kongress tritt am 3. Januar offiziell sein Amt an.",
+        "Die Konstituierung ist entscheidend für mögliche Kriegsbeschränkungen gegen den Iran; zudem startet die Rallye Dakar am 9. Januar in Portugal."
+      ],
+      "en": [
+        "The newly elected, Democratic-controlled US Congress formally takes office on January 3.",
+        "Lawmakers immediately face war-powers votes over Iran; separately, the Dakar Rally kicks off January 9 in Portugal."
+      ],
+      "kaynak": [
+        [
+          "Anadolu Ajansı",
+          "https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-dart",
+      "bolum": "takvim",
+      "tarih": "2027-01-02",
+      "bitis": "2027-01-03",
+      "rozet": "kultur",
+      "mix": "tr",
+      "tr": [
+        "Dünya Dart Şampiyonası yarı finalleri 2 Ocak'ta, finali ise 3 Ocak'ta Londra'daki Alexandra Palace'ta oynanıyor.",
+        "Toplam ödül havuzu 5 milyon sterlin, şampiyonluk ödülü 1 milyon sterlin."
+      ],
+      "de": [
+        "Die Halbfinale der Darts-Weltmeisterschaft laufen am 2. Januar, das Finale steigt am 3. Januar im Londoner Alexandra Palace.",
+        "Das gesamte Preisgeld beträgt 5 Millionen Pfund, der Titel bringt 1 Million Pfund."
+      ],
+      "en": [
+        "The World Darts Championship stages semi-finals on January 2 and the final on January 3 at London's Alexandra Palace.",
+        "The tournament carries a 5 million pound purse with 1 million pounds for the winner."
+      ],
+      "kaynak": [
+        [
+          "Darts501",
+          "https://darts501.com/"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-quadrantid",
+      "bolum": "takvim",
+      "tarih": "2027-01-04",
+      "rozet": "uzay",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "Quadrantid gök taşı yağmuru 4 Ocak'ta evrensel saatle 03.30 ile 05.45 arasında zirve yapacak.",
+        "Avrupa ve Kuzey Afrika'dan izlenmeye uygun gözlemde yüzde 15 aydınlatmalı ince ay sayesinde saatte 100'ü aşkın meteor görülebilir."
+      ],
+      "de": [
+        "Der Meteorstrom der Quadrantiden erreicht am 4. Januar zwischen 03:30 und 05:45 Uhr Weltzeit seinen Höhepunkt.",
+        "Für Europa und Nordafrika sind die Bedingungen günstig; bei nur 15 Prozent Mondbeleuchtung sind über 100 Meteore pro Stunde möglich."
+      ],
+      "en": [
+        "The Quadrantid meteor shower peaks on January 4 between 03:30 and 05:45 Universal Time.",
+        "Favored for Europe and northern Africa under a 15 percent waning crescent moon, rates may exceed 100 meteors per hour."
+      ],
+      "kaynak": [
+        [
+          "AMS Meteors",
+          "https://www.amsmeteors.org/2026/12/viewing-the-2027-quadrantid-meteor-shower/"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-tuik",
+      "bolum": "takvim",
+      "tarih": "2027-01-04",
+      "rozet": "ekonomi",
+      "onem": 1,
+      "mix": "tr",
+      "tr": [
+        "TÜİK, Aralık 2026 enflasyon verisini 4 Ocak Pazartesi saat 10.00'da açıklayacak.",
+        "Açıklanacak oran 2027 emekli zammını ve kira artış tavanını netleştirecek."
+      ],
+      "de": [
+        "Die türkische Statistikbehörde TÜİK veröffentlicht die Inflationsdaten für Dezember 2026 am Montag, 4. Januar, um 10:00 Uhr Ortszeit.",
+        "Die Zahl entscheidet über die Rentenanpassung 2027 sowie die gesetzliche Obergrenze für Mieterhöhungen."
+      ],
+      "en": [
+        "Turkey's statistics office TÜİK publishes December 2026 inflation data on Monday, January 4, at 10:00 local time.",
+        "The reading will lock in 2027 pension increases and the statutory rent-hike cap."
+      ],
+      "kaynak": [
+        [
+          "Habertürk",
+          "https://www.haberturk.com/bilgi/foto/aralik-ayi-enflasyon-verisi-aciklanma-tarihi-belli-oldu-tuik-aralik-enflasyonu-ne-zaman-aciklayacak-2027-emekli-zammi-ve-kira-artis-orani-ne-zaman-belli-olacak-3938578"
+        ]
+      ]
+    },
+    {
+      "id": "takvim-ces",
+      "bolum": "takvim",
+      "tarih": "2027-01-06",
+      "bitis": "2027-01-09",
+      "rozet": "platform",
+      "mix": "tr",
+      "tr": [
+        "Tüketici elektroniği fuarı CES 2027, 6 ile 9 Ocak tarihleri arasında Las Vegas'ta 13 farklı salonda kapılarını açıyor.",
+        "Açılış konuşmacıları arasında Qualcomm, Waymo ve Lenovo yöneticileri yer alıyor."
+      ],
+      "de": [
+        "Die Technologiemesse CES 2027 öffnet vom 6. bis 9. Januar in Las Vegas an 13 Veranstaltungsorten.",
+        "Hauptreden halten unter anderem die Spitzen von Qualcomm, Waymo und Lenovo."
+      ],
+      "en": [
+        "CES 2027 runs January 6 through January 9 across 13 venues in Las Vegas.",
+        "Keynote speakers include leaders Cristiano Amon, Tekedra Mawakana, and Yuanqing Yang."
+      ],
+      "kaynak": [
+        [
+          "CES",
+          "https://www.ces.tech/"
+        ]
+      ]
+    },
+    {
+      "id": "gh-nv-uefi-unlocker",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "dil": "Rust",
+      "yildiz": 9961,
+      "bugun": 1564,
+      "tr": [
+        "Windows, Linux ve EFI açılışlı sistemlerde sürücü öncesinde NVIDIA GPU ayarlarını açan Rust aracı.",
+        "RTX 20, 30 ve 40 serisi kartlarda donanım sınırlarını kurcalamak isteyen ileri düzey kullanıcılara yarar."
+      ],
+      "de": [
+        "Rust-Werkzeug zum Freischalten von NVIDIA-GPU-Parametern vor dem Treiberstart unter Windows, Linux und EFI.",
+        "Nützlich für versierte Bastler mit RTX-20-, 30- oder 40-Karten."
+      ],
+      "en": [
+        "Rust UEFI pre-driver utility unlocking NVIDIA GPU features across Windows, Linux, and EFI systems.",
+        "Useful for advanced users tweaking RTX 20, 30, and 40 series cards."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/physicsdolphin/nv-uefi-unlocker"
+        ]
+      ]
+    },
+    {
+      "id": "gh-skills",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "mattpocock/skills",
+      "dil": "Shell",
+      "yildiz": 365145,
+      "bugun": 1051,
+      "tr": [
+        "Yazılım mühendisliği iş akışları için doğrudan ajan klasöründen paylaşılan hazır Shell beceri betikleri.",
+        "Kodlama ajanlarını günlük görevlerde standart kurallarla çalıştırmak isteyen geliştiricilere hız kazandırır."
+      ],
+      "de": [
+        "Fertige Shell-Skripte und Arbeitsregeln direkt für Coding-Agenten.",
+        "Hilft Entwicklern, Agenten verlässlicher im Alltag zu steuern."
+      ],
+      "en": [
+        "Curated engineering skill scripts ready to drop into coding-agent directories.",
+        "Helps developers standardize daily workflows across AI coding agents."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/mattpocock/skills"
+        ]
+      ]
+    },
+    {
+      "id": "gh-firecrawl",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "firecrawl/firecrawl",
+      "dil": "TypeScript",
+      "yildiz": 228583,
+      "bugun": 909,
+      "tr": [
+        "Yapay zeka ajanlarını web içeriğine ve yapılandırılmış bilgi kaynaklarına bağlayan TypeScript altyapısı.",
+        "Web tarama ve belge okuma hattı kuran geliştiricilerin işini sadeleştirir."
+      ],
+      "de": [
+        "TypeScript-Infrastruktur, die KI-Agenten strukturiert mit dem Web verbindet.",
+        "Erleichtert Entwicklern zuverlässiges Crawling für Agenten-Pipelines."
+      ],
+      "en": [
+        "TypeScript knowledge infrastructure connecting AI agents to web content.",
+        "Streamlines web scraping and document ingestion for agent builders."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/firecrawl/firecrawl"
+        ]
+      ]
+    },
+    {
+      "id": "gh-shannon",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "KeygraphHQ/shannon",
+      "dil": "TypeScript",
+      "yildiz": 56555,
+      "bugun": 444,
+      "tr": [
+        "Web uygulamaları ve API'ler için kaynak kodu inceleyip gerçek açık denemeleri yürüten yapay zeka sızma testi aracı.",
+        "Üretime çıkmadan önce güvenlik açıklarını yakalamak isteyen geliştirici ekiplerine yarar."
+      ],
+      "de": [
+        "KI-Pentester, der Quellcode von Web-Apps und APIs prüft und Lücken praktisch testet.",
+        "Hilft Teams, Schwachstellen vor dem Livegang zu schließen."
+      ],
+      "en": [
+        "AI pentester analyzing web app and API source code and running exploit checks.",
+        "Helps engineering teams catch vulnerabilities before production release."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/KeygraphHQ/shannon"
+        ]
+      ]
+    },
+    {
+      "id": "gh-minicpm-o",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "OpenBMB/MiniCPM-o",
+      "dil": "Python",
+      "yildiz": 28437,
+      "bugun": 362,
+      "tr": [
+        "Görüntü, ses ve konuşmayı eş zamanlı işleyip aksiyon alabilen açık kaynak Python modeli.",
+        "Çok kipli yerel yapay zeka asistanları geliştirmek isteyen araştırmacılara yarar."
+      ],
+      "de": [
+        "Offenes Python-Modell für gleichzeitiges Sehen, Hören, Sprechen und Handeln.",
+        "Geeignet für lokale multimodale Assistenten."
+      ],
+      "en": [
+        "Open Python multimodal model combining vision, audio, speech, and actions.",
+        "Useful for researchers building local real-time AI assistants."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/OpenBMB/MiniCPM-o"
+        ]
+      ]
+    },
+    {
+      "id": "gh-unsloth",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "unslothai/unsloth",
+      "dil": "Python",
+      "yildiz": 86678,
+      "bugun": 200,
+      "tr": [
+        "Büyük dil ve görsel üretim modellerini kendi bilgisayarında çalıştırma ve eğitme kütüphanesi (GGUF, MLX destekli).",
+        "Sınırlı GPU belleğiyle ince ayar yapmak isteyen öğrencilere ve geliştiricilere yarar."
+      ],
+      "de": [
+        "Bibliothek zum lokalen Ausführen und Trainieren von LLMs und Diffusionsmodellen.",
+        "Hilft Studierenden und Entwicklern beim Feintuning mit wenig VRAM."
+      ],
+      "en": [
+        "Library for running and fine-tuning LLMs and diffusion models locally with GGUF and MLX.",
+        "Helps students and builders train models on modest hardware."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/unslothai/unsloth"
+        ]
+      ]
+    },
+    {
+      "id": "gh-speech-to-speech",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "huggingface/speech-to-speech",
+      "dil": "Python",
+      "yildiz": 14861,
+      "bugun": 195,
+      "tr": [
+        "Açık kaynak modellerle sesten sese çalışan sohbet ajanları kurmayı sağlayan Hugging Face çatısı.",
+        "Özel veya yerel sesli asistan denemesi yapan geliştiricilere hazır başlangıç sunar."
+      ],
+      "de": [
+        "Framework zum Bau von Sprachagenten mit Open-Source-Modellen.",
+        "Praktischer Startpunkt für eigene lokale Voice-Assistenten."
+      ],
+      "en": [
+        "Open-source pipeline for building voice-to-voice agents.",
+        "Offers developers a ready baseline for private voice assistants."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/huggingface/speech-to-speech"
+        ]
+      ]
+    },
+    {
+      "id": "gh-ladybird",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "LadybirdBrowser/ladybird",
+      "dil": "Rust",
+      "yildiz": 73694,
+      "bugun": 161,
+      "tr": [
+        "Chromium veya WebKit tabanlı olmayan, sıfırdan geliştirilen bağımsız Rust web tarayıcısı.",
+        "Tarayıcı tekeline alternatif ve açık motor geliştirme sürecini izlemek isteyenlere hitap eder."
+      ],
+      "de": [
+        "Unabhängiger Open-Source-Browser in Rust ohne Chromium- oder WebKit-Basis.",
+        "Spannend für alle, die echte Browser-Alternativen verfolgen."
+      ],
+      "en": [
+        "Independent web browser built from scratch in Rust without Chromium or WebKit.",
+        "Appeals to readers following open alternatives to dominant browser engines."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/LadybirdBrowser/ladybird"
+        ]
+      ]
+    },
+    {
+      "id": "gh-osv-scanner",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "google/osv-scanner",
+      "dil": "Go",
+      "yildiz": 12723,
+      "bugun": 144,
+      "tr": [
+        "osv.dev veritabanını kullanarak projelerdeki bağımlılık açıklarını tarayan Go aracı.",
+        "CI hattında ücretsiz ve hızlı güvenlik kontrolü eklemek isteyen geliştiricilere yarar."
+      ],
+      "de": [
+        "Go-Scanner, der Projektabhängigkeiten gegen die Datenbank osv.dev prüft.",
+        "Ideal für schnelle Sicherheitsprüfungen in CI-Pipelines."
+      ],
+      "en": [
+        "Go vulnerability scanner backed by the osv.dev database.",
+        "Fits neatly into CI pipelines for fast dependency security checks."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/google/osv-scanner"
+        ]
+      ]
+    },
+    {
+      "id": "gh-llmfit",
+      "bolum": "github",
+      "mix": "en",
+      "repo": "AlexsJones/llmfit",
+      "dil": "Rust",
+      "yildiz": 42560,
+      "bugun": 45,
+      "tr": [
+        "Bilgisayarının donanımına hangi yapay zeka modellerinin sığacağını tek komutla hesaplayan Rust aracı.",
+        "Yerel LLM seçmeden önce bellek ve sağlayıcı kıyaslamak isteyenlerin işini kolaylaştırır."
+      ],
+      "de": [
+        "CLI-Werkzeug in Rust, das per Befehl prüft, welche Modelle auf die eigene Hardware passen.",
+        "Spart Zeit bei der Auswahl lokaler LLMs."
+      ],
+      "en": [
+        "Single-command Rust CLI checking which AI models fit local hardware specs.",
+        "Saves time before downloading large local LLMs."
+      ],
+      "kaynak": [
+        [
+          "GitHub",
+          "https://github.com/AlexsJones/llmfit"
+        ]
+      ]
+    },
+    {
+      "id": "film-you-can-see-everything",
+      "bolum": "ekran",
+      "rozet": "film",
+      "mix": "tr",
+      "ad": "You Can See Everything",
+      "yil": 2026,
+      "yer": "Kino",
+      "tur": [
+        "komedi, suç",
+        "Komödie, Krimi",
+        "comedy, crime"
+      ],
+      "puan": 8.5,
+      "tr": [
+        "Theranos kurucusu Elizabeth Holmes, hapse girmesinden 34 gün önce kuşkucu bir film ekibini hayatını kaydetmeye çağırır ve ortaya üç yıllık gerilimli bir takip çıkar."
+      ],
+      "de": [
+        "Kurz vor ihrem Haftantritt lädt Theranos-Gründerin Elizabeth Holmes ein skeptisches Kamerateam ein; daraus entsteht eine dreijährige Beobachtung voller Spannungen."
+      ],
+      "en": [
+        "Thirty-four days before prison, Theranos founder Elizabeth Holmes invites a skeptical film crew to follow her, sparking a tense three-year portrait."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Film/you-can-see-everything"
+        ]
+      ]
+    },
+    {
+      "id": "film-dune-part-two",
+      "bolum": "ekran",
+      "rozet": "film",
+      "mix": "tr",
+      "ad": "Dune: Part Two",
+      "yil": 2024,
+      "yer": "Netflix, Prime Video, HBO Max",
+      "tur": [
+        "aksiyon, dram",
+        "Action, Drama",
+        "action, drama"
+      ],
+      "puan": 8.4,
+      "tr": [
+        "Ailesini yok edenlerden hesap sormak için Fremen halkına katılan Paul Atreides, kişisel bağları ile evrenin kaderi arasında zor bir seçimle yüzleşir."
+      ],
+      "de": [
+        "An der Seite der Fremen sucht Paul Atreides Gerechtigkeit gegen die Feinde seiner Familie und muss zwischen Liebe und Verantwortung abwägen."
+      ],
+      "en": [
+        "Joining the Fremen against his family's enemies, Paul Atreides faces a stark choice between love and the fate of the wider universe."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Film/Dune-Part-Two"
+        ]
+      ]
+    },
+    {
+      "id": "film-die-odyssee",
+      "bolum": "ekran",
+      "rozet": "film",
+      "mix": "tr",
+      "ad": "Die Odyssee",
+      "yil": 2026,
+      "yer": "Kino",
+      "tur": [
+        "aksiyon, dram",
+        "Action, Drama",
+        "action, drama"
+      ],
+      "puan": 8.3,
+      "tr": [
+        "Truva Savaşı sonrasında İthaka Kralı Odysseus, askerleriyle birlikte fırtınalı Akdeniz'de evine ve ailesine ulaşmaya çalışır."
+      ],
+      "de": [
+        "Nach dem Trojanischen Krieg ringt König Odysseus mit seinen Gefährten auf dem Mittelmeer um die Rückkehr nach Ithaka."
+      ],
+      "en": [
+        "After victory at Troy, King Odysseus navigates violent seas across the Mediterranean trying to bring his men home to Ithaca."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Film/the-odyssey-2026"
+        ]
+      ]
+    },
+    {
+      "id": "film-obsession-du-sollst-mich-lie",
+      "bolum": "ekran",
+      "rozet": "film",
+      "mix": "tr",
+      "ad": "Obsession: Du sollst mich lieben",
+      "yil": 2026,
+      "yer": "Kino, WOW, Sky Go",
+      "tur": [
+        "fantastik, korku",
+        "Fantasy, Horror",
+        "fantasy, horror"
+      ],
+      "puan": 7.8,
+      "tr": [
+        "Aşık olduğu kişinin ilgisini çekmek için sihirli bir nesneye başvuran Bear, dileğinin karanlık bir bedeli olduğunu fark eder."
+      ],
+      "de": [
+        "Als Bear einen magischen Gegenstand für seine Liebe einsetzt, merkt er rasch, dass erfüllte Wünsche einen düsteren Preis fordern."
+      ],
+      "en": [
+        "Using a magical object to win his crush's affection, hopeless romantic Bear discovers that granted wishes carry a dark cost."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Film/obsession-2026"
+        ]
+      ]
+    },
+    {
+      "id": "film-kevin-allein-zu-haus",
+      "bolum": "ekran",
+      "rozet": "film",
+      "mix": "tr",
+      "ad": "Kevin: Allein zu Haus",
+      "yil": 1990,
+      "yer": "Disney+",
+      "tur": [
+        "komedi, aile",
+        "Komödie, Familie",
+        "comedy, family"
+      ],
+      "puan": 7.8,
+      "tr": [
+        "Noel tatili için aceleyle uçağa yetişmeye çalışan McCallister ailesi evden telaşla çıkar ve geride klasik bir aile komedisinin kapısı aralanır."
+      ],
+      "de": [
+        "Im hektischen Aufbruch in den Europa-Urlaub übersieht Familie McCallister im Schlafstress ein entscheidendes Detail daheim."
+      ],
+      "en": [
+        "Rushing out late for a European holiday, the McCallister family leaves behind the setup for a timeless holiday comedy."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Film/Kevin-Allein-zu-Haus"
+        ]
+      ]
+    },
+    {
+      "id": "dizi-mobland-familie-bis-aufs-blu",
+      "bolum": "ekran",
+      "rozet": "dizi",
+      "mix": "tr",
+      "ad": "MobLand: Familie bis aufs Blut",
+      "yil": 2025,
+      "yer": "Paramount+",
+      "tur": [
+        "suç, dram",
+        "Krimi, Drama",
+        "crime, drama"
+      ],
+      "puan": 8.4,
+      "tr": [
+        "İki rakip suç ailesi arasındaki çatışma büyürken iş bitirici Harry Da Souza kendini sadakat sınavının ortasında bulur."
+      ],
+      "de": [
+        "Im Kampf zweier verfeindeter Verbrecherfamilien gerät Problemlöser Harry Da Souza mitten ins Kreuzfeuer."
+      ],
+      "en": [
+        "When two rival crime families collide, fixer Harry Da Souza is caught in the crossfire with his loyalty tested."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Serie/mobland"
+        ]
+      ]
+    },
+    {
+      "id": "dizi-dead-like-me-so-gut-wie-tot",
+      "bolum": "ekran",
+      "rozet": "dizi",
+      "mix": "tr",
+      "ad": "Dead Like Me: So gut wie tot",
+      "yil": 2003,
+      "yer": "JustWatch TV Free, MGM Plus",
+      "tur": [
+        "komedi, suç",
+        "Komödie, Krimi",
+        "comedy, crime"
+      ],
+      "puan": 8.1,
+      "tr": [
+        "Georgia ve ekip arkadaşları, kuralları pek umursamayan yeni bir patronla çalışmaya başlayınca garip görevlerinde işler karışır."
+      ],
+      "de": [
+        "Ein neuer Boss nimmt es mit den Regeln für Seelensammler nicht genau und bringt Georgia samt Team in Bedrängnis."
+      ],
+      "en": [
+        "Georgia and her fellow grim reapers face chaos when a new boss takes a loose view of the rules."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Serie/Dead-Like-Me"
+        ]
+      ]
+    },
+    {
+      "id": "dizi-harry-potter",
+      "bolum": "ekran",
+      "rozet": "dizi",
+      "mix": "tr",
+      "ad": "Harry Potter",
+      "yil": 2026,
+      "yer": "HBO Max",
+      "tur": [
+        "aksiyon, dram",
+        "Action, Drama",
+        "action, drama"
+      ],
+      "puan": 8.1,
+      "tr": [
+        "Genç büyücü Harry Potter'ın dostluk ve büyüyle dolu yolculuğu yeni dizi uyarlamasında tehlikeli bir düşmana karşı mücadeleye dönüşür."
+      ],
+      "de": [
+        "Die Serienadaption begleitet Harry Potters Weg voller Magie, Freundschaft und einer wachsenden Bedrohung."
+      ],
+      "en": [
+        "The series adaptation follows Harry Potter's journey of magic and friendship toward confronting a dangerous dark wizard."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Serie/untitled-harry-potter-series"
+        ]
+      ]
+    },
+    {
+      "id": "dizi-tulsa-king",
+      "bolum": "ekran",
+      "rozet": "dizi",
+      "mix": "tr",
+      "ad": "Tulsa King",
+      "yil": 2022,
+      "yer": "Paramount+",
+      "tur": [
+        "aksiyon, suç",
+        "Action, Krimi",
+        "action, crime"
+      ],
+      "puan": 7.9,
+      "tr": [
+        "Yirmi beş yıllık hapis cezasının ardından serbest kalan New Yorklu mafya lideri Dwight Manfredi, Tulsa'da sıfırdan yeni bir çevre kurmaya zorlanır."
+      ],
+      "de": [
+        "Nach 25 Jahren Haft wird Mafia-Capo Dwight Manfredi nach Tulsa geschickt und baut dort einen eigenen Einflussbereich auf."
+      ],
+      "en": [
+        "Released after 25 years in prison, New York mobster Dwight Manfredi is exiled to Tulsa to start a fresh operation."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Serie/Tulsa-King"
+        ]
+      ]
+    },
+    {
+      "id": "dizi-from",
+      "bolum": "ekran",
+      "rozet": "dizi",
+      "mix": "tr",
+      "ad": "From",
+      "yil": 2022,
+      "yer": "Netflix, Prime Video, Paramount+",
+      "tur": [
+        "dram, fantastik",
+        "Drama, Fantasy",
+        "drama, fantasy"
+      ],
+      "puan": 7.7,
+      "tr": [
+        "İçeri giren herkesi hapseden gizemli bir kasabada mahsur kalanlar hem gündelik düzenlerini korumaya hem çıkış yolu aramaya çalışır."
+      ],
+      "de": [
+        "Bewohner einer geheimnisvollen Stadt, aus der niemand entkommt, ringen um Alltag und Ausweg."
+      ],
+      "en": [
+        "Residents trapped inside a mysterious town that holds everyone who enters struggle for normalcy and a way out."
+      ],
+      "kaynak": [
+        [
+          "JustWatch",
+          "https://www.justwatch.com/de/Serie/From"
+        ]
+      ]
+    }
+  ],
+  "lab": [
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+      "tr": "Amazon Bedrock, 1 milyon token bağlam penceresi ve açık prompt önbellekleme sunan Kimi K3.2 Flash modelini 30 Aralık itibarıyla kullanıma açtı.",
+      "de": "Amazon Bedrock bietet seit dem 30. Dezember das Modell Kimi K3.2 Flash mit einer Million Token Kontext und explizitem Prompt-Caching an.",
+      "en": "Amazon Bedrock launched Kimi K3.2 Flash on December 30 with a 1-million-token context window and explicit prompt caching."
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "tr": "Google DeepMind, 27 Aralık'ta Gemini Carbon ve Neon modelleri için kuanta dayanıklı şifrelemeyi gözeten özel kriptanaliz korumalarını duyurdu.",
+      "de": "Google DeepMind stellte am 27. Dezember spezielle Kryptoanalyse-Schutzmaßnahmen für die Gemini-Modelle Carbon und Neon vor.",
+      "en": "Google DeepMind introduced dedicated cryptanalysis safeguards on December 27 for Gemini Carbon and Neon amid post-quantum encryption concerns."
+    }
+  ],
+  "hn": [],
+  "manset": [],
+  "disarida": [
+    {
+      "olay": "Van'da okullar tatil mi?",
+      "neden": "Yerel hava muhalefeti kaynaklı okul tatili duyurusu."
+    },
+    {
+      "olay": "Bozcaada feribot seferleri iptal edildi",
+      "neden": "Hava muhalefeti kaynaklı rutin yerel sefer iptali."
+    },
+    {
+      "olay": "Fatma Betül Sayan Kaya / Akın Gürlek / Çömez pinokyo tartışması",
+      "neden": "Somut karar veya yeni olgu içermeyen siyasi polemik."
+    },
+    {
+      "olay": "Emine Erdoğan'dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+      "neden": "Tören ziyareti haberi; politika değişikliği veya karar yok."
+    },
+    {
+      "olay": "FC Bayern München: Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
+      "neden": "Spor kulübü içi sözlü tartışma."
+    },
+    {
+      "olay": "Brasilien: Ehefrau von verstorbenem Torwart erhebt Vorwürfe gegen Bootsführer",
+      "neden": "Spor dünyasından bireysel adli iddia."
+    }
+  ]
+}
