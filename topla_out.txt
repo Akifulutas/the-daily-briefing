@@ -1,0 +1,59 @@
+UFUK hafta_ay.txt: 693 olay, 1411 gunluk kaydi 
+AKIS DURUMU (yalniz sorunlular)
+   DUNYA CNA | KESIK: yalniz son 7 saat (20 kayit)
+   DUNYA ABC-AU | KESIK: yalniz son 17 saat (25 kayit)
+   DUNYA ORF | KESIK: yalniz son 16 saat (24 kayit)
+   EKO Bundesbank | AKIS BOS (10 toplamadir kapali)
+   MIM Arkitera | AKIS BOS (19 toplamadir kapali)
+   ILGI TrendsDE | KESIK: yalniz son 1 saat (10 kayit)
+   ILGI TrendsTR | KESIK: yalniz son 0 saat (10 kayit)
+   ILGI TrendsUS | KESIK: yalniz son 0 saat (10 kayit)
+MASA | saglam akis | sorunlu | bagimsiz yayin grubu
+   DE | 19 | 0 | 13 
+   HAK | 4 | 0 | 3 
+   NRW | 12 | 0 | 8 
+   DUNYA | 21 | 3 | 24 
+   TR | 22 | 0 | 20 
+   EKO | 13 | 1 | 5 
+   TEK | 35 | 0 | 20 
+   AI | 14 | 0 | 4 
+   GUV | 8 | 0 | 6 
+   BILIM | 10 | 0 | 7 
+   MUH | 7 | 0 | 5 
+   MIM | 4 | 1 | 4 
+   FILM | 2 | 0 | 2 
+   GIT | 2 | 0 | 2 
+   ILGI | 6 | 3 | 5 
+TOPLAM 3437 aday, 391 coklu olay -> once olaylar.txt, sonra basliklar.txt, sonra hafta_ay.txt; URL ve ozet adaylar.tsv icinde
+AI LABLAR ai_lablar.txt: 18 lab, 8 yeni duyuru 
+HACKER NEWS hn.txt: 40 baslik, en cok 1133 puan
+GITHUB github.json: 15 depo
+EKRAN ekran.json: 16 film, 16 dizi
+MYDEALZ 150 ilan okundu, 162 uygun
+YOUTUBE 31 video, 12 kanal acildi
+HN YORUM 8 tartisma
+PIYASA | tarih | saat (Berlin) | son | gun | hafta | ay | uyari
+MSCI_World | 2026-12-31 | 31.12 kapanis | 4,671.00 puan | -0.80% | -1.74% | -0.71%
+Nasdaq100 | 2026-12-31 | 31.12 23:15 | 27,264.36 USD | -1.06% | -2.64% | +0.74%
+DAX40 | 2026-12-30 | 30.12 18:00 | 26,585.06 EUR | +0.35% | +1.06% | +4.77%
+BIST100 | 2026-12-31 | 31.12 16:10 | 11,762.39 TRY | +2.13% | +6.02% | +7.47%
+USDTRY | 2027-01-01 | 01.01 04:45 | 51.8364 TRY | +0.09% | +0.43% | +1.98%
+EURTRY | 2027-01-01 | 01.01 23:25 | 54.6412 TRY | -0.40% | -0.83% | -1.31%
+EURUSD | 2027-01-01 | 01.01 23:29 | 1.0544 USD | -0.50% | -1.22% | -3.11%
+Altin_vadeli_oz | 2026-12-31 | 31.12 22:59 | 3,588.90 USD | +1.56% | -1.58% | -2.10%
+XAIX | 2026-12-30 | 30.12 14:06 | 214.90 EUR | +1.08% | +2.14% | +8.29%
+AIAI | 2026-12-30 | 30.12 17:35 | 33.8450 EUR | +0.34% | +0.73% | +7.51%
+GOAI | 2026-12-30 | 30.12 14:06 | 149.84 EUR | +1.59% | +3.03% | +10.29%
+WTAI | 2026-12-30 | 30.12 14:06 | 96.0900 EUR | +1.18% | +1.83% | +7.44%
+BIST100_USD | 2026-12-31 | 31.12 16:10 | 227.12 USD | +1.94% | +5.67% | +5.40%
+Altin_vadeli_1g | 2026-12-31 | 31.12 22:59 | 108.88 EUR | +1.87% | -0.87% | +1.01%
+AI_UCITS_sepet_EUR | 2026-12-30 | kapanis | AuM 12,367 Mio EUR | +1.04% | +2.00% | +8.30% | AuM (justETF, Mio EUR): {'XAIX': 8185, 'AIAI': 1783, 'GOAI': 1248, 'WTAI': 1151}
+ECB_referans_EURTRY | 2026-12-31 | 16:00 fixing | 54.8701 TRY | +0.15% | -0.58% | -0.88%
+ECB_referans_EURUSD | 2026-12-31 | 16:00 fixing | 1.0585 USD | -0.11% | -1.03% | -2.84%
+goldpreis | VERI YOK | 'NoneType' object is not subscriptable
+Altin_spot_1g (gold-api) | 2027-01-02T14:30:32Z | 108.9 EUR
+VERI YOK HTTP Error 403: Forbidden
+CDS_TR | 2027-01-02 | 02:46 | 276.75 bp | -0.02% | -0.65% | +2.73%
+ifo_DE | 2026-12 | 90.7 | onceki ay 90.6 | bir yil once 87.5 | ifo
+TUFE_DE | 2026-11 | 2.6% | onceki ay 2.8 | bir yil once 2.3 | Destatis, Bundesbank
+TUFE_TR | 2026-11 | 30.1% | onceki ay 29.7 | bir yil once 31.1 | Eurostat

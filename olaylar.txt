@@ -1,0 +1,343 @@
+# yayin = bagimsiz yayin grubu sayisi; ilgi = HN / Google News manseti; kurum = resmi kaynak
+[11 yayin] 02.01 14:16 ABD'nin İran saldırısında kullandığı 'tüm bombaların anası' nasıl bir silah?
+    Euronews-TR:2813, BBC-TR:2266, Diken:2650, Haberturk:3054, Medyascope:3163, BloombergHT:2439, Sozcu:3258, Ekonomim:2759, Dunya-Gzt:2711
+[10 yayin, ilgi GNews-TR] 02.01 14:40 İran dışişleri bakanı Erakçi: Mücteba Hamaney iyi
+    Diken:2644, Dunya-Gzt:2683, Evrensel:2872, Cumhuriyet:2533, Haberturk:3077, Diken:2666, Medyascope:3168, Dunya-Gzt:2709, BBC-TR:2269
+[9 yayin, ilgi GNews-TR] 02.01 15:20 Dışişleri Bakanı Fidan, İranlı mevkidaşıyla görüştü
+    Haberturk:2989, Cumhuriyet:2467, TRT-Haber:3340, BloombergHT:2428, NTV:3178, Ekonomim:2750, Sozcu:3229, GNews-TR:1475, BirGun:2302
+[9 yayin, kurum Bundesregierung] 02.01 12:14 Iran: USA und Israel greifen mit Raketen und »Mutter aller Bomben« an
+    Spiegel:279, Bundesregierung:80, Tagesschau:352, taz:644, Zeit:525, FAZ:225, SZ:262, ORF:1118, ZDFheute:482
+[9 yayin] 02.01 09:38 Okullarda 15 tatil ne zaman? 2Sömestr tatili ne zaman başlıyor?
+    Cumhuriyet:2525, Haberturk:3081, Evrensel:2976, Diken:2678, NTV:3196, BirGun:2424, TRT-Haber:3429, AA:2218, Ekonomim:2809
+[8 yayin, ilgi GNews-TR] 02.01 10:59 AVM'ye gittiği iddia edilmişti... Fatma Betül Sayan Kaya'dan açıklama
+    Sozcu:3242, GNews-TR:1483, BirGun:2332, Dunya-Gzt:2706, Sozcu:3270, NTV:3189, Ekonomim:2776, Ekonomim:2779, Cumhuriyet:2584
+[8 yayin] 02.01 14:10 How Trump calculated it was time to launch strikes against Iran again
+    AlJazeera:698, France24:867, JapanTimes:976, Africanews:687, Bloomberg:1214, Guardian:955, PBS:1125, NPR:1018
+[8 yayin] 02.01 12:24 Beyaz et üreticileri üretimi durdurmuştu: Tarım ve Orman Bakanlığı'ndan açıklama
+    BirGun:2305, Haberturk:3058, AA-Ekonomi:2258, BirGun:2377, NTV:3192, Evrensel:2970, Haberturk:3141, Sozcu:3303, BloombergHT:2445
+[7 yayin, ilgi GNews-DE] 02.01 15:23 Gleichstellung - Frauenanteil in Dax-Vorständen steigt auf Höchststand - bleibt jedoch unter 30 Prozent
+    DLF:102, Welt:402, Handelsblatt:1247, WiWo:1275, Spiegel:292, GNews-DE:1464, FAZ:215, Aachener-Zeitung:1798, Zeit:519
+[7 yayin, ilgi Reuters-Basliklari] 02.01 14:51 What is the ‘Mother of all bombs’?
+    Reuters-Basliklari:1565, FT:1219, BBC:770, Bloomberg:1201, SCMP:1148, ElPais-EN:839, France24:865, AlJazeera:713, Reuters-Basliklari:1591
+[7 yayin] 02.01 14:06 İran: Abadan Petrokimya Tesisine düzenlenen saldırıda 4 kişi hayatını kaybetti, 20 kişi yaralandı
+    TRT-Haber:3331, Cumhuriyet:2475, AA-Dunya:2225, TRT-Haber:3350, Euronews-TR:2819, Bianet:2273, TRT-Haber:3360, Cumhuriyet:2508, Evrensel:2914
+[6 yayin, ilgi GNews-US] 02.01 12:49 Israelis return to shelters as Iran launches first wave of missiles in months
+    GNews-US:1501, ElPais-EN:837, ElPais-EN:840, LeMonde-EN:1003, ABC-AU:655, MercoPress:1012, AlJazeera:727, NYT:1080, NYT:1088
+[6 yayin] 02.01 15:23 Silvesternacht - Angriffe auf Einsatzkräfte: NRW-Innenminister Reul spricht von "Silvester-Heckenschützen"
+    DLF:83, WDR-Rheinland:2028, Spiegel:319, Zeit:546, KSTA:1897, Aachener-Zeitung:1840
+[6 yayin] 02.01 15:23 İran'a saldırı sonrası 12 Türk uçağı yerde kaldı: Bakan Uraloğlu son durumu açıkladı
+    Dunya-Gzt:2680, Haberturk:2995, BloombergHT:2427, Sozcu:3222, Ekonomim:2747, Cumhuriyet:2478
+[6 yayin] 02.01 14:21 Transferticker: Rafael Benítez übernimmt Premier-League-Schlusslicht
+    FAZ:172, AlJazeera:699, Cumhuriyet:2473, Aachener-Zeitung:1763, Haberturk:3010, BirGun:2304, BirGun:2364
+[6 yayin] 02.01 13:58 Bahçeli'den ABD ve İsrail'e tepki: Öfkeyle kalkan zararla oturur
+    Dunya-Gzt:2684, Diken:2645, Cumhuriyet:2472, Ekonomim:2745, Haberturk:3005, TRT-Haber:3342
+[6 yayin] 02.01 12:14 Fordo Nükleer Tesisi saldırıya uğradı
+    Haberturk:3019, BloombergHT:2440, Evrensel:2931, Sozcu:3272, AA-Dunya:2227, TRT-Haber:3378
+[6 yayin] 02.01 12:00 Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade jetzt?
+    Zeit:515, Handelsblatt:1250, Spiegel:294, ntv:593, FAZ:223, Aachener-Zeitung:1815
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[5 yayin, ilgi Reuters-Basliklari] 02.01 15:12 Trump gives update after US-Israel strikes on Iran prompt retaliation across the Middle East – live
+    Guardian:938, France24:861, France24:862, Reuters-Basliklari:1571, FT:1221, DW:816, France24:866, France24:868, France24:871
+    ~ baska dilde ayni olay olabilir: Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade
+[5 yayin, ilgi GNews-DE] 02.01 13:14 US-Angriff auf Kuba: USA bereiten laut »WSJ« zweite Angriffswelle gegen Kuba vor
+    GNews-DE:1443, Zeit:512, Spiegel:307, ORF:1122, Handelsblatt:1254, ntv:612
+[5 yayin, ilgi GNews-TR] 02.01 12:33 Süper Kupa yarı final maçlarının hakemleri belli oldu
+    Dunya-Gzt:2689, Haberturk:3046, Evrensel:2899, Cumhuriyet:2516, BirGun:2334, GNews-TR:1484
+[5 yayin, ilgi GNews-DE] 02.01 07:16 Gazastreifen - Mindestens 18 Tote nach israelischen Angriffen auf Palästinensergebiet
+    DLF:111, GNews-DE:1468, Tagesschau:365, ZDFheute:484, Spiegel:313, Spiegel:318, DLF:146, ZDFheute:490, Tagesschau:384
+[5 yayin] 02.01 15:05 What we know about US and Israel's latest strikes on Iran
+    BBC:769, Bloomberg:1208, SCMP:1164, AlJazeera:725, ABC-AU:666
+    ~ baska dilde ayni olay olabilir: Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade
+[5 yayin] 02.01 14:40 Sturm „Eric“: Hunderttausende ohne Strom in Frankreich
+    ORF:1098, FAZ:199, DLF:119, ntv:608, ntv:609, ntv:618, DLF:136, Aachener-Zeitung:1838, Aachener-Zeitung:1839
+[5 yayin] 02.01 14:38 Dışişleri Bakanlığı'ndan, ABD ve İsrail'in İran'a saldırılarına yönelik ilk açıklama
+    BirGun:2291, Haberturk:3068, Haberturk:3100, Ekonomim:2788, Dunya-Gzt:2719, TRT-Haber:3418
+[5 yayin] 02.01 14:29 Kommandeur dementiert Berichte über Tod Modschtaba Chameneis – Israel greift iranische Atomanlage an
+    Welt:390, Zeit:501, ntv:570, FAZ:181, ORF:1105
+[5 yayin] 02.01 14:13 Gökçeada ve Bozcaada feribot seferlerine 'fırtına' engeli
+    Cumhuriyet:2466, Sozcu:3215, BirGun:2299, Evrensel:2859, TRT-Haber:3344
+[5 yayin] 02.01 14:04 Site bahçesindeki 18 kediden 14’ü öldü; inceleme başlatıldı
+    Sozcu:3213, Cumhuriyet:2481, Evrensel:2879, Haberturk:3024, BirGun:2322
+[5 yayin] 02.01 10:15 Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi
+    BloombergHT:2434, BirGun:2352, TRT-Haber:3410, Sozcu:3280, AA-Dunya:2233
+[5 yayin] 02.01 09:58 ABD'den 7 ülke için en yüksek seviyede seyahat uyarısı
+    Euronews-TR:2825, Diken:2652, BloombergHT:2438, BirGun:2354, TRT-Haber:3390
+[5 yayin] 02.01 08:51 İran duyurdu: Ali Bakıri Keni ve Said Celili hayatını kaybetti
+    Cumhuriyet:2536, Sozcu:3253, Haberturk:3084, TRT-Haber:3368, Evrensel:2935, Sozcu:3276, TRT-Haber:3387
+[5 yayin] 02.01 07:20 İddia: Trump ve Eisenkot İran saldırılarını haftalar öncesinden görüştü
+    BirGun:2367, Dunya-Gzt:2715, Evrensel:2962, Ekonomim:2793, BloombergHT:2444, BirGun:2412
+[5 yayin] 01.01 22:01 Son dakika...ABD basını yazdı: Trump İran'a saldıracak: İngiltere büyükelçilik personelini İran'dan çekti
+    Sozcu:3283, Cumhuriyet:2599, Ekonomim:2791, BirGun:2413, TRT-Haber:3422
+[5 yayin] 01.01 20:46 Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı
+    Sozcu:3290, Ekonomim:2790, Dunya-Gzt:2720, Cumhuriyet:2602, TRT-Haber:3420
+[5 yayin] 01.01 19:09 Filenin Sultanları dünyanın en iyileri arasında
+    Cumhuriyet:2605, Evrensel:2967, Haberturk:3130, TRT-Haber:3423, AA:2212
+[5 yayin] 01.01 18:44 3 kişi hayatını kaybetmişti: Talha sitesinin çökmesinde yapı denetim sorumlusu tutuklandı
+    Sozcu:3298, NTV:3193, Cumhuriyet:2617, Haberturk:3136, BirGun:2418
+[4 yayin, ilgi GNews-DE] 02.01 15:23 Mit Ausweisfunktion - Digitale Brieftasche "d-you" startet - Funktionen noch eingeschränkt
+    DLF:103, Golem:2053, heise:2197, GNews-DE:1451, Caschys-Blog:1391, DLF:115
+[4 yayin, ilgi GNews-DE] 02.01 14:56 "Mutter aller Bomben": Wie "GBU-43" wirkt - und was ihr Einsatz bedeutet
+    Tagesschau:333, Welt:394, GNews-DE:1446, Handelsblatt:1239, ZDFheute:471
+[4 yayin, ilgi GNews-DE] 02.01 14:33 Bruchlandung in Florida
+    ZDFheute:457, ntv:568, FAZ:176, Spiegel:274, GNews-DE:1450
+[4 yayin] 02.01 15:23 Unwetter - Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich
+    DLF:93, ntv:582, Tagesschau:370, Zeit:560
+[4 yayin] 02.01 15:23 Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen
+    DLF:90, ZDFheute:475, FAZ:217, FAZ:218, Aachener-Zeitung:1813, DLF:118, DLF:124
+    ~ baska dilde ayni olay olabilir: Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi
+[4 yayin] 02.01 15:23 Bundespolitik - Dröge (Grüne) wirft Merz "Gestümper" im Kanzleramt vor
+    DLF:100, FAZ:209, Spiegel:299, Welt:423
+[4 yayin] 02.01 14:57 Unfall an Silvester: Mann überlebt zwei Tage schwer verletzt im Freien
+    FAZ:167, Aachener-Zeitung:1759, General-Anzeiger:1863, Zeit:510
+[4 yayin] 02.01 14:36 Ağrı Valiliği'nden 'Gürbulak Sınır Kapısı' açıklaması
+    Cumhuriyet:2460, TRT-Haber:3337, Haberturk:3004, Sozcu:3226
+[4 yayin] 02.01 14:34 MTV'de ilk taksit ödemesi başladı
+    Haberturk:2998, Evrensel:2888, BloombergHT:2433, AA-Ekonomi:2249
+[4 yayin] 02.01 14:28 App "d-you" startet - Ab heute dient das Handy auch als digitaler Ausweis
+    Tagesschau:334, WDR:2005, ZDFheute:463, WiWo:1274, Aachener-Zeitung:1817
+[4 yayin] 02.01 14:25 ABD-İsrail saldırıları sonrası: Orta Doğu'da diplomasi trafiği!
+    Cumhuriyet:2463, DW-TR:2637, Euronews-TR:2828, Dunya-Gzt:2713
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[4 yayin] 02.01 14:24 Uzaklaştırma kararı aldırıp ablasına sığınmıştı: Cezaevi firarisi eşini vurdu
+    Sozcu:3210, Cumhuriyet:2464, BirGun:2294, Evrensel:2846
+[4 yayin] 02.01 14:14 Winterberg: Neuschnee im Sauerland lockt viele auf die Pisten
+    Zeit:502, RP:1911, KSTA:1878, Aachener-Zeitung:1764
+[4 yayin] 02.01 13:55 Bakan Uraloğlu, ABD ve İsrail'in İran'a yönelik saldırılarının ardından hava sahasındaki son durumu açıkladı
+    AA:2207, Sozcu:3235, BirGun:2330, Ekonomim:2762, Sozcu:3271, AA-Dunya:2230
+[4 yayin] 02.01 13:38 Aralık ayının zam şampiyonu belli oldu: İlk sıralarda kış ve sera sebzeleri var
+    Cumhuriyet:2471, Dunya-Gzt:2695, BirGun:2324, Sozcu:3245
+[4 yayin] 02.01 13:30 ABD ve İsrail'den İran'a saldırı... Türkiye'nin Şam Büyükelçiliği'nden Türk vatandaşlarına uyarı
+    Cumhuriyet:2474, Sozcu:3230, Haberturk:3011, Cumhuriyet:2505, BirGun:2327
+[4 yayin] 02.01 13:23 Lufthansa Orta Doğu'da 6 noktaya uçuşları askıya aldı
+    Ekonomim:2748, BloombergHT:2429, Evrensel:2874, BirGun:2313
+[4 yayin] 02.01 13:20 CENTCOM, İran’a yönelik saldırı görüntülerini paylaştı
+    Cumhuriyet:2476, BirGun:2300, Ekonomim:2765, TRT-Haber:3392
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[4 yayin] 02.01 12:38 Ausrufezeichen im Schneetreiben: Carl sorgt bei der Tour de Ski für deutschen Podestjubel
+    ntv:574, FAZ:184, Aachener-Zeitung:1774, ZDFheute:468
+[4 yayin] 02.01 12:32 Sarıyer'de ATV duvara çarptı: 1'i çocuk 2 kişi hayatını kaybetti
+    Evrensel:2869, Haberturk:3037, BirGun:2343, Cumhuriyet:2535
+[4 yayin] 02.01 10:55 Krieg mit Iran: Wieder ist der Oberste Führer im Visier
+    FAZ:198, Handelsblatt:1246, FAZ:221, Zeit:526, Aachener-Zeitung:1824
+[4 yayin] 02.01 10:55 Keçiörengücü Başkanı açıkladı: Galatasaray ile Barış Alper Yılmaz görüşmesi
+    Cumhuriyet:2503, BirGun:2328, Evrensel:2901, Haberturk:3060
+[4 yayin] 02.01 10:51 201 kilo uyuşturucu ele geçirildi: 4 gözaltı
+    Haberturk:3040, Evrensel:2896, BirGun:2371, AA:2213, Haberturk:3146
+[4 yayin] 02.01 08:28 Süper Kupa'da basın toplantılarının programı açıklandı
+    BirGun:2353, Haberturk:3093, Cumhuriyet:2588, Haberturk:3101, AA:2210
+[4 yayin] 02.01 07:32 Erbil'de iki noktaya füze saldırısı: Kentte patlamalar duyuldu
+    Evrensel:2924, Sozcu:3277, Diken:2669, TRT-Haber:3408
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[4 yayin] 02.01 07:16 Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf
+    DLF:109, Cumhuriyet:2610, DLF:138, Ekonomim:2797, AA-Dunya:2240
+    ~ baska dilde ayni olay olabilir: US-Angriff auf Kuba: USA bereiten laut »WSJ« zweite Angriffswelle gege
+[4 yayin] 02.01 07:12 Abdullah Avcı'nın acı günü: Babası vefat etti
+    Cumhuriyet:2541, Haberturk:3104, AA:2211, Ekonomim:2789
+[4 yayin] 02.01 06:43 WM in London: Darts-Halbfinale der Lukes: Littler gegen Humphries
+    FAZ:219, ntv:606, Spiegel:306, Aachener-Zeitung:1825
+[4 yayin] 02.01 05:59 Şırnak Valisi'nin X hesabı kapatıldı: Gerçek ortaya çıktı
+    Sozcu:3265, Evrensel:2948, BirGun:2409, Cumhuriyet:2600
+[4 yayin] 02.01 05:36 Hulusi Akar'dan fon iddialarına yanıt
+    Sozcu:3269, Ekonomim:2775, Cumhuriyet:2587, BirGun:2406
+[4 yayin] 02.01 02:47 'Elbows up': How Carney's Canada is pushing back against Trump
+    BBC:777, JapanTimes:988, NYT:1092, France24:889
+[4 yayin] 02.01 00:21 Krieg in Nahost: Explosionen in Maschhad und Teheran
+    SZ:263, Welt:429, ntv:607, Zeit:541
+[4 yayin] 01.01 23:51 WSJ: Pentagon, Küba'ya yönelik ikinci bir saldırıya hazırlanıyor
+    Sozcu:3278, Evrensel:2946, BirGun:2403, AA-Dunya:2232
+[4 yayin] 01.01 22:27 Dänemark/Rostock: Fähre läuft nach Maschinenausfall vor Küste auf Grund
+    Spiegel:309, FAZ:233, Aachener-Zeitung:1837, Zeit:553
+[4 yayin] 01.01 21:14 Plaud says an intruder got into customers’ recordings and transcripts
+    TheNextWeb:2132, Techmeme:2110, Engadget:2052, 9to5Mac:2038
+[4 yayin] 01.01 20:55 Kadın basketbolunda Galatasaray ve Fenerbahçe'ye beş maç seyircisiz oynama cezası
+    Diken:2673, TRT-Haber:3419, Ekonomim:2792, Cumhuriyet:2606
+[4 yayin] 01.01 20:54 Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret
+    NTV:3191, AA:2215, TRT-Haber:3426, Ekonomim:2807
+[4 yayin] 01.01 19:25 Tavuk eti yetiştiricileri üretimi durdurdu, bakanlıktan açıklama geldi
+    Euronews-TR:2834, Dunya-Gzt:2723, Cumhuriyet:2622, Ekonomim:2805
+[4 yayin] 01.01 18:41 Virginia governor declares state of emergency to tackle cyber threats
+    Guardian:965, Techmeme:2113, TheNextWeb:2143, BleepingComputer:1363
+[4 yayin] 01.01 18:12 E-Scooter-Fahrer stirbt auf Autobahn
+    Aachener-Zeitung:1836, RP:1956, Zeit:552, Tagesschau-NRW:1998
+[4 yayin] 01.01 17:58 Birleşik Krallık'ta 2009 ve sonrası doğanlara tütün satışı yasaklandı
+    Haberturk:3135, Diken:2677, Ekonomim:2804, AA-Dunya:2244
+[3 yayin, ilgi GNews-DE] 02.01 13:30 48-Jähriger in Nürnberg getötet: Jugendliche nach tödlichem Silvesterstreit festgenommen
+    GNews-DE:1441, ntv:572, Spiegel:275, Aachener-Zeitung:1769
+[3 yayin, ilgi Reuters-Basliklari] 02.01 12:41 Air travel chaos spreads in Middle East after renewed US-Iran hostilities
+    Reuters-Basliklari:1569, CNA:804, FT:1222, AlJazeera:706, Reuters-Basliklari:1577
+    ~ baska dilde ayni olay olabilir: Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade / ABD-İsrail saldırıları sonrası: Orta Doğu'da diplomasi trafiği!
+[3 yayin, ilgi GNews-US] 02.01 14:13 Google raises Pixel 11 prices by up to $350 months after launch
+    TheNextWeb:2118, GNews-US:1523, TheVerge:2164, Caschys-Blog:1400
+[3 yayin, ilgi GNews-DE] 02.01 13:00 Nach Pumpenausfall: Überschwemmte A44 bei Düsseldorf weiterhin gesperrt
+    RP:1915, GNews-DE:1457, KSTA:1880, Aachener-Zeitung:1784
+[3 yayin, ilgi GNews-TR] 02.01 12:26 ABD ve İsrail İran'ı vurdu | MSB kaynaklarından Türk hava sahası iddiasına yalanlama
+    NTV:3180, Dunya-Gzt:2690, Cumhuriyet:2512, GNews-TR:1482
+[3 yayin, ilgi GNews-US] 01.01 22:49 Several injured after truck explodes in New York
+    GNews-US:1516, AlJazeera:743, Guardian:962, BBC:782
+[3 yayin, ilgi Reuters-Basliklari] 02.01 03:06 France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power
+    AlJazeera:730, DW:826, Reuters-Basliklari:1646, France24:890
+[3 yayin, ilgi Reuters-Basliklari] 02.01 02:41 Avalanches kill 72 in Indian-administered Kashmir as troops battle storm
+    SCMP:1178, Reuters-Basliklari:1641, Guardian:964, AlJazeera:755
+[3 yayin, ilgi Reuters-Basliklari] 02.01 00:38 Israeli Strikes Kill 18 People in Gaza, Health Officials Say
+    NYT:1086, BBC:780, Reuters-Basliklari:1644, Guardian:972
+[3 yayin] 02.01 15:27 +++ Nahost-Konflikt +++: Jetzt live: US-Präsident Donald Trump äußert sich nach Angriffen auf den Iran
+    Handelsblatt:1234, SZ:256, Zeit:499
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 15:23 US-Band - "La Bamba" machte sie berühmt: Los-Lobos-Mitgründer Louie Pérez gestorben
+    DLF:86, LeMonde-EN:1007, PBS:1138
+[3 yayin] 02.01 15:23 Wintersturm - Überschwemmungen und Schlammlawinen im US-Bundesstaat Kalifornien
+    DLF:89, Spiegel:302, FAZ:224
+[3 yayin] 02.01 15:07 krieg im iran: Nach Luftschlägen der USA und Israels: Iran meldet über 90 Tote
+    FAZ:164, ZDFheute:462, Aachener-Zeitung:1767
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 15:04 Rusya, ABD ve İsrail'in İran'a yönelik saldırılarını kınadı
+    Cumhuriyet:2454, TRT-Haber:3334, BirGun:2298
+[3 yayin] 02.01 14:58 İran'ın misillemesinin ardından bir kez daha İsrail'in birçok kentinde sirenler çaldı
+    TRT-Haber:3313, Evrensel:2929, Haberturk:3087, TRT-Haber:3375
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 14:47 Türkiye'den İran gerilimine ilişkin ateşkes çağrısı
+    Ekonomim:2733, AA:2205, TRT-Haber:3328
+[3 yayin] 02.01 14:44 YENİ Parti isim isim paylaştı... Fon vurgununda tahliyeler 23'e yükseldi: 'İkili hukuk' tepkisi!
+    Cumhuriyet:2458, BirGun:2297, NTV:3190
+[3 yayin] 02.01 14:43 YENİ Partili Cem Aydın’dan KYK yurdunda yüzlerce öğrencinin zehirlenmesine tepki
+    Cumhuriyet:2459, Evrensel:2932, BirGun:2374, Cumhuriyet:2593
+[3 yayin] 02.01 14:34 Suriye semalarında füze hareketliliği! Parçalar üç bölgeye düştü
+    Sozcu:3209, Evrensel:2852, TRT-Haber:3341
+[3 yayin] 02.01 14:34 ABD ve İsrail’in İran saldırısı sonrası petrol tekrar yükselişte
+    Bianet:2272, Evrensel:2911, Dunya-Gzt:2710
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 14:04 60 saniyede bugün (02 Ocak 2027)
+    AA:2206, Ekonomim:2783, Haberturk:3127, Haberturk:3128
+[3 yayin] 02.01 13:46 Adidas-Chef Bjørn Gulden kritisiert DFB-Vorgehen beim Wechsel zu Nike
+    Spiegel:271, FAZ:197, Welt:427
+[3 yayin] 02.01 13:43 Bağdat'taki ABD Büyükelçiliğine yeniden İHA saldırısı düzenlendi
+    Evrensel:2853, Cumhuriyet:2523, Evrensel:2905, TRT-Haber:3362, TRT-Haber:3394
+[3 yayin] 02.01 13:41 Katar'da tüm denizcilik faaliyetleri durduruldu: Tekneler için denize açılma yasağı
+    Ekonomim:2744, TRT-Haber:3345, BloombergHT:2431
+[3 yayin] 02.01 13:40 İstinat duvarı inşaatın üzerine devrildi
+    Haberturk:3003, BirGun:2415, Evrensel:2977
+[3 yayin] 02.01 13:29 Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot
+    Tagesschau:339, Aachener-Zeitung:1822, Zeit:538
+[3 yayin] 02.01 13:27 İran ordusu açıkladı! ABD üslerine "Fecr İHA Operasyonu"
+    Haberturk:3006, TRT-Haber:3366, Ekonomim:2763, TRT-Haber:3388, Haberturk:3088
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 11:37 KI-Chips: US-Chipgesetz gegen China tritt in Kraft
+    heise:2195, WiWo:1272, Handelsblatt:1243, Aachener-Zeitung:1783
+[3 yayin] 02.01 13:08 Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe
+    Tagesschau:340, ORF:1107, Zeit:532
+    ~ baska dilde ayni olay olabilir: Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade / ABD-İsrail saldırıları sonrası: Orta Doğu'da diplomasi trafiği!
+[3 yayin] 02.01 13:05 Schneefall im Sauerland: Unfälle, umgestürzte Bäume, stockender Verkehr nach Schnee
+    RP:1914, KSTA:1888, Aachener-Zeitung:1826
+[3 yayin] 02.01 13:02 „Ich dachte, ich sterbe“ – Schock-Moment für Nationaltrainer
+    Welt:400, ntv:585, Aachener-Zeitung:1786
+[3 yayin] 02.01 12:59 Tarladan markete fiyat uçurumu: Fark yüzde 618'i aştı!
+    Ekonomim:2754, Evrensel:2868, Dunya-Gzt:2696
+[3 yayin] 02.01 12:50 Angriff auf Iran: USA setzen "Superbombe" ein
+    ZDFheute:465, ORF:1115, Handelsblatt:1253
+    ~ baska dilde ayni olay olabilir: Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade / ABD-İsrail saldırıları sonrası: Orta Doğu'da diplomasi trafiği!
+[3 yayin] 02.01 12:50 Iran-Krieg: USA und Israel greifen Iran an – Vergeltungsangriffe folgen
+    WiWo:1270, FAZ:194, Zeit:536
+[3 yayin] 02.01 12:45 Fatma Betül Sayan Kaya'dan 'ev hapsi ihlali' iddiasına yanıt: 'Evimdeyim'
+    Euronews-TR:2818, Evrensel:2895, Cumhuriyet:2510
+[3 yayin] 02.01 12:33 Russland nimmt Angriffe auf Ukraine wieder auf
+    ZDFheute:467, taz:637, ORF:1108
+    ~ baska dilde ayni olay olabilir: Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi
+[3 yayin] 02.01 12:18 Rutschgefahr: Gesperrte Straßen in Südwestfalen nach Schneefall
+    KSTA:1879, Aachener-Zeitung:1773, RP:1972
+[3 yayin] 02.01 12:09 Nebenjobs: So viele Bundesbedienstete haben Nebenjobs
+    WiWo:1271, SZ:258, FAZ:222
+[3 yayin] 02.01 11:47 Sakarya’da 'uyuşturucu ticareti' operasyonu: 6 tutuklama
+    Cumhuriyet:2491, Cumhuriyet:2527, Sozcu:3293, AA:2216
+[3 yayin] 02.01 11:40 USA und Israel starten Großangriff auf Iran
+    ZDFheute:469, ORF:1119, Zeit:537
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 11:17 Autoindustrie: BYD wächst trotz Auslandsbooms kaum noch
+    WiWo:1273, ORF:1111, Aachener-Zeitung:1820
+[3 yayin] 02.01 11:04 Dışişleri'nden 'Havana Büyükelçiliği tahliye edildi' iddialarına yanıt
+    BirGun:2320, NTV:3184, Cumhuriyet:2531, BirGun:2344
+[3 yayin] 02.01 10:59 YENİ Parti, 2027 bütçesinin 'faiz' yükünü açıkladı: Emekli ve öğrenci için dikkat çeken hesap
+    Cumhuriyet:2500, BirGun:2370, Sozcu:3306
+[3 yayin] 02.01 10:42 ABD'de çip ihracatı kısıtlamalarını sıkılaştıran tasarı yasalaştı
+    BloombergHT:2432, Dunya-Gzt:2698, AA-Ekonomi:2250
+[3 yayin] 02.01 07:15 Das ändert sich 2027 in der Klimapolitik
+    ingenieur.de:1432, Tagesschau:358, ntv:596
+[3 yayin] 02.01 09:53 İran Meclis Başkanı Kalibaf: 'Yıkıcı darbeler indireceğiz'
+    Cumhuriyet:2521, Ekonomim:2770, TRT-Haber:3370
+[3 yayin] 02.01 09:33 Gıda toptancılarından Ramazan kararı: Fiyatlar sabitlendi
+    Dunya-Gzt:2701, Haberturk:3062, AA-Ekonomi:2259
+[3 yayin] 02.01 09:31 Houston Rockets, Alperen Şengün'ün 21 sayı attığı maçta Dallas Mavericks'e yenildi
+    Cumhuriyet:2528, Haberturk:3066, BirGun:2358
+[3 yayin] 02.01 09:13 BM Barış Gücü, Lübnan’dan çekilmeye başladı
+    Bianet:2277, Evrensel:2972, DW-TR:2642
+[3 yayin] 02.01 09:13 Satrançta gençler dünya sıralamasının zirvesinde iki Türk sporcu
+    BirGun:2341, Evrensel:2973, AA:2214
+[3 yayin] 02.01 09:07 Fransa’da fırtına alarmı: Yüz binlerce hanede elektrik kesintisi, 5 yaralı
+    BirGun:2342, TRT-Haber:3413, Evrensel:2955, BirGun:2420
+[3 yayin] 02.01 08:24 Davie Selke, Başakşehir'den Union Berlin'e transfer oldu
+    BirGun:2355, Haberturk:3107, Evrensel:2960
+[3 yayin] 02.01 07:28 Analiz: Trump İran Savaşı'nı yeniden başlattı ve ABD Kongresi'yle mücadeleye hazırlanıyor
+    BBC-TR:2268, Medyascope:3169, Evrensel:2945
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 07:16 UNO - Blauhelm-Mission Unifil beginnt "geordneten Rückzug" aus dem Libanon
+    DLF:110, Spiegel:317, Zeit:559
+[3 yayin] 02.01 07:10 „Es war eine Horrornacht hier in Tel Aviv für viele Israelis“
+    Welt:416, NYT:1078, AlJazeera:735
+[3 yayin] 02.01 07:08 İran'a yönelik saldırıların ardından bazı ülkeler hava sahasını kapattı: Uçaklar İstanbul'a döndü
+    Cumhuriyet:2542, Evrensel:2937, Ekonomim:2771
+    ~ baska dilde ayni olay olabilir: How Trump calculated it was time to launch strikes against Iran again / Israelis return to shelters as Iran launches first wave of missiles in
+[3 yayin] 02.01 07:05 Köln/Bonn und Düsseldorf: Drohensichtungen an Flughäfen in NRW deutlich gestiegen
+    KSTA:1884, Aachener-Zeitung:1799, Aachener-Zeitung:1800, Zeit:518
+[3 yayin] 02.01 06:59 Trump'tan İran açıklaması: "Savaşarak yenmek anlaşmaktan daha kolay"
+    Ekonomim:2756, Sozcu:3273, TRT-Haber:3381
+[3 yayin] 02.01 06:53 Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi
+    Dunya-Gzt:2707, Evrensel:2949, Haberturk:3095
+[3 yayin] 02.01 06:48 Denize balıklama atlayan yat kaptanının alnı yarıldı
+    Sozcu:3257, Ekonomim:2803, Cumhuriyet:2624
+[3 yayin] 02.01 06:16 Ova evinde şüpheli ölüm! Erkek arkadaşı gözaltına alındı
+    Sozcu:3262, BirGun:2376, Evrensel:2934
+[3 yayin] 02.01 05:11 WM-Aus: Vom Sofa: Schindler schafft nächsten Darts-Meilenstein
+    Zeit:524, ntv:616, ZDFheute:487
+[3 yayin] 01.01 23:58 İsrail'den İran, Suriye ve Lübnan'ın güneyine saldırılar
+    Cumhuriyet:2581, Sozcu:3301, AA-Dunya:2243
+[3 yayin] 01.01 23:43 UK enacts groundbreaking law to create smoke-free generation
+    ABC-AU:675, PBS:1135, France24:886
+[3 yayin] 01.01 23:38 Severe storm washes out New Year celebrations across California
+    DW:824, AlJazeera:744, Guardian:963
+[3 yayin] 01.01 22:09 New York'ta bir kamyonda meydana gelen patlama sonucu 8 kişi yaralandı
+    TRT-Haber:3417, Haberturk:3102, AA-Dunya:2236
+[3 yayin] 01.01 20:55 Trauer um Arthur Sales: Brasilianischer Fußball-Profi stirbt nach Trainingsunfall
+    ntv:615, FAZ:230, Spiegel:323
+[3 yayin] 01.01 19:21 Brandenburg: Landtag wurde mutmaßlich Ziel eines Cyberangriffs
+    Spiegel:321, DLF:139, heise:2203
+[3 yayin] 01.01 18:50 ABD'de bir eyalet daha 'siber acil durum' ilan etti
+    Diken:2675, Dunya-Gzt:2721, Ekonomim:2800
+[3 yayin] 01.01 18:42 Mitten am Tag: Frau fährt mit mehr als 3,7 Promille durch Mettmann
+    KSTA:1893, Aachener-Zeitung:1834, Zeit:547
+[3 yayin] 01.01 18:31 Vierschanzentournee - Schweizer Gregor Deschwanden gewinnt Neujahrsspringen
+    DLF:155, Spiegel:327, Zeit:557
+[3 yayin] 01.01 16:42 Muradiye'de eğitime bir hafta ara verildi
+    Bianet:2284, Cumhuriyet:2626, Haberturk:3149
+[2 yayin, ilgi HackerNews] 02.01 15:25 Stewart Brand, whose catalogue inspired Steve Jobs, has died at 88
+    TheNextWeb:2114, Techmeme:2103, HackerNews:1531
+[2 yayin, ilgi GNews-DE] 02.01 15:23 Schweiz - Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr
+    DLF:88, Tagesschau:367, Tagesschau:377, DLF:156, GNews-DE:1469
+[2 yayin, ilgi GNews-DE] 02.01 15:23 Wirtschaft - VDA erwartet 2027 deutlich mehr neue Elektroautos
+    DLF:91, heise:2192, GNews-DE:1463
+[2 yayin, ilgi GNews-DE] 02.01 15:23 Biathlon - Deutsche Männer-Staffel Vierter - Tschechien auf Platz eins
+    DLF:105, GNews-DE:1453, ZDFheute:466
+[2 yayin, ilgi GNews-US] 02.01 15:16 Iran strikes Israel and US bases in Gulf as death toll in Iran reaches 97
+    MercoPress:1011, Africanews:683, GNews-US:1505
+    ~ baska dilde ayni olay olabilir: Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade / ABD-İsrail saldırıları sonrası: Orta Doğu'da diplomasi trafiği!
+[2 yayin, ilgi GNews-US] 02.01 15:02 Iran War Escalation Tests Incoming Democratic Congress
+    Bloomberg:1196, GNews-US:1507, FT:1229
+[2 yayin, ilgi Reuters-Basliklari] 02.01 14:39 Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes
+    PBS:1123, ElPais-EN:838, Reuters-Basliklari:1588
+    ~ baska dilde ayni olay olabilir: Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade / ABD-İsrail saldırıları sonrası: Orta Doğu'da diplomasi trafiği!
+[2 yayin, ilgi GNews-US] 02.01 03:07 New Year's storm batters California with flash floods and tornadoes
+    GNews-US:1506, LeMonde-EN:1006, AlJazeera:733, AlJazeera:756
+[2 yayin, ilgi Reuters-Basliklari] 02.01 11:51 Taiwan's vice president visits Austria amid China tensions
+    DW:817, JapanTimes:978, Reuters-Basliklari:1578
+[2 yayin, ilgi GNews-DE] 02.01 11:47 Laura Dahlmeier: ZDF-Dokumentation mit ihrer Mutter Susi Dahlmeier über den Bergunfall
+    Spiegel:282, GNews-DE:1459, Spiegel:300, ZDFheute:477, ZDFheute:478, ZDFheute:481
+[2 yayin, ilgi GNews-DE] 02.01 10:50 Iran-Krieg: Lufthansa setzt Flüge in Krisenregion aus
+    Aachener-Zeitung:1782, GNews-DE:1460, ORF:1113

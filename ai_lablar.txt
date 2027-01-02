@@ -1,0 +1,67 @@
+# Her lab'in kendi sayfasindaki son duyurular. YENI = son 26 saat: hepsi sayida yer almali veya 'disarida' yazilmali.
+## OpenAI 
+2026-12-23      Animating worlds | https://openai.com/index/animating-worlds
+2026-12-23      A Sonnet for Another Machine | https://openai.com/index/surprising-agent-behavior-in-eim1
+2026-12-22      The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | https://openai.com/index/chatgpt-financial-services-updates
+## Anthropic 
+2026-12-23      Tools for building a golden library for all of mathematics | https://www.anthropic.com/research/tools-for-a-golden-library
+2026-12-22      OSS Scanner : Early results and updates | https://www.anthropic.com/research/oss-scanner-dec-2026
+2026-12-22      Will Claude discover dark matter? No, but it can help (a lot) | https://www.anthropic.com/research/will-claude-discover-dark-matter
+## Google 
+2026-12-29      60 of our biggest announcements in 2026 | https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
+2026-12-29      The latest AI news we announced in December 2026 | https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
+2026-12-28      6 ways to stick to your 2027 resolutions with Search | https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
+2026-12-27      Dedicated cryptanalysis safeguards for Gemini | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+## Meta << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-21      Muse Network: Connect Your Muses and Get More Done Together | https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
+2026-12-18      Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future | https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/
+2026-12-16      Tell Your Story With New Muse Image and Video Features | https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+## xAI 
+2027-12-14 YENI API: Ramp limits | https://docs.x.ai/release-notes#ramp-limits
+2027-11-19 YENI API: grok-build-0.1 end of life | https://docs.x.ai/release-notes#grok-build-01-end-of-life
+2027-11-02 YENI API: grok-imagine-image-quality retired | https://docs.x.ai/release-notes#grok-imagine-image-quality-retired
+2027-10-27 YENI API: Custom moderation controls | https://docs.x.ai/release-notes#custom-moderation-controls
+2027-10-14 YENI API: Grok Voice 3.0 is available | https://docs.x.ai/release-notes#grok-voice-30-is-available
+2027-10-14 YENI API: Grok Voice 2.0 deprecation | https://docs.x.ai/release-notes#grok-voice-20-deprecation
+2027-10-02 YENI API: grok-voice-transcribe-1.0 end of life | https://docs.x.ai/release-notes#grok-voice-transcribe-10-end-of-life
+2027-09-25 YENI API: safety_identifier request field | https://docs.x.ai/release-notes#safety_identifier-request-field
+## Mistral << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-22      Mistral Discovery: Frontier AI in the hands of scientists | https://mistral.ai/news/mistral-discovery/
+2026-12-17      Mistral 5. Nano and Flash | https://mistral.ai/news/mistral-5/
+2026-12-16      Yeni model: NemoChonk-Nano-95B-A7B-Preview | https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+## DeepSeek 
+2026-12-25      Search API now supports image search | https://api-docs.deepseek.com/updates
+2026-12-14      DeepSeek-V4.1-Flash-1214 Update | https://api-docs.deepseek.com/updates
+2026-12-12      Yeni model: DeepSeek-V4.1-Flash-1214 | https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+## Microsoft << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-21      GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust | https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/
+2026-12-08      AI safety can’t wait—We need bold action now to protect the public | https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+2026-11-18      Yeni model: Aion-1.0-Instruct-2.3B | https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+## NVIDIA << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-18      Yeni model: Nemotron-Labs-Cascade-3-30B-A3B | https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+2026-12-17      Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents | https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/
+2026-12-14      What Should Companies Invest in When AI Models Keep Getting Better? | https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/
+## Amazon 
+2026-12-30      Kimi K3.2 Flash now available on Amazon Bedrock | https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/
+2026-12-23      Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference | https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/
+2026-12-21      Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US) | https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/
+## Apple << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-22      It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning | https://machinelearning.apple.com/research/co-evolving-generative-retriever
+2026-12-18      Scaling Laws for Speech-Only Language Models | https://machinelearning.apple.com/research/scaling-laws-speech-models
+2026-12-17      Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search | https://machinelearning.apple.com/research/relevance-gated-personalization
+## Qwen << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-03      Yeni model: Qwen4-35B-A3B | https://huggingface.co/Qwen/Qwen4-35B-A3B
+## Kimi << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-11-02      Yeni model: Kimi-K3.1-Pro | https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+## Z.ai << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-01      Yeni model: GLM-5.4 | https://huggingface.co/zai-org/GLM-5.4
+## MiniMax << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-11-03      Yeni model: MiniMax-H3-Image | https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
+## Tencent << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-22      Yeni model: Joi-C1-Avatar | https://huggingface.co/tencent/Joi-C1-Avatar
+2026-12-22      Yeni model: Hy4.1-flash | https://huggingface.co/tencent/Hy4.1-flash
+## ByteDance << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-01-15      Yeni model: Stable-DiffCoder-8B-Instruct | https://huggingface.co/ByteDance-Seed/Stable-DiffCoder-8B-Instruct
+## Cohere << 10 gundur resmi kayit yok: arama araciyla elle bak
+2026-12-04      Yeni model: cohere-transcribe-2.0-nano | https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+2026-12-04      Yeni model: cohere-transcribe-2.0 | https://huggingface.co/CohereLabs/cohere-transcribe-2.0

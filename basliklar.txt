@@ -1,0 +1,1397 @@
+# olaylar.txt icinde olmayan tekil basliklar; sinir asilirsa kalani adaylar.tsv dosyasinda
+## AI HF-Makaleler
+1 30.12 20:00 [43 oy] DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models
+2 30.12 20:00 [22 oy] It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers
+3 30.12 20:00 [30 oy] ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design
+4 29.12 20:00 [45 oy] ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction
+5 29.12 20:00 [29 oy] R-DiT: Recursive Diffusion Transformers
+6 29.12 20:00 [47 oy] Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use
+7 29.12 20:00 [113 oy] SkyCUA: Towards Real-Time Computer-Use Agents
+## AI HuggingFace
+8 31.12 01:00 Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
+## AI SimonWillison
+9 02.01 10:01 No more trivial problems
+11 01.01 02:39 Quoting Ben Collins
+12 01.01 00:47 unkernel
+13 01.01 00:33 Grok 5 and River-1-Base
+## AI TheDecoder
+14 02.01 15:26 New US limits on China's access to advanced AI chip technology take effect
+15 02.01 15:12 OpenAI reportedly lets AI agents research math and computer science without fixed goals
+16 02.01 14:14 Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks
+17 02.01 12:21 China's proposed AI law would protect open-source developers from liability
+18 02.01 10:46 Why AI isn't out to take over the world, according to a Google Deepmind researcher
+19 01.01 18:12 Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate
+20 01.01 17:01 SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic
+21 01.01 15:58 Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training
+22 01.01 10:01 OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs
+## BILIM ESA
+24 31.12 14:54 Hera’s underlit view of rocky asteroids
+## BILIM IEEE
+25 02.01 14:00 Poetry for Engineers: Uncle Jack’s Last Invention
+26 01.01 15:00 The Trillion-Dollar Dead Heat in R&D Spending
+27 31.12 20:00 Engineer Turns Basic Computer Science Into a Family Board Game
+28 31.12 15:00 Here’s to a Year of Innovating Interestingly
+29 30.12 16:00 11 Engineering Milestones to Expect in 2027
+## BILIM NASA
+30 02.01 06:05 APOD: 2027 January 2 – Galaxies in Space
+31 01.01 06:05 APOD – 2027 January 1: An Atlas of the Southern Summer Sky
+32 01.01 06:00 2027 and Still Counting
+33 01.01 04:02 NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act
+34 31.12 18:00 What’s Up: January 2027 Skywatching Tips from NASA
+35 31.12 16:38 Artemis III SLS Short Stack Rolls Out
+36 31.12 06:05 APOD: 2026 December 31 – A Year of Launches
+37 31.12 06:00 Counting Down to 2027: One
+38 30.12 21:20 2026 NASA Engineering & Safety Center Honor Awards
+39 30.12 20:21 NASA’s Artemis III Short Stack Tanking Test Countdown Explained
+40 30.12 20:07 TB 26-11: Woven Fabric for Use in a High Oxygen Environment
+41 30.12 17:33 Snowy Chicago
+## BILIM NewScientist
+42 02.01 10:00 Biodegradable sunscreen achieves SPF of 76 and stays on skin for days
+43 01.01 11:00 Why the 2027 total solar eclipse will be especially spectacular
+44 01.01 10:00 Read an extract from Stories of Your Life and Others by Ted Chiang
+45 01.01 10:00 The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry
+46 31.12 15:39 ‘Grand unified theory’ of maths may have been partly solved by AI
+48 31.12 09:00 Pig-organ transplants are gaining momentum like never before
+## BILIM PhysOrg
+49 01.01 20:00 Common bacteria can mess with the timing of biological clocks, new study finds
+50 01.01 20:00 New imaging technology spots genes that shape soybean roots
+51 01.01 18:20 Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition
+52 01.01 16:00 Early farmers in Spain baked stone to make blades 7,400 years ago
+53 01.01 14:20 Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient
+54 31.12 19:00 Turning plants into efficient biofactories
+55 31.12 18:40 California storms force Rose Parade delay as worst yet to come
+56 31.12 18:20 Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge
+57 31.12 17:40 A cry of anger can sound like fear from one culture to another
+58 31.12 17:00 Molecular map reveals how a West African plant hijacks the biology of sweet taste
+59 31.12 15:40 Experiment finds first evidence of solar neutrino absorption on argon
+## BILIM Spektrum
+60 02.01 14:30 Ziele erreichen: Die Illusion der Willenskraft
+61 02.01 09:00 Vorsicht, Denkfalle! : Sind psychische Probleme ansteckend?
+62 02.01 08:00 Wie viele Münzen kann die Box enthalten?
+63 02.01 07:14 GW150914 und der Beginn einer neuen Art der Astronomie
+64 02.01 07:13 Der nerdige Jahresrückblick 2026 Teil 2
+65 02.01 07:12 Stoffwechsel: Wann ist die beste Zeit zu essen?
+66 01.01 18:00 Himmelsbeobachtung: Der Blick zum Mond dämpft das Ego
+67 01.01 12:00 Aktuelles am Himmel im Januar 2027: Astronomische Winterfreuden
+68 01.01 12:00 Erde in Sonnennähe: Eine Supersonne macht noch keinen Sommer
+69 01.01 09:13 14 Monate Antarktis: Was die sauberste Luft verrät (Helene Hoffmann -
+70 01.01 08:13 Jahresrückblick 2026 • Projekte • Einnahmen • Ausgaben • Wie gehts wei
+71 01.01 08:00 Schlichting!: Girlanden aus Schnee
+72 01.01 08:00 Wie lässt sich hier eine spiegelsymmetrische Figur bilden?
+73 01.01 07:12 „Spinal Tap“-Phänomen im Check: Sterben Schlagzeuger früher?
+## BILIM idw
+74 01.01 20:31 Solar Power at Record Levels Across Europe
+75 01.01 12:21 Zwei Minuten nach Mitternacht: Uniklinikum Dresden begrüßt Neujahrsbaby Friedo
+76 01.01 08:28 Solarstrom europaweit auf Rekordniveau
+77 01.01 08:00 DGFG veröffentlicht Zahlen für 2026: Weiterhin Aufwärtstrend in der Gewebespende
+## DE Bundesregierung
+78 02.01 15:00 Telefonat von Bundeskanzler Merz mit dem israelischen Premierminister Eisenkot
+79 02.01 12:05 Telefonkonferenz des Sicherheitskabinetts zur Lage nach den Militärschlägen der USA und Israels gegen den Iran
+81 01.01 15:00 Bundeskanzler Merz gratuliert dem Bundespräsidenten der Schweizerischen Eidgenossenschaft, Ignazio Cassis
+## DE DLF
+82 02.01 15:23 Nach US-Angriff - Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben
+84 02.01 15:23 Neujahrsansprachen - Ministerpräsidenten werben für Zusammenhalt und Zuversicht
+87 02.01 15:23 Afrika - UNO begrüßt Vereinbarung zur humanitären Feuerpause im Kongo
+94 02.01 15:23 Auch einzelne Tage möglich - Niedersachsen: Aus Bildungsurlaub wird Bildungszeit
+95 02.01 15:23 Wetter - Bewölkt und einzelne Schnee- und Regenschauer, 1 bis 7 Grad
+96 02.01 15:23 Großoffensive gegen Iran - Internationale Besorgnis nach Eskalation im Nahen Osten - EU fordert Rückkehr zur Diplomatie
+98 02.01 15:23 Deutsche NGO - Sea Watch: "Mindestens 25 tote Migranten im Mittelmeer"
+104 02.01 15:23 Sachsen-Anhalt - Gartenreich Dessau-Wörlitz hat einen neuen Direktor
+106 02.01 15:23 Krieg im Nahen Osten - Nach US-israelischen Angriffen: Iran greift Ölindustrie in Saudien-Arabien und Vereinigten Arabischen Emira
+107 02.01 15:23 Newsblog zur Lage im Nahen Osten - Angriffe auf Iran schon vor Weihnachten beschlossen
+113 02.01 07:16 2026 - Zahl der Gewebespenden gestiegen
+114 02.01 07:16 Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten
+116 02.01 07:16 Reaktionen - SPD-Außenpolitiker Ahmetovic verurteilt Iran-Angriffe als "völlig irrsinnig"
+120 02.01 00:34 Mittlerer Osten - Iran kündigt Treffen zur regionalen Sicherheit an
+... +34
+## DE FAZ
+165 02.01 15:00 Selbstwahrnehmung: „ADHS-Patienten haben oft das Gefühl der Zeit hinterherzulaufen“
+166 02.01 15:00 Teleobjektiv: Alles Ferne wird so nah
+169 02.01 14:34 Replik auf Gass: Papas Zensur kehrt zurück
+170 02.01 14:27 Anschlag in Berlin: „Es gab aber auch unrealistische Erwartungen“
+171 02.01 14:24 „Der Glöckner von Notre Dame“: Das Lied von Menschlichkeit und Mitgefühl
+174 02.01 14:12 F.A.Z.-Serie Schneller Schlau: Was von den Neujahrsvorsätzen bleibt
+175 02.01 14:00 Edward Hopper: Die Erfindung der amerikanischen Einsamkeit
+177 02.01 13:20 Fall „White Tiger“: Hätte man die Taten der Onlinesadisten verhindern können?
+178 02.01 13:20 Friseurin Kim Radunz: „Es ist ein sehr großer Schritt zu sagen: Ich färbe nicht mehr“
+179 02.01 13:20 Business-Ticker: Monika Schnitzer: „Entwicklung der Gaspreise besonders wichtig“
+180 02.01 13:19 Kroatien: Neujahrsschwimmen in der Adria
+182 02.01 12:55 Trumps Begründung: Baut Iran eine neuartige Fentanyl-Bombe?
+183 02.01 12:35 Fest und Janssen: Die wissenden Magier
+185 02.01 12:10 KI und Materialforschung: Die Jagd nach neuen Supraleitern
+... +41
+## DE LTO
+250 02.01 11:00 Sollte man kennen: Die wichtigsten BSG-Entscheidungen 2026
+251 01.01 11:24 Die wichtigsten LTO-Artikel des Jahres 2026: Was LTO 2026 aufgedeckt, erklärt und bewegt hat
+252 01.01 10:00 Sollte man kennen: Die wichtigsten BGH-Entscheidungen aus 2026
+253 31.12 17:09 Block-Prozess: Kindesentführung zur Silvesternacht vor drei Jahren: Konnte Christina Block ihre eigenen Kinder überhaupt entführen
+## DE Netzpolitik
+254 02.01 08:48 KW 1: Die Woche, in der wir motiviert ins neue Jahr gehen
+255 01.01 10:02 Public Domain Day: Eine Reise durchs Europa des zwanzigsten Jahrhunderts
+## DE SZ
+259 02.01 09:26 Krieg in Nahost: Für den Nahen Osten beginnt der Albtraum erneut
+260 02.01 05:28 USA: Kriegsherr Trump – in den USA wird jetzt der Ruf nach einem Impeachment laut
+264 01.01 19:40 Autofahren: Adieu, Tankrabatt. Gut, dass es dich nicht mehr gibt
+## DE Spiegel
+266 02.01 15:10 Großbritannien: Statistik zeigt mehr Verkehrsverstöße bei Adeligen
+267 02.01 14:35 Donald Trump und Iran: Instagram-Fotos verwischen Grenzen zwischen Krieg und Show
+268 02.01 14:30 Iran-Krieg Live-Ticker: Iran greift auch US-Botschaft in Doha an, USA zielt auf Irans Top-Politiker
+269 02.01 14:24 KitschKrieg: »Gut genug ist ein Welthit. Fucking perfekt für uns.«
+270 02.01 14:09 Mojtaba Khamenei: Hat Israel einen bereits Toten abermals getötet?
+273 02.01 13:19 Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos
+276 02.01 12:56 Israel im Krieg gegen Iran: Gadi Eisenkot erbt den Krieg seines Vorgängers Benjamin Netanyahu
+277 02.01 12:46 Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf
+280 02.01 12:04 Quiz des Tages beim SPIEGEL: 7 Fragen zum Allgemeinwissen pro Tag
+283 02.01 11:17 Hamburg: Zehn Jahre Elbphilharmonie - der wohltuende Klang des Staubs
+285 02.01 10:48 Kaiserslautern: Fahrer legt angefahrenen Hund im Wald ab und fährt weiter
+286 02.01 10:43 Irankrieg: Trump kann jede Schlacht gewinnen. Und diesen Krieg trotzdem verlieren
+287 02.01 10:40 Bill Kaulitz: Tokio-Hotel-Star zeigt sich nach Schönheits-OPs
+289 02.01 10:28 Klimawandel: Vom SPIEGEL-Titelbild 1986 zum verlorenen Vorsprung beim Klima
+... +20
+## DE Tagesschau
+332 02.01 15:18 Liveblog: ++ Wirtschaftsweise warnt vor neuem "Energiepreisschock" ++
+335 02.01 13:58 tagesschau
+336 02.01 13:46 Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels
+337 02.01 13:36 "Es gibt immer wieder Alarm"
+338 02.01 13:31 "Die große Frage ist: Wie geht es Chamenei?"
+342 02.01 12:26 Mindestlohn steigt zum Jahresbeginn auf 14,60 Euro
+343 02.01 11:57 Nahost-Expertin Scheller zu Angriffen auf Iran: "Keine klaren Ziele formuliert"
+344 02.01 11:48 "Iran kann noch jede Menge Probleme bereiten"
+345 02.01 11:06 Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten
+347 02.01 10:37 tagesschau in 100 Sekunden
+348 02.01 10:23 Schnee in Winterberg, Wandern in der Tatra, Eisskulpturen
+349 02.01 10:09 Katharina Willinger, ARD Istanbul, Björn Dake, ARD Tel Aviv, mit Informationen zu den Angriffen von Israel und den USA auf Iran
+350 02.01 09:26 Simon Riesche, ARD Kairo, mit Einschätzungen zu den Angriffen auf Iran
+351 02.01 09:26 Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte
+... +25
+## DE Welt
+385 02.01 15:11 Erst fällt der Tankrabatt, jetzt droht der Iran-Schock
+386 02.01 15:03 „Wie ein verwundetes Tier“ – Internationale Presse kritisiert Trumps erneuten Angriff
+387 02.01 15:00 Kaspar Hauser war langweiliger als erhofft
+388 02.01 14:41 „Jetzt ist es von Minute eins gleich schon wieder ein regionaler Konflikt“
+389 02.01 14:34 „Die bisherige Erfahrung sagt, dass sich die Führung im Iran relativ reibungslos erneuern kann“
+393 02.01 14:05 Ausgerechnet die Fröhlichen sterben früher. Was uns wirklich länger leben lässt
+395 02.01 13:55 Israel bestätigt Angriffe auf Irans Atomanlagen – USA setzen „Mutter aller Bomben“ ein
+396 02.01 13:38 „Eine Sirene nach der anderen – wir haben nach 20, 25 alle aufgehört zu zählen“
+397 02.01 13:33 „Fentanyl in Aerosol-Form“ – Was über Irans Chemiewaffenprogramm bekannt ist
+398 02.01 13:12 Erst belächelt, jetzt gefürchtet – Der erstaunliche Aufstieg von Decathlon
+399 02.01 13:05 „Wer kein Eigentum hat, verteidigt auch keines“
+401 02.01 12:58 Milliardenlöcher und teure Wahlversprechen – Linke soll Berlins Finanzen übernehmen
+404 02.01 12:48 „Es rächt sich, dass wir zu lange auf eine Eindämmung des Irans gehofft haben“
+405 02.01 12:40 Zeitenwende am Immobilienmarkt – die neuen Prognosen für Käufer, Mieter und Eigentümer
+... +24
+## DE ZDFheute
+451 02.01 15:29 Entdecken Sie das ZDF-Nachrichtenstudio
+452 02.01 15:29 Aktuelle Pressemitteilungen des ZDF
+453 02.01 15:29 Was Alkoholverzicht dem Körper bringt
+454 02.01 15:12 Musik-Alben 2027: Diese Werke sind schon angekündigt
+455 02.01 14:54 Angriff auf Iran: Zahl der Toten steigt, Atomanlage ist Ziel
+456 02.01 14:35 90 Sekunden, um Schutz zu suchen - die Nacht in Tel Aviv
+459 02.01 14:03 Schlagzeilen
+460 02.01 13:42 Live: Das sagt Trump zu den Angriffen auf Iran
+461 02.01 13:35 Das Mädchen von Yde: Rätsel um die Tote aus dem Moor
+464 02.01 13:01 Iran-Krieg: "Da ist überhaupt keine Entspannung in Sicht"
+474 02.01 08:23 Wie bei Parfüms die Preise entstehen
+476 02.01 07:00 Lucy Ngonjiri kocht jede Nacht 600.000 Mittagessen
+485 01.01 20:05 Kubas Führung ruft nach US-Angriff zu Geschlossenheit auf
+488 01.01 18:59 Lawine verschüttet Dorf: Suche nach Vermissten läuft
+... +6
+## DE Zeit
+500 02.01 14:20 Fentanylwaffe: Geheimdienste sehen Hinweise auf Entwicklung von Fentanylwaffe im Iran
+503 02.01 14:06 Vorsorgliche Entscheidung: Banking-App der OLB wegen Hackerangriffs abgestellt
+505 02.01 14:02 Hausbrand: Brand eines Einfamilienhauses schnell gelöscht
+507 02.01 13:50 Brand: Festnahme nach Feuer in einem Krankenhaus in Neumünster
+508 02.01 13:49 Fußball: Zweitligist Magdeburg verpflichtet Magnus Dalpiaz
+509 02.01 13:48 Umgang mit AfD-Regierung: Redmann: CDU Sachsen-Anhalt muss sich Karten legen
+511 02.01 13:18 Johann Wolfgang von Goethe: Ach, wenn doch die millionenfache Hydra der Empirie nicht wäre!
+513 02.01 13:14 Fasten bei Frauen: Dürfen Frauen fasten? Und wenn ja: wie?
+516 02.01 11:46 Irankrieg: »Gestärkt wird das Regime, das Trump zu schwächen vorgibt«
+520 02.01 05:59 Luftangriffe auf Iran: So mächtig, und doch so hilflos
+521 02.01 05:30 Für frostige Tage: Warme Orte für Frostbeulen
+522 02.01 05:20 Vorletzter der 2. Liga: Fürther Trainingsstart mit Ex-Profi Prib als Assistent
+527 02.01 05:00 Vandalismus bei der Bahn: Deutlich weniger Graffiti-Delikte in Hannover
+528 02.01 05:00 Berlin und seine Baustellen: Wie läuft es auf den Großbaustellen der Hauptstadt?
+... +19
+## DE ntv
+564 02.01 15:14 Steigende Gas- und Strompreise?: Ökonomin Schnitzer warnt nach Iran-Angriffen vor "Energiepreisschock"
+566 02.01 14:21 Konsolidierung, kein Aufbruch: Was der Autoindustrie 2027 blüht
+571 02.01 13:30 Der Apostel von Walzenhausen: OCG - die Sekte hinter kla.tv
+576 02.01 12:27 China-Markt bricht ein: BYD schafft nur ein minimales Wachstum
+578 02.01 12:08 Gute Vorsätze mal anders: Warum es mit 50 nicht zu spät ist, Geld klug anzulegen
+579 02.01 12:07 Nach Ablauf der Waffenruhe: Russland setzt Angriffe mit unverminderter Härte fort
+581 02.01 12:06 Cash Warren profitiert: Jessica Alba muss Schauspielrente teilweise an Ex-Mann abtreten
+583 02.01 11:25 Aufnahmen zeigen große Schäden: Russland verlegt Verkehr: Autos rollen über Eisenbahnteil der Krim-Brücke
+584 02.01 10:49 Trump ausspioniert?: US-Geheimdienste werfen Iran Mordpläne und Waffenbau vor
+586 02.01 10:35 Alarm auch auf Zypern: Iran übt Vergeltung und nimmt US-Ziele ins Visier
+589 02.01 09:42 "The vibes were vibing": Stars aus "Let's Dance" machen Beziehung öffentlich
+590 02.01 08:04 "Zweckfreies Bomben": Experten: Trump hat im Iran-Krieg weiter keine Strategie
+592 02.01 07:08 Straße von Hormus wieder dicht?: Ölpreis schießt nach Angriffen auf Iran in die Höhe
+594 02.01 06:41 Geschichte für große Gefühle: Automobile Jubiläen 2027 - von Alfa bis Volvo
+... +14
+## DE taz
+632 02.01 13:47 Krieg zwischen Iran, USA und Israel: Der wahrscheinlichste Ausgang dieser Kriegsrunde
+633 02.01 12:25 Regierungen in Osteuropa: Inakzepabler Rollback
+634 02.01 12:23 Superwahljahr 2027 in Europa: Schulden, Sicherheit, Moskau – und immer wieder Trump
+635 02.01 12:22 Der Hausbesuch: Biber, Bikes und Kühe
+636 02.01 11:55 Krieg zwischen USA, Iran und Israel: Ich habe für Veränderung gestimmt, nicht für Krieg
+638 02.01 10:46 Krieg zwischen USA, Israel und Iran: „Da sind wir wieder“, sagen die Leute im Schutzraum
+639 02.01 09:27 Ausstellung über Dichterin Mascha Kaléko: Verborgen glüht der freie Weltblick
+640 02.01 09:24 Auf die finnische Art: Der Mann, der weiß, wie man mit Russland spricht
+641 02.01 09:23 Zukunftsforschung: „Vielleicht geht es jetzt wieder langsam bergauf“
+642 02.01 09:19 Eurovision – Europa auf links gedreht: Ein freies, gar soziales Europa – das wäre doch was!
+643 02.01 09:18 Superwahljahr 2027 in Europa: In der Summe eine Richtungsentscheidung
+646 01.01 19:35 AfD und rechtsextreme Identitäre: Unvereinbar vereint
+647 01.01 19:34 Hybride russische Kriegsführung: Angebliche Notärztin in der Ukraine weiter in U-Haft
+648 01.01 19:34 US-Angriff auf Havanna: Corona und Trump stürzen Kuba in seine schwerste Krise
+... +6
+## DUNYA ABC-AU
+656 02.01 08:16 Cummins fronts sandpaper forum as CEO says saga has taken a toll on players
+657 02.01 07:28 Trump delivered a lethal message to Iran in defiance of new Congress
+658 02.01 07:14 Sydney rock oyster has new competition in Queensland
+659 02.01 07:03 Union boss outraged at 'appalling' rush to condemn police over death in custody
+660 02.01 05:50 Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87
+661 02.01 05:30 Alleged New Year's assault victim wakes from coma
+662 02.01 05:07 Community in shock, arrest video released after woman killed in random attack
+663 02.01 05:01 NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve
+664 02.01 04:40 Data centre satellites are shaping up to be the next space race
+665 02.01 04:08 Carlton and AFL pay tribute to legend John Nicholls
+... +11
+## DUNYA Africanews
+680 02.01 15:14 Survivors report at least 25 dead after boats hit rig off the coast of Tunisia
+682 02.01 13:01 Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites
+684 02.01 11:48 Iran promises “historic” response to US-Israeli attack
+686 02.01 09:29 Medical drones aim to speed up healthcare in Uganda’s lake Victoria islands
+688 01.01 22:22 Senegal president wishes for 'less difficult' 2027 in New Year's address
+689 01.01 19:01 New humanitarian pause in DR Congo already undermined by accusations
+690 01.01 18:53 Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique
+691 01.01 18:26 Ethiopians flee border town after deadly bombardments amid Sudan conflict
+692 01.01 17:54 Sudanese forced to abandon their elderly as they flee fighting in Gedaref
+693 01.01 16:17 Iran denies sending weapons to Cuba following US claim
+... +1
+## DUNYA AlJazeera
+697 02.01 14:24 Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes
+700 02.01 13:36 Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?
+701 02.01 13:08 Photos: Aftermath of US-Israeli strikes on Iran
+702 02.01 12:54 National emergency alert interrupts Al Jazeera broadcast in Qatar
+703 02.01 12:38 Iran’s top security official vows retaliation
+704 02.01 12:19 World reacts to renewed US-Israeli attacks on Iran
+705 02.01 12:02 America’s military supremacy is exposing the limits of its power
+707 02.01 11:00 As US, Israel resume strikes on Iran, what happens next?
+709 02.01 10:43 Lebanon president warns country cannot be drawn into new ‘confrontation’
+711 02.01 10:03 Iran pledges military response after new US-Israel attacks on key officials
+... +36
+## DUNYA BBC
+771 02.01 14:33 Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't
+772 02.01 12:15 How fresh attacks on Iran by US and Israel have unfolded
+773 02.01 09:45 Smokejumping and other unusual career paths to new US Congress
+774 02.01 07:01 David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'
+775 02.01 04:28 Analysis: Trump reignites Iran war and readies for fight with Congress
+776 02.01 03:33 Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup
+778 02.01 02:07 How Pepsi lost its fizz in the soda wars
+781 01.01 22:48 Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles
+783 01.01 20:52 Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt
+785 01.01 18:37 Kashmir villagers tell BBC they dug for avalanche survivors for days
+... +2
+## DUNYA CBC
+790 01.01 22:35 Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes
+792 01.01 17:24 Canadian astronaut calls for continued collaboration to fuel innovation in 2027
+## DUNYA CNA
+794 02.01 14:56 Thomson-East Coast Line train services resume after disruption caused by train fault at Outram
+797 02.01 14:30 Waiting till 35 for a home of your own can make it harder to feel like an adult
+798 02.01 14:17 Heavy snowfall grounds more than 130 flights in Japan
+807 02.01 11:36 Snap Insight: An impatient Trump keeps giving Iran fewer reasons for restraint
+808 02.01 10:02 Behind the scenes in Singapore’s deepest and longest MRT tunnel on the Cross Island Line
+809 02.01 08:35 CNA Now: Iran retaliates against renewed US-Israeli strikes as regional fallout widens
+810 02.01 08:27 Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving
+## DUNYA DW
+814 02.01 15:03 Iranians brace for wider war as US, Israel strike
+818 02.01 10:20 Germany news: Industry expects surge in electric vehicle sales
+819 02.01 09:52 From asylum rules to citizenship: How Europe has changed for migrants
+821 02.01 06:35 India news: US-Israel strikes on Iran raise concerns for India
+822 02.01 00:52 US, Israel launch new strikes on Iran
+823 01.01 23:46 US, Israel launch strikes on Iran, Trump and Israeli military say
+830 01.01 17:14 Europe's crucial elections: What to expect in 2027
+## DUNYA EU-Komisyon
+831 02.01 09:54 Statement by President von der Leyen and President Costa on the escalation in the Middle East
+832 01.01 --:-- EU-Indonesia trade and investment agreements start applying
+## DUNYA EUobserver
+833 02.01 14:54 How the Gaza genocide split Europe’s Jewish communities
+834 02.01 10:00 Brussels’ House of European History museum shows who suffered under colonialism — but sidesteps who profited
+835 01.01 11:53 Russia’s tentacles in Europe and beyond are trying to make us into food for Putin’s imperialism
+## DUNYA ElPais-EN
+841 02.01 05:00 ‘1900’: The $50-million spectacle that tried to explain communism to Hollywood
+842 02.01 05:00 Epstein’s ghost haunts Trump until the end of his term
+843 02.01 05:00 Marco Rubio stakes his political future and Cuba’s on the same gamble
+844 02.01 05:00 Saudi Arabia suffers biggest economic setback in five years due to the Strait of Hormuz and Houthi attacks
+845 02.01 05:00 Joseph Asunka, from Afrobarometer: ‘Africans have become disillusioned with the old colonial powers, which is why they see China v
+846 02.01 05:00 Jeremy Atherton Lin, writer: ‘A gay person’s concerns are not so different from a migrant’s’
+847 02.01 05:00 Does olive oil expire?
+848 02.01 05:00 Nusfjord, the village in the Lofoten Islands where time stands still
+849 02.01 05:00 Forget Shakira or Rosalía: ‘Delirium Pepitatorum,’ the ‘disease of enthusiasm’ sparked by the 19th-century dancer Pepita de Oliva
+850 01.01 16:06 Five facts to understand what’s coming in 2027 with El Niño in Latin America
+## DUNYA Euractiv
+852 02.01 07:00 The borders between rare disease patients and their treatment
+854 01.01 17:43 UN force begins withdrawal from Lebanon
+856 01.01 12:01 Iran is ‘misbehaving’, warns US
+858 01.01 06:00 EU bans Russian LNG as tension with US, Qatar rises
+859 01.01 04:00 The French café filling a public health gap for new parents
+860 31.12 15:42 Trump signs bill banning Chinese car sales in US for 15 years
+## DUNYA France24
+863 02.01 13:34 Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds
+864 02.01 13:32 Nearly 100 people killed in US and Israeli strikes in Iran Saturday
+869 02.01 11:36 UAE condemns 'unprovoked Iranian agression' after missile debris kills one
+870 02.01 11:32 Middle East: US and Israel target Iran's leadership in overnight strikes
+872 02.01 11:16 US and Israel target Iran's leadership in overnight strikes relaunching war
+873 02.01 10:41 US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem
+874 02.01 09:33 Storm Eric: 13 French departments on orange alert, 290,000 households still without power
+876 02.01 08:01 Air raid sirens sound amid sense of 'massive attack' across Israel
+877 02.01 05:41 Live: More than 160 killed, hundreds wounded in massive US-Israeli strikes, Iran says
+878 02.01 03:29 US and Israel relaunch campaign against Iran and target key leaders
+... +3
+## DUNYA GDACS
+892 02.01 14:50 Green notification for tropical cyclone NINE-27. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tro
+893 02.01 13:29 Green flood alert in Bolivia
+894 02.01 13:14 Green forest fire notification in Cambodia
+895 02.01 13:12 Green forest fire notification in South Sudan, Central African Republic
+896 02.01 13:11 Green forest fire notification in Ghana
+897 02.01 13:09 Green forest fire notification in Ethiopia
+898 02.01 13:08 Green forest fire notification in South Sudan, Central African Republic
+899 02.01 13:07 Green forest fire notification in Australia
+... +38
+## DUNYA Guardian
+939 02.01 15:00 Crackdown on employers short-changing UK workers over holiday pay
+940 02.01 14:15 White House intelligence release offers little to back Trump justification for Iran attack
+941 02.01 14:00 Bank of England faces biggest credibility test among G7 central banks, former officials warn
+944 02.01 13:00 Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel
+945 02.01 12:00 Republicans controlled Congress – but Trump’s leadership vacuum led to chaos
+946 02.01 12:00 Doctors aim to build ‘living heart’ to help babies born with cardiac defects
+947 02.01 11:00 Dukes of Hazard: aristocratic drivers more likely to have UK penalty points
+949 02.01 10:00 Nationwide lobbies UK to let building societies sell potentially risky products to businesses
+950 02.01 09:00 Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says
+951 02.01 07:02 Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal
+... +14
+## DUNYA JapanTimes
+979 02.01 09:27 Takaichi urges diplomacy as U.S.-Israeli strikes on Iran threaten energy supplies
+980 02.01 08:16 Emperor voices hope for peaceful year in New Year’s greeting
+982 02.01 07:22 Roughly 9.87 million people in Japan born in year of sheep
+983 02.01 06:21 Noto quake victims mourned three years on
+984 02.01 02:40 U.S.-Israel attacks raise question over fate of Iran’s new supreme leader
+985 02.01 01:14 NISA program for children to promote early asset building
+986 02.01 00:55 South Korean voting systems exporter probed over election woes
+987 02.01 00:54 Trump’s Cuba fascination began with golf resort dreams, not politics
+989 02.01 --:-- A sea of opportunity: How MEXT scholarships connect global talent with Japan
+## DUNYA KyivIndependent
+990 02.01 15:08 From Kyiv to Zaporizhzhia, Russia's energy war is forcing Ukrainians from their homes
+991 02.01 14:47 US-Iran war escalation will 'complicate global situation further,' Zelensky warns
+992 02.01 13:55 'No longer relevant' — The tanks' evolving role in the Russia-Ukraine war
+993 02.01 13:24 Russian strikes cause mass energy outages as truce ends, Kryvyi Rih 'completely without power'
+994 02.01 09:38 Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire
+995 02.01 08:10 General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022
+996 02.01 06:08 New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says
+998 01.01 21:10 Hybrid warfare from Russia 'may intensify significantly' in 2027, Donald Tusk says
+999 01.01 15:55 What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes
+1000 01.01 15:45 New Year's Day apartment block fire kills 3 in Kyiv, including 2 children
+## DUNYA LeMonde-EN
+1002 02.01 12:53 In southern Lebanon, explosive remnants pose deadly threat: 'If I make a phone call, could I trigger the bomb?'
+1004 02.01 05:00 Nanni Moretti, the political filmmaker who no longer wants to talk politics
+1005 02.01 03:30 'Father Frost,' Russia's Santa Claus, tours Africa for the first time
+1008 01.01 17:00 2027, a pivotal election year that could radically alter Europe's face
+## DUNYA MercoPress
+1009 02.01 15:19 Oil could return to US$100 after new strikes on Iran, analysts warn
+1010 02.01 15:17 Brazil's exports to Argentina slump: cars down 31.6%, footwear 50.5% in 2026
+1013 02.01 06:50 Maduro was set to remove Delcy Rodríguez two days after the operation that ousted him
+1014 02.01 06:48 US intelligence says Cuba stepped up drone programme after Maduro's removal
+1015 02.01 06:47 Uruguay floods leave nearly 2,900 displaced and two dead
+## DUNYA NPR
+1017 02.01 04:38 Cuba shows strike damage as U.S. intelligence offers cautious assessment
+1020 01.01 23:42 For decades, this sculptor has carved the faces of famous Georgians in huge boulders
+## DUNYA NYT
+1021 02.01 15:25 Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran
+1022 02.01 15:16 Here’s the latest.
+1023 02.01 15:03 In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread
+1024 02.01 14:28 Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back
+1025 02.01 14:18 Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say
+1026 02.01 14:06 Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29
+1027 02.01 14:01 What sites have been targeted by the U.S., Israel and Iran?
+1030 02.01 12:00 A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply
+1031 02.01 11:18 For Eisenkot, a War He Didn’t Want Has Political Advantages
+1032 02.01 11:00 Turkish Investment Funds Collapse Creates a Headache for Erdogan
+... +50
+## DUNYA ORF
+1099 02.01 14:22 Anstieg von Ölpreis befürchtet
+1100 02.01 14:19 US-Anwalt klagt Andrea Bocelli nach Einbruch in Luxusvilla
+1101 02.01 14:13 Meinl-Reisinger: Frieden über Nahost hinaus bedroht
+1102 02.01 13:58 Aktivisten: Tote bei Flüchtlingsunglück im Mittelmeer
+1103 02.01 13:41 Zentraler Chefredakteur für ORF-Chef Pig „kein Thema“
+1104 02.01 13:24 ZIB-Spezialsendungen zum Iran-Krieg
+1106 02.01 12:04 Iran bestätigt Tod zweier hochrangiger Führungsmitglieder
+1109 02.01 10:27 Taiwans Vizepräsidentin besuchte überraschend Österreich
+1110 02.01 10:23 Bericht: US-Unterstützung für Schiffe in Hormus ausgesetzt
+1112 02.01 08:44 Autobahnmaut in Italien teurer
+... +2
+## DUNYA PBS
+1124 02.01 03:25 WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran
+1126 02.01 00:56 New U.S. and Israeli strikes on Iran put regional allies on edge
+1128 02.01 00:50 News Wrap: Intelligence agencies stop short of calling Cuba threat imminent
+1129 02.01 00:45 'It's a bailout,' college basketball player criticizes Protect College Sports Act
+1130 02.01 00:40 Congress gets generational makeover as new members take office
+1131 02.01 00:35 Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran
+1132 02.01 00:30 Federal panel rushes to approve projects in Trump's Washington makeover
+1133 02.01 00:25 Balcony solar panels offer a new way to cut utility bills
+1136 01.01 22:33 Newsom opts California into federal school choice program dividing Democrats
+1137 01.01 21:38 Trump signs a bill to tackle the repair backlog at national parks and forests
+... +2
+## DUNYA SCMP
+1143 02.01 15:00 Beyond US’ Golden Dome: what China’s reported orbital test means for the space arms race
+1144 02.01 15:00 Crypto panic, uncrewed stealth fighter, G20’s hot dresses: 7 global relations reads
+1145 02.01 15:00 Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads
+1146 02.01 14:18 Foodpanda Hong Kong data breach may affect 61,000 couriers, applicants
+1147 02.01 13:59 Dignity Kitchen appeals for help finding staff new jobs ahead of Hong Kong closure
+1149 02.01 13:00 US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says
+1150 02.01 11:05 Eyeing China, US turns to Asian allies to plug weapons production gaps
+1151 02.01 11:00 Chinese man jailed for killing debt collector to protect mum now owns stores, has family
+1152 02.01 10:55 Incoming Baptist University president pledges open dialogue and transparency
+1153 02.01 10:37 Police investigate fatal accident of cyclist, 58, on Hong Kong Island
+... +27
+## DUNYA UN-News
+1187 02.01 13:00 Ghana’s unwanted textiles find new life as acoustic panels and speakers
+1188 01.01 13:00 The tour guides who open the UN’s doors to the world
+1191 31.12 13:00 Gaza farmers slowly return to damaged fields
+1192 31.12 13:00 General Assembly adopts trimmed $3.39 billion budget for 2027
+1193 31.12 13:00 Refugee and migrant deaths at sea rise despite fewer crossings
+## EKO Bloomberg
+1195 02.01 15:16 Cancian Sees No Clear Path to Ending Iran War
+1197 02.01 14:28 Israel and US Face Questions Over Iran War Objectives
+1198 02.01 14:17 Middle East Hubs (Saudi Arabia, UAE) Face Fresh Shock as Iran War Resumes
+1199 02.01 14:14 Escalation in Iran Puts 20% of Global Oil Supply at Risk
+1200 02.01 14:07 Iran’s Leadership Proves Resilient Amid US Strikes
+1202 02.01 13:49 Iran War Escalation Clouds Prospects for Diplomacy
+1205 02.01 10:28 Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes
+1206 02.01 10:06 Gulf Energy Producers Suspend Port Operations on Iran Threat
+1211 02.01 06:25 Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack
+1212 02.01 05:07 Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts
+1213 02.01 04:45 Indian Airlines Face Disruptions as Iran Conflict Flares Up
+1216 01.01 21:30 Odd Lots: The Story of the Year That Was Overblown
+1217 01.01 16:16 D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026
+## EKO FT
+1218 02.01 15:08 Trump gambles against battle-hardened Iran
+1220 02.01 13:15 Trump’s Iran strikes deepen rift with western allies
+1223 02.01 06:00 Trump’s $12bn critical minerals scheme struggles to land import deals
+1224 02.01 06:00 Penguin Random House owner targets AI earnings boost
+1225 02.01 06:00 Western brands confront new reality in China
+1226 02.01 06:00 Brussels set to shake up EU copyright laws for the age of AI
+1227 02.01 05:08 Trump pins legacy on revival of Iran war
+1228 02.01 04:53 Congress vs Trump
+## EKO Fed
+1233 30.12 20:00 Minutes of the Federal Open Market Committee, December 8-9, 2026
+## EKO Handelsblatt
+1235 02.01 15:04 +++ Nahost-Konflikt +++: Israel greift unterirdische Atomanlagen in Natanz und Isfahan an
+1236 02.01 14:48 Irankrieg: AfD-Politiker rechnen nach Iran-Angriff mit Trump ab
+1237 02.01 13:58 KI-Agenten: Dots im Praxistest: Was bringen persönliche KI-Agenten für die Arbeit wirklich?
+1238 02.01 13:35 Die Welt in Bildern: Blickfang
+1240 02.01 12:54 Krisenfolgen: Griechenlands „Long Crisis“ – Aufschwung kommt nicht an
+1241 02.01 11:57 Berater: Wirtschaftsprüfer buhlen um diese Topmandate von Dax-Konzernen
+1242 02.01 11:30 Migration: Vox-Chef Santiago Abascal will Spanien abschotten – Wie weit kann er damit kommen?
+1244 02.01 11:26 Kommentar: Trump will sich als Kriegspräsident vollenden – auf Kosten der Weltwirtschaft
+1248 02.01 09:47 Meckel & Matthes: Welche Entwicklungen prägen 2027? Ein Blick nach Paris, New York und Peking
+1249 02.01 09:32 Technologie: Europas Halbleiterhersteller – entsteht der „Airbus der Chips“?
+1251 01.01 22:59 +++ Ukraine-Krieg +++: Raketenalarm in Kiew kurz nach Ende der Neujahrs-Waffenruhe
+1256 01.01 18:05 Frankreich: Charmeoffensive mit Kalkül – der neue Auftritt der Marine Le Pen
+1257 01.01 17:19 +++ Newsblog USA +++: US-Geheimdienste sahen vor Kuba-Angriff keine unmittelbare Bedrohung
+1258 01.01 16:00 Passives Einkommen: Wie Sie mit der Graham-Methode an Dividenden-Aktien verdienen
+## EKO Tagesschau-Wirtschaft
+1259 02.01 10:05 Preisdeckel statt "Tankrabatt" - Koalitionspolitiker dämpfen Erwartungen
+1260 02.01 08:59 Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?
+1261 02.01 08:02 Altersarmut bedroht Millionen ältere Menschen in der Türkei
+1262 01.01 15:54 Mindestlohn auf 14,60 Euro gestiegen
+## EKO WiWo
+1263 02.01 15:20 Bundesregierung: Gute Aussichten? Was Schwarz-Rot ab jetzt vor sich hat
+1265 02.01 14:38 Wirtschaft von oben: Iran hatte Atomtunnel in Natanz zuletzt wieder deutlich ausgebaut
+1266 02.01 13:32 Digitale Resilienz: Wer in digitale Resilienz investiert, kann nur gewinnen
+1267 02.01 13:30 Arbeitslast: Warum erleichtert uns KI die Arbeit nicht?
+1268 02.01 13:30 Kryptocrash: „Der Bitcoin könnte schon bald unter 30.000 Dollar fallen“
+1269 02.01 13:29 Iran-Krieg: Angriffe auf den Iran stürzen Neujahrs-Luftverkehr am Golf ins Chaos
+1276 02.01 08:46 Fluglinien: „Wir nennen es den Big Squeeze“
+1277 01.01 17:38 Roboter: Fabrikkollege und Haushaltshelfer – kommen jetzt die Humanoiden?
+## FILM Filmstarts
+1278 02.01 15:00 Ein Schlag in die Magengrube: In diesem Meisterwerk von Clint Eastwood spielen sich drei Oscar-Preisträger gegenseitig an die Wand
+1279 02.01 14:00 Wie alles begann: Prequel-Trailer zu einer der besten und populärsten Crime-Serien der letzten 15 Jahre!
+1280 02.01 13:00 Die "Spaßgranate des Jahres" 2026 haben viele in den deutschen Kinos verpasst – jetzt erscheint sie auf DVD und Blu-ray
+1281 02.01 12:44 Trotz gemischter Kritiken: "Avengers: Doomsday" ist jetzt der siebterfolgreichste Film aller Zeiten in den USA – "Titanic" fliegt 
+1282 02.01 12:00 Brutale Sci-Fi-Action mit Gerard Butler heute werbefrei im TV – die 18er-Freigabe kommt nicht von ungefähr!
+1283 02.01 11:40 "Ich habe es nicht nötig": Darum dreht der "Dune 3"-Regisseur trotzdem "James Bond" – und der Drehstart steht wohl schon fest
+1284 02.01 11:00 "Er war zutiefst erschüttert": Stanley Kubrick (†70) bekam einen Fanbrief von seinem Lieblingsregisseur – für eine Antwort war es 
+1285 02.01 10:29 Serie gar nicht gesehen: Kritikerin zieht vernichtende "Harry Potter"-Wertung bei Rotten Tomatoes zurück
+... +38
+## FILM epd-Film
+1324 01.01 12:30 Robert Eggers: Hexen, Tod und Teufel
+1325 31.12 17:11 Neuland
+1326 31.12 12:30 Werwulf
+1327 30.12 12:30 Die Venus von Paris
+1328 30.12 10:11 Worin noch niemand war
+## GIT GitHub-Trending
+1329 02.01 15:29 physicsdolphin/nv-uefi-unlocker [Rust] +1,978 yildiz bugun
+1330 02.01 15:29 soxoj/maigret [Python] +832 yildiz bugun
+1331 02.01 15:29 NVIDIA/SkillEvaluator [Python] +783 yildiz bugun
+1332 02.01 15:29 firecrawl/firecrawl [TypeScript] +1,120 yildiz bugun
+1333 02.01 15:29 hatchet-dev/hatchet [Go] +403 yildiz bugun
+1334 02.01 15:29 mattpocock/skills [Shell] +1,518 yildiz bugun
+1335 02.01 15:29 shinyobjectz/raea [TypeScript] +1,014 yildiz bugun
+1336 02.01 15:29 LadybirdBrowser/ladybird [Rust] +399 yildiz bugun
+1337 02.01 15:29 AlexsJones/llmfit [Rust] +385 yildiz bugun
+1338 02.01 15:29 anefzaoui/misterdownloadmanager [Rust] +383 yildiz bugun
+1339 02.01 15:29 storytold/craft-anything [Rust] +848 yildiz bugun
+1340 02.01 15:29 stanfordnlp/dspy [Python] +50 yildiz bugun
+1341 02.01 15:29 monicahq/monica [PHP] +149 yildiz bugun
+1342 02.01 15:29 t8y2/motty [Go] +644 yildiz bugun
+1343 02.01 15:29 unslothai/unsloth [Python] +454 yildiz bugun
+## GIT HF-Modeller
+1344 02.01 15:29 TelegramMessenger/TinyASR (4457 begeni)
+1345 02.01 15:29 openbmb/MiniCPM-o-5_5 (1146 begeni)
+1346 02.01 15:29 Qwen/Qwen4-35B-A3B (12957 begeni)
+1347 02.01 15:29 sand-ai/MAGI-2 (784 begeni)
+1348 02.01 15:29 neuphonic/neutts-mini-1 (1137 begeni)
+1349 02.01 15:29 unsloth/Qwen4-35B-A3B-GGUF (5595 begeni)
+1350 02.01 15:29 FermionResearch/Neutrino-2 (1355 begeni)
+1351 02.01 15:29 meta-models/Muse-Glimmer-1.5-30B (2716 begeni)
+1352 02.01 15:29 riverai-org/River-1-Base (473 begeni)
+1353 02.01 15:29 Lightricks/LTX-2.5 (18552 begeni)
+1354 02.01 15:29 deepseek-ai/DeepSeek-V4.1-Flash-1214 (5850 begeni)
+1355 02.01 15:29 mistralai/NemoChonk-Nano-95B-A7B-Preview (3390 begeni)
+1356 02.01 15:29 facebook/stem-fission (476 begeni)
+1357 02.01 15:29 zai-org/GLM-5.4 (1508 begeni)
+1358 02.01 15:29 Agnes-AI/Agnes-3.1-Flash (361 begeni)
+## GUV BSI-Mastodon
+1359 01.01 10:15 🍀Neues Jahr und neue Chancen, euch besser vor Cyberbedrohungen zu schützen! Auch 2027 begleiten wir euch mit aktuellen Information
+1360 31.12 10:15 🛡️ 2026 - ein intensives Jahr ganz im Zeichen der Cybersicherheit. Zeit für einen Rückblick auf vielfältige Herausforderungen und 
+1361 30.12 16:00 Hässliche Weihnachtspullover verschwinden im Januar wieder in der Schublade. Sichere IT nicht. Fehlende IT-Sicherheitsmaßnahmen wi
+## GUV BleepingComputer
+1362 01.01 14:31 New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
+1364 31.12 17:14 Anthropic confirms failed cyberattacks amid Google AI breach
+1365 31.12 16:49 Vail Resorts data breach exposed personal info of 8.9 million guests
+1366 31.12 15:45 Zoho confirms data breach after hackers compromise employee accounts
+## GUV CISA-KEV
+1367 31.12 --:-- CVE-2026-160777 Halo Service Solutions HaloPSA: aktif istismar
+1368 30.12 --:-- CVE-2026-107105 Trellix Trellix HX Console: aktif istismar
+1369 30.12 --:-- CVE-2026-149566 Broadcom VMware vCenter: aktif istismar
+1370 30.12 --:-- CVE-2026-13403 Trellix Trellix HX Console: aktif istismar
+1371 30.12 --:-- CVE-2026-107101 Trellix Trellix HX Console: aktif istismar
+1372 30.12 --:-- CVE-2026-94182 PaperCut PaperCut NG/MF: aktif istismar
+1373 30.12 --:-- CVE-2026-160616 PaperCut PaperCut NG/MF: aktif istismar
+1374 30.12 --:-- CVE-2026-160618 PaperCut NG/MF: aktif istismar
+1375 30.12 --:-- CVE-2026-160619 PaperCut MF: aktif istismar
+## GUV KrebsOnSecurity
+1376 30.12 00:17 Happy 17th Birthday to KrebsOnSecurity.com
+## GUV Schneier
+1377 01.01 23:01 Friday Squid Blogging: New Information on Prehistoric Squid Ancestors
+1378 31.12 18:03 Dutch Court Bans Meta Smart Glasses
+## GUV heise-Security
+1379 02.01 11:22 D-You-Wallet der Bundesregierung offiziell gestartet
+1380 01.01 16:16 Cyberangriff auf französische Ausweisbehörde
+1382 31.12 18:30 heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!
+1383 31.12 17:44 Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert
+## HAK Caschys-Blog
+1384 02.01 15:00 Dimble: Open-Source-Menüleisten-Manager speziell für macOS 27
+1385 02.01 14:00 VDA: 2027 sollen 1,62 Millionen neue E-Autos auf die Straße kommen
+1386 02.01 13:00 Home Assistant: Govee2MQTT Revived bringt frischen Wind für Govee-Geräte
+1387 02.01 12:00 Calibre: Version 9.22 warnt künftig vor ernsten Sicherheitslücken
+1388 02.01 11:00 Umfrageauswertung Dezember 2026 zum Internetanschluss: Glasfaser zieht an Kabel vorbei, DSL bleibt vorn
+1389 02.01 10:00 NOOP: Offline-App für WHOOP-Armbänder
+1390 02.01 09:00 Wearables: Tracker ohne Display im Trend, Preise auf Rekordhoch
+1392 02.01 08:00 Biscotti: Kostenlose Mac-App nimmt Meetings lokal auf, transkribiert und fasst zusammen
+1393 02.01 07:00 Microsoft Edge: Passwörter bald per Rechtsklick auswählbar
+1394 02.01 06:00 Smart Personal Audio: Absatz im dritten Quartal 2026 sinkt, Kopfhörer legen zu
+1395 01.01 22:45 Pi-hole: Version 7.0 geht in die Beta und bringt verschlüsseltes DNS mit
+1396 01.01 22:00 Super Productivity 21: Wochenansicht, mehr Ebenen und Timer zum Mitnehmen
+1397 01.01 21:15 Microsoft Office für Mac: Ab Februar braucht es AutoUpdate 4.87
+1398 01.01 20:30 OpenTodo 1.35.0: Mehr native Screens fürs iPhone und Vorgaben für KI-Apps
+1399 01.01 19:45 d-you: Diese Smartphones bleiben zum Start außen vor
+1401 01.01 18:15 Roborock: Saros 30 Pro Flow und Qrevo Edge 3 vor der CES 2027 aufgetaucht
+1402 01.01 17:30 AliasVault: Erstes Sicherheitsaudit findet keine kritischen Lücken
+1403 01.01 16:45 Online-Ausweis: Nur 15 Prozent in Deutschland nutzen eine eID
+... +1
+## HAK Stiftung-Warentest
+1405 02.01 11:20 Steuerberechnung für Rentner: Hilfe für die Steuerschätzung
+1406 01.01 14:33 Riester-Fondspolicen optimieren: Tauschen Sie schlechte gegen gute Fonds und steigern Sie die Rendite
+1407 01.01 11:00 Zahnzusatzversicherungen im Vergleich: Die besten Tarife für schöne Zähne
+1408 01.01 04:00 Gesetzliche Rentenversicherung: So klappt es mit der Reha – sechs Tipps
+1409 01.01 01:01 Kfz-Versicherung im Vergleich: Tarife für Verbrenner und E-Autos: Diese sind gut und günstig
+1410 01.01 01:00 Kfz-Versicherung für Fahranfänger: Das erste eigene Auto günstig versichern
+1411 01.01 01:00 Haushaltshilfen: Minijob kann günstiger sein als Schwarzarbeit
+1412 01.01 01:00 Kinderkrankengeld: Diese Rechte haben berufstätige Eltern
+1413 01.01 00:58 Krankenversicherung für Studierende: Im Studium richtig krankenversichert
+1414 01.01 00:06 Erwerbsminderungsrente: Anspruch, Antrag, Rentenhöhe – was Sie beachten sollten
+1415 01.01 00:01 Sozialversicherung: Beitragsbemessungsgrenzen 2027 teils deutlich gestiegen
+1416 01.01 00:01 Kosten für Zahnersatz: So zahlen Sie beim Zahnarzt nicht drauf
+1417 01.01 00:01 Wechsel von der PKV in die GKV: So gehts wieder in die gesetzliche Kasse
+1418 01.01 00:01 Private Krankenversicherung: Beitrag zu hoch? Das bringen Standardtarif, Basistarif und Notlagentarif
+1419 01.01 00:01 Gesetzliche Krankenversicherung: Wie viel Beitrag Selbstständige zahlen müssen
+1420 01.01 00:01 Krankenversicherung: Gesetzlich oder privat? So entscheiden Sie richtig
+1421 01.01 --:-- Gesetzliche Krankenversicherung: Kein Geld für die Krankenkasse – was tun?
+1422 01.01 --:-- Gesetzliche Krankenversicherung: Beiträge, Zuzahlungen, Zahnarzt – was bei Krankenkassen jetzt gilt
+... +8
+## HAK ingenieur.de
+1431 02.01 11:00 Für 110 Mio. Passagiere im Jahr: Äthiopien baut Afrikas größten Flughafen
+1433 02.01 09:32 603 km/h: Das sind die schnellsten Züge der Welt
+1436 01.01 11:00 30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung
+1437 31.12 17:12 Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt
+1438 31.12 12:47 Diese 12 Technikpioniere haben wir 2026 verloren
+1439 31.12 11:00 Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen
+1440 31.12 09:56 27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist
+## ILGI GNews-DE
+1442 02.01 14:21 Insolvenz: Großauftrag hält deutschen Plüschtier-Hersteller am Leben - BILD
+1445 02.01 14:02 Neue Herzklappen-OP an MHH: Mitralklappenersatz ohne Eingriff am offenen Herzen eingesetzt - HAZ
+1448 02.01 13:50 Elyas M'Bareks Ex Jessica meldet sich mit neuen Fotos zurück - BUNTE.de
+1452 02.01 13:01 Iran Krieg News: Israel attackiert Atomanlagen ++ brisanter Geheimdienst-Bericht - Hamburger Abendblatt
+1455 02.01 12:06 Immunsystem von Kindern stärken: Was Eltern bei häufigen Infekten tun können - shz
+1456 02.01 12:02 Zur Galerie Neujahrsbankett 2027: Die Juwelen und Roben von Prinzessin Isabella, Königin Mary + Co. - GALA.de
+1458 02.01 11:54 Liebes-Tattoo für Alyssa: Zoff bei Nick Cannons Partnerinnen - Promiflash
+1462 02.01 10:15 Alexa fliegt raus: Euer alter Echo Dot wird zum Sprachassistenten, der nie mit Amazon spricht - Netzwelt
+1465 02.01 09:44 Silvester in Berlin: Fensterfront aus Schule in Lichterfelde gesprengt - Berliner Morgenpost
+1466 02.01 07:52 „Endlich“ jubeln Fans nach Kuss-Foto von Malika Dzumaev und Joel Mattli - Saarbrücker Zeitung
+## ILGI GNews-TR
+1470 02.01 14:30 Irak'ın Kerbela kentine füze saldırısı: Çok sayıda ölü ve yaralı var! İşte Kerbela'ya saldırıda yaşananlar - Hürriyet
+1472 02.01 13:32 Romelu Lukaku'nun menajerinden açıklama! Celta Vigo'ya gidecek mi? - Haber 7
+1474 02.01 13:21 Saba Tümer'in ateş başında verdiği pozlar olay oldu: Herkes aynı detaya yorum yaptı - Sözcü Gazetesi
+1481 02.01 10:37 Karakuyu'nun iki yüzü! Fikriye'nin eli Ferda'nın kalbinde - Milliyet
+1485 02.01 09:59 Sıfır araç sahiplerine emsal karar: Boya dalgalanması 'gizli ayıp' sayıldı - Bigpara
+1487 02.01 09:01 Norovirüs yüzeylerde haftalarca canlı kalıyor: Evde bulaşmayı durdurmanın 4 adımı - KARAR
+1488 02.01 08:47 Türkiye'de salgın alarmı: Hastalık pik yaptı, acil servisler dolup taştı! Uzmandan "izole olun" uyarısı - Halk TV
+1491 02.01 02:00 Geriye hikayeleri kaldı: Vefat edenlerden 15'i son yolculuklarına uğurlandı - Yeni Şafak
+1492 02.01 01:35 AMD’den AM4 Kullanıcılarına Yılbaşı Hediyesi! Destek 2027’de de Sürecek - Donanım Günlüğü
+1496 01.01 17:30 OpenAI, Einstein fiziğinde 57 yıllık varsayımı çürütmüş olabilir - DonanımHaber
+1497 01.01 16:02 Teletubbies'in 'Güneş Bebeği' büyüdü! Şimdiki hali şaşırttı - Son Dakika
+## ILGI GNews-US
+1498 02.01 15:20 Live Updates: Southern California Flood Threat Recedes Ahead of Delayed Rose Parade - The New York Times
+1499 02.01 14:55 The 7 viruses this infectious-disease doctor is most worried about for 2027 - The Washington Post
+1500 02.01 13:58 Georgia football crushed BYU. Now the Cougars have a warning for the CFP - USA Today
+1504 02.01 12:33 US embassy in Baghdad struck as Iran retaliates across Middle East, Iraqi officials say - POLITICO.eu
+1508 02.01 10:31 One runway reopens at Fort Lauderdale-Hollywood International Airport after aircraft emergency - WPBF
+1509 02.01 10:00 Michael Jackson Estate's Co-Executor John McClain's Cousin Demands Promised $20M Inheritance - TMZ
+1510 02.01 09:41 Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River - ABC7 Los Angeles
+1513 02.01 07:21 The road back to war: Inside Trump's decision to strike Iran again - Axios
+1515 02.01 06:49 US restricts China's access to AI chips following Nvidia scandal - Reuters
+1518 02.01 01:15 2-Year-Old Girl Dies Days Before Christmas After Coming Down with What Her Family Thought Was a Cold - Yahoo
+1519 02.01 00:16 Kendra Scott makes major life change after sudden end to Zac Brown marriage - Page Six
+1520 01.01 23:52 Lions' Jack Campbell gives positive update on health in wake of neck injury - ESPN
+... +4
+## ILGI HackerNews
+1529 02.01 09:15 Maple Mono 8: open-source rounded monospace font with variable weight
+1530 02.01 05:13 StarCraft Ghost Full Game Restored (Mostly)
+1533 01.01 22:44 Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work
+1534 01.01 21:54 Detecting speech without AI in just 18 KiB of C
+1535 01.01 21:14 The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader
+1536 01.01 18:06 TRELLIS.3
+1537 01.01 16:43 What if the bottleneck is software demand, not supply?
+1538 01.01 16:42 The frustrations of Show HN in the AI age
+1539 01.01 15:12 Ask HN: What tools are you using to avoid AI lock in?
+1540 01.01 14:29 Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
+1541 01.01 11:08 Ask HN: What hidden gems did you ship in 2026?
+## ILGI Lobsters
+1542 02.01 15:21 Owl/ALT Linux mitigated glibc's OUTPUT_CHARSET bug 20 years ago
+1543 02.01 15:10 How did Apple Silicon get 50% faster in three years?
+1544 02.01 14:56 Gleam wrapped
+1545 02.01 14:19 oss-security - Secureboot bypass using shim >=15.7
+1546 02.01 13:42 6K Monitors
+1547 02.01 11:52 A SpaceX Odyssey: Hacking the Starlink User Terminal
+1548 02.01 11:51 Blood language: More sweat and tears than proper benchmarking
+1549 02.01 11:41 credcheck v6.1 has been released
+1550 02.01 11:07 How and why Windows 3.1 used VGA latches to draw window outlines
+1551 02.01 10:26 Savia 84LP homebrew Z80 trainer
+1552 02.01 08:54 Thunderbolt: a runtime for the Bolt scripting language
+1553 02.01 07:25 a busy three months
+... +9
+## ILGI Reuters-Basliklari
+1563 02.01 15:01 Louisville rides momentum into clash vs. Stanford - Reuters
+1564 02.01 15:01 Reaction to renewed US and Israeli strikes on Iran - Reuters
+1568 02.01 14:42 EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters
+1570 02.01 13:53 Ex-WilmerHale lawyer denies spying for China - Reuters
+1572 02.01 13:34 Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters
+1573 02.01 13:16 Airlines cancel flights after US-Israeli strikes on Iran - Reuters
+1576 02.01 12:00 US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say - Reuters
+1579 02.01 11:30 EU says escalation in the Middle East threatens global peace, urges return to diplomacy - Reuters
+1580 02.01 11:03 PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters
+1581 02.01 11:01 Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters
+1582 02.01 10:16 North Korean economy supported by Russia and China ties, but gains are uneven - Reuters
+1583 02.01 10:12 US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters
+... +48
+## ILGI TrendsDE
+1659 02.01 15:10 liverpool – coventry [1000+ arama]
+1660 02.01 15:10 arsenal – ipswich [500+ arama]
+1661 02.01 15:10 hürth [200+ arama]
+1662 02.01 15:10 pascal groß [200+ arama]
+1663 02.01 15:10 eisklettern [200+ arama]
+1664 02.01 15:10 avengers [200+ arama]
+1665 02.01 15:10 museum of modern art [200+ arama]
+1666 02.01 15:00 fortsetzung [1000+ arama]
+1667 02.01 14:50 fiorentina – lazio [500+ arama]
+1668 02.01 14:40 schneebruch [2000+ arama]
+## ILGI TrendsTR
+1669 02.01 15:10 sunderland - hull city [1000+ arama]
+1670 02.01 15:10 liverpool - coventry [1000+ arama]
+1671 02.01 15:10 arsenal - ipswich [1000+ arama]
+1672 02.01 15:10 brentford - crystal palace [200+ arama]
+1673 02.01 15:10 nottingham forest - fulham [200+ arama]
+1674 02.01 15:10 torino - venezia [200+ arama]
+1675 02.01 15:10 insansız hava aracı [100+ arama]
+1676 02.01 15:10 ithalat [100+ arama]
+1677 02.01 15:00 bilirkişi atamaları [2000+ arama]
+1678 02.01 15:00 pasaport ücretleri [1000+ arama]
+## ILGI TrendsUS
+1679 02.01 15:10 arsenal vs ipswich town [1000+ arama]
+1680 02.01 15:10 liverpool vs coventry [1000+ arama]
+1681 02.01 15:10 serie a [1000+ arama]
+1682 02.01 15:10 how to watch rose parade 2027 [200+ arama]
+1683 02.01 15:10 trump speech [200+ arama]
+1684 02.01 15:10 strait of hormuz [200+ arama]
+1685 02.01 15:10 what time is trump speaking today [200+ arama]
+1686 02.01 15:10 gulf states [200+ arama]
+1687 02.01 15:10 atletico de madrid [200+ arama]
+1688 02.01 15:00 microsoft ai work exit offer [200+ arama]
+## MIM ArchDaily
+1689 02.01 08:30 Cities by Decree: From Astana to Alatau, Inventing Kazakhstan's Future
+1690 02.01 07:00 MONDO / Agence d’Architecture Bechu & Associés
+1691 01.01 20:00 Planalto House / Grupo CRBN
+1692 01.01 16:00 Sōko Restaurant / CAAM Arquitectos
+1693 01.01 14:00 House of Verdizela / Estúdio AMATAM
+1694 01.01 13:00 NAU House / MUKA Arquitectura
+1695 01.01 11:00 Lakeside Gallery Residence / Atelier Échelle
+1696 01.01 08:30 Beyond the Lines: 11 Tennis Projects from Clubhouses to Stadiums
+1697 01.01 08:00 Circle Club / Studionomad
+1698 01.01 07:30 CCA's Exhibition Exploring Álvaro Siza's Approach to City-Making on View Until February 2027
+1699 01.01 07:00 Nuovo Cam.Polo / INOUTarchitettura
+1700 01.01 06:30 "Nature is an Incredible Teacher": Jenny Sabin on the Fusion of the Digital, Biological and Physical in Louisiana Channel Intervie
+1701 01.01 05:00 How to Frame the Landscape: Design Strategies Applied to Residences
+1702 01.01 04:00 Dapur Naga Communal Kitchen and Dining Space / Bamboo U
+1703 01.01 03:00 Bibury Building / Cho and Partners
+1704 01.01 01:00 Gaochuang WORLD Industrial Park / gad
+1705 31.12 20:00 CV House / WINTERI Arquitectura
+1706 31.12 18:00 Canoa House / João Gabriel Rosa + Marinna Alves de Paula
+... +1
+## MIM Dezeen
+1708 02.01 12:00 Limestone bricks and timber enclose garden potting shed and sauna in London
+1709 02.01 11:00 Dezeen's top five houses of December 2026
+1710 02.01 07:00 Melt restaurant is a blend of American diner and Parisian brasserie
+1711 01.01 07:00 Happy new year from Dezeen!
+## MIM Yapi
+1712 01.01 17:42 Mehtabı Sürükledik Sularda: Bir Boğaziçi Hikâyesi
+1713 31.12 10:52 Antalya Konyaaltı Hükümet Konağı Yapım İhalesi
+1714 31.12 10:48 Bartın Nikah, Düğün, Kongre Merkezi ve Ticari Alanlar İhalesi
+1715 31.12 10:43 Adana II. Etap Hafif Raylı Sistem Yapım İhalesi
+1716 31.12 10:37 Hakkari Çukurca 16 Derslikli Anadolu Lisesi İhalesi Sonuçlandı
+1717 31.12 09:57 Hatay Kumlu Hükümet Konağı Bakım Onarım İhale Sonucu
+1718 31.12 09:32 Ömerli Havzası’ndaki Kaçak Yapılar Kaldırıldı
+1719 31.12 08:52 GREE Isı Pompalarıyla Enerji Tasarruflu ve Konforlu Isınma
+1720 31.12 08:26 Daha Önce 3 Kez Çöken Kaldırım, 4’üncüde Can Aldı
+1721 31.12 07:48 Depremde Yıkılan Yapılara İlişkin Kamu Kurumlarının Kusur Oranları Kategorilere Ayrıldı
+1722 31.12 06:59 Basmane Çukuru İhalesinin İptali için Dava Açıldı
+## MIM designboom
+1723 02.01 10:15 rotated wooden panels wrap public restroom by XBTW among trees in china
+1724 01.01 22:35 yilin wu catches passing clouds and gives them shape to stay
+1725 01.01 11:35 self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters
+1726 01.01 08:25 a trace of dinner transforms bones, shells, and glass bottles into ceramic glazes
+1727 01.01 08:15 designboom radar: exhibitions to see around the world this january
+## MUH CNX-Software
+1728 02.01 05:55 NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core
+1729 31.12 10:48 Year 2026 in review, CNX Software stats, and what to expect in 2027
+1730 31.12 05:46 Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485
+1731 31.12 01:00 CamThink EK410 – A fully integrated ESP32-C61-based 7.09-inch color e-paper display
+## MUH EETimes
+1732 01.01 15:00 Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap
+1733 01.01 14:00 Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control
+1734 31.12 21:00 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions
+1735 31.12 16:39 2026 in Review: Readers’ Top 10 Articles
+1736 31.12 10:30 Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth
+1737 30.12 19:00 Can GlobalFoundries Take European-Developed FDX to North America?
+## MUH Hackaday
+1738 02.01 13:00 Click Companion to Satisfy the Mechanical Itch on the Go
+1739 02.01 10:00 Open Source DIY Smart Candle
+1740 02.01 07:00 Eight Bits, Eight CPUs, One Mini-Mainframe
+1741 02.01 04:00 Passively Detecting Airplanes with Weather Radar
+1742 02.01 01:00 Old School No Code Animated LED Sign
+1743 01.01 22:00 HENON – A CubeSat In Harm’s Way
+1744 01.01 19:00 [Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space
+1745 01.01 16:00 This Week In Security: Anacron Backdoor, Ansible Galaxy Breach, German Root Shells, MrBeast Spies
+1746 01.01 13:00 Nanopositioner Precisely Slides to the Right, Slides to the Left
+1747 01.01 10:00 Blendy, CAD for Android
+1748 01.01 07:00 DIY E-Paper Clamshell Typer
+1749 01.01 04:00 Nanobots On The Brain
+1750 01.01 01:00 A Look Inside the ESP32-S3’s Multi-Die Package
+1751 31.12 22:00 Hey Claude, Make This Abandoned Hardware Useful Again
+1752 31.12 19:00 Christmas Tree Evades Cat, Uses its Motors to Travel the World
+1753 31.12 16:00 Paper Cup Holds a Tune
+## MUH SemiEngineering
+1754 31.12 09:01 Chip Industry Two Weeks In Review
+## MUH pv-magazine
+1755 31.12 16:16 Jahresrückblick 2026: Dunkelflaute lässt Strompreis auf Höchstwert von 994,19 Euro pro Megawattstunde steigen
+## NRW Aachener-Zeitung
+1756 02.01 15:15 Die aktuelle Verkehrslage für Pendler in der Region
+1760 02.01 14:45 Sparkassen-Hallencup: Finalrunde der Frauen am Sonntag im Livestream
+1761 02.01 14:34 Theorieprüfung: Würden Sie bestehen?
+1762 02.01 13:37 Sicherheitsbedenken: VfL Wolfsburg sagt Trainingslager ab
+1765 02.01 13:10 Biathlon-Staffel im Schnee-Chaos von Pokljuka auf Rang vier
+1766 02.01 12:50 Der Januar in Bildern
+1768 02.01 12:29 Zum Auftakt: Gosens und Becker zurück im Schalke-Training
+1770 02.01 12:25 Preisvergleich: Hier finden Sie die günstigsten Zapfsäulen der Region
+1776 02.01 11:30 Sie lebte mit 23 Jahren im Seniorenheim, jetzt ist sie happy
+1777 02.01 11:30 Aus beschlossen: Heimatkalender ist Geschichte
+1778 02.01 11:30 Neue Regeln für Veranstaltungen auf dem Stolberger Kaiserplatz
+1779 02.01 11:30 Würselen will ortsansässige Kinder bei Schulanmeldungen nicht bevorzugen
+1780 02.01 11:30 Viel Arbeit zwischen Apfelbaum und Nistkasten
+1781 02.01 11:11 Gladbach-Keeper Cardoso in die Schweiz verliehen
+... +35
+## NRW AachenerKinder
+1851 01.01 00:02 Alles Gute für 2027 und ein frohes neues Jahr
+1852 01.01 00:01 Buchtipp: Papa?!
+## NRW DWD-Uyari
+1855 02.01 00:40 Stadt Köln: WINDBÖEN, 01.01 21:00 ile 02.01 06:00 arasi
+## NRW Euregio-Aktuell
+1856 01.01 11:52 Herzlich willkommen in 2027!
+1857 30.12 08:39 Bücherei-Sternchen in der Stadtbücherei Jülich
+1858 30.12 08:26 Damit die Erinnerung weiterlebt
+1859 30.12 08:17 Spielplatz Eupen-Klinkeshöfchen: Arbeiten gestartet
+1860 30.12 08:06 Jugendtreffs sammeln Weihnachtsbäume im Selfkant ein
+1861 30.12 07:58 Ein Dorf, ein Verein, hundert Jahre
+1862 30.12 07:50 Feuerwerksverbot in Aachen
+## NRW General-Anzeiger
+1864 02.01 14:00 [GA+] Neue Brücken und Geld für Großprojekte: Diese Nachrichten aus dem Kreis Ahrweiler wünschen wir uns für 2027
+1866 02.01 12:00 [GA+] Im Stil der 80er: Johannes Leimbach baut Bonn als Browserspiel nach
+1867 02.01 08:00 [GA+] Vorschlag von OB Déus und Fark: Das sagen Politik und Verbände zu den geplanten Steuererhöhungen
+1868 02.01 07:00 [GA+] GA-Serie „Spurensuche“: Der Triathlet Olaf Sabatschus: Als der Neoprenanzug im Auto lag
+1869 02.01 05:20 [GA+] Adendorfer Straße in Meckenheim: Verfall als Geschäftsmodell: Das Leben im Gammelhaus
+1870 02.01 05:00 [GA+] Ärztemangel auf dem Land?: So steht es um die Hausarztversorgung im Rhein-Sieg-Kreis
+1872 01.01 21:32 Hochwasser-Vorwarnung an Neujahr: NINA-App warnt wegen anhaltenden Niederschlägen im Rhein-Sieg-Kreis
+1873 01.01 18:00 [GA+] Einsparungen im Haushalt: Bonn baut Hundekotbeutel-Spender ab – das sagen Hundehalter
+1874 01.01 16:54 Feuerwehreinsatz in Bonn-Auerberg: Verrauchte Wohnung – Mutter ruft von Balkon aus um Hilfe
+1875 01.01 15:45 Events in Bonn und der Region: Zirkus, Flohmarkt und Museen: Tipps für das Wochenende
+## NRW KSTA
+1876 02.01 15:00 Weilerswister Gesamtschule: Lernen ohne 45-Minuten-Takt
+1877 02.01 14:07 Rodeln am Weißen Stein: In der Eifel liegen mehrere Zentimeter Schnee
+1881 02.01 10:04 Sanierung: Wo es in Burscheids Innenstadt noch hakt
+1882 02.01 09:56 Lara Paraschiv: „In diesem Moment wusste ich, dass ich Ballett tanzen wollte“
+1883 02.01 07:57 404 zu 318: Einsatzaufkommen der Leichlinger Feuerwehr ist im vergangenen Jahr gestiegen
+1886 02.01 --:-- Zehn Höfe mit Rabatten: Neuer Hofguide für den Rhein-Sieg-Kreis
+1887 01.01 23:00 Neuer Kreisverkehr: L361 bei Königsdorf monatelang dicht
+1889 01.01 21:00 Kreis Euskirchen 2026: Ärger um Geld, Rekord beim CSD, neuer Kurs
+1891 01.01 20:00 Einbürgerung in Oberberg: Mehr Anträge, lange Wartezeiten
+1892 01.01 19:00 Parken in Wipperfürth: Parkschein gilt künftig nicht mehr überall
+1894 01.01 18:36 Traktoren im Lichterglanz: Spenden für abgebrannten Pferdehof
+1896 01.01 18:00 Hürther Realschule: Geschlossene Obergeschosse wegen Fenster-Problemen
+1898 01.01 17:36 „Prinzessin von Pulheim“: Gertrude Irtenkauf feiert ihren 100. Geburtstag
+1899 01.01 17:00 Weco verkauft Feuerwerk: 3500 Autos an einem Tag beladen
+... +3
+## NRW RP
+1904 02.01 15:23 Versicherungsfachmann aus Radevormwald: Martin Königsmann ist „Quereinsteiger mit Bodenhaftung“
+1905 02.01 15:02 Barometer zum Start ins neue Jahr: Trainer-Entscheidung, Transfers, allgemeine Fortuna-Lage – jetzt ist Ihre Meinung gefragt
+1906 02.01 15:00 Feuerwehr Moers: Sechs Beförderungen bei der Löscheinheit Repelen
+1907 02.01 15:00 IHK zieht Jahresrückblick für den Rhein-Kreis Neuss: „Diese Hoffnung hat sich nicht erfüllt“
+1908 02.01 14:35 Events und Freizeittipps in Düsseldorf: Klettern, Quiz und Sprachcafé - Tipps für die erste Januarwoche
+1909 02.01 14:07 Gelegen am Benrather Rathaus: Nach mehr als neun Jahren – Ausprobierladen in Düsseldorf schließt
+1910 02.01 14:00 Finanzielle Fördergelder kommen nicht an : Wie Kinder aus einkommensschwachen Familien in Dormagen besser integriert werden sollen
+1912 02.01 13:38 Nächtlicher Feuerwehreinsatz: Brand auf Fabrikgelände in Mönchengladbach
+1913 02.01 13:20 Lichtparks und Zauberwälder: Magische Winterziele für Familien in NRW
+1916 02.01 12:31 „Fragile Matt“ gastiert im Hückeswagener Kultur-Haus Zach: Musikalischer Jahresstart im Island auf irische Art
+1917 02.01 12:21 Erster Trainingslager-Test steht fest: Fortuna trifft auf österreichischen Bundesligisten – Partie kurz vor der Rückreise
+1918 02.01 12:18 Neujahrskonzert der Symphoniker: Die Trommeln prasseln, bis aus den Noten der Machismo spritzt
+1919 02.01 12:00 Gemeinsam für Kinder : Fachkräfte trainieren Kinderschutz an einem fiktiven Fall
+1920 02.01 12:00 Kolumne Mensch Gladbach: Ausgeböllert und aufgetankt
+... +51
+## NRW Tagesschau-NRW
+1977 02.01 15:13 Angriff auf den Iran: "Wir werden es an den Zapfsäulen merken"
+1978 02.01 15:10 Eifel, Sauer- und Siegerland: Er ist da - der erste Schnee des Jahres
+1979 02.01 13:31 Nach US-Angriffen: 1.300 Menschen bei Iran-Demos in Düsseldorf erwartet
+1980 02.01 13:15 Rhein-Erft-Kreis: Zwei schwere Unfälle an Neujahr - ein Toter
+1981 02.01 12:36 Regionalliga West: Sportfreunde Siegen - auferstanden aus Ruinen
+1982 02.01 12:27 Sportlich ins neue Jahr: 5 Tipps zum Durchhalten
+1983 02.01 12:19 Brand in Löhner Kita am Neujahrstag
+1984 02.01 12:18 Polizei ermittelt weiter: Explosionsschäden durch Böller in Dortmund
+1985 02.01 11:00 Üben an Baustellen: Viele Essener Kinder können nicht Rad fahren
+1987 02.01 10:30 "Wenn man das einmal erlebt, ist das schon viel"
+1988 02.01 10:15 Was in der Pflege ab 2027 gilt
+1989 02.01 09:24 Wetter in NRW: Schnee sorgt für Staus und Sperrungen
+1990 02.01 07:17 Der Nachrichtenüberblick
+1991 02.01 06:09 Nachwuchs im Tiergarten Kleve: Lamafohlen Jule entdeckt die Welt
+... +7
+## NRW WDR
+2000 02.01 15:22 Erster Schnee 2027 in Eifel, Sauer- und Siegerland
+2001 02.01 15:13 Der US-Angriff auf den Iran hat auch Folgen für NRW
+2002 02.01 15:09 Alemannia Aachen träumt vom Aufstieg in die 2. Liga
+2003 02.01 14:30 Explosion in Dortmund durch selbstgebaute Böller?
+2004 02.01 13:40 Löhner Kita in Flammen: Dachstuhl brennt aus
+2006 02.01 13:28 Gute Vorsätze: wie halte ich durch?
+2007 02.01 13:26 Regionalliga: Sportfreunde Siegen gelingt Siegesserie
+2008 02.01 12:24 Nachwuchs bei den Lamas im Tiergarten Kleve
+2009 02.01 12:21 Fahrradtraining in Essen: Nicht jedes Kind kann fahren
+2010 02.01 10:31 Seltene eineiige Drillinge in Essen geboren
+2011 02.01 10:15 Pflegereform 2027: Diese Änderungen gelten ab 2027
+2012 02.01 10:14 So verrückt wird das Jahr 2027 für Schalke 04
+2013 02.01 08:40 Altglas-Container an Silvester: Regeln für NRW
+2014 02.01 08:01 Neujahrvorsätze: Nach den Feiertagen effektiv abnehmen
+... +4
+## NRW WDR-Landespolitik
+2020 01.01 18:22 Wie Wüst die Demokratie verteidigen will
+2021 01.01 14:34 Besonderer Kiosk in Gelsenkirchen bietet mehr als Süßes
+## NRW WDR-Rheinland
+2022 02.01 15:21 Wetter in NRW: Schnee und Glätte in NRW
+2023 02.01 14:32 Schwere Unfälle an Neujahr in Frechen und Hürth
+2024 02.01 14:26 Iran-Demos in Düsseldorf nach neuen US-Angriffen
+2025 02.01 12:05 Nach Karnevalsmaus: Kommt nun nächster Druckluft-Hit?
+2029 01.01 16:33 Neujahrsputz Düsseldorf: Muslime sammeln Silvestermüll
+## TEK 404media
+2031 01.01 14:00 Our favorite moments of 2026
+## TEK 9to5Mac
+2032 02.01 15:00 Apple @ Work: Apple should rebuild its USB-C multiport adapter to simplify IT deployments
+2033 02.01 05:32 iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym
+2034 02.01 00:35 Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags
+2035 01.01 20:58 HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out
+2036 01.01 18:38 My Apple Watch tips for New Year’s Day, from setup to closing your rings
+2037 01.01 16:35 Security Bite: Apple threat landscape review (December)
+## TEK Ars
+2039 01.01 20:01 Exotic quantum vortexes can be modeled with soap bubbles
+2040 01.01 18:01 Bacterial debris can reset cells' internal clocks
+2041 01.01 17:21 Meet the NSA's top secret hidden figures: the Queens of Code
+## TEK BrendanGregg
+2042 28.12 14:00 Performance Prompts
+## TEK Engadget
+2044 02.01 15:15 How to turn off Siri on your Apple Watch
+2045 02.01 15:00 The zero-RPM mode on your graphics card is nothing to worry about
+2046 02.01 14:45 You can watch over 1,000 free live channels on your Roku TV — here's how
+2047 02.01 14:30 The meaning of the leaf and lightning bolt symbol on your PlayStation 5
+2048 02.01 14:15 5 of the best smartphones we reviewed in 2026
+2049 02.01 14:15 4 unique Claude AI features you should be using
+2050 02.01 02:39 Snap's $350 million settlement includes increased protections from online predators
+## TEK Golem
+2054 02.01 14:24 Optimus Gen 3: Fake-Verdacht gegen Fussball spielende Tesla-Roboter
+2055 02.01 13:50 Sicherheitsbeschränkungen für KI-Modelle: Google begrenzt Kryptoanalyse mit Gemini
+2056 02.01 13:16 France Titres: Paris kappt Onlinedienste nach Cyberangriff
+2058 02.01 12:25 Game Jam: Asmongold lobt 100.000 US-Dollar für bessere Spiele als Concord aus
+2060 02.01 11:25 Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel
+2061 02.01 10:44 Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs
+2062 02.01 10:16 Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten
+2063 02.01 10:00 (g+) DIY-Projekt mit dem ESP32: Eine Messstation für Luftqualität, Licht und Lärm selbst bauen
+2064 02.01 07:30 Vorschau Spielejahr: Mit GTA 6 geht es 2027 so richtig los
+## TEK LWN
+2065 01.01 15:09 Security updates for Friday
+2066 31.12 15:17 Niri 26.12 released
+2067 31.12 15:03 Security updates for Thursday
+2068 30.12 15:55 [$] Paperless-ngx: a document-management system
+2069 30.12 14:59 Three stable kernels for Wednesday
+2070 30.12 14:50 Security updates for Wednesday
+## TEK MIT-TechReview
+2071 01.01 11:00 Until breathing feels good
+## TEK MacRumors
+2072 02.01 15:00 Top Stories: Apple's 2027 Plans, iPhone Rumors, and More
+2073 02.01 13:00 Gmail Is Losing Two Features This Month: Here's What to Do
+2074 02.01 07:00 Your iPhone Can Show You Where You Went in 2026
+2075 01.01 22:49 Three Apple Stores Temporarily Closing Later This Month
+2076 01.01 21:00 20 Years Ago, Apple Teased the Biggest Product Launch in Its History
+2077 01.01 17:59 Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales
+2078 01.01 17:15 Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027
+2079 01.01 15:59 These Will Be Apple's First New Products of 2027
+## TEK Phoronix
+2080 02.01 15:02 KDE Plasma 6.9 Screen Locker Consuming Less RAM, Other Nice Improvements
+2081 02.01 14:44 Mold 3.2 Released With Experimental MinGW-w64 Support, Windows ARM64 Program Linking
+2082 02.01 01:25 Steam On Linux Ends 2026 With 4.4% Marketshare
+2083 01.01 21:48 Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team
+2084 01.01 15:58 Linux 7.5 Continues Hardening The Network Code Against Malicious APs
+2085 01.01 15:30 Igalia Continues Improving AMDGPU HDR Linux Support
+2086 01.01 12:58 systemd's Security Model Documented With What Constitutes A Security Vulnerability
+2087 01.01 12:48 Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance
+2088 01.01 12:36 exFAT Driver Sees Several Fixes For Linux 7.5
+2089 01.01 01:48 Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops
+2090 31.12 16:23 Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year
+2091 31.12 15:35 Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News
+## TEK SeanGoedecke
+2092 02.01 01:00 Ten reasons to be optimistic about software engineering and AI
+2093 01.01 01:00 Moral mazes in big tech companies
+2094 27.12 01:00 Managers, here's why you should still hire human engineers
+## TEK Selfhst
+2095 01.01 14:04 Self-Host Weekly (1 January 2027)
+## TEK TechCrunch
+2096 01.01 19:00 How to regain control of your feed if you’re sticking with social media
+2097 01.01 18:00 SPACs are back, and robot makers are lining up to use them
+## TEK Techmeme
+2098 02.01 12:31 A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at 
+2099 02.01 08:31 Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fig
+2100 02.01 07:35 A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight mod
+2101 02.01 07:01 EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with
+2102 02.01 06:46 The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now
+2104 02.01 04:40 Tech analyst Dan Wang reflects on becoming "illegible" to AI, resisting the handover of power to AI, China's tech boom amid a weak
+2105 02.01 02:40 How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agenci
+2106 02.01 00:50 China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonom
+2108 01.01 21:45 US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lit
+2109 01.01 20:15 A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safe
+2111 01.01 18:35 Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobi
+## TEK TheNextWeb
+2115 02.01 15:04 Stolen WhatsApp keys could let scammers write as your bank, CloudSEK says
+2116 02.01 14:45 At least 22 shops warn Romanian customers after a wave of cyberattacks
+2117 02.01 14:26 Claude users sue Anthropic over chat titles, the fourth case in three days
+2119 02.01 13:59 Security firm’s AI agents tampered with its own public tools during a test
+2122 02.01 13:31 Geely completes its own 72-satellite network for cars, ships, and diggers
+2123 02.01 13:17 Pentagon hasn’t said what it is buying in a SpaceX deal worth up to $2.84B
+2124 02.01 13:07 AI racks are outgrowing data centre wiring, so 800-volt power is coming
+2126 01.01 23:09 Jensen Huang gave away $126M in Nvidia shares, and a third is hard to trace
+2127 01.01 23:02 Chemist Warehouse finds a hidden data breach 19 days after ruling one out
+2128 01.01 22:03 Hackers are testing an unfinished iPhone attack on real website visitors
+2129 01.01 21:42 Macron wants France’s under-15 social media ban to start on 1 April
+2130 01.01 21:33 Four people trained a giant open AI model for $7.5M, River AI says
+2131 01.01 21:24 California now makes phones and computers ask how old you are
+2133 01.01 21:06 Meta’s AI chief tells staff humans are not ‘stupid or replaceable’
+2134 01.01 20:45 US agencies must fix HaloPSA by 3 January, as AI tools hunt for ways in
+2135 01.01 18:45 She helped build national parks in Patagonia, now AI is eyeing it too
+2136 01.01 18:25 Data centre builders offer US households up to $10,000 as towns push back
+2137 01.01 18:09 Musk says Grok 5 isn’t limited for AI research, but its rules ban rivals
+... +17
+## TEK TheRegister
+2156 02.01 11:15 As AI cranks up datacenter voltage, solid-state transformers take the strain
+2157 01.01 17:30 Meet Blood, an agent-first programming language coders actually enjoy
+2158 01.01 10:14 The rise of the alt AI accelerators
+2159 01.01 04:55 Linux Mint and Deepin both turn 27 amid distro release flurry
+2160 31.12 20:42 No needle needed! Play your records with an iPhone camera and GPT instead
+2161 31.12 18:17 NSA names the crypto algos AI has weakened, ruins NYE plans everywhere
+2162 31.12 17:30 ManxOS steps onto the stage to honor the Isle of Man
+## TEK TheVerge
+2163 01.01 22:08 Plaud says a hacker may have accessed your private recordings and conversations
+2165 01.01 17:56 Anthropic says it ‘unintentionally’ sent chat and location data to a third party
+## TEK TomsHardware
+2166 02.01 15:20 Go ad-free on Tom's Hardware in 2027 with a Premium subscription — get bonus content, long-form deep dives, and access to our benc
+2167 02.01 15:00 Classic GTA trilogy runs on a 3D printer’s built-in screen with no PC streaming involved
+2168 02.01 14:30 LimeWire offshoot builds a BitTorrent client for AI agents
+2169 02.01 14:00 Source code for first malware that broke the internet finally uncovered
+2170 02.01 13:40 Scientists played a driving game in an fMRI to fully map the brain’s navigation functions
+2171 02.01 13:20 AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash
+2172 02.01 13:00 Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones
+2173 02.01 12:30 PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC
+2174 02.01 12:00 Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code
+2175 01.01 22:43 Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon
+2176 01.01 20:10 AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT
+2177 01.01 19:02 China releases full AI law draft, enables retaliation against foreign restrictions
+2178 01.01 18:36 Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD
+2179 01.01 17:20 Anthropic's ongoing privacy firestorm tests the case for locally run AI
+2180 01.01 17:00 Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design
+2181 01.01 16:24 Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer
+2182 01.01 16:00 Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims
+2183 01.01 15:40 Open-source driver supports using Nvidia and AMD GPUs with Apple M4
+## TEK Wired
+2184 02.01 13:00 6 Best Gaming Monitors We Wholeheartedly Recommend Right Now
+2185 02.01 12:30 Exoskeletons Are Coming for Your Knees
+2186 02.01 12:30 The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi
+2187 02.01 12:03 7 Best Juicers (2027): Fast Juicers and Slow Juicers
+2188 02.01 11:30 Best Laptops (2027): My Top Recommendations After Testing Hundreds
+2189 02.01 11:30 Meet the Veterinarians Fighting the Illegal Wildlife Trade
+2190 02.01 11:00 How to Use Gemini to Save the Location of Anything in Google Find Hub
+## TEK heise
+2191 02.01 15:00 heise+ | Fünf Open-Source-Passwortmanager im Vergleich
+2193 02.01 14:30 heise-Angebot: c’t-Webinar: Wärmepumpentechnik für Einsteiger
+2194 02.01 14:10 Linux 7.4: Neues für KI, GPUs und eBPF
+2196 02.01 13:25 Bericht: Internet im Iran stark gedrosselt
+2198 02.01 10:00 heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen
+2199 02.01 06:30 Ein Jahr Digital Independence Day – live vom 40C3 | c’t uplink
+2200 02.01 06:02 heise+ | Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte
+2201 01.01 20:00 Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €
+2202 01.01 18:18 Wie Deutschland 2026 seinen Strom erzeugte
+## TR AA
+2208 02.01 13:49 Marmaris'te sağanak nedeniyle cadde ve sokaklar su altında kaldı
+2209 02.01 13:49 MHP Genel Başkanı Bahçeli'den ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin açıklama
+2217 01.01 16:15 Amasya'da 425 konutluk TOKİ projesinin yüzde 88'i tamamlandı
+## TR AA-Dunya
+2220 02.01 14:51 Litvanya'da 2,9 milyon kişi ve şirkete ait verilerin siber saldırıda ele geçirildiği belirtildi
+2224 02.01 13:45 Hizbullah, ABD ve İsrail'in İran'a saldırılarını kınayarak Tahran'ın yanında olduğunu açıkladı
+2229 01.01 23:57 İsrail basını: ABD, Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları gönderdi
+2231 01.01 23:16 Suriye'nin güneyinde Dera semalarında insansız hava aracı engellendi
+2234 01.01 21:19 Türkiye'nin Kahire Büyükelçisi, Türkiye ile Mısır'ın bölgesel istikrar vizyonunda kararlı olduklarını söyledi
+2242 01.01 17:15 FKÖ Ulusal Konseyi: Dünyanın Gazze'deki ölümleri durdurmakta aciz kalması güvenilirliğini zedeliyor
+2246 01.01 15:55 Filistin Ulusal Girişim Hareketi Genel Sekreteri Bergusi, "Gazze'de soykırımın sürdüğünü" vurguladı
+2247 01.01 15:47 İran'dan Körfez'de 6+2 bölgesel güvenlik girişimine destek mesajı
+## TR AA-Ekonomi
+2251 02.01 09:09 Teşvik bedelinin yükseltilmesi pilot il Sakarya'da toplanan içecek ambalajı miktarını artırdı
+2253 02.01 09:05 Türkiye 2027'de ilk deniz üstü rüzgar enerjisi santrali ihalesine hazırlanıyor
+2254 02.01 09:05 Antalya 2026'da 41 "yüzen otelin" rotasında yer aldı
+2255 02.01 09:05 Türkiye'de seyahat acenteleri ve rezervasyon hizmetleri arzının tamamı iç turizm tüketimi kapsamında gerçekleşti
+2256 02.01 09:05 ABD'nin önde gelen teknoloji şirketlerinin hisseleri 2026'yı karışık geçirdi
+2260 01.01 17:18 Binance Wallet, güvenlik olayı sonrası blokzincirler arası kripto transferlerinde önlem aldı
+## TR BBC-TR
+2267 02.01 09:51 Dünyanın sonu geliyor mu? Neden bazı uzmanlar kaygılı, bazıları değil?
+2270 01.01 20:11 ABD neden Çin otomobillerini yasakladı?
+2271 01.01 15:52 Küba saldırısı ve 2028 ABD başkanlık seçimi: Vance ve Rubio'nun tutumları ne anlatıyor?
+## TR Bianet
+2274 02.01 12:24 AFP’den Onlar TV'ye: Son bir ayda 3 binden fazla X hesabına sansür
+2278 02.01 08:17 ABD ve İsrail, İran’a yeniden saldırdı
+2279 01.01 23:30 Otelin tabelası değişti, 878 işçinin 12,8 milyon TL alacağı ödenmeden kaldı
+2280 01.01 22:53 Avustralya: "Konut Hakkı"nın gerçekleşmesi, Başkent Bölgesinde yasal yükümlülük oldu
+2281 01.01 19:22 Trump'tan Küba bahanesiyle sosyalistlere "antikomünist yasa"yı uygulama tehdidi
+2282 01.01 17:43 2027 cezaevlerine Kürt mahpuslara hak ihlalleriyle geldi
+2283 01.01 16:50 Fethi Abdullah 30 yıl sonra özgürlüğüne kavuştu ama GGM'ye götürüldü
+2285 01.01 16:34 Gazeteci Hüseyin Aykol mezarı başında anıldı
+2286 01.01 16:26 Ekrem İmamoğlu: "2027, adil seçim ve temiz sandık için seferberlik yılıdır"
+## TR BirGun
+2290 02.01 14:39 İran saldırısıyla Epstein dosyaları arasındaki zamanlamaya dikkat: Almanya'da ABD-İsrail saldırıları nasıl görüldü?
+2295 02.01 14:07 İran uzmanı Ezgi Uzun-Teker: ABD saldırılarının amacı İran'ı ablukaya alarak müzakereye zorlamak
+2296 02.01 14:01 Suriye'de M5 karayolundaki 3 bomba imha edildi
+2301 02.01 12:59 Esenler Erokspor, Merkezefendi Belediyesi'ni mağlup etti
+2309 02.01 12:09 Johnny Davis, Körfez Basket'ten Real Madrid'e gidiyor
+2316 02.01 11:43 Zeynep Sönmez'in Brisbane'deki rakibi belli oldu
+2317 02.01 11:32 Hindistan'da boks ve golf federasyonlarının tanınması askıya alındı
+2321 02.01 11:01 Fransa Ligi'nde derbi heyecanı: Günün progdamı
+2325 02.01 10:51 İtalya'da yılın ilk maçında tribünlerden iki ayrı protesto
+2335 02.01 10:03 2 kentte ulaşıma kar engeli
+2339 02.01 09:27 Ankara'da yeni yılın yargı gündemi: Belediyeler, örgütlü suçlar ve kritik davalar
+2345 02.01 08:52 19 ayın anketleri açıklandı: AKP ve butlan CHP'sinde dikkat çeken düşüş
+2347 02.01 08:50 Dondurucu soğuklar etkisini artırdı: Göle'de sıcaklık eksi 26,9 derece
+2348 02.01 08:41 Vaclav Cerny için Schalke 04 iddiası
+... +41
+## TR BloombergHT
+2426 02.01 15:19 Küresel hisse senetlerinde yapay zekâ damgası
+2435 02.01 09:40 Bloomberg analizi: Savaş tırmanırsa petrol 130 doları görebilir
+2436 02.01 09:28 ABD, Hürmüz'de gemilere güvenlik desteğini askıya aldı
+2441 02.01 08:09 Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık
+2442 02.01 04:18 ABD ve İsrail, İran'a saldırdı
+2446 01.01 16:30 Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları
+## TR Cumhuriyet
+2447 02.01 15:25 AKP'den ABD ve İsrail'in İran saldırılarına tepki: 'Son derece olumsuz bir durum'
+2450 02.01 15:16 Rusya'dan saldırılara kınama: 'Eisenkot, Netanyahu'nun savaş yanlısı politikasını sürdürüyor!'
+2451 02.01 15:13 Cumartesi Anneleri'nden 2027'nin ilk haftasında adalet çağrısı: 'Vazgeçmedik, vazgeçmeyeceğiz'
+2453 02.01 15:11 ADD Kartal Şube Başkanı Arif Anıl Öztürk duyurdu: Murat Ağırel'den cezaevi memurları için çağrı
+2455 02.01 15:03 Küresel büyüme ve enflasyon senaryosu: Hürmüz Boğazı ve 130 dolarlık petrol riski
+2456 02.01 15:01 15 Temmuz, FSM, Osmangazi ve Çanakkale Köprüsü geçiş ücreti ne kadar oldu? 2027 Köprü ve otoyol ücretleri
+2457 02.01 14:55 3'üncü kattaki balkondan düşen 6 yaşındaki çocuk yaralandı
+2462 02.01 14:29 Son dakika... Dışişleri'nden ABD ve İsrail'in İran saldırılarına ilişkin ilk açıklama: 'Trump' yok, 'derin endişe' var!
+2465 02.01 14:18 Irak'ta 10 vilayette 25 nokta hedef alındı: 42 ölü, 165 yaralı
+2468 02.01 13:53 Araştırma: Orta yaşta bu üç riskten uzak duranlar demans olmadan neredeyse 13 yıl daha uzun yaşıyor
+2469 02.01 13:51 Van Gogh'un 'Yıldızlı Gece' tablosuna 'Gazze' protestosu: Kırmızı boya attı!
+2477 02.01 13:19 Üzüm diyarı olarak biliniyordu, ilk kez 3 farklı ürün yetiştirildi
+2480 02.01 13:09 Spiker Ela Rumeysa Cebeci yeni yıla hastanede girdiğini açıkladı: 'Hücredeki günlerin izlerini ciğerlerimde taşıyorum'
+2482 02.01 12:43 Yılbaşı ve hafta sonu tatili birleşti: Uludağ'da tatilci yoğunluğu
+... +70
+## TR DW-TR
+2638 02.01 10:44 İran'a yeni saldırı: ABD Kongresi Trump'ı azletmeye hazırlanıyor
+2639 02.01 08:41 Almanya'da neden herkes organ bağışçısı olamıyor?
+2640 02.01 08:35 Yapay zeka çağında bankadaki paramız güvende mi?
+## TR Diken
+2643 02.01 15:17 ABD'nin Küba'ya saldırısının meşrulaştırılmasında uluslararası medyanın rolü
+2646 02.01 12:58 İran: 97 kişi şehit, 389 kişi yaralı
+2647 02.01 12:33 Uyarı: Yaklaşık 350 milyon iPhone tehlikede
+2648 02.01 11:48 İsrail: İran saldırılarına 200 savaş uçağıyla katıldık
+2651 02.01 09:34 Sekiz ilde sağanak yağış bekleniyor: Dördüne sarı kodlu uyarı
+2653 02.01 08:39 IRNA duyurdu: Hamaney'in işaret edildiği Meşhed'de altı ölü var
+2654 02.01 08:09 Tunca Bengin: Bölünme sonrasında YENİ Parti daha büyük parça CHP daha küçük parça sadece…
+2655 02.01 08:06 Mahmut Aydoğmuş: Hani sıkı maliye politikası izlenecekti, hani enflasyonla mücadeleye destek verilecekti?
+2656 02.01 08:03 Jale Özgentürk: Kadıköy ve Dolapdere'nin tezgâhlarında ekonominin resmi tablolarına sığmayan bir Türkiye var
+2657 02.01 08:00 Selin Nakıpoğlu: Yenilgiye uğratılmak istenen yalnızca Küba devrimi değil, başka bir dünyanın mümkün olduğuna dair inancımızdır
+2658 02.01 07:57 Tuğçe Madayanti Şen: Hollywood artık yalnızca Amerikan sermayesiyle şekillenmiyor
+2659 02.01 07:55 Salih Cenap Baydar: Karşıda tıka basa yiyen düşman, burada lokmasını sayan sen
+2660 02.01 07:51 Ali Bayramoğlu: Toplumsal gruplar arası etkileşim, bir süredir yerini kimlikler arası siyasi gerginliğe bırakmış durumda
+2661 02.01 07:48 Çisil Sohodol: Yılın nasıl geçeceğine ilişkin tahminler yapmak yerine belki de kendimize başka bir soru sormalıyız
+... +8
+## TR Dunya-Gzt
+2681 02.01 14:47 2027 kıdem tazminatında yeni hesap: 20 yıl çalışana 1,6 milyon TL'ye varan ödeme
+2682 02.01 14:42 İsrail basınından İran'a ilişkin 17 kişilik hedef listesi iddiası
+2685 02.01 13:20 Binance'ten iPhone kullanıcılarına kritik uyarı: Cihazlarınızı güncelleyin
+2686 02.01 13:12 Füzeler kripto para piyasasını vurdu: Bitcoin ve altcoinlerde son durum
+2687 02.01 12:47 Orta Doğu'da can kayıpları artıyor
+2691 02.01 12:06 İran'dan ABD'ye güvenli ticaret tehdidi
+2692 02.01 11:54 Körfez'de enerji alarmı: İran'dan tankerlere yasak, QatarEnergy'den faaliyetleri durdurma kararı
+2693 02.01 11:36 Körfez'de uçuş krizi
+2699 02.01 10:20 Fiber internet abone sayısı 11 milyonu aştı: 5 yılda yüzde 143 artış
+2700 02.01 09:47 Teknoloji devlerinin karnesi: İşte kazandıran ve kaybettiren hisseler
+2702 02.01 09:18 Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı
+2703 02.01 09:08 Piyasaları kritik hafta bekliyor: İran saldırıları, enflasyon ve ABD istihdamı gündemde
+2704 02.01 09:03 Vapurlarda satılıyordu: 39 yıllık üreticisi iflas etti
+2705 02.01 08:56 Kola savaşlarında dengeler değişiyor: Pepsi, Coca-Cola karşısında neden kaybediyor?
+... +9
+## TR Ekonomim
+2728 02.01 15:23 Böbreklerin zorlandığını gösteren 7 belirti: Vücudunuzdaki bu değişiklikleri hafife almayın!
+2729 02.01 15:22 ORGANİZASYON HİZMETİ ALINACAKTIR
+2730 02.01 15:20 PENDİK BELEDİYE BAŞKANLIĞI
+2731 02.01 15:00 Batı Şeria'da kent girişleri kapatıldı, Filistin kentleri arasında ulaşım durma noktasına geldi
+2735 02.01 14:35 Savaşların dünya ekonomisine etkisi: Cephelerden piyasalara yayılan kriz
+2736 02.01 14:18 Mars keşfinde tarihi dönüm noktası: Curiosity rekor kırdı
+2737 02.01 14:15 Borsada kesintisiz beş yıllık yükseliş: İşte o hisseler
+2739 02.01 14:13 ABD ve İsrail, İran'a saldırdı: Operasyon ne kadar sürecek?
+2740 02.01 14:03 Çin’in nükleer cephaneliğindeki yavaşlama doktrin değişimi mi?
+2741 02.01 14:02 İran'ın nükleer kalbi Natanz neden bu kadar önemli? İşte tesisin bilinmeyenleri
+2742 02.01 13:49 Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede
+2743 02.01 13:45 BİM'DE YENİ HAFTA FIRSATLARI! AKTÜEL ÜRÜNLER VE FİYATLAR BELLİ OLDU (BİM 5-11 OCAK)
+2746 02.01 13:31 2026 için yapılan kıyamet tahmini tutmadı: Şimdi sırada yapay zekâ var
+2751 02.01 13:14 Prof. Dr. Ege Yazgan'dan Türkiye ekonomisine ilişkin kritik değerlendirmeler
+... +26
+## TR Euronews-TR
+2814 02.01 13:45 İran'dan ABD ve İsrail'e 'ezici karşılık' sözü: Savaş bölgeye yayılıyor
+2815 02.01 13:02 Karbala'da Şii ibadethaneler vuruldu: PMF'ye göre ABD-İsrail saldırılarında 15 ölü
+2816 02.01 13:00 Orta Doğu'da hava sahaları kapatıldı, uçuşlar iptal edildi: Yolcuların bilmesi gerekenler
+2817 02.01 12:55 AB'den ABD ve İsrail'in İran saldırıları sonrası 'azami itidal' çağrısı
+2821 02.01 12:16 Yunan donanmasına ait fırkateyn Güney Kıbrıs'a gönderiliyor
+2822 02.01 11:33 Küba'dan ABD'nin İHA iddialarına yanıt: Tamamen savunma amaçlı
+2823 02.01 11:18 Spor salonlarında bayılma vakaları: Aşırı protein ve takviyeler kalbe zararlı mı?
+2824 02.01 10:20 Ukrayna: Ateşkes süresince Rus saldırılarında 16 kişi öldü, 44 kişi yaralandı
+2826 02.01 08:28 Kolombiya ordusu uyuşturucu kaçakçılarını havadan vurdu: En az 31 kişi öldü
+2827 02.01 07:02 2027'de hava durumu: El Niño'nun serin muadili La Niña hakkında neler biliniyor?
+2829 02.01 07:00 Uzay 2027: Artemis III'den Gaganyaan'a yılın kritik görevleri ve gelişmeleri
+2830 02.01 07:00 2027'nin seyahat etmeye değer yedi büyük spor etkinliği
+2831 02.01 06:30 Ryanair 2027 için 180 yeni uçuş rotası açıkladı: Şimdiye kadarki en büyük sefer planı
+2832 01.01 20:52 Gökbiliminde ilk: Güneş Sistemi dışındaki bir gezegenden radyo sinyali alındı
+... +6
+## TR Evrensel
+2842 02.01 14:48 Ankara’dan saatler sonra gelen açıklama: ABD ve İsrail’e kınama yok
+2845 02.01 14:12 Cihatçı HTŞ yönetimi ABD ve İsrail’in saldırılarına sessiz kaldı, İran’ı kınadı
+2847 02.01 14:02 Hizbullah’tan İran’a saldırılara tepki: Saldırılar ABD ve İsrail’in hegemonyasını reddeden tüm halkları hedef alıyor
+2849 02.01 13:56 Tez-Koop-İş Samsun Şube Başkanı Sayın’dan Genel Merkeze tepki: “İşçiye hesap vereceksiniz”
+2850 02.01 13:50 İsrail ateşkese rağmen Gazze’de saldırılarını sürdürüyor: 48 saatte 23 ölü
+2851 02.01 13:48 Katar'dan bölgesel gerilimi düşürmek için diplomasi trafiği
+2854 02.01 13:41 Ankara'da hasta mahpus eylemi: Mesanesinde tümör bulunan Sabri Yavuz’un infazının ertelenmesi istendi
+2856 02.01 13:39 Tanrıkulu Silivri ziyareti sonrası açıklama yaptı: AİHM ve AYM kararları yok sayılıyor
+2858 02.01 13:39 “Zabıtalık sadece bir görev değil, tanınması gereken bir meslektir”
+2860 02.01 13:14 TİP'ten ABD ve İsrail'in İran saldırılarına tepki: Emperyalist barbarlığın yeni bir boyutu
+2861 02.01 13:13 Bilimler Köyü açık derslerinin 6'ncı haftasında: Kozmoloji, antropoloji ve arkeoloji dersleri yapıldı
+2862 02.01 13:09 İdare ve gözlem kurullarının keyfi kararları sürüyor: 30 yıldır cezaevinde olan mahpusun tahliyesi ikinci kez ertelendi
+2863 02.01 13:06 Emekli vatandaş eylem yaptı: “30 bin kira, 35 bin bakkal borcu, 10 bin fatura. Nasıl geçineceğim?"
+2864 02.01 13:04 Spot elektrik piyasasında işlem hacmi yüzde 32.69 geriledi
+... +57
+## TR Haberturk
+2990 02.01 15:18 Sevtap Parman'ın son fotoğrafı iddiası gündem oldu
+2991 02.01 15:11 "İyi ki kızımın annesi sensin"
+2992 02.01 15:10 Brugge'da Bruggelu gibi olmak
+2994 02.01 14:59 "Eisenkot ve Trump, Florida'da anlaşmıştı"
+2996 02.01 14:43 Dikkat! Yanlış kullanımı mezara kadar götürebilir
+2997 02.01 14:40 ABD ve İsrail'in İran'a saldırılarına dünyadan tepkiler
+3000 02.01 14:23 İran'a 'destansı öfke' saldırıları
+3002 02.01 13:41 Yunanistan'da grip ve Covid-19 salgınlarının marta kadar etkili olması bekleniyor
+3007 02.01 13:18 80 yaşındaki komşunu öldürmüştü... Cinayetini anlattı
+3008 02.01 13:16 Elif toprağa verildi eşinin tedavisi sürüyor
+3009 02.01 13:16 Baba ile oğlunun yürek yakan kaderi
+3012 02.01 12:57 Eve tek tek çağırıp öldürmüş! Miras katliamında kanlı plan
+3013 02.01 12:57 Yoldaki pancar 2 kişiye ölüm oldu
+3014 02.01 12:53 Aynı yönde aynı şekilde...
+... +70
+## TR Medyascope
+3156 02.01 14:30 Nur Mehmet Güler yazdı: Demirtaş’ı hangi ölçütlerle değerlendirmeliyiz?
+3158 02.01 12:08 Eksik Olan (348): Trump, Musk ve Karanlık Aydınlanma: Demokrasi tehlikede mi?
+3159 02.01 11:31 Özlem Yalım yazdı: Mimarlıkta, tasarımda 2027’ye girerken
+3160 02.01 10:49 Ercan Jan Aktaş yazdı | Süreç (101) – Yeni bir siyasal eşiğin anatomisi: Çatışma, müzakere ve demokratik barış arayışı
+3161 02.01 10:26 Tunay Şendal yazdı | Makbul muhalefet arayışı: “Çiçeksiz bahar”
+3162 02.01 10:00 Ruşen Çakır yorumladı: Erdoğan muhalefeti etkisizleştirmek için neler yapabilir?
+3164 02.01 09:16 Gözde Şeker yazdı: Umutlu babalar, temkinli anneler, adı “Barış” konamayan bebekler
+3165 02.01 08:50 Trump İran’a yeniden saldırmaya nasıl karar verdi?
+3166 02.01 08:45 Müge İplikçi yazdı: Aman ha!
+3170 01.01 18:23 Gülistan Sönük Medyascope’a açıkladı: Göreve iade edilecek mi?
+3171 01.01 16:28 Tarık Çelenk yazdı: Küfre gülüp, hicve kızmak
+3172 01.01 16:00 Serbay Şenkal siyasetin futboldaki etkisini anlattı: “Ekonomi konuşulmasın diye vatandaşı futbol üzerinden kavga ettiriyorlar”
+## TR NTV
+3173 02.01 15:16 Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz
+3175 02.01 14:15 Kuvvetli sağanak yağmura dikkat: Meteoroloji dört şehir için sel ve su baskını uyarısı yaptı
+3176 02.01 14:00 Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı
+3177 02.01 13:45 ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?
+3179 02.01 13:14 Bakan Uraloğlu: 12 uçağımız yerde bulunmaktadır
+3181 02.01 10:44 Çelik levha yüklü TIR kontrolden çıktı, yol savaş alanına döndü
+3182 02.01 10:31 5 gün yıllık izinle 35 gün tatil yapılabilecek
+3185 02.01 08:45 AKINCI'dan MORFOZ XR ile tam isabet
+3186 02.01 08:14 Bursa'daki vahşetin ardından gün kavgası çıktı: "Öl be kadın"
+3187 02.01 07:48 Çelik: Gazze'de masumlara yapılan saldırıları lanetliyoruz
+3195 01.01 16:56 KAAN 1'i gören öğrencilerin sevinci
+3198 01.01 15:33 İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi
+## TR ResmiGazete
+3199 02.01 --:-- Müdahaleli Olmayan Araştırmaların Kurumsal Değerlendirme Etik Kurulları Yönetmeliği
+3200 02.01 --:-- Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrüt Faiz Oranı ve Alacağın Tahsili Masrafları İçin Talep Edilebilecek As
+## TR Sozcu
+3201 02.01 15:27 ABD İran'a saldırdığı dehşet verici görüntüleri yayınladı
+3203 02.01 15:06 Savaş başlayınca pazartesi itibarıyla uzaktan eğitime geçme kararı aldılar
+3204 02.01 15:01 Dışişleri'nden ABD, İsrail ve İran'a çağrı: Ateşkes ilan edin, müzakere masasına dönün
+3205 02.01 14:59 Türklerin gözde ülkesinde 100 binden fazla ev ve iş yeri karanlığa gömüldü
+3207 02.01 14:52 İran ABD tesislerini hedef aldı: Irak'taki Büyükelçilik böyle vuruldu
+3208 02.01 14:41 Plastik poşetten 3 odalı ev inşa ettiler
+3211 02.01 14:19 İki ülkeyi birleştirmek için yer altından 21 milyon metreküp kaya çıkaracaklar
+3212 02.01 14:08 Dükkana çocukla girdi, 100 midye dolmayı alıp kaçtı
+3214 02.01 14:01 200 yıldır çarkları dönen 'canavar': Köylüler ormana çuvalla un taşıyor
+3216 02.01 13:56 Komşuda iki salgın birden: Mart ayına kadar sürecek
+3217 02.01 13:52 Nakit parayı alüminyum folyoya sarmaya başladılar
+3218 02.01 13:42 Türkiye'nin kar lideri belli oldu: Rakiplerine fark attı
+3220 02.01 13:32 İran'dan korkulan açıklama: 'Bu savaş bölge sınırlarını aşacak'
+3221 02.01 13:32 Yolcu uçağında dehşet anları: Füzeler yanlarında patladı
+... +35
+## TR TRT-Haber
+3308 02.01 15:19 Almanya'da İran'a yönelik saldırıların ardından yeni enerji fiyatı şoku uyarısı
+3309 02.01 15:13 İletişim Başkanı Duran: Tüm tarafları müzakere masasına dönmeye çağırıyoruz
+3311 02.01 15:04 Yunanistan'ın GKRY'ye Patriot bataryası göndermeyi değerlendirdiği iddiası
+3312 02.01 14:59 İran Devrim Muhafızları, ABD'ye ait MQ1 tipi SİHA'yı düşürdüğünü duyurdu
+3314 02.01 14:57 CNN: İsrail ve ABD, saldırılarda İran lideri Hamaney'in öldürülüp öldürülmediğini değerlendiriyor
+3315 02.01 14:55 AK Parti Genel Başkan Yardımcısı Zorlu: İstanbul 574 yıldır Türk şehridir
+3316 02.01 14:53 ABD'li askeri kaynaklar: İran saldırısı tek seferlik değil
+3322 02.01 14:38 Ömer Çelik: Saldırılar bölge barışını ve uluslararası hukuku yaralıyor
+3323 02.01 14:37 İran, Irak ve Körfez ülkelerinde ölü sayısı artıyor
+3324 02.01 14:34 İletişim Başkanlığı yalanladı, işgalci İsrail ordusu paylaşımı sildi
+3325 02.01 14:28 ABD ve İsrail'in İran'a yönelik yeni saldırılarında son durum: Dün geceden bu yana neler yaşandı?
+3330 02.01 14:11 İran'dan petrol tankerlerine uyarı: Bir saat içinde uzaklaşın
+3332 02.01 14:05 İran: ABDİsrail saldırılarında İlam eyaletinde 6 asker, Çabahar'da 14 kişi öldü
+3335 02.01 13:52 İran Devrim Muhafızları: ABD'ye ait LUCAS tipi İHA düşürüldü
+... +33
+## TR Teyit
+3430 02.01 10:00 Üçüncü şahıs etkisi nedir?
+3431 30.12 15:50 DSÖ Başkanı her an yeni bir pandeminin başlayabileceğini mi duyurdu?
+## TR YetkinReport
+3432 02.01 11:37 İran’a yine ABD-İsrail saldırısı: Trump bir taşla üç kuş vurma hesabında
+3433 01.01 14:08 Gazze için İstanbul yürüyüşü, Bilal Erdoğan ve Ankara usulü Kremlinoloji
+3434 01.01 10:30 Türkiye 2027’ye hangi açık dış politika dosyalarıyla girdi?
+3435 31.12 12:58 Ankara S-400’lerin gönderildiği adresi güvenlik gerekçesiyle açıklamıyor
+3436 31.12 07:25 1 Ocak sabahı dünya değişmeyecek: peki ya biz?
+3437 31.12 06:40 Kuzey Kıbrıs’ta sol koalisyonun sınavı: eşitlik, Ankara ve izolasyon
+## KALAN olaylar: iki ve daha cok yayin yazdi, olaylar.txt'ye sigmadi
+708 02.01 10:48 [2 yayin] Colombia’s president says strike on drug trafficking group kills 31
+882 01.01 22:59 [2 yayin] Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends
+1521 01.01 23:36 [2 yayin] Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor - Engadget
+960 01.01 22:54 [2 yayin] ‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor
+1232 01.01 16:45 [2 yayin] Hakeem Jeffries calls for pause of advanced AI models
+2263 02.01 15:29 [2 yayin] İran'ın misillemeleri: Hangi ülkeler hedef alındı?
+85 02.01 15:23 [2 yayin] Automarkt - Norweger kaufen immer mehr chinesische E-Autos - Marktanteil bei Neuwagen mehr als 20 Prozent
+92 02.01 15:23 [2 yayin] Digitales - Verfassungsschutz warnt vor Cyberangriffen "in ungekanntem Ausmaß"
+99 02.01 15:23 [2 yayin] Parteien - CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen
+101 02.01 15:23 [2 yayin] Anfrage - Mehr als 10.000 Bundesbedienstete haben Nebentätigkeit
+97 02.01 15:23 [2 yayin] Iran-Krieg - "Wirtschaftsweise" Schnitzer: "Neuer Energiepreisschock droht"
+2988 02.01 15:23 [2 yayin] GKRY'deki İngiliz üssüne İran füzesi enkazı düştü
+2449 02.01 15:17 [2 yayin] Doha'ya giden 8 uçak İstanbul Havalimanı’na yönlendirildi
+3202 02.01 15:14 [2 yayin] Son dakika... İsrail Başbakanı Eisenkot'tan İran mesajı
+1757 02.01 15:05 [2 yayin] Kletterer in Not – Mutter schloss kurz zuvor Versicherung ab
+695 02.01 15:03 [2 yayin] US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks
+1758 02.01 15:00 [2 yayin] Kalt und wechselhaft in die neue Woche - Vorsicht vor Glätte
+3174 02.01 15:00 [2 yayin] Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027
+2288 02.01 15:00 [2 yayin] Sunderland-Hull City maçı saat kaçta, hangi kanalda?
+1001 02.01 14:58 [2 yayin] Russia resumes air strikes on Ukraine after fragile truce ends
+2732 02.01 14:54 [2 yayin] A101’E BU HAFTA NELER GELİYOR? İŞTE MERAKLA BEKLENEN TAM FİYAT LİSTESİ! (A101 7-13 OCAK)
+3317 02.01 14:49 [2 yayin] GKRY'deki İngiliz askeri üssü için tahliye emri verildi
+796 02.01 14:48 [2 yayin] Nine dead in Bangladesh clashes in ex-PM Hasina's home district
+257 02.01 14:37 [2 yayin] Reaktionen auf Angriffe in Iran: „Illegal, völlig irrsinnig und sicherheitspolitisch kontraproduktiv“
+2734 02.01 14:37 [2 yayin] İran duyurdu, eski Savunma Bakan Vekili İbni Rıza öldürüldü
+2999 02.01 14:34 [2 yayin] Irak, İran'dan sonra en çok zarar gören ülke
+815 02.01 14:26 [2 yayin] Trump lets chip export bill become law without his signature
+2844 02.01 14:23 [2 yayin] Muş İl Milli Eğitim Müdürü görevden alındı
+2738 02.01 14:14 [2 yayin] Azerbaycan İran'daki sivillere insani yardım göndermeye hazır olduğunu duyurdu
+1016 02.01 14:06 [2 yayin] Trump to hold news conference on renewed attacks on Iran
+681 02.01 14:06 [2 yayin] One year after Maduro’s ouster, Venezuela faces an uncertain future
+3333 02.01 14:02 [2 yayin] GKRY basını: Vatandaşlar Ada genelinde patlama sesleri duyuyor
+1865 02.01 13:58 [2 yayin] Konjunktur: Iran-Krieg könnte deutsche Wirtschaft empfindlich treffen
+942 02.01 13:46 [2 yayin] Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call
+3001 02.01 13:42 [2 yayin] Kırsal kalkınma hibelerinin yarısı hayvancılığa aktarıldı
+2857 02.01 13:39 [2 yayin] Irak'ta saldırılarda can kaybı 42'ye yükseldi
+3219 02.01 13:38 [2 yayin] Kalp krizi geçiren uzman çavuş toprağa verildi; babası da aynı nedenle ölmüş
+3338 02.01 13:38 [2 yayin] Devrim Muhafızları Komutanı Vahidi suikast iddialarını yalanladı
+3223 02.01 13:28 [2 yayin] 8 banka emekli promosyonunu güncelledi: Ödemeler 30 bin liraya ulaştı
+272 02.01 13:20 [2 yayin] Neujahr: Unbekannte zünden Pyrotechnik, Kleidung von Spaziergänger fängt Feuer
+514 02.01 13:03 [2 yayin] US-Militär: Den markigen Worten folgen schwere Bomben
+943 02.01 13:00 [2 yayin] Why Trump’s renewed attack on Iran’s leadership is a huge gamble
+2030 02.01 13:00 [2 yayin] Here’s All the Best Undersung Science from 2026
+341 02.01 12:56 [2 yayin] Neue Angriffe gegen Iran - Bundesregierung sehr besorgt
+403 02.01 12:53 [2 yayin] Trump beziffert Wahrscheinlichkeit von Chameneis Tod auf bis zu 70 Prozent
+3016 02.01 12:44 [2 yayin] "Hudut kapılarında yoğunluk" iddialarına yalanlama
+3157 02.01 12:39 [2 yayin] Cumartesi Anneleri 1136. haftada zamanaşımına karşı yasal düzenleme istedi
+406 02.01 12:38 [2 yayin] Sturm „Eric“ fordert Todesopfer – mehr als 1000 Einsätze in Baden-Württemberg
+2876 02.01 12:07 [2 yayin] İfade Özgürlüğü Derneği: Dört ayda 8 bin 420 X hesabı erişime engellendi
+580 02.01 12:06 [2 yayin] Am Neujahrstag: Mann in München tot aufgefunden - Sohn festgenommen
+2059 02.01 11:59 [2 yayin] Anthropic: Claude gibt Infos jahrelang an Sift weiter
+3238 02.01 11:58 [2 yayin] Anıl Şirin kimdir, ne öğretmeniydi, neden öldü (hastalığı?)
+977 02.01 11:57 [2 yayin] Hormuz shipping halts again as attacks on Iran reignite risk
+1921 02.01 11:45 [2 yayin] Bahn-Baustellen Anfang 2027: Monatelange Ausfälle bei der S6 in Düsseldorf – Kölner Hauptbahnhof gesperrt
+2275 02.01 11:36 [2 yayin] “Her yıl acılarımızı yeniden hatırlıyoruz”
+1204 02.01 11:35 [2 yayin] Modi Calls for Energy Security Measures as Iran War Flares Up
+2694 02.01 11:31 [2 yayin] İstanbul'un barajlarında son 8 yılın zirvesi
+1775 02.01 11:30 [2 yayin] Jeder vierte Metall- und Elektrobetrieb plant 2027 Jobabbau
+2882 02.01 11:30 [2 yayin] Kocaeli'nde şüpheli kadın ölümü: Kanser hastası kadın evinde ölü bulundu
+2649 02.01 11:23 [2 yayin] Mücteba Hamaney'in hesabından videolu paylaşım

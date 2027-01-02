@@ -1,0 +1,122 @@
+[
+{
+"repo": "physicsdolphin/nv-uefi-unlocker",
+"dil": "Rust",
+"yildiz": 10641,
+"bugun": 1978,
+"konu": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+"url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+},
+{
+"repo": "soxoj/maigret",
+"dil": "Python",
+"yildiz": 44195,
+"bugun": 832,
+"konu": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+"url": "https://github.com/soxoj/maigret"
+},
+{
+"repo": "NVIDIA/SkillEvaluator",
+"dil": "Python",
+"yildiz": 6269,
+"bugun": 783,
+"konu": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+"url": "https://github.com/NVIDIA/SkillEvaluator"
+},
+{
+"repo": "firecrawl/firecrawl",
+"dil": "TypeScript",
+"yildiz": 228975,
+"bugun": 1120,
+"konu": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+"url": "https://github.com/firecrawl/firecrawl"
+},
+{
+"repo": "hatchet-dev/hatchet",
+"dil": "Go",
+"yildiz": 9336,
+"bugun": 403,
+"konu": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+"url": "https://github.com/hatchet-dev/hatchet"
+},
+{
+"repo": "mattpocock/skills",
+"dil": "Shell",
+"yildiz": 365718,
+"bugun": 1518,
+"konu": "Skills for Real Engineers. Straight from my .agents directory.",
+"url": "https://github.com/mattpocock/skills"
+},
+{
+"repo": "shinyobjectz/raea",
+"dil": "TypeScript",
+"yildiz": 10699,
+"bugun": 1014,
+"konu": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+"url": "https://github.com/shinyobjectz/raea"
+},
+{
+"repo": "LadybirdBrowser/ladybird",
+"dil": "Rust",
+"yildiz": 73828,
+"bugun": 399,
+"konu": "Truly independent web browser",
+"url": "https://github.com/LadybirdBrowser/ladybird"
+},
+{
+"repo": "AlexsJones/llmfit",
+"dil": "Rust",
+"yildiz": 42693,
+"bugun": 385,
+"konu": "Hundreds of models & providers. One command to find what runs on your hardware.",
+"url": "https://github.com/AlexsJones/llmfit"
+},
+{
+"repo": "anefzaoui/misterdownloadmanager",
+"dil": "Rust",
+"yildiz": 29383,
+"bugun": 383,
+"konu": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+"url": "https://github.com/anefzaoui/misterdownloadmanager"
+},
+{
+"repo": "storytold/craft-anything",
+"dil": "Rust",
+"yildiz": 59019,
+"bugun": 848,
+"konu": "Craft Anything: understand how any software works, and craft your own.",
+"url": "https://github.com/storytold/craft-anything"
+},
+{
+"repo": "stanfordnlp/dspy",
+"dil": "Python",
+"yildiz": 40285,
+"bugun": 50,
+"konu": "DSPy: The framework for programming—not prompting—language models",
+"url": "https://github.com/stanfordnlp/dspy"
+},
+{
+"repo": "monicahq/monica",
+"dil": "PHP",
+"yildiz": 26720,
+"bugun": 149,
+"konu": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+"url": "https://github.com/monicahq/monica"
+},
+{
+"repo": "t8y2/motty",
+"dil": "Go",
+"yildiz": 7290,
+"bugun": 644,
+"konu": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+"url": "https://github.com/t8y2/motty"
+},
+{
+"repo": "unslothai/unsloth",
+"dil": "Python",
+"yildiz": 86832,
+"bugun": 454,
+"konu": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+"url": "https://github.com/unslothai/unsloth"
+}
+]
