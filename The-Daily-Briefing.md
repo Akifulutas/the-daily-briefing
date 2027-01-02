@@ -1,4 +1,4 @@
-# The Daily Briefing · 7.3
+# The Daily Briefing · 7.4
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -13,9 +13,9 @@ Sayı **tam 08:00 ve 20:00'de** yayına girer. Bunu GitHub yapar; sen sayıyı e
    - `BASLA`: yeni sayı hazırla. `DEVAM`: `calisma/` içindeki taslaktan sürdür, baştan başlama ve yazılmış maddeyi yeniden araştırma.
 2. Topla ve seç: aşağıdaki okuma sırası.
 3. Her haberin sayfasını aç, `kanit.tsv` satırını yaz, sonra haberi `icerik.json` içine yaz. **Önem sırasıyla yaz:** `kriz`, `eylem`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`, `ai`, sonra diğerleri. Beş on haberde bir dosyaya işle; dosya iki dakikada bir kendiliğinden yedeklenir, `kaydet` çalıştırman gerekmez. Dosya her kayıtta geçerli JSON olsun.
-   Kotan biterse bir şey yapman gerekmez: diğer hesap 20 dakika kayıt görmezse kaldığın yerden sürdürür. Saat gelir de sayı bitmemişse GitHub yalnız doğrulanmış maddelerle kısa sayı yayımlar, tam sayı bitince onun yerine geçer.
+   Kotan biterse bir şey yapman gerekmez: diğer hesap 15 dakika kayıt görmezse kaldığın yerden sürdürür. Saat gelir de sayı bitmemişse GitHub yalnız doğrulanmış maddelerle kısa sayı yayımlar, tam sayı bitince onun yerine geçer.
    Ağın açıksa sayfayı `python3 araclar/brifing.py oku ADRES1 ADRES2 …` ile aç: metin ekrana gelir, kanıt ifadesini oradan kopyala. Her on haberde bir `python3 araclar/brifing.py kanit` çalıştır: kaydedilmiş sayfalarda bulunmayan ifade ve sayıları GitHub'ı beklemeden gösterir.
-   Bütün bölümler yazılınca `python3 araclar/brifing.py iskelet eksik` çalıştır: zayıf bölümleri, kısa haber adaylarını ve tek kaynaklı haberler için ikinci kaynağı adresiyle verir. Bunları bitirmeden denetime geçme.
+   Bütün bölümler yazılınca `python3 araclar/brifing.py iskelet eksik` çalıştır: zayıf bölümleri, kısa haber adaylarını, önceki sayıdan tekrarları, tek kaynaklı haberler için ikinci kaynağı ve az bilinen site yerine büyük yayını adresiyle verir. Bunları bitirmeden denetime geçme.
 4. `python3 araclar/brifing.py denetle`. GitHub, yazdığın her kaynağı ayrıca açar ve kanıt ifadesini, metindeki ve grafikteki sayıları sayfada arar. Bütün HATA satırlarını düzelt ve yeniden çalıştır. UYARI satırlarını tek tek değerlendir. Denetimi geçmek için kaynağı değil haberi düzelt.
 5. `python3 araclar/brifing.py yayinla`. Çıktıya uy:
    - `HAZIR`: sayı sıradadır. Yayın saatini bekleme, raporu yaz ve bitir. Saat geçtiyse komut hemen yayımlar.
@@ -37,13 +37,21 @@ Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldek
 | 45 | `iskelet gorsel`, `sayilar`. |
 | 45–50 | `denetle`, düzelt, `yayinla`; `EKSIK` yazarsa tamamla ve yeniden `yayinla`. |
 
-Erken bittiyse kalan süre boşa gitmesin: yazım 20 dakikada bittiyse kalan süreyi zayıf bölümlere ayır. Geç başladıysan aynı sırayla ilerle ve adetleri azalt; `github` ve `ekran` yine de yazılır, çünkü kalıpları hazırdır ve birkaç dakika sürer.
+Erken bittiyse kalan süre boşa gitmesin: yazım 20 dakikada bittiyse kalan süreyi önce tek kaynaklı ve az bilinen kaynaklı haberlere, sonra zayıf bölümlere ayır. Bitirmeden önce ilk üç haberi ve iki `ozet` satırını kaynağın yanında bir kez daha oku. Geç başladıysan aynı sırayla ilerle ve adetleri azalt; `github` ve `ekran` yine de yazılır, çünkü kalıpları hazırdır ve birkaç dakika sürer.
 
 Emeğin yaklaşık yarısını taramaya ve sayfa açmaya, üçte birini senteze ve yazıya, kalanını denetime ayır. Bağımsız sayfaları aynı adımda paralel aç.
 
-## Her sayı tek başına tamdır
+## Her sayı tek başına tamdır, ama öncekinin kopyası değildir
 
-Tek istisna `degisen` bölümüdür: `iskelet degisen` önceki sayının konularını ve o sayıdan sonra çıkan başlıkları listeler, sen sayfayı açıp yeni gelişmeyi yazarsın. Bunun dışında önceki sayıları, arşivi veya canlı sayfayı okuma ve onlardan hiçbir metin, sayı ya da bağlantı alma. Bir olay dün de verilmiş olabilir; bugün hâlâ önemliyse son durumuyla yeniden yaz. Yalnız bu sayıyı okuyan biri şu üç soruyu yanıtlayabilmeli:
+Önceki sayıyı, arşivi veya canlı sayfayı okuma; onlardan metin, sayı ya da bağlantı alma. Neyin anlatıldığını komutlar bilir: `olaylar.txt` içinde `<< onceki sayida` işareti o olayın son sayıda yer aldığını ve yeni haberinin az olduğunu gösterir. İşaretsiz olay yenidir, önce ona bak. Ölçüm: 30 Aralık–2 Ocak sayılarında günün haberlerinin yaklaşık üçte biri bir önceki sayıda da vardı.
+
+- **Yeni gelişme var** (yeni sayı, karar, açıklama, sonuç): metni yeni gelişmeyle başlat, eski durumu bir yarım cümleyle hatırlat ve maddeye `"yeni"` alanını yaz: `"yeni": "can kaybı 18'den 20'ye çıktı"`. Okur görmez, denetim bakar: metinde olmayan veya dünkü metinde de geçen bir şey yazarsan sayılmaz.
+- **Yeni gelişme yok ama etkisi sürüyor:** `hafta` bölümüne bir kez yaz.
+- **Yeni gelişme yok:** yerine yeni bir haber koy. Yalnız bu sayıyı okuyan için vazgeçilmez olan en çok 8 madde olduğu gibi kalabilir.
+- `degisen` bölümü önceki sayının büyük konularının yeni durumudur: `iskelet degisen` konuları ve o sayıdan sonra çıkan başlıkları listeler, sayfayı açıp gelişmeyi yazarsın.
+- Önceki sayıda aynı adresle duran `lab`, `hn` ve `manset` satırını yazma.
+
+Yalnız bu sayıyı okuyan biri şu üç soruyu yanıtlayabilmeli:
 
 - Son 24 saatte ne oldu ve bugün ne yapmalıyım?
 - Bu hafta neler değişti?
@@ -66,7 +74,7 @@ NRW'de yaşayan, evli, Almanya ve Türkiye çifte vatandaşı üniversite öğre
 `basla` şu dosyaları getirir. Bu sırayla ve belirtilen kapsamda oku:
 
 1. `topla_out.txt`: sorunlu akışlar ve masa tablosu. “BU MASAYI ELLE TAMAMLA” yazan masayı arama aracıyla doldur. KESIK, akışın 24 saati kapsamadığı anlamına gelir; o yayının sessizliği haber yok demek değildir.
-2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim hatırlatır. Gerekçe haberin kendisiyle ilgili olur (“yalnız öneri, karar yok”). “Sayfa açılamadı” veya “alan adı sınırı doldu” gerekçe değildir: aynı olayı yazan başka yayını aç, `iskelet eksik` adreslerini verir. `~` satırı aynı olayın başka dildeki kümesini gösterir: tek kararda birleştir, ama önce iki sayfanın aynı olayı anlattığını gör.
+2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim hatırlatır. Gerekçe haberin kendisiyle ilgili olur (“yalnız öneri, karar yok”). “Sayfa açılamadı” veya “alan adı sınırı doldu” gerekçe değildir: aynı olayı yazan başka yayını aç, `iskelet eksik` adreslerini verir. `<< onceki sayida` işaretli olay için yukarıdaki kurala uy. `~` satırı aynı olayın başka dildeki kümesini gösterir: tek kararda birleştir, ama önce iki sayfanın aynı olayı anlattığını gör.
 3. `ai_lablar.txt`: 18 yapay zekâ şirketinin kendi sayfalarındaki son duyurular (OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Mistral, Microsoft, NVIDIA, Qwen, Kimi ve diğerleri). “elle bak” yazan lab için arama yap.
 4. `hn.txt`: Hacker News'in son 36 saatte en çok konuşulan 40 başlığı, puan ve yorum sayısıyla. En az üçünü haber yap, birkaçını da `hn` satırında bir iki cümleyle anlat.
 5. `basliklar.txt`: tek yayında kalan başlıklar. Resmî kurum, NRW, tüketici, mühendislik, mimarlık, bilim ve güvenlik haberlerinin çoğu buradadır. Tamamını oku.
@@ -83,6 +91,7 @@ AI ve ürün haberinde ürünün kendi duyurusunu aç. Duyuruldu, beta, genel da
 
 ### Kaynak çeşitliliği
 
+- Kaynak seçme sırası: kurumun kendi sayfası (karar, veri, duyuru), sonra haberi kendisi yapan büyük veya yerel yayın, sonra konunun uzman yayını. Az bilinen derleme sitesi, şirket blogu veya çeviri portalı ancak olayı ilk ortaya çıkaran oysa kaynaktır. `EKSIK` listesindeki `zayif` satırı aynı olayı yazan tanınan yayını adresiyle verir: onu aç, kaynağı ve kanıt satırını değiştir.
 - En az 40 farklı kaynak alanı hedefle, 30'un altına inme. Bir alan adı en çok 5 haberde geçsin (GitHub ve JustWatch hariç).
 - Aynı yayın grubu ve aynı ajans metni tek kaynaktır: tagesschau ile WDR, AA'nın bütün akışları, Handelsblatt ile WiWo.
 - Türkiye siyasetinde AA veya TRT tek başına yetmez; özel ya da uluslararası bir yayınla eşle. Savaş haberinde tarafların kendi yayınını iddia olarak yaz.
@@ -131,7 +140,7 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | `ay` | Bu ay: son 30 günün en önemli haberleri ve dönüm noktaları. `tarih` zorunlu. | 8–12 |
 | `ai` | Sayfanın ilk haber bölümü “Teknoloji ve AI”nin birinci yarısı, en iyi üç modelin altında: benchmarks ve resmî duyurular. Yeni model, ürün, uygulama, fiyat, erişim, sınır, benchmark farkı. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) yeni duyuruları önce gelir. | 6–10 |
 | `teknoloji` | Aynı bölümün ikinci yarısı, AI haberlerinden sonra: Apple, Hacker News gündemi, mühendislik, mimarlık, bilim | 8–12 |
-| `radar` | Gözden kaçanlar. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin içine karışır. Beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
+| `radar` | Gözden kaçanlar; en az 3. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin içine karışır. Beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
 | `takvim` | Önümüzdeki 7 günün en değerli olayları; haber olması gerekmez (aşağıya bak). `tarih`, gerekirse `bitis`. | 6–10 |
 | `firsat` | “İndirim ve fiyat takibi”: şimdiki ve önceki fiyat, bitiş günü, nerede geçerli. Yalnız Almanya'da geçerli ve gerçekten değerli olan; şüpheliyse yazma. | 1–4 |
 | `github` | GitHub'da yükselenler (Trending, Today). **Her sayıda bulunması hedeflenir**, en az 6. | 6–10 |
@@ -145,9 +154,9 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 
 Yayın sayısı yanıltabilir: ücret, son tarih veya güvenlik açığı az yayında çıkar ama okuru doğrudan etkiler. Böyle bir haber ilk üçe girmeliyse maddeye `"onem": 1` ekle; bölüm başına en çok 3. `hafta`, `ay` ve `takvim` için yayın sayısı çoğu zaman bilinmez, oradaki en önemli üçü hep işaretle. Karar için iki soru yeter: kaç kişiyi etkiliyor, okurun bugün bilmesi veya yapması gereken bir şey var mı? Basic'te kalan maddeler tek başına günü anlatmalı; kısa ve net yaz.
 
-**Yeni bölümler nasıl ayrılır:** Bir olay yine tek yerde durur. Okurun yapacağı bir iş ve son günü varsa `eylem`, yoksa `hayat`. Yerel haber `aachen`, öğrenciyi ilgilendiren `kariyer`; başvuru son günü bu ay içindeyse `eylem`. Bugünün belirleyici olayı dün de verilmişse `kriz` olarak kalır, `degisen` yalnız geri kalanlar içindir. `takvim` izlenecek veya bilinecek olay, `eylem` yapılacak iştir. `firsat` reklam değildir: fiyatı satıcının veya bağımsız bir yayının sayfasında gör, ortaklık (affiliate) listesini kaynak alma, “en düşük fiyat” iddiasını yalnız kaynağın adıyla yaz. mydealz'in en çok oylanan ilanları bu bölüme kendiliğinden girer: mydealz sayfası açma ve oradan madde yazma, sen yalnız başka kaynaktaki önemli fiyat haberlerini yaz. Bu bölümler boş kalabilir; doldurmak için madde uydurma. GitHub'ın daha önce açabildiği başlangıç adresleri: rwth-aachen.de, top-aachen.de, bahn.de, verbraucherzentrale.nrw, produktwarnung.eu, test.de. fh-aachen.de ve aachen.de açılmıyor; bu haberleri Aachener Zeitung veya WDR sayfasından bağla.
+**Yeni bölümler nasıl ayrılır:** Bir olay yine tek yerde durur. Okurun yapacağı bir iş ve son günü varsa `eylem`, yoksa `hayat`. Yerel haber `aachen`, öğrenciyi ilgilendiren `kariyer`; başvuru son günü bu ay içindeyse `eylem`. Bugünün belirleyici olayı dün de verilmişse `kriz` olarak kalır, `degisen` yalnız geri kalanlar içindir. `takvim` izlenecek veya bilinecek olay, `eylem` yapılacak iştir. `firsat` reklam değildir: fiyatı satıcının veya bağımsız bir yayının sayfasında gör, ortaklık (affiliate) listesini kaynak alma, “en düşük fiyat” iddiasını yalnız kaynağın adıyla yaz. mydealz'in en çok oylanan ilanları bu bölüme kendiliğinden girer: mydealz sayfası açma ve oradan madde yazma, sen yalnız başka kaynaktaki önemli fiyat haberlerini yaz. Bu bölümler boş kalabilir; doldurmak için madde uydurma. GitHub'ın daha önce açabildiği başlangıç adresleri: rwth-aachen.de, top-aachen.de, bahn.de, verbraucherzentrale.nrw, produktwarnung.eu, test.de. fh-aachen.de ve aachen.de açılmıyor. Aachener Zeitung sayfası ücretliyse haberi bırakma: aynı olayı antenneac.de, www1.wdr.de, filmpost.de, lebendiges-aachen.de, euregio-aktuell.eu, aseag.de, avv.de, rwth-aachen.de veya staedteregion-aachen.de'de ara. Listede herkese açık aday varken “ücretli” gerekçesi kabul edilmez.
 
-**Kullanıcı yorumları:** `iskelet yorum`, Hacker News'teki AI tartışmalarının kullanıcı yorumlarını ve YouTube'da AI kullanıp yorumlayan kanalların son videolarını listeler. Her görüş en az iki ayrı kişide geçsin; tek kişinin sözünü genel görüş diye yazma. En az üç bağlantı ve iki ayrı kaynak gerekir. Bundan `ai` bölümüne tek madde yaz (`rozet: "yorum"`, `onem: 1`): bu günlerde genel olarak ne düşünüyorlar, neyi beğeniyor, neyi eleştiriyorlar, nerede ayrışıyorlar. Haber gibi kısa, 3–4 cümle. Kişi, kanal veya “YouTuber” adı yazma; “Kullanıcı yorumlarında…” de. Görüşü olgu gibi yazma, videoda söyleneni başlıktan tahmin etme. İki kanalda ortak görüş çıkmıyorsa maddeyi yazma.
+**Kullanıcı yorumları:** `iskelet yorum`, Hacker News'teki AI tartışmalarının kullanıcı yorumlarını ve YouTube'da AI kullanıp yorumlayan kanalların son videolarını listeler. Her görüş en az iki ayrı kişide geçsin; tek kişinin sözünü genel görüş diye yazma. En az üç bağlantı ve iki ayrı kaynak gerekir; **bağlantılardan en az biri forum tartışması olmalı** (listenin başındaki Hacker News tartışmaları), çünkü gerçek kullanıcılar orada yazıyor. “Önceki sayıda kullanıldı” işaretli tartışmayı yeniden seçme. Bundan `ai` bölümüne tek madde yaz (`rozet: "yorum"`, `onem: 1`): bu günlerde genel olarak ne düşünüyorlar, neyi beğeniyor, neyi eleştiriyorlar, nerede ayrışıyorlar. Haber gibi kısa, 3–4 cümle. Kişi, kanal veya “YouTuber” adı yazma; “Kullanıcı yorumlarında…” de. Görüşü olgu gibi yazma, videoda söyleneni başlıktan tahmin etme. İki kanalda ortak görüş çıkmıyorsa maddeyi yazma.
 
 **`takvim` nasıl seçilir:** Soru “önümüzdeki 7 günde bilmeye, izlemeye veya hazırlanmaya değer ne var?” Haberlerden bekleme, ayrıca ara. En az dört farklı türden seç: son tarih ve yürürlük günü, tatil ve market saatleri, büyük spor olayı, konser, yayın veya vizyon, teknoloji etkinliği ve ürün çıkışı (Apple, CES, 40C3), uzay ve gökyüzü olayı, seçim, zirve ve merkez bankası kararı, büyük veri açıklaması, yerel etkinlik (NRW, Aachen). Birinci cümle ne olduğunu, ikincisi neden değerli olduğunu, saatini veya nerede izleneceğini söyler. Tarihi düzenleyenin sayfasından veya güncel bir haberden bu yıl için doğrula; geçen yılın tarihini alma.
 
@@ -197,6 +206,10 @@ Sayfada: “Der Monatspreis steigt von 63 auf 66,80 Euro … Es gelten dann mind
 - **`kriz` maddesi tek kaynaklı:** ikinci kaynağı haberi yazmadan önce bul; aynı ajans metni ikinci kaynak sayılmaz.
 - **`takvim` 8 günden uzak:** daha uzak tarih haberin içine yazılır, takvime girmez.
 - **Büyük iç siyaset haberi atlanmış:** `olaylar.txt`'de 4–5 yayınlı satırlara da bak. Tutuklama, tahliye, istifa ve dava kararları burada kalıyor.
+- **Sayının neyin sayısı olduğu belli değil:** “sırasıyla yüzde 7,6, yüzde 1,1 ve yüzde 2,6” okura bir şey söylemez. Her sayının yanına neyi ölçtüğünü yaz: “kümeslerin yüzde …'i, kesim kapasitesinin yüzde …'i” gibi; kaynakta ne yazıyorsa o.
+- **İki taraf iki ayrı maddede:** birlik “üreticilerin yüzde 70'i durdu”, bakanlık “yüzde 7,6'sı” diyorsa bu tek haberdir. İkisini aynı maddede, kimin söylediğiyle yan yana yaz.
+- **Bir maddede iki ayrı olay:** ABD Kongresi'nin açılışına Dakar Rallisi eklenmez. Bir madde, bir olay.
+- **Üstteki büyük haber telgraf gibi:** “MOAB bombası atıldı, Fordo vuruldu, internet indi” yerine kim, neyi, neden yaptı ve sırada ne var diye tam cümlelerle anlat; yalnız konuyu bilenin tanıdığı adı (MOAB, Fordo) birkaç sözcükle açıkla.
 - **Hesaplanan sayı:** “36 bin 521” yerine “36.521” veya iki sayının toplamını yazdıysan `hesap` alanına ekle.
 - **Almanca metnin içinde Türkçe kalmış:** dil başına ayrı oku; “tr metni de gibi görünüyor” uyarısında cümleyi yeniden kur.
 
@@ -283,6 +296,8 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 }
 ```
 
+- `ozet`: sayfanın üstündeki iki kutu. Birincisi günün **ikinci** önemli haberi olur: en üstteki büyük haberi (ilk `kriz` maddesi) tekrar etmez, çünkü hemen altında duruyor. İkincisi bugün yapılacak iş. Kutudaki her sayı bağlandığı haberin metninde, `etki` satırında veya görselinde geçmeli; başka haberin sayısı kalırsa denetim durdurur. Haberi değiştirirsen kutuyu da değiştir.
+- `yeni`: önceki sayıda anlatılmış bir olayı yeni gelişmeyle yazıyorsan, neyin yeni olduğu; Türkçe, en az üç sözcük. Sayfada görünmez.
 - `yer`: `kriz`, `hayat`, `radar`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
 - `onem`: isteğe bağlı, yalnız `1`; madde bölümünün ilk üçüne girer ve Basic'te görünür.
 - `etki`: isteğe bağlı, en çok 8 maddede. Haber okurun parasını, hakkını, yolunu veya güvenliğini doğrudan değiştiriyorsa üç dilde tek kısa cümle: `["Yeni başvuruda 1,50 avro fazla ödersin.", "…", "…"]`. Paragrafı tekrar etme; sayı haberde veya kanıtta geçmeli. Genel haberde yazma.

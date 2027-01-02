@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.join(KOK, "araclar"))
 import brifing as B, denetim as N, topla as T, uret as S
 N.time = mock.Mock(); T.time = mock.Mock(wraps=T.time, sleep=lambda n: None)        # yeniden denemeler testte beklemesin
 
-GUN = "2026-12-28"
+GUN = "2026-12-28"; KISA = 'class="sayfa" data-kisa'
 class Gun(datetime):        # testler yazildigi gunden sonra da gecsin
     @classmethod
     def now(c, tz=None): return datetime.fromisoformat(f"{GUN}T19:00").replace(tzinfo=tz)
@@ -141,7 +141,7 @@ class Hat(unittest.TestCase):
     def test_yarim_taslaktan_kisa_sayi(s):
         sessiz(B.basla, "A"); I, K = sayi(); I["haberler"][5]["tr"][0] = "Kurul bugün 987 yeni istasyon için ortak karar aldı."      # sayfada olmayan sayi
         I["haberler"][6]["tr"][0] = "Kurul bugün 654 yeni istasyon için ortak karar aldı."; I["haberler"][6]["hesap"] = ["654"]; s.yaz(I, K); sessiz(B.kaydet, "yazim")
-        c = s.yayin(); s.assertIn("11/12 madde dogrulandi", c); h = s.uzak("show", "gh-pages:index.html"); s.assertIn("data-kisa", h); s.assertNotIn("987", h); s.assertIn("654", h)
+        c = s.yayin(); s.assertIn("11/12 madde dogrulandi", c); h = s.uzak("show", "gh-pages:index.html"); s.assertIn(KISA, h); s.assertNotIn("987", h); s.assertIn("654", h)
         s.assertNotIn("archive/", s.uzak("ls-tree", "-r", "--name-only", "gh-pages"))
 
     def test_onceki_sayi_konulari_devralana_gecer(s):
@@ -170,6 +170,49 @@ class Hat(unittest.TestCase):
         with mock.patch.object(N, "ASGARI", dict(aachen=1)), mock.patch.object(B, "_sonuc", lambda I, K: N.dogrula(I, K)), s.assertRaises(SystemExit): sessiz(B.yayinla)
         with mock.patch.object(B, "simdi", saat("19:25")): sessiz(B.basla, "B")
         s.assertEqual(json.loads(s.uzak("show", "taslak:taslak/durum.json"))["asama"], "yazim"); s.assertIn("tam sayi", s.yayin()); s.assertNotIn("(ara)", s.uzak("log", "-1", "--format=%s", "gh-pages"))
+
+    def birak(s, n=72, cikar=0):
+        """A 72 madde yazip 'hazir' demeden durdu"""
+        sessiz(B.basla, "A"); I, K = sayi(n); Y = ("almanya", "turkiye", "dunya")
+        for i, h in enumerate(I["haberler"]): h.update(dict(bolum="ai") if i % 6 == 4 else dict(bolum="teknoloji") if i % 6 == 5 else dict(bolum=Y[i % 3], yer=Y[i % 3]) if i >= 4 else {})
+        for h in I["haberler"][10:10 + cikar]: h["tr"][0] = "Kurul bugün 987 yeni istasyon için ortak karar aldı."
+        s.yaz(I, K); sessiz(B.kaydet, "yazim"); return I, K
+
+    def test_ajan_birakti_ama_sayi_dolu_tam_cikar(s):
+        # 1 Ocak 2027 sabahi: 109 madde hazirdi, ajan son adimdan once durdu, sayfaya kisa sayi cikti
+        s.birak(cikar=5); c = s.yayin(); s.assertIn("dogrulanmis 67 maddeyle tam sayi", c); h = s.uzak("show", "gh-pages:index.html"); s.assertNotIn(KISA, h); s.assertNotIn("987", h)
+        s.assertIn(f"archive/Briefing-{GUN}-2000.html", s.uzak("ls-tree", "-r", "--name-only", "gh-pages")); s.assertNotIn("(ara)", s.uzak("log", "-1", "--format=%s", "gh-pages"))
+
+    def test_ajan_calisirken_dolu_taslak_kisa_cikar(s):
+        s.birak(); d = json.loads(s.uzak("show", "taslak:taslak/durum.json"))
+        with mock.patch.object(B, "_yas", lambda d: 5): c = s.yayin()
+        s.assertIn("::warning::", c); s.assertIn(KISA, s.uzak("show", "gh-pages:index.html")); s.assertEqual(d["asama"], "yazim")
+
+    def test_dolu_olcusu(s):
+        I, _ = s.birak(); s.assertTrue(B._dolu(I)); s.assertFalse(B._dolu(dict(I, haberler=I["haberler"][:B.DOLU_EN_AZ - 1]))); s.assertFalse(B._dolu(dict(I, ozet=I["ozet"][:1])))
+        s.assertFalse(B._dolu(dict(I, haberler=[h for h in I["haberler"] if h["bolum"] != "ai"] * 2)))
+
+    def test_yayin_cikmazsa_is_kirmizi_olur(s):
+        sessiz(B.basla, "A"); c = io.StringIO()
+        with mock.patch.object(B, "simdi", saat("19:59:20")), mock.patch.object(B.time, "sleep", lambda n: None), contextlib.redirect_stdout(c), s.assertRaises(SystemExit) as x: B.saatinde()
+        s.assertEqual(x.exception.code, 1); s.assertIn("::error::", c.getvalue())
+
+    def test_bicim_kusuru_yayini_durdurmaz(s):
+        sessiz(B.basla, "A"); I, K = sayi(); I["haberler"][5]["rozet"] = "iklim"; I["haberler"][6]["kaynak"][0][0] = "Bir / Iki"; s.yaz(I, K)
+        with mock.patch.object(B, "_sonuc", lambda I, K: N.dogrula(I, K)): _, c = sessiz(B.yayinla)
+        s.assertIn("HAZIR", c); s.assertIn("tam sayi", s.yayin())
+
+    def test_onceki_sayida_anlatilan_olay_isaretlenir(s):
+        s.sirala(); s.yayin(); O = [dict(baslik="Council approved new stations for the city line", basliklar=["Council approved new stations for the city line"] * 2, url=["https://a3.example/haber"], yayin=4, masa="DUNYA"), dict(baslik="Vulkan Etna bricht erneut aus", basliklar=["Vulkan Etna bricht erneut aus"], url=["https://z.example/1"], yayin=4, masa="DUNYA")]
+        with mock.patch.object(B, "simdi", lambda: datetime.fromisoformat("2026-12-29T07:00").replace(tzinfo=T.B)): sessiz(B.basla, "A")
+        s.assertEqual(len(N.onceki_tum()), 12); s.assertTrue(N.oku("onceki.json")["zaman"])
+        with open("olaylar.json", "w", encoding="utf8") as f: json.dump(O, f)
+        with open("olaylar.txt", "w", encoding="utf8") as f: f.write("".join(f"[4 yayin] 28.12 10:00 {o['baslik']}\n    A:1\n" for o in O))
+        with open("adaylar.tsv", "w", encoding="utf8") as f: f.write("".join(f"{i}\tDUNYA\tA\tA\tH\t28.12 10:00\t{o['baslik']}\t{o['url'][0]}\t\n" for i, o in enumerate(O)))
+        B._isaretle(); B._isaretle(); t = open("olaylar.txt", encoding="utf8").read(); s.assertEqual(t.count("<< onceki sayida"), 1); s.assertIn("city line  << onceki", t)
+        with open("adaylar.tsv", encoding="utf8") as f: a = f.read()
+        with open("adaylar.tsv", "w", encoding="utf8") as f: f.write(a.replace("28.12 10:00", "29.12 06:00"))       # haberleri o sayidan sonra cikti: yeni gelisme
+        s.assertEqual([N.onceki_olay()(o) for o in O], [False, False])
 
     def test_ikinci_hesap_bekler(s):
         sessiz(B.basla, "A")
@@ -232,6 +275,80 @@ class Denetim(unittest.TestCase):
         U = ["a", "b", "c"]
         for g in (dict(tip="degisim", baslik=U, satir=[dict(ad=U, once=0, simdi=3)]), dict(tip="ilerleme", baslik=U, satir=[dict(ad=U, deger=1, hedef=0)])): s.assertIn("cizilemiyor", s.denet(haber(0, gorsel=g)))
         S.gorsel(dict(tip="cizgi", baslik=U, x=list("12345"), seri=[dict(ad=U, deger=[3] * 5)]), 1, S.Metin(), GUN)       # duz seri
+
+
+class Nitelik(unittest.TestCase):
+    """30 Aralik - 2 Ocak sayilarinin incelemesinden cikan kurallar"""
+    def setUp(s):
+        s.g = tempfile.TemporaryDirectory(); s.dizin = os.getcwd(); os.chdir(s.g.name); s.addCleanup(s.g.cleanup); s.addCleanup(os.chdir, s.dizin); y = mock.patch.object(N, "ASGARI", {}); y.start(); s.addCleanup(y.stop)
+    def koy(s, ad, x):
+        with open(ad, "w", encoding="utf8") as f: f.write(x) if isinstance(x, str) else json.dump(x, f)
+    def aday(s, *L): s.koy("adaylar.tsv", "".join("\t".join((str(i), m, ad, ad, t, "28.12 10:00", b, u, "")) + "\n" for i, (m, ad, t, b, u) in enumerate(L)))
+    def denet(s, I, D=()): return "\n".join(N.denetle(I, {}, defaultdict(list), list(D))[0])
+    def eksik(s, I, O=(), D=None): return {k: (a, L) for k, a, L in N.eksikler(I, list(O), D)}
+
+    def test_onar(s):
+        h = [haber(0, rozet="iklim"), haber(1, rozet="Ekonomi"), haber(2, rozet="saçma"), haber(3)]; h[3]["kaynak"][0][0] = "Spiegel / dpa"; h[3]["kaynak"][1][0] = "AA + Reuters"; ad = h[0]["kaynak"][0][0]
+        R = N.onar(dict(haberler=h)); s.assertEqual([x.get("rozet") for x in h], ["bilim", "ekonomi", None, None]); s.assertEqual([k[0] for k in h[3]["kaynak"]], ["Spiegel", "AA"]); s.assertEqual(h[0]["kaynak"][0][0], ad)
+        s.assertEqual(len(R), 5); s.assertEqual(N.onar(dict(haberler=h)), []); s.assertEqual(N.onar(None), [])
+
+    def test_rakam_bicimleri(s):
+        s.assertEqual(N._rakam("1.290 kişi, 14,60 avro"), N._rakam("1,290 people, 14.6 euros")); s.assertEqual(N._rakam("2027'de saat 20:00, 3 kişi"), set())
+
+    def test_ust_kutudaki_sayi_haberde_olmali(s):
+        I, _ = sayi(); s.assertNotIn("ust kutudaki sayi", s.denet(I)); I["ozet"][0]["metin"] = ["101 istasyon", "101 Stationen", "101 stations"]; s.assertNotIn("ust kutudaki sayi", s.denet(I))
+        I["ozet"][0]["metin"][1] = "35 Stationen"; r = s.denet(I); s.assertIn("HATA ozet h1: ust kutudaki sayi haberin kendisinde yok: 35", r)
+
+    def test_ust_kutu_buyuk_haberi_tekrar_etmez(s):
+        I, _ = sayi(40); s.assertNotIn("zaten sayfanin en ustunde", s.denet(I)); I["ozet"][0]["haber"] = "h0"; s.assertIn("zaten sayfanin en ustunde", s.denet(I))
+
+    def test_kullanici_yorumu_forum_ister(s):
+        hn = "https://news.ycombinator.com/item?id=1"; s.koy("ekran.json", dict(yorum=[dict(url=hn, kanal="HN", tur="hn")])); h = haber(0, "ai", rozet="yorum"); I = dict(tarih=GUN, ozet=[], haberler=[h])
+        s.assertIn("forum tartismasina dayanmali", s.denet(I)); h["kaynak"].append(["Tartışma", hn]); s.assertNotIn("forum tartismasina", s.denet(I))
+        h["kaynak"].pop(); s.koy("ekran.json", dict(yorum=[])); s.assertNotIn("forum tartismasina", s.denet(I))       # tartisma toplanamadiysa istenmez
+
+    def test_aachen_ucretli_gerekcesi(s):
+        I, _ = sayi(); I["bos"] = dict(aachen="Yazılar ücretli: aachener-zeitung.de ve ksta.de denendi, bölgede başka karar çıkmadı")
+        with mock.patch.object(N, "ASGARI", dict(aachen=1)):
+            s.aday(("NRW", "Aachener-Zeitung", "H", "Neue Buslinie in Aachen", "https://www.aachener-zeitung.de/lokales/1.html")); s.assertNotIn("aachen", s.eksik(I))
+            s.aday(("NRW", "WDR", "H", "Neue Buslinie in Aachen startet", "https://www1.wdr.de/nrw/aachen-eifel/bus-100.html")); s.assertIn("1 aday var", s.eksik(I)["aachen"][0])
+            I["bos"]["aachen"] = "Bugün bölgede kayda değer bir karar çıkmadı, yalnız iki trafik kazası var"; s.assertNotIn("aachen", s.eksik(I))
+
+    def test_az_bilinen_site_yerine_buyuk_yayin(s):
+        I, _ = sayi(); h = I["haberler"][3]; h["tr"] = ["Evergrande kurucusu Hui müebbet hapis cezası aldı.", "Mahkeme Hui hakkında kararını açıkladı."]; h["en"] = ["Evergrande founder Hui sentenced to life in prison for fraud.", "The court in Shenzhen ruled today."]; h["de"] = ["Evergrande-Gründer Hui zu lebenslanger Haft verurteilt.", "Das Gericht in Shenzhen entschied."]
+        s.aday(("DUNYA", "BBC", "H", "Evergrande founder Hui sentenced to life in prison", "https://www.bbc.com/news/1"), ("DE", "LTO", "U", "Mietrecht: BGH entscheidet über Kündigung", "https://www.lto.de/1")); E = s.eksik(I)["zayif"][1]
+        s.assertEqual([(x["id"], u) for x, u in E], [("h3", ["https://www.bbc.com/news/1"])]); h["kaynak"][0][1] = "https://www.reuters.com/x"; s.assertNotIn("zayif", s.eksik(I))
+
+    def test_bilinen(s):
+        for u in ("https://www.spiegel.de/a", "https://edition.cnn.com/a", "https://www.bundestag.de/a", "https://news.mit.edu/a", "https://www.saglik.gov.tr/a", "https://news.un.org/a"): s.assertTrue(N.bilinen(u), u)
+        for u in ("https://nacionale.com/a", "https://haber-derleme.example/a", "https://cnn.com.haber.example/a"): s.assertFalse(N.bilinen(u), u)
+
+    def test_tekrar_yeni_gelisme_ister(s):
+        W = "deprem sel yangın grev seçim bütçe maden köprü baraj liman orman fabrika".split(); I, _ = sayi(12)
+        for i, h in enumerate(I["haberler"]): h.update(bolum="dunya", tr=[f"{W[i].capitalize()} {W[i]}a {W[i]}lar{i}x {W[i]}cılık{i} konusunda {W[i]}ya{i}q heyeti toplandı.", f"Heyet {W[i]}de{i}w raporunu sundu."])
+        s.koy("onceki.json", dict(tum=[dict(id="e" + h["id"], bolum=h["bolum"], tr=h["tr"], de=h["de"], en=h["en"], url=[f"https://eski.example/{h['id']}"]) for h in I["haberler"]]))
+        s.assertEqual(len(N.tekrarlar(I)), 12); s.assertIn("12 madde", s.eksik(I)["tekrar"][0])
+        for h in I["haberler"][:4]: h["tr"][1] += " Can kaybı 18'den 20'ye çıktı."; h["yeni"] = "can kaybı 20'ye çıktı"
+        s.assertEqual(len(N.tekrarlar(I)), 8); s.assertNotIn("tekrar", s.eksik(I))
+        I["haberler"][5]["yeni"] = "heyet raporunu sundu"; s.assertEqual(len(N.tekrarlar(I)), 8)        # dunku metinde de var: yeni degil
+        I["haberler"][6]["bolum"] = "hafta"; s.assertEqual(len(N.tekrarlar(I)), 7); os.remove("onceki.json"); s.assertEqual(N.tekrarlar(I), [])
+
+    def test_eski_kaynakli_haber(s):
+        I, _ = sayi(); u = [k[1] for k in I["haberler"][5]["kaynak"]]; D = [["h5", u[0], "ESKI", "x"], ["h5", u[1], "ACILAMADI", "x"]]; s.assertEqual([h["id"] for h in N.eski_kaynakli(I, D)], ["h5"]); s.assertEqual(N.eski_kaynakli(I, D[:1]), [])
+        s.assertEqual(N.eski_kaynakli(I, [["h5", x, "ACILAMADI", "x"] for x in u]), []); s.assertIn("eski", s.eksik(I, D=D)); I["haberler"][5]["bolum"] = "hafta"; s.assertEqual(N.eski_kaynakli(I, D), [])
+
+    def test_ayni_olay_iki_maddede(s):
+        I, _ = sayi(8); s.assertNotIn("UYARI ayni olay", s.denet(dict(I, haberler=I["haberler"][:1]))); a, b = haber(0, "dunya"), haber(1, "almanya")
+        a["tr"] = ["Küba'nın Santiago kentinde yakıt deposu patladı, mahalleler tahliye edildi.", "Yangın sürüyor."]; b["tr"] = ["Santiago'daki yakıt deposu patladı; Küba mahalleleri tahliye edildi.", "Hükümet yardım istedi."]; s.assertIn("ayni olay iki maddede", s.denet(dict(I, haberler=[a, b])))
+
+    def test_adayin_tarihi(s):
+        r = datetime(2027, 1, 2, 8); s.assertEqual(N._an("31.12 23:10", r), datetime(2026, 12, 31, 23, 10)); s.assertEqual(N._an("02.01 06:48", r), datetime(2027, 1, 2, 6, 48)); s.assertIsNone(N._an("02.01", r))
+
+    def test_vikipedi_yil_eki(s):
+        s.assertEqual([T.yilda(y) for y in (2024, 2026, 2027, 2029, 2030, 2031, 2040)], ["2024'te", "2026'da", "2027'de", "2029'da", "2030'da", "2031'de", "2040'ta"])
+
+    def test_akis_listesi_bozuk_degil(s):
+        L = [l.split() for l in T.F.splitlines()]; s.assertTrue(all(len(l) == (7 if l[5][0] == "@" else 6) and l[-1].startswith("https://") and l[1].isdigit() and l[2] in "HDUKI" for l in L)); s.assertEqual(len(L), len({(l[0], l[4]) for l in L}))
 
 
 class YeniBolumler(unittest.TestCase):

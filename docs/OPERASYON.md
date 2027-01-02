@@ -29,12 +29,13 @@ Repo herkese açık olduğu için `taslak` dalındaki taslak da herkese açıkt�
 | Durum | Ne olur |
 | --- | --- |
 | A zamanında bitirdi | Tam sayı 08:00 veya 20:00'de çıkar. B gelince `HAZIR` veya `YAYIN VAR` görür, hemen durur. |
-| A eksik bıraktı | Eksik hâli sıradadır. 20 dakika kayıt gelmezse ve yayına 15 dakikadan çok varsa B yalnız eksik bölümleri tamamlar. B de yarıda kalırsa sıradaki sayı çıkar. |
+| A eksik bıraktı | Eksik hâli sıradadır. 15 dakika kayıt gelmezse ve yayına 15 dakikadan çok varsa B yalnız eksik bölümleri tamamlar. B de yarıda kalırsa sıradaki sayı çıkar. |
 | A hiç başlamadı | B ilk kontrolünde (07:10) işi alır. |
-| A yarıda kaldı | Dosyalar iki dakikada bir yedeklidir. 20 dakika kayıt gelmezse B sonraki kontrolünde kaldığı yerden sürdürür. |
+| A yarıda kaldı | Dosyalar iki dakikada bir yedeklidir. 15 dakika kayıt gelmezse B sonraki kontrolünde kaldığı yerden sürdürür. |
+| A son adımdan önce durdu, B de gelmedi | En az 60 doğrulanmış madde varsa, ana bölümler doluysa ve 15 dakikadır kayıt yoksa sayı olağan tam sayı gibi çıkar ve arşive girer. |
 | Saat geldi, sayı bitmedi | En az 10 doğrulanmış madde varsa kısa sayı çıkar (üstte “kısa sayı” yazar). Tam sayı bitince yerine geçer; kısa sayı arşive girmez. |
 | İki hesap aynı anda geldi | Yalnız biri sırayı alır, diğeri durur. |
-| İki hesabın da kotası bitti | Yeterli doğrulanmış madde yoksa önceki sayı yerinde kalır. |
+| İki hesabın da kotası bitti | Yeterli doğrulanmış madde yoksa önceki sayı yerinde kalır; `Saatinde yayinla` işi kırmızı olur ve GitHub e-posta yollar. Yalnız kısa sayı çıktıysa işte sarı uyarı görünür. |
 | GitHub işi çalışmadı | Saat 5 dakika geçtiyse sıradaki sayıyı B'nin kontrolü yayımlar. |
 
 ## Bir kerelik kurulum

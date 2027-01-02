@@ -34,12 +34,16 @@ DE 72 K BMAS BMAS https://www.bmas.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfe
 DE 48 K BGBl BGBl https://www.recht.bund.de/rss/feeds/rss_bgbl-1.xml
 HAK 72 U Test Stiftung-Warentest https://www.test.de/rss/alles/
 HAK 72 K vzbv vzbv https://www.vzbv.de/rss.xml
+HAK 96 U ingenieur ingenieur.de https://www.ingenieur.de/feed/
 HAK 24 U Caschy Caschys-Blog https://stadt-bremerhaven.de/feed/
 NRW 24 D ARD WDR https://www1.wdr.de/uebersicht-100.feed
 NRW 24 D ARD WDR-Rheinland https://www1.wdr.de/nachrichten/rheinland/uebersicht-rheinland-100.feed
 NRW 48 D ARD WDR-Landespolitik https://www1.wdr.de/nachrichten/landespolitik/uebersicht-landespolitik-100.feed
 NRW 24 D ARD Tagesschau-NRW https://www.tagesschau.de/inland/regional/nordrheinwestfalen/index~rss2.xml
 NRW 24 H Aachener-Zeitung Aachener-Zeitung https://www.aachener-zeitung.de/rss
+NRW 96 H EuregioAktuell Euregio-Aktuell https://www.euregio-aktuell.eu/rss
+NRW 96 U AachenerKinder AachenerKinder https://www.aachenerkinder.de/feed/
+NRW 240 K StudierendenwerkAachen StudierendenwerkAC https://www.studierendenwerk-aachen.de/feed/
 NRW 24 H KSTA KSTA https://feed.ksta.de/feed/rss/region/index.rss
 NRW 24 H RheinischePost RP https://rp-online.de/nrw/feed.rss
 NRW 24 H GA General-Anzeiger https://ga.de/feed.rss
@@ -55,7 +59,15 @@ DUNYA 24 H JapanTimes JapanTimes https://www.japantimes.co.jp/feed/
 DUNYA 24 H KyivIndependent KyivIndependent https://kyivindependent.com/news-archive/rss/
 DUNYA 48 H Euractiv Euractiv https://www.euractiv.com/feed/
 DUNYA 48 H EUobserver EUobserver https://euobserver.com/feed
-DUNYA 48 H Politico PoliticoEU https://www.politico.eu/feed/
+DUNYA 24 D PBS PBS https://www.pbs.org/newshour/feeds/rss/headlines
+DUNYA 24 D CBC CBC https://www.cbc.ca/webfeed/rss/rss-world
+DUNYA 24 D CNA CNA https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml
+DUNYA 24 D ABC-AU ABC-AU https://www.abc.net.au/news/feed/51120/rss.xml
+DUNYA 24 H Euronews Africanews https://www.africanews.com/feed/rss
+DUNYA 48 H MercoPress MercoPress https://en.mercopress.com/rss/
+DUNYA 24 H LeMonde LeMonde-EN https://www.lemonde.fr/en/rss/une.xml
+DUNYA 24 H ElPais ElPais-EN https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada
+DUNYA 24 D ORF ORF https://rss.orf.at/news.xml
 DUNYA 72 K EU EU-Komisyon https://ec.europa.eu/commission/presscorner/api/rss?language=en
 DUNYA 72 K UN UN-News https://news.un.org/feed/subscribe/en/news/all/rss.xml
 DUNYA 48 K GDACS GDACS https://www.gdacs.org/xml/rss.xml
@@ -76,6 +88,9 @@ TR 24 H Euronews Euronews-TR https://tr.euronews.com/rss
 TR 24 H BloombergHT BloombergHT https://www.bloomberght.com/rss
 TR 24 H Ekonomim Ekonomim https://www.ekonomim.com/rss
 TR 24 H Dunya Dunya-Gzt https://www.dunya.com/rss
+TR 24 H BirGun BirGun https://www.birgun.net/rss/home
+TR 24 H Bianet Bianet https://bianet.org/rss/bianet
+TR 72 U Yetkin YetkinReport https://yetkinreport.com/feed/
 TR 72 U Teyit Teyit https://teyit.org/feed
 TR 36 K ResmiGazete ResmiGazete @rg https://www.resmigazete.gov.tr/
 EKO 24 D ARD Tagesschau-Wirtschaft https://www.tagesschau.de/wirtschaft/index~rss2.xml
@@ -157,8 +172,12 @@ MUH 168 K RISCV RISC-V https://riscv.org/feed/
 MUH 336 K KiCad KiCad https://www.kicad.org/blog/index.xml
 MIM 48 U ArchDaily ArchDaily https://www.archdaily.com/feed/rss
 MIM 48 U Dezeen Dezeen https://www.dezeen.com/feed/
+MIM 48 U designboom designboom https://www.designboom.com/feed/
+MIM 72 U Yapi Yapi https://www.yapi.com.tr/rss
 MIM 72 U Arkitera Arkitera https://www.arkitera.com/feed/
 BILIM 72 U IEEE IEEE https://spectrum.ieee.org/feeds/feed.rss
+BILIM 72 U SpaceflightNow SpaceflightNow https://spaceflightnow.com/feed/
+BILIM 72 U NewScientist NewScientist https://www.newscientist.com/feed/home/
 BILIM 72 K ESA ESA https://www.esa.int/rssfeed/TopNews
 BILIM 72 K NASA NASA https://www.nasa.gov/feed/
 BILIM 72 K Nature Nature https://www.nature.com/nature.rss
@@ -377,7 +396,7 @@ def topla():
         for r in R:
             if id(r) not in icinde and (r[4]=="K" or r[1]=="NRW" or not SPOR.search(r[5]+" "+r[6])):grp[(r[1],r[2],r[4])].append(r)
         for (a,b,c),L in grp.items():
-            s=8 if a=="FILM" or b=="GDACS" else 12 if a=="ILGI" else 40 if c in"KI" else 14 if a in("DE","TR","DUNYA","NRW") else 18;f.write(f"## {a} {b}\n")
+            s=8 if a=="FILM" or b=="GDACS" else 12 if a=="ILGI" else 40 if c in"KI" else 10 if a=="DUNYA" else 14 if a in("DE","TR","NRW") else 18;f.write(f"## {a} {b}\n")
             for r in L[:s]:f.write(f"{no[id(r)]} {ts(r)} {r[5][:130]}\n")
             if len(L)>s:f.write(f"... +{len(L)-s}\n")
         if G[160:]:f.write("## KALAN olaylar: iki ve daha cok yayin yazdi, olaylar.txt'ye sigmadi\n")
@@ -642,7 +661,7 @@ def viki():
                 g=re.match(r'<h3[^>]*id="[^"]*?(\d{1,2})\._',x)
                 for q in re.findall(r"(?s)<li[^>]*>(.*?)</li>",x.split("<h2",1)[0]):ekle(date(y,m,int(g[1])),"VikiDE","",ic(q))
         except Exception as e:hata.append("VikiDE "+str(e)[:40])
-        for kay,u,dl in(("Turkiye",f"https://en.wikipedia.org/wiki/{y}_in_Turkey","en"),("Turkiye",f"https://tr.wikipedia.org/wiki/{y}'da_Türkiye","tr"),("Almanya",f"https://en.wikipedia.org/wiki/{y}_in_Germany","en")):
+        for kay,u,dl in(("Turkiye",f"https://en.wikipedia.org/wiki/{y}_in_Turkey","en"),("Turkiye",f"https://tr.wikipedia.org/wiki/{yilda(y)}_Türkiye","tr"),("Almanya",f"https://en.wikipedia.org/wiki/{y}_in_Germany","en")):
             try:
                 b=get(u,30);i=b.find(f'id="{AYLAR[dl][m-1]}"')
                 if i<0:continue
@@ -654,6 +673,9 @@ def viki():
                         except ValueError:pass
             except Exception as e:hata.append(kay+" "+str(e)[:40])
     return O,hata
+def yilda(y):
+    """2026'da, 2027'de, 2030'da: bulunma eki yilin okunusuna uyar. Sabit 'da 2027'ye girince Vikipedi sayfasini 404 yapmisti."""
+    s=str(y);return f"{y}'"+(dict(zip("123456789","de de te te te da de de da".split())).get(s[-1]) or dict(zip("123456789","da de da ta de ta te de da".split())).get(s[-2],"de"))
 def gunluk_sec(G,bas,son,gunluk,n):
     """Gunluk olay kaydindan donemin en yaygin olaylari: her gunden en cok 'gunluk' satir, ayni olay bir kez, en yaygin basta. bas ve son dahil."""
     R=[];gor=[];say={}

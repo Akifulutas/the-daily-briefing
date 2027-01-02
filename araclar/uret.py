@@ -615,9 +615,9 @@ MASA = {"DUNYA": 0, "EKO": 0, "DE": 1, "NRW": 1, "TR": 2, "AI": 3, "TEK": 3, "TE
 def mansetler(I, P):
     """En az uc yayinin verdigi ama sayida islenmeyen olaylar: yalniz denetim ve iskelet icin. Ajan sayfayi acip cumlesini yazmadikca hicbiri sayfaya girmez."""
     import topla as T, denetim as N
-    ok = N.kapsama(I["haberler"], " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); G = {}; gor = []; yz = {x.get("url"): x for x in I.get("manset", []) if isinstance(x, dict) and aciklamali(x)}
+    ok = N.kapsama(I["haberler"], " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); once = N.onceki_olay(); G = {}; gor = []; yz = {x.get("url"): x for x in I.get("manset", []) if isinstance(x, dict) and aciklamali(x)}
     for o in P.get("olaylar", []):
-        if o["yayin"] < 3 or not o.get("adres") or ATLA.search(o["baslik"]) or ok(o): continue
+        if o["yayin"] < 3 or not o.get("adres") or ATLA.search(o["baslik"]) or ok(o) or o["yayin"] < N.SUREN and once(o): continue
         hep = set().union(*(T.kok(b) for b in o["basliklar"][:8]))
         if any(len(hep & x) >= 3 for x in gor): continue        # ayni olayin baska dildeki kumesi
         L = G.setdefault(MASA.get(o.get("masa"), 0), [])

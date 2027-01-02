@@ -40,7 +40,7 @@
 
 Sayfa **Basic** görünümle açılır: her bölümün en önemli üç maddesi. **Pro** bütün akışı gösterir. Dil (Mix, Türkçe, Deutsch, English) dünya simgesinden seçilir.
 
-Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, önce ve şimdi kartı, renkli tablo veya harita eklenir (22 tür). Haber okurun parasını veya hakkını doğrudan etkiliyorsa altında tek cümlelik “Sana etkisi” satırı bulunur; Pro görünümde gerektiğinde bağlam ve kanıtın sınırı da yazılır.
+Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Süren bir olay yine yer alır ama yeni gelişmesiyle; gelişmesi olmayan en çok sekiz haber tekrarlanır. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, önce ve şimdi kartı, renkli tablo veya harita eklenir (22 tür). Haber okurun parasını veya hakkını doğrudan etkiliyorsa altında tek cümlelik “Sana etkisi” satırı bulunur; Pro görünümde gerektiğinde bağlam ve kanıtın sınırı da yazılır.
 
 **Kullanıcı yorumları**, Hacker News tartışmalarındaki ve AI kanallarının video açıklamalarındaki ortak görüşü isim vermeden özetler. Videoların kendisi izlenmez, yalnız başlık ve açıklamaları okunur.
 
@@ -48,13 +48,15 @@ RSS okuyucusu için: [`feed.xml`](https://akifulutas.github.io/the-daily-briefin
 
 ## Doğruluk nasıl korunuyor?
 
-1. **Geniş tarama.** Saatte bir **168 akış satırı** (167 benzersiz akış, 140 yayın veya kurum), 18 yapay zekâ lab'i (29 uç nokta) ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar işaretlenir. Art arda açılmayan kaynak raporlanır.
+1. **Geniş tarama.** Saatte bir **187 akış satırı** (186 benzersiz akış, 158 yayın veya kurum), 18 yapay zekâ lab'i (29 uç nokta) ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar işaretlenir. Art arda açılmayan kaynak raporlanır.
 2. **Önce kanıt.** Haberden önce kaynak sayfa açılır ve dayanak ifade kaydedilir.
 3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar. PDF kaynakta ilgili sayfaya bakar, giriş duvarına takılan sayfayı doğrulanmış saymaz. Üç dildeki sayılar birbiriyle karşılaştırılır.
 4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa denetim uyarır.
 5. **İki kaynak kuralı.** Kriz, savaş, siyasi iddia ve hak haberlerinde birbirinden bağımsız iki kaynak gerekir.
 6. **Başlık haber değildir.** AI lab duyuruları ve Hacker News konuları dahil her satır, bağlantıya tıklamadan anlaşılan en az bir iki cümledir. Yalnız başlığı bilinen olay ya araştırılıp yazılır ya da sayfaya girmez. Alman ve Türk basınının öne çıkardığı olaylar da tek cümleyle ilgili ülkenin sonunda yer alır.
-7. **Film, dizi ve GitHub her sayıda bulunur.** Beş film, beş dizi ve en az altı depo; adları ve sayıları hazır gelir. Eksik bölüm yayını durdurmaz, uydurma içerikle de doldurulmaz.
+7. **Tanınan kaynak.** Bir haber yalnız az bilinen bir siteye dayanıyorsa ve aynı olayı büyük bir yayın da yazmışsa denetim o yayını önerir. Eski tarihli sayfaya dayanan güncel haber ve sayfanın üst kutusunda haberiyle uyuşmayan sayı geri çevrilir.
+8. **Yarım kalırsa.** Sayıyı hazırlayan ajan son adımdan önce durursa GitHub doğrulanmış maddeleri kendisi yayımlar: sayı doluysa tam, değilse kısa sayı olarak.
+9. **Film, dizi ve GitHub her sayıda bulunur.** Beş film, beş dizi ve en az altı depo; adları ve sayıları hazır gelir. Eksik bölüm yayını durdurmaz, uydurma içerikle de doldurulmaz.
 
 Yazılar yapay zekâ ile hazırlanır ve hata içerebilir. Önemli bir karardan önce haberin altındaki kaynağı aç.
 

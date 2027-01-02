@@ -27,6 +27,23 @@ def oku(ad, varsayilan=None):
     except FileNotFoundError: return varsayilan
 
 
+ROZET_ES = {k: v for v, ks in dict(bilim="iklim cevre arastirma doga", kultur="spor sanat muzik", platform="teknoloji yapayzeka ai yazilim internet", acikkaynak="opensource", bilgi="ulasim egitim toplum yasam dunya seyahat hava", ekonomi="finans piyasa ticaret is vergi", hukuk="yasa adalet mahkeme", siyaset="politika diplomasi secim", guvenlik="siber savunma", otomotiv="otomobil arac", gelisiyor="sondakika savas kriz", afet="deprem firtina sel kaza", saglik="tip", apple="ios", enerji="elektrik")
+            .items() for k in ks.split()}
+def onar(I):
+    """Yayini durduran ama anlami degistirmeyen bicim kusurlari: taninmayan rozet en yakinina cevrilir (yoksa kalkar), "A / B" adinda ilk ad kalir.
+    1 Ocak 2027 sabahi hazir sayilabilecek bir sayi yalniz bunlar yuzunden kisa sayiya dustu. Donen: yapilanlarin listesi; I yerinde degisir."""
+    R = []
+    for h in I.get("haberler", []) if isinstance(I, dict) else []:
+        if not isinstance(h, dict): continue
+        r = h.get("rozet")
+        if r and r not in S.ROZET:
+            d = re.sub(r"[^a-z]", "", str(r).lower().translate(str.maketrans("çğıöşü", "cgiosu"))); d = d if d in S.ROZET else ROZET_ES.get(d)
+            h.pop("rozet"); h.update({"rozet": d} if d else {}); R.append(f"{h.get('id')}: rozet '{r}' -> {d or 'kaldirildi'}")
+        for k in h.get("kaynak") or []:
+            if isinstance(k, list) and len(k) == 2 and isinstance(k[0], str) and (ad := re.split(r"\s*/\s*|\s+\+\s*|\s*\+\s+", k[0].strip())[0]) and ad != k[0].strip(): R.append(f"{h.get('id')}: kaynak adi '{k[0]}' -> '{ad}'"); k[0] = ad
+    return R
+
+
 def kanitlar(ad="kanit.tsv"):
     """Satir: haber kimligi <TAB> adres <TAB> sayfadan birebir kisa ifade"""
     K = defaultdict(list)
@@ -60,6 +77,20 @@ def sahip(u):
     return next((SAHIP[a] for a in (".".join(p[i:]) for i in range(len(p) - 1)) if a in SAHIP), ".".join(p))
 
 
+def _kok_alan(a): p = a.split("."); return ".".join(p[-3 if len(p) > 2 and p[-2] in ("com", "co", "gov", "org", "net", "edu", "ac", "bel") and len(p[-1]) == 2 else -2:])
+# Akis listesinde olmayan ama taninan yayin ve kurumlar. Liste disi kalan site yasak degildir: ayni olayi yazan taninan yayin varsa o onerilir.
+TANINAN = {_kok_alan(a) for a in SAHIP} | {_kok_alan(_alan(p[-1])) for p in map(str.split, T.F.splitlines()) if _alan(p[-1]) not in GENEL} | set("""
+reuters.com apnews.com afp.com cnn.com cbsnews.com nbcnews.com abcnews.go.com go.com pbs.org wsj.com washingtonpost.com latimes.com usatoday.com politico.com politico.eu axios.com thehill.com time.com theatlantic.com economist.com fortune.com forbes.com businessinsider.com marketwatch.com
+independent.co.uk telegraph.co.uk thetimes.com sky.com itv.com rte.ie irishtimes.com cbc.ca theglobeandmail.com abc.net.au smh.com.au rnz.co.nz straitstimes.com channelnewsasia.com nikkei.com kyodonews.net nhk.or.jp yna.co.kr koreaherald.com thehindu.com indianexpress.com dawn.com gulfnews.com thenationalnews.com arabnews.com haaretz.com timesofisrael.com jpost.com africanews.com
+lemonde.fr lefigaro.fr elpais.com elmundo.es corriere.it repubblica.it ansa.it nos.nl nltimes.nl vrt.be brusselstimes.com derstandard.at orf.at nzz.ch srf.ch swissinfo.ch svt.se yle.fi nrk.no dr.dk tvn24.pl notesfrompoland.com pap.pl ekathimerini.com meduza.io themoscowtimes.com ukrinform.net pravda.com.ua balkaninsight.com
+tagesspiegel.de stern.de focus.de t-online.de merkur.de fr.de rnd.de manager-magazin.de boerse.de finanzen.net waz.de ruhrnachrichten.de berliner-zeitung.de morgenpost.de mopo.de abendblatt.de augsburger-allgemeine.de stuttgarter-zeitung.de freiepresse.de lvz.de kicker.de adac.de chip.de computerbase.de computerbild.de notebookcheck.net t3n.de antenneac.de filmpost.de lebendiges-aachen.de
+hurriyet.com.tr hurriyetdailynews.com dailysabah.com milliyet.com.tr sabah.com.tr t24.com.tr birgun.net bianet.org cnnturk.com dha.com.tr iha.com.tr ensonhaber.com yenisafak.com gazeteduvar.com.tr gazeteoksijen.com ankahaber.net middleeasteye.net al-monitor.com
+space.com spaceflightnow.com nasaspaceflight.com newscientist.com scientificamerican.com science.org cell.com thelancet.com nejm.org bmj.com statnews.com livescience.com sciencenews.org arxiv.org eurekalert.org timeanddate.com macworld.com appleinsider.com pcgamer.com ign.com eurogamer.net gamespot.com variety.com hollywoodreporter.com theinformation.com venturebeat.com artificialanalysis.ai lmarena.ai
+who.int wmo.int un.org imf.org worldbank.org oecd.org iea.org icrc.org hrw.org amnesty.org unicef.org unhcr.org nato.int opec.org bis.org esma.europa.eu sportschau.de uefa.com fifa.com olympics.com
+ihk.de dihk.de dgb.de verdi.de ngg.net igmetall.de vdi.de vda.de bdew.de bitkom.org ieee.org acm.org khronos.org w3.org indiatimes.com newindianexpress.com thestar.com.my""".split())
+def bilinen(u): a = _alan(u); return _kok_alan(a) in TANINAN or a in GENEL or bool(RESMI.search(a)) or bool(re.search(r"\.(?:edu|gov|int|mil)(?:\.[a-z]{2})?$", a))
+
+
 def sayilar(x):
     """Metindeki sayilar, ayraclar atilmis: 1.234,5 -> 12345"""
     return {re.sub(r"\D", "", m) for m in re.findall(r"\d+(?:[.,:]\d+)*", x)} - {""}
@@ -71,6 +102,15 @@ def turkce_sayi(x):
     x = re.sub(r"\b(\d+) milyar (\d)00 milyon", r"\1,\2 milyar", x)
     x = re.sub(r"\b(\d{1,3}) bin (\d{1,3})\b(?! bin)", lambda m: m[1] + m[2].zfill(3), x); x = re.sub(r"\b(\d{1,3}) bin\b", r"\g<1>000", x)
     return x + " " + " ".join(f"{a},{b.zfill(2)}" for a, b in re.findall(r"(\d+) lira (\d{1,2}) kuruş", x))
+
+
+def _rakam(t):
+    """Karsilastirilacak sayilar: 1.290 = 1,290 = 1290 ve 14,60 = 14.6; yil, saat ve tek haneli sayi disarida"""
+    R = set()
+    for m in re.findall(r"\d+(?:[.,]\d+)*", re.sub(r"\b\d{1,2}[:.]\d\d\b(?= ?(?:[ap]\.?m|Uhr|'))|\b\d{1,2}:\d\d\b", " ", t + " " + turkce_sayi(t))):
+        d = re.sub(r"\D", "", m); d = d.rstrip("0") if re.search(r"[.,]\d{1,2}$", m) else d
+        if len(d) > 1 and not re.fullmatch(r"20\d\d", d): R.add(d)
+    return R
 
 
 def gorsel_metin(g):
@@ -110,8 +150,9 @@ def adaylar():
 
 # ------------------------------------------------------------ eksik bolum: 'yayinla' bunlar kapanmadan isi bitmis saymaz
 KISA_AZ = 12          # kisa haber ve manset satiri; o gun o kadar aday yoksa sinir aday sayisina iner
-ASGARI = dict(ai=6, teknoloji=8, almanya=6, turkiye=6, aachen=2, kariyer=2, degisen=3, hafta=6, ay=7)       # ulkeler kriz, hayat ve radar ile birlikte, okurun gordugu gibi sayilir
-BAHANE = re.compile(r"açılamadı|açılmıyor|doğrulanamadı|bulunamadı|erişilemedi|erişilebilen|sınırı|vakit|zaman (?:yok|kalmadı|yetmedi)|kota", re.I)
+ASGARI = dict(ai=6, teknoloji=8, almanya=6, turkiye=6, aachen=2, kariyer=2, degisen=3, hafta=6, ay=7, takvim=5, radar=3)       # ulkeler kriz, hayat ve radar ile birlikte, okurun gordugu gibi sayilir; radar yazildigi bolume gore
+UCRET = re.compile(r"ücretli|abone|ücret duvarı|ödeme duvarı|paywall|Bezahl|kilitli", re.I)
+BAHANE = re.compile(UCRET.pattern + r"|açılamadı|açılmıyor|doğrulanamadı|bulunamadı|erişilemedi|erişilebilen|sınırı|vakit|zaman (?:yok|kalmadı|yetmedi)|kota", re.I)
 def gecerli(neden):
     """Gerekce haberin kendisiyle ilgili olmali; 'acilamadi' ancak denenen en az iki site yazilirsa sayilir"""
     neden = str(neden or "")
@@ -127,12 +168,80 @@ def acilmayan(I, D):
     return [h for h in I["haberler"] if h["bolum"] not in ("ekran", "github") and R[h["id"]] and all(d == "ACILAMADI" for d in R[h["id"]] if d != "SAYI")]
 
 
+# ------------------------------------------------------------ onceki sayi: ayni olay yeni bir sey soylemeden ust uste gelmesin
+SUREN = 8            # bu kadar yayinin yazdigi olay onceki sayida anlatilmis olsa da yeniden istenir: gundem suruyor demektir
+TEKRAR_EN_COK = 8    # yeni gelismesi olmadan kalabilecek madde: yalniz bu sayiyi okuyan en onemlileri yine gorur
+TEKRAR_DISI = ("kriz", "eylem", "degisen", "hafta", "ay", "takvim", "github", "ekran", "firsat")
+def onceki_tum(): return (oku("onceki.json", {}) or {}).get("tum") or []
+def onceki_adres(): return {u for h in onceki_tum() for u in h["url"]}
+def _an(t, ref):
+    """adaylar.tsv'deki '02.01 06:48' -> datetime; yil ref'e en yakin olan. Saati bilinmeyen: None"""
+    m = re.fullmatch(r"(\d\d)\.(\d\d) (\d\d):(\d\d)", t)
+    if not m: return None
+    g, a, s, d = map(int, m.groups()); return datetime(ref.year + (1 if a < ref.month - 6 else -1 if a > ref.month + 6 else 0), a, g, s, d)
+
+
+def onceki_olay():
+    """Olay onceki sayida anlatildi mi? Konusu orada gecmeli VE haberlerinin yarisindan azi o sayidan sonra cikmis olmali.
+    Saat sarti olmazsa 'ABD Iran'i vurdu' gibi yeni bir gelisme, dunku Iran haberine benzedigi icin eski sayilirdi."""
+    E = onceki_tum(); z = oku("onceki.json", {}).get("zaman") if E else None
+    if not z: return lambda o: False
+    z = datetime.fromisoformat(z).replace(tzinfo=None); KU = [({w for w in T.kok(" ".join(sum((h[d] for d in S.DILLER), []))) if not w.isdigit()}, set(h["url"])) for h in E]; Z = {p[7]: t for p in adaylar() if (t := _an(p[5], z))}
+    def eski(o): R = [Z[u] > z for u in o["url"] if u in Z]; return bool(R) and sum(R) < .5 * len(R)
+    df = Counter(w for k, _ in KU for w in k); g = lambda s: sum(1 / (1 + df[w] / 3) for w in s)
+    s_ = lambda b: {w for w in T.kok(b) if not w.isdigit()}
+    def konu(o):       # kapsama'dan siki. Kumeye karismis yeni bir olay listede kendi basligiyla durabilir: o baslik da maddeye uymali
+        B = [s_(b) for b in o["basliklar"]]; a = s_(o["baslik"])
+        return any(g(a & k) >= .4 * g(a) and (set(o["url"]) & u or sum(len(b & k) >= 3 and g(b & k) >= .6 * g(b) for b in B) >= min(2, len(B))) for k, u in KU)
+    return lambda o: eski(o) and konu(o)
+
+
+def olay_yakin(A, B):
+    """A'daki her madde icin B'de ayni olayi anlatan en yakin madde: [(a, b, puan)]. Ortak sozcuklerin agirligi, kisa olan metne oranla; her yerde gecen sozcuk az sayilir."""
+    k = lambda h: {w for w in T.kok(" ".join(h["tr"])) if not w.isdigit()}; KA, KB = [k(h) for h in A], [k(h) for h in B]; df = Counter(w for x in KA + KB for w in x); R = []
+    g = lambda s: sum(1 / (1 + df[w] / 4) for w in s)
+    for a, x in zip(A, KA):
+        P = [(g(x & y) / (min(g(x), g(y)) or 1), j) for j, y in enumerate(KB) if B[j] is not a and len(x & y) >= 4]
+        if P: p, j = max(P); R.append((a, B[j], p))
+    return R
+
+
+TEKRAR_ESIK, CIFT_ESIK = .31, .38
+def _yeni_mi(h, es):
+    """'yeni' alani onceki maddede gecmeyen, bu maddede gecen bir sozcuk veya sayi soylemeli"""
+    y = h.get("yeni"); y = " ".join(map(str, y)) if isinstance(y, list) else str(y or ""); a = lambda t: T.kok(t) | sayilar(t)
+    return len(y.split()) >= 3 and bool(a(y) & a(" ".join(h["tr"])) - a(" ".join(es["tr"])))
+
+
+def tekrarlar(I):
+    """Onceki sayida anlatilmis olayi yeni gelismeyi belirtmeden yeniden veren maddeler: [(madde, onceki madde)]"""
+    E = [h for h in onceki_tum() if h["bolum"] not in ("github", "ekran", "firsat", "takvim")]; A = [h for h in I["haberler"] + S.manset_haber(I, {}) if h["bolum"] not in TEKRAR_DISI and h.get("rozet") != "yorum"]
+    R = [(a, b) for a, b, p in olay_yakin(A, E) if p >= TEKRAR_ESIK and not _yeni_mi(a, b)] if E else []; var = {id(a) for a, _ in R}; U = {u: h for h in E for u in h["url"]}
+    return R + [(h, U[h["kaynak"][0][1]]) for h in [x for x in A if id(x) not in var] + [x for x in ek_haber(I) if not x["id"].startswith("manset:")] if h["kaynak"] and all(u in U for _, u in h["kaynak"]) and not _yeni_mi(h, U[h["kaynak"][0][1]])]
+
+
+def zayif_kaynak(I):
+    """Butun kaynaklari az bilinen site olan, oysa toplanan veride ayni olayi taninan bir yayinin da yazdigi haberler: [(haber, adresler)]"""
+    R = []; bz = agirlik(adaylar())
+    for h in I["haberler"]:       # oneri kesin olmali: yanlis eslesme ajana bos is cikarir
+        if h["bolum"] in ("github", "ekran", "firsat") or h.get("rozet") == "yorum" or not h["kaynak"] or any(bilinen(u) for _, u in h["kaynak"]): continue
+        b = [u for u in baska_kaynak(h, 9, bz, True) if bilinen(u)][:3]
+        if b: R.append((h, b))
+    return R
+
+
+def acik_aachen():
+    """Aachen haberi olup sayfasi herkese acik adaylar. Aachener Zeitung'un yazilari cogunlukla ucretlidir; o yuzden sayilmaz."""
+    return [p for p in adaylar() if p[2] != "DWD-Uyari" and AACHEN.search(p[6] + " " + p[7]) and "aachener-zeitung.de" not in p[7] and "news.google." not in p[7] and not acilmaz(p[7]) and not re.search(r"/sport/|[Bb]litzer", p[6] + p[7])]
+AACHEN = re.compile(r"aachen-eifel|Aachen|StädteRegion|Städteregion|antenneac|lebendiges-aachen|euregio-aktuell|aachenerkinder|Alsdorf|Eschweiler|Herzogenrath|Stolberg \(|Würselen|Simmerath|Monschau|Baesweiler|Roetgen")
+
+
 def kisa_adaylar(I, olaylar):
-    """En az uc yayinin yazdigi, sayida olmayan olaylar: masalara dengeli, en yaygin basta"""
-    ok = kapsama(I["haberler"] + S.manset_haber(I, {}), " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); R = []; gor = []; say = Counter()
+    """En az uc yayinin yazdigi, sayida olmayan olaylar: masalara dengeli, en yaygin basta. Onceki sayida anlatilan, suregelen gundem degilse istenmez."""
+    once = onceki_olay(); ok = kapsama(I["haberler"] + S.manset_haber(I, {}), " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); R = []; gor = []; say = Counter()
     for o in sorted(olaylar or [], key=lambda o: -o["yayin"]):
         k = T.kok(o["baslik"]); m = S.MASA.get(o.get("masa"), 0)
-        if o["yayin"] < 3 or say[m] >= 9 or S.ATLA.search(o["baslik"]) or T.SPOR.search(o["baslik"]) or any(len(k & g) >= 3 for g in gor) or ok(o): continue
+        if o["yayin"] < 3 or say[m] >= 9 or S.ATLA.search(o["baslik"]) or T.SPOR.search(o["baslik"]) or any(len(k & g) >= 3 for g in gor) or ok(o) or o["yayin"] < SUREN and once(o): continue
         say[m] += 1; gor.append(k); R.append(o)
     return R
 
@@ -148,31 +257,49 @@ def tek_kaynakli(I):
     return R
 
 
+def eski_kaynakli(I, D):
+    """Gunun haberi diye yazilmis ama acilan butun kaynaklari eski tarihli maddeler"""
+    U = defaultdict(set)
+    for n, u, d, _ in D or []:
+        if d in ("ESKI", "ACILAMADI"): U[n, d].add(u)
+    return [h for h in I["haberler"] if h["bolum"] in ("kriz", "kisa", "ai", "teknoloji", *S.SIRA_ULKE) and U[h["id"], "ESKI"] and {u for _, u in h["kaynak"]} <= U[h["id"], "ESKI"] | U[h["id"], "ACILAMADI"]]
+
+
 def eksikler(I, olaylar=None, D=None):
     """[(anahtar, aciklama, olaylar)]: bos veya zayif bolum ve gerekcesiz disarida birakilan buyuk olay. Icerik yoksa I['bos'] = {"aachen": "neden"} yeter. D: dogrulama satirlari."""
-    L = I["haberler"]; bos = I.get("bos") if isinstance(I.get("bos"), dict) else {}; say = Counter(S.yeri(h) for h in L if h["bolum"] != "kisa"); R = []
+    L = I["haberler"]; bos = I.get("bos") if isinstance(I.get("bos"), dict) else {}; say = Counter(S.yeri(h) for h in L if h["bolum"] != "kisa"); R = []; say["radar"] = sum(h["bolum"] == "radar" for h in L); once = onceki_olay()
     for b, az in ASGARI.items():
         if b == "degisen" and not oku("onceki.json", {}).get("haberler"): continue
-        if say[b] < az and not gecerli(bos.get(b)): R.append((b, f"{say[b]} madde, en az {az}", []))
+        if say[b] >= az: continue
+        ac = acik_aachen() if b == "aachen" and UCRET.search(str(bos.get(b))) else []       # acik sayfa varken "ucretli" gerekce olmaz
+        if ac or not gecerli(bos.get(b)): R.append((b, f"{say[b]} madde, en az {az}" + (f"; 'ucretli' gerekcesi gecmez, herkese acik {len(ac)} aday var" if ac else ""), []))
     dis = [x for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay")]; zayif = [x for x in dis if not gecerli(x.get("neden")) and BAHANE.search(str(x.get("neden")))]
     H = L + S.manset_haber(I, {}); ok = kapsama(H, " ".join(x["olay"] for x in dis if x not in zayif)); O = []
     for o in olaylar or []:
-        if o["yayin"] >= (3 if any(x["olay"][:40] == o["baslik"][:40] for x in zayif) else 5) and not S.ATLA.search(o["baslik"]) and not T.SPOR.search(o["baslik"]) and not ok(o): O.append(o)
+        if o["yayin"] >= (3 if any(x["olay"][:40] == o["baslik"][:40] for x in zayif) else 5) and not S.ATLA.search(o["baslik"]) and not T.SPOR.search(o["baslik"]) and not ok(o) and not (o["yayin"] < SUREN and once(o)): O.append(o)
     kh = sum(h["bolum"] == "kisa" for h in L) + len(S.manset_haber(I, {})); ka = kisa_adaylar(I, olaylar); az = min(KISA_AZ, kh + len(ka))
     if kh < az and not gecerli(bos.get("kisa")): R.append(("kisa", f"{kh} kisa haber, en az {az}", ka))
     a = acilmayan(I, D)
     if a: R.append(("dogrulanmadi", f"{len(a)} haberin hicbir kaynagi acilmiyor; duzelmezse yayinda cikarilir", a))
     t = [x for x in tek_kaynakli(I) if x[0] not in a]
     if t and not gecerli(bos.get("kaynak")): R.append(("kaynak", f"{len(t)} para, hak, saglik veya siyaset haberi tek yayina dayaniyor", t))
+    zk = [x for x in zayif_kaynak(I) if x[0] not in a]
+    if zk and not gecerli(bos.get("zayif")): R.append(("zayif", f"{len(zk)} haber yalniz az bilinen siteye dayaniyor, ayni olayi taninan yayin da yazmis", zk))
+    tk = tekrarlar(I)
+    if len(tk) > TEKRAR_EN_COK: R.append(("tekrar", f"{len(tk)} madde onceki sayidakiyle ayni olay ve yeni gelismesi yazilmamis, en cok {TEKRAR_EN_COK}", tk))
+    es = eski_kaynakli(I, D)
+    if es and not gecerli(bos.get("eski")): R.append(("eski", f"{len(es)} guncel haberin butun kaynaklari dort gunden eski", es))
+    kt = [h for h in L if h["bolum"] not in ("kisa", "takvim", "github", "ekran") and len(" ".join(h["tr"]).split()) < 25]
+    if len(kt) > 3: R.append(("uzunluk", f"{len(kt)} haber 25 sozcukten kisa: once neydi, simdi ne, sirada ne eksik", kt))
     if O: R.append(("olay", f"{len(O)} buyuk olay ne sayida ne de gecerli gerekceyle 'disarida' alaninda", O))
     return R
 
 
-def baska_kaynak(h, n=4, bz=None):
+def baska_kaynak(h, n=4, bz=None, siki=False):
     """Aday listesinden ayni olayi yazan baska alanlardaki sayfalar. Ortak sozcukler tek bir dilde toplanmali: uc dile dagilan rastlanti ayni olay degildir."""
     dil = [T.kok(" ".join(h.get(d, []))) for d in S.DILLER]
     def ayni(p):
-        a = T.kok(p[6]); o = max(({w for w in a & t if not w.isdigit()} for t in dil), key=len); return len(o) >= 3 and len(o) >= .3 * len(a) or len(o) >= 2 and len(o) >= .4 * len(a)
+        a = T.kok(p[6]); o = max(({w for w in a & t if not w.isdigit()} for t in dil), key=len); return len(o) >= 4 and len(o) >= .5 * len(a) or len(o) >= 3 and len(o) >= .6 * len(a) if siki else len(o) >= 3 and len(o) >= .3 * len(a) or len(o) >= 2 and len(o) >= .4 * len(a)
     k = T.kok(" ".join(sum((h.get(d, []) for d in S.DILLER), []))); var = {_alan(u) for _, u in h["kaynak"]}; R = {}; L = (bz or agirlik(adaylar()))(k)
     for puan, p in L:
         if puan >= max(1.6, .6 * L[0][0]) and "news.google." not in p[7] and _alan(p[7]) not in var and not acilmaz(p[7]) and ayni(p): R.setdefault(_alan(p[7]), p[7])
@@ -231,6 +358,7 @@ def birlestir(O, eski):
 
 
 # ------------------------------------------------------------ denetle (agsiz)
+FORUM = re.compile(r"news\.ycombinator\.com/item|lobste\.rs/s/|reddit\.com/r/")
 CIZGI = re.compile(r"\S*\s[-–—]\s\S*|\S*—\S*|[^\W\d_]+–[^\W\d_]+")       # sayi ve tarih araligi (24–26) serbest
 EN_AZ = 10       # Turkce sozcuk: bundan kisasi baslik sayilir
 def kapsama(L, dis=""):
@@ -251,7 +379,13 @@ def denetle(I, P, K, D=None, olaylar=None):
     for x in {x for x in kim if kim.count(x) > 1}: e(f"HATA kimlik iki kez kullanilmis: {x}")
     for o in I["ozet"]:
         if o["haber"] not in kim: e(f"HATA ozet hedefi yok: {o['haber']}")
-        if not (uc(o["etiket"]) and uc(o["metin"])): e(f"HATA ozet dil eksik: {o['haber']}")
+        if not (uc(o["etiket"]) and uc(o["metin"])): e(f"HATA ozet dil eksik: {o['haber']}"); continue
+        h = next((h for h in L if h["id"] == o["haber"]), None)
+        if not h: continue
+        var = _rakam(" ".join([*(str(t) for a in (*S.DILLER, "etki", "arkaplan", "kanit_notu", "hesap") for t in ([h[a]] if isinstance(h.get(a), str) else h.get(a) or [])), *map(gorsel_metin, S.gorseller(h))]))
+        fz = sorted(set().union(*(_rakam(t) for t in S.uc(o["metin"]))) - var)
+        if fz: e(f"HATA ozet {o['haber']}: ust kutudaki sayi haberin kendisinde yok: {', '.join(fz)}. Kutu baska bir haberi anlatiyorsa 'haber' alanini duzelt")
+    if L and len(L) >= 30 and (bas := S.ilk_haber(I)["id"]) in {o["haber"] for o in I["ozet"]}: e(f"HATA ozet {bas}: bu haber zaten sayfanin en ustunde buyuk duruyor; kutuya gunun ikinci onemli haberini yaz")
     BL, _ = S.bolumler(I)
     for x in I.get("dosya", []):
         if not re.fullmatch(r"[a-z0-9-]{3,24}", str(x.get("id"))) or x["id"] in S.BOLUM or not uc(x.get("ad")) or max(map(len, S.uc(x["ad"]))) > 32 or x.get("sonra", "kriz") not in S.BOLUM: e(f"HATA dosya bolumu gecersiz: {x.get('id')} (kisa kimlik, uc dilde en cok 32 harflik ad, 'sonra' var olan bolum)")
@@ -343,8 +477,11 @@ def denetle(I, P, K, D=None, olaylar=None):
     es = oku("onceki.json", {}); ek_ = {x["id"] for x in es.get("haberler", [])}
     for h in L:
         if h["bolum"] == "degisen" and ek_ and h.get("onceki") not in ek_: e(f"HATA {h['id']}: 'degisen' maddesinde \"onceki\" alanina onceki sayidaki haberin kimligi yazilir ('iskelet degisen' listesi); konu orada yoksa haberi ulke bolumune tasi")
-    # 'yorum' en az uc video ve iki ayri kanal ister
-    V = {v["url"]: v["kanal"] for v in oku("ekran.json", {}).get("yorum") or []}
+    # 'yorum' en az uc baglanti, iki ayri kanal ve bir forum tartismasi ister
+    YL = oku("ekran.json", {}).get("yorum") or []; V = {v["url"]: v["kanal"] for v in YL}
+    if any(v.get("tur") == "hn" for v in YL):
+        for h in L:
+            if h.get("rozet") == "yorum" and not any(FORUM.search(u) for _, u in h.get("kaynak", [])): e(f"HATA {h['id']}: kullanici yorumlari en az bir forum tartismasina dayanmali; 'iskelet yorum' listesinin basindaki Hacker News tartismalarindan birini oku ve bagla")
     for h in L:
         if h.get("rozet") == "yorum" and V and (len(h.get("kaynak", [])) < 3 or len({V.get(u) for _, u in h["kaynak"]} - {None}) < 2): e(f"HATA {h['id']}: ortak gorus icin en az uc video ve iki ayri kanal gerekir; yoksa maddeyi cikar")
     ys = [h["id"] for h in L if h["bolum"] in ("kriz", "hayat", "radar", "kisa") and h.get("yer") not in (*S.SIRA_ULKE, *(("ai", "teknoloji") if h["bolum"] != "kisa" else ()))]
@@ -369,6 +506,8 @@ def denetle(I, P, K, D=None, olaylar=None):
     if len(alan) < 30: e(f"UYARI yalniz {len(alan)} kaynak alani var, hedef 30+")
     for u, n in adres.items():
         if len(n) > 1: e(f"HATA ayni adres {len(n)} haberde: {sorted(n)} {u}")
+    H_ = [h for h in L + S.manset_haber(I, P or {}) if h["bolum"] not in ("ekran", "github", "firsat", "takvim") and h.get("tr")]; cift = {frozenset((a["id"], b["id"])) for a, b, p in olay_yakin(H_, H_) if p >= CIFT_ESIK}
+    for x in cift: e(f"UYARI ayni olay iki maddede gorunuyor: {' ve '.join(sorted(x))}; tek maddede birlestir. Taraflarin sayilari farkliysa ikisini yan yana, kimin soyledigiyle yaz")
     gs = [g.get("tip") for h in L for g in S.gorseller(h)]
     # gorsel istege baglidir: yalniz anlatimi kolaylastirdiginda. Ne eksigi ne tekduzesi yayini durdurur, fazlasi uyarilir.
     if len(gs) < 6 and len(L) >= 60: e(f"UYARI yalniz {len(gs)} gorsel var, olagan 6-14: 'iskelet gorsel' yazdigin haberlerden cizilebilecekleri ve hazir kalibi gosterir")
@@ -409,7 +548,7 @@ def denetle(I, P, K, D=None, olaylar=None):
                 if g not in ("?", d): e(f"HATA {ad}: {d} metni {g} gibi gorunuyor")
             if a == "lab" and x["url"] not in {y["url"] for y in (P or {}).get("lablar", [])} and not (x.get("lab") and x.get("tarih")): e(f"HATA {ad}: listede olmayan duyuru icin 'lab' ve 'tarih' yaz")
     if P and P.get("lablar"):
-        dolu = {u for h in L for _, u in h["kaynak"]} | {x.get("url") for x in I.get("lab", [])}; dm = " ".join(x["olay"] for x in I.get("disarida", []))
+        dolu = {u for h in L for _, u in h["kaynak"]} | {x.get("url") for x in I.get("lab", [])} | onceki_adres(); dm = " ".join(x["olay"] for x in I.get("disarida", []))
         ge = [x for x in P["lablar"] if x["lab"] in S.BES and x["tarih"] >= str(gun - timedelta(days=2)) and x["url"] not in dolu and x["baslik"][:25] not in dm]
         if ge: e("UYARI son iki gunun lab duyurulari yazilmadi ('ai' haberi veya bir iki cumlelik 'lab' satiri): " + "; ".join(f"{x['lab']}: {x['baslik'][:60]}" for x in ge[:10]))
         for l in S.BES:
@@ -421,14 +560,14 @@ def denetle(I, P, K, D=None, olaylar=None):
             t = max((y["tarih"] for y in P["lablar"] + [z for z in I.get("lab", []) if z.get("lab")] if y["lab"] == x), default="2000")
             if t < str(gun - timedelta(days=14)): e(f"UYARI {x}: son 14 gunde resmi kayit yok, arama araciyla bak ve bulursan 'lab' satiri ekle")
     if P and P.get("hn"):
-        dolu = {u for h in L for _, u in h["kaynak"]}; ok_ = kapsama(L); ust = P["hn"][:12]; ele = [x for x in ust if dolu & {x["url"], *x["benzer"]} or ok_(dict(basliklar=[x["baslik"]], url=[x["url"]]))]
+        dolu = {u for h in L for _, u in h["kaynak"]} | onceki_adres(); ok_ = kapsama(L); ust = P["hn"][:12]; ele = [x for x in ust if dolu & {x["url"], *x["benzer"]} or ok_(dict(basliklar=[x["baslik"]], url=[x["url"]]))]
         yz = {str(x.get("id")) for x in I.get("hn", [])}; ol = len(ele) + sum(x["id"] in yz for x in P["hn"] if x not in ele)
         if ol < 6: e(f"UYARI Hacker News'ten {ol} konu anlatilmis, olagan en az 6 ('teknoloji'/'ai' haberi veya bir iki cumlelik 'hn' satiri): " + "; ".join(f"{x['baslik'][:60]} ({x['puan']}, id {x['id']})" for x in ust if x not in ele and x["id"] not in yz)[:600])
     # kapsama: cok yayinin yazdigi olay ya sayida olmali ya da gerekceyle disarida birakilmali
     if olaylar:
-        ok_ = kapsama(L + S.manset_haber(I, P or {}), " ".join(x["olay"] for x in I.get("disarida", [])))
+        ok_ = kapsama(L + S.manset_haber(I, P or {}), " ".join(x["olay"] for x in I.get("disarida", []))); once = onceki_olay()
         for o in olaylar:
-            if o["yayin"] < 4: continue
+            if o["yayin"] < 4 or o["yayin"] < SUREN and once(o): continue
             ok = ok_(o)
             if not ok: e(f"UYARI KAPSAMA [{o['yayin']} yayin] sayida yok: {o['baslik'][:110]}")
     if P and P.get("olaylar"):

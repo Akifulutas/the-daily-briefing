@@ -90,10 +90,10 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 │   ├── dogrula.yml               # taslak/icerik.json|kanit.tsv push tetikli doğrulayıcı
 │   └── yayin.yml                 # taslak/durum.json push tetikli saatinde yayıncı
 ├── araclar/
-│   ├── brifing.py                # 454 satır — CLI orkestratör, kilit, bekçi, yayın, iskelet
-│   ├── topla.py                  # 651 satır — 152 akış, 18 AI lab, HN, GitHub, JustWatch, piyasa, makro
-│   ├── denetim.py                # 284 satır — doğrulama (ağlı) ve kalite denetimi (ağsız)
-│   └── uret.py                   # 759 satır — statik HTML, 20 grafik/harita, 4 dil, Basic/Pro
+│   ├── brifing.py                # 783 satır — CLI orkestratör, kilit, bekçi, yayın, iskelet
+│   ├── topla.py                  # 866 satır — 187 akış, 18 AI lab, HN, GitHub, JustWatch, piyasa, makro
+│   ├── denetim.py                # 590 satır — doğrulama (ağlı) ve kalite denetimi (ağsız)
+│   └── uret.py                   # 813 satır — statik HTML, 20 grafik/harita, 4 dil, Basic/Pro
 ├── sablon/
 │   ├── sablon.html               # 593 satır — CSS tasarım sistemi + çevrimdışı JS
 │   ├── ornekler.json             # 24 örnek (22 görsel türü; harita için 3 çeşitleme)
@@ -149,7 +149,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 
 **Sabitler:**
 - `TASLAK = ("icerik.json", "kanit.tsv", "durum.json", "hazir.html")`
-- `SURE = 20` (dk — bu süre kayıt gelmezse diğer hesap devralır)
+- `SURE = 15` (dk — bu süre kayıt gelmezse diğer hesap devralır)
 - `SAAT = {"sabah": 8, "aksam": 20}` (`Europe/Berlin`; `hour < 14` → `sabah`, aksi → `aksam`)
 - `ERKEN = 120` (dk — yayına 2 saatten çok varsa `basla` çıkış kodu `12` ile durur)
 - `PAY = 45` (sn — GitHub Pages derleme payı; saatten 45 sn önce `gh-pages`'e yazılır)
@@ -182,25 +182,25 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 
 ### 5.2 `araclar/topla.py`
 
-**Haber akışları (`F`):** Toplam **152 akış satırı**, **151 benzersiz akış adı** (`BleepingComputer` hem `TEK` hem `GUV` masasında yer alır), **127 benzersiz `sahip` yayın grubu**, **15 masa**:
+**Haber akışları (`F`):** Toplam **187 akış satırı**, **186 benzersiz akış adı** (aynı akış iki masada yer alabilir), **158 benzersiz `sahip` yayın grubu**, **15 masa** (2 Ocak 2027). Yeni akış eklemeden önce `Testler` iş akışını elle başlat: `brifing.py akislar` her satırı GitHub'dan dener.
 
-| Masa | Akış sayısı | Kapsam / Özel kaynaklar |
+| Masa | Akış sayısı | Akışlar |
 | --- | --- | --- |
-| `DE` | 18 | Tagesschau, DLF, ZDF, Spiegel, Zeit, FAZ, SZ, taz, Welt, ntv, LTO, Netzpolitik, Volksverpetzer, Bundestag, Bundesrat, Bundesregierung, BMAS, BGBl |
-| `HAK` | 3 | Stiftung Warentest, vzbv, Caschys Blog |
-| `NRW` | 8 | WDR (3 akış), Tagesschau NRW, Aachener Zeitung, KSTA, RP, General-Anzeiger |
-| `DUNYA` | 16 | BBC, Guardian, NYT, NPR, AlJazeera, France24, DW, SCMP, JapanTimes, KyivIndependent, Euractiv, EUobserver, PoliticoEU, EU Komisyon, UN News, GDACS |
-| `TR` | 19 | AA (3 akış), TRT Haber, NTV, Habertürk, Cumhuriyet, Sözcü, Evrensel, Diken, Medyascope, DW-TR, BBC-TR, Euronews-TR, BloombergHT, Ekonomim, Dünya, Teyit, `ResmiGazete (@rg)` |
-| `EKO` | 13 | Tagesschau Wirtschaft, Handelsblatt, WiWo, Bloomberg, FT, ECB, Fed, SEC, Bundesbank, BaFin, TCMB, Destatis, ifo |
-| `TEK` | 27 | Techmeme, heise, Golem, Ars, TheVerge, Wired, CNET, ZDNET, Engadget, MIT TR, TomsHardware, BleepingComputer, Phoronix, TNW, selfh.st, TechCrunch, TheRegister, 404media, 9to5Mac, MacRumors, Apple (3), GitHub Changelog, Electrek, SpaceNews, Webrazzi |
-| `AI` | 12 | OpenAI, `Anthropic (@sitemap)`, GoogleAI, DeepMind, Mistral, HuggingFace, ClaudeCode/Codex/GeminiCLI GitHub releases, The Decoder, Simon Willison, `HF-Makaleler (@hfpaper)` |
-| `MUH` | 7 | Hackaday, CNX Software, EETimes, SemiEngineering, pv-magazine, RISC-V, KiCad |
-| `MIM` | 3 | ArchDaily, Dezeen, Arkitera |
-| `BILIM` | 7 | IEEE Spectrum, ESA, NASA, Nature, PhysOrg, Spektrum, idw |
-| `GUV` | 4 | BSI, `CISA-KEV (@kev)`, BleepingComputer, heise Security |
-| `FILM` | 2 | Filmstarts, epd Film |
-| `GIT` | 2 | `GitHub-Trending (@trend)`, `HF-Modeller (@hfmodel)` |
-| `ILGI` | 9 | HN frontpage (`points=150`), Lobsters, Reuters via Google News, Trends DE/TR/US, GNews DE/TR/US |
+| `DE` | 19 | Tagesschau, DLF, ZDFheute, Spiegel, Zeit, FAZ, SZ, taz, Welt, ntv, LTO, Netzpolitik, Volksverpetzer, Bundestag-hib, Bundesrat, Bundesregierung, BMAS, BGBl, Bundesregierung-Mastodon |
+| `HAK` | 4 | Stiftung-Warentest, vzbv, ingenieur.de, Caschys-Blog |
+| `NRW` | 12 | WDR, WDR-Rheinland, WDR-Landespolitik, Tagesschau-NRW, Aachener-Zeitung, Euregio-Aktuell, AachenerKinder, StudierendenwerkAC, KSTA, RP, General-Anzeiger, DWD-Uyari |
+| `DUNYA` | 24 | BBC, Guardian, NYT, NPR, AlJazeera, France24, DW, SCMP, JapanTimes, KyivIndependent, Euractiv, EUobserver, PBS, CBC, CNA, ABC-AU, Africanews, MercoPress, LeMonde-EN, ElPais-EN, ORF, EU-Komisyon, UN-News, GDACS |
+| `TR` | 22 | AA, AA-Ekonomi, AA-Dunya, TRT-Haber, NTV, Haberturk, Cumhuriyet, Sozcu, Evrensel, Diken, Medyascope, DW-TR, BBC-TR, Euronews-TR, BloombergHT, Ekonomim, Dunya-Gzt, BirGun, Bianet, YetkinReport, Teyit, ResmiGazete |
+| `EKO` | 14 | Tagesschau-Wirtschaft, Handelsblatt, WiWo, Bloomberg, FT, ECB, Fed, SEC, Bundesbank, BaFin, TCMB-Duyuru, Destatis, ifo, CNBC-Finance |
+| `TEK` | 35 | Techmeme, heise, Golem, Ars, TheVerge, Wired, CNET, ZDNET, Engadget, MIT-TechReview, TomsHardware, BleepingComputer, Phoronix, TheNextWeb, Selfhst, TechCrunch, TheRegister, 404media, 9to5Mac, MacRumors, AppleNewsroom, AppleSurum, AppleDeveloper, GitHubChangelog, Electrek, SpaceNews, Webrazzi, CSS-Tricks, Rust-Surum, Zig-Surum, Neovim-Surum, KiCad-Surum, LWN, SeanGoedecke, BrendanGregg |
+| `AI` | 14 | OpenAI, Anthropic, GoogleAI, DeepMind, Mistral, HuggingFace, ClaudeCode-Surum, Codex-Surum, GeminiCLI-Surum, TheDecoder, vLLM-Surum, SemiAnalysis, SimonWillison, HF-Makaleler |
+| `GUV` | 8 | BSI-Mastodon, CCC-Konusmalar, KrebsOnSecurity, Schneier, BSI, CISA-KEV, BleepingComputer, heise-Security |
+| `BILIM` | 10 | Quanta, IEEE, SpaceflightNow, NewScientist, ESA, NASA, Nature, PhysOrg, Spektrum, idw |
+| `MUH` | 7 | Hackaday, CNX-Software, EETimes, SemiEngineering, pv-magazine, RISC-V, KiCad |
+| `MIM` | 5 | ArchDaily, Dezeen, designboom, Yapi, Arkitera |
+| `FILM` | 2 | Filmstarts, epd-Film |
+| `GIT` | 2 | GitHub-Trending, HF-Modeller |
+| `ILGI` | 9 | HackerNews, Lobsters, Reuters-Basliklari, TrendsDE, TrendsTR, TrendsUS, GNews-DE, GNews-TR, GNews-US |
 
 **Tür kodları (`tur`):** `H` haber, `D` devlet/kamu medyası, `U` uzman yayın (`COP` alışveriş/bulmaca filtresi uygulanır), `K` kurumun kendisi (`EKO`/`DE` olanlar 35 gün saklanır), `I` ilgi sinyali (bağımsız yayın grubu sayısına eklenmez, yalnız `ilgi` bonusu verir).
 
@@ -246,7 +246,7 @@ Bu belge, **The Daily Briefing** projesinin **bütün** çalışma düzenini, do
 | Kontrol | Tür | Kural / Eşik |
 | --- | --- | --- |
 | Tarih | HATA | `I["tarih"]` bugünün `Europe/Berlin` tarihi olmalı |
-| Kimlik & özet | HATA | Tekrarlı `id` yok; `ozet` tam 2 satır, hedefleri mevcut, 3 dil dolu |
+| Kimlik & özet | HATA | Tekrarlı `id` yok; `ozet` tam 2 satır, hedefleri mevcut, 3 dil dolu; kutudaki sayı hedef haberde geçer; en az 30 maddelik sayıda en üstteki büyük haberi göstermez |
 | `dosya` | HATA/UYARI | En çok 2 dosya, kimlik `[a-z0-9-]{3,24}`, ad ≤32 karakter, `sonra` geçerli bölüm; <3 haber ise UYARI |
 | Cümle çizgisi (`CIZGI`) | HATA | Uzun çizgi/aralıklı tire (`—`, ` – `, ` - `, harf–harf) yasak; yalnız sayı aralığı ve bileşik ad serbest |
 | Dil kontrolü (`dil_bul`) | HATA | Bariz yanlış dil (ör. `de` içinde `tr` stopwords baskın) |
@@ -425,7 +425,8 @@ sequenceDiagram
 **Devir ve arıza senaryoları:**
 - **A zamanında bitti:** B `07:10` / `07:40` kontrolünde `HAZIR` veya `YAYIN VAR` (çıkış `10`) görür ve durur.
 - **A hiç başlamadı:** B ilk kontrolünde `BASLA` alır.
-- **A yarıda kaldı:** `bekci` durunca `zaman` güncellenmez; 20 dk sonra B `DEVAM` alır, `taslak/icerik.json` ve `taslak/kanit.tsv` üzerinden kaldığı yerden sürdürür.
+- **A yarıda kaldı:** `bekci` durunca `zaman` güncellenmez; 15 dk sonra B `DEVAM` alır, `taslak/icerik.json` ve `taslak/kanit.tsv` üzerinden kaldığı yerden sürdürür.
+- **Ajan bıraktı ama sayı dolu:** `_dolu()` (en az `DOLU_EN_AZ = 60` doğrulanmış madde, iki `ozet`, almanya, turkiye, dunya, ai ve teknoloji bölümlerinde en az 3) ve 15 dk sessizlik varsa tam sayı olarak çıkar, arşive girer.
 - **Saat geldi, tam sayı yok:** `yayin.yml` `_kisa_sayi()` çalıştırır. En az 10 doğrulanmış madde ve ≥1 `kriz` varsa “(ara)” commit başlığıyla kısa sayı çıkar (arşive girmez); tam sayı hazır olunca üzerine yazılır.
 - **Actions gecikti:** Saat 5 dk geçtiyse ve `durum.json` `hazir` ise B'nin `basla` komutu `hazir.html`'i doğrudan `gh-pages`'e basar.
 
@@ -475,7 +476,7 @@ Her iki görevin tam metin şablonu `docs/OPERASYON.md` içindedir.
 1. **Eksik `kur.py`:** Önceki `docs/OPERASYON.md` metni `kur.py` dosyasından söz ediyordu; bu dosya repoda yoktur. Sıfırdan kurulum adımları artık Bölüm 8.2'de belgelenmiştir.
 2. **Kullanılmayan `piyasa_notu()`:** `araclar/uret.py` satır 533–544'teki `piyasa_notu()` işlevi (`goldpreis.de`, `ECB_referans_EURUSD`, `AI_UCITS` AuM açıklaması) tanımlıdır ancak `uret()` içinde çağrılmaz. `docs/TASARIM.md`'nin 4.6 arşiv metnindeki “dipnot” göndermesi eski sürümden kalmadır.
 3. **`sablon/ornekler.json` içinde eski `kaynak` alanı:** 22 örneğin 15'inde `"kaynak": 0|1` tamsayı alanı hâlâ vardır. v6.8 kuralı (`aab9090`) `gorsel` içinde `kaynak` kullanılmasını yasaklar; `galeri()` bunu soyar, `uret()` ise yalnız liste biçimindeki `kaynak`'ı haber altına taşır.
-4. **Akış sayısı ifadesi:** Eski belgeler “yaklaşık 150 akış, 110'dan fazla bağımsız yayın grubu” der; `araclar/topla.py`'deki gerçek sayı **152 akış satırı / 151 benzersiz akış adı** (`BleepingComputer` `TEK` ve `GUV`'da tekrar eder), **127 benzersiz `sahip` grubu**, **15 masa**, **18 AI lab / 29 uç nokta**.
+4. **Akış sayısı ifadesi:** Eski belgeler “yaklaşık 150 akış, 110'dan fazla bağımsız yayın grubu” der; `araclar/topla.py`'deki gerçek sayı **187 akış satırı / 186 benzersiz akış adı**, **158 benzersiz `sahip` grubu**, **15 masa**, **18 AI lab / 29 uç nokta**.
 5. **Kullanılmayan değişken:** `araclar/brifing.py` satır 253'te `json_ok` oluşturulup sonradan okunmaz.
 6. **Kalıntı dal:** `erisim-denemesi` dalı v6.0 (`4e0cef9`, 24 Aralık 2026) anlık kopyasıdır, aktif akışta kullanılmaz.
 7. **28 Aralık 2026 itibarıyla dış kaynak kısıtları:** `PoliticoEU` (403), `Nature` (503) ve `finanzen.net` çapraz kontrolü (403) hata döndürüyor; `DLF`, `RP`, `Engadget` ve Google `Trends*` akışları `KESIK` (24 saatin tamamını kapsamıyor).
@@ -544,7 +545,7 @@ Sayı saatinde çıktı ama ajan 60 dakikanın 19'unu kullandı; `aachen`, `kari
 | Bulgu | Düzeltme |
 | --- | --- |
 | `yayinla` eksik sayıda da `HAZIR` yazıyordu | `denetim.eksikler()`: `ASGARI` altındaki bölüm ve 5+ yayınlı atlanan olay varsa `EKSIK`, çıkış 4. Sayı yedek olarak yine sırada. `durum.json` içinde `eksik` listesi |
-| Ajan bırakırsa kimse tamamlamıyordu | `eksik_kaldi()`: 20 dk kayıt yoksa ve 15 dk'dan çok varsa öteki hesap `DEVAM` alır |
+| Ajan bırakırsa kimse tamamlamıyordu | `eksik_kaldi()`: 15 dk (7.4'e kadar 20) kayıt yoksa ve 15 dk'dan çok varsa öteki hesap `DEVAM` alır |
 | “Sayfa açılamadı”, “alan adı sınırı” gerekçe sayılıyordu | `gecerli()`: haberle ilgili neden veya denenen iki site gerekir |
 | `hafta_ay.txt` son 7 günde yalnız bugünü, en az yaygından başlayarak gösteriyordu | `gunluk_sec()`: günde en çok 12, en yaygın üstte, aynı olay bir kez |
 | Site son denemede kapanınca önceki doğrulama siliniyordu | `birlestir()` ve ikinci deneme |
@@ -561,11 +562,34 @@ Sayı saatinde çıktı ama ajan 60 dakikanın 19'unu kullandı; `aachen`, `kari
 | Market ve mağaza ürünü geri çağırması hiçbir bölüme girmez (kullanıcı kararı, 30 Aralık); araç geri çağırmaları bunun dışındadır | `geri_cagirma()`, `ATLA`; iki uyarı akışı kaldırıldı |
 | Hiçbir kaynağı açılmayan haber `EKSIK` sayılır, düzeltilmezse yayında çıkarılır; sitelerin üçte biri birden kapalıysa arıza sayılır ve kural çalışmaz | `acilmayan()`, `_dogrulanmayani_cikar()` |
 
+### 9.7 Sürüm 7.4: 30 Aralık–2 Ocak arasındaki altı sayının incelemesi
+
+Altı sayının beşi tam çıktı (16–28 dakikada, 103–118 madde). Her sayı kendi verisi, doğrulama sonucu ve bir önceki sayıyla karşılaştırıldı.
+
+| Bulgu | Ölçüm | Düzeltme |
+| --- | --- | --- |
+| 1 Ocak sabahı 109 madde yazılmıştı ama sayfaya kısa sayı çıktı, arşive girmedi | A 07:21'de durdu; kalan hatalar yalnız tanınmayan rozet ve “A / B” kaynak adıydı | `onar()` bu kusurları kendiliğinden düzeltir; `_dolu()` bırakılmış ama dolu sayıyı tam çıkarır; `SURE` 20'den 15'e indi |
+| Yedekteki tam sayı döngünün ikinci turunda “(ara)” diye yayımlanabilirdi | `saatinde` her turda `tam` değişkenini yeniden hesaplıyordu | Ayrı `hazir` değişkeni |
+| Yayın çıkmayınca iş yeşil kalıyordu | | `::error::` ve çıkış 1; kısa sayıda `::warning::` |
+| Aynı olay yeni gelişme yazılmadan üst üste veriliyor | Sayı başına 20–32 madde | `tekrarlar()`, `yeni` alanı, en çok `TEKRAR_EN_COK = 8`; `olaylar.txt` içinde `<< onceki sayida` işareti (`onceki_olay()`) |
+| Üst kutu en üstteki büyük haberi tekrar ediyor | Altı sayının altısında | HATA |
+| Üst kutudaki sayı haberde yok | 1 Ocak akşamı 2 kutu | HATA (`_rakam()`: 1.290 = 1,290) |
+| Kaynak yalnız az bilinen site, oysa büyük yayın da yazmış | 2 Ocak'ta 9 haber | `EKSIK zayif`, adresiyle (`zayif_kaynak()`, `TANINAN`) |
+| “Kullanıcı yorumları” yalnız videoya dayanıyor | Üç sayı | En az bir forum bağlantısı HATA; tartışma toplanamadıysa istenmez |
+| Aachen “ücretli” diye geçiliyor | | Herkese açık aday varken gerekçe sayılmaz (`acik_aachen()`) |
+| Güncel haberin bütün kaynakları eski | Yalnız uyarıydı | `EKSIK eski` |
+| `radar` ve `takvim` zayıf kalabiliyordu | `radar` altı sayının dördünde 0–2, `takvim` birinde 3 madde | `ASGARI`: `radar` 3, `takvim` 5; aday listesi |
+| Aynı olay aynı sayıda iki kez | 31 Aralık akşamı Küba | UYARI (`olay_yakin()`, `CIFT_ESIK`) |
+| Türkçe Vikipedi'nin 2027 sayfası 404 | Adreste sabit `'da` eki | `yilda()` |
+| PoliticoEU 30 toplamadır 403 | | Çıkarıldı; 20 yeni akış GitHub'dan denenerek eklendi |
+
+**Yakalanmayan:** farklı sözcüklerle yazılmış aynı olay (2 Ocak: beyaz et ve tavuk üretimi) benzerlik ölçüsünün altında kalır; talimattaki “iki taraf tek maddede” kuralına bağlıdır. Benzerlik ölçüsü ara sıra komşu iki olayı da eşler (Fransa ve Yunanistan'ın sosyal medya yasası); sekiz maddelik pay bunun içindir.
+
 ## 10. Yeni Bir Yapay Zekâya Bu Repoyu Verirken Okuma Sırası
 
 1. `AGENTS.md` — günlük haber görevi ile sistem geliştirme görevini ayıran kural.
 2. **`docs/SISTEM.md`** (bu dosya) — mimari, dallar, şemalar, ortam kısıtları, harici trigger'lar ve pürüzler.
 3. `docs/OPERASYON.md` — görev metinleri, komut özeti, sorun giderme.
 4. `docs/TASARIM.md` — görsel ilkeler ve eski v4.6 sanat yönetimi arşivi.
-5. `The-Daily-Briefing.md` — v6.9 editöryel ve doğrulama kuralları.
+5. `The-Daily-Briefing.md` — v7.4 editöryel ve doğrulama kuralları.
 6. Kod: `araclar/brifing.py` → `araclar/topla.py` → `araclar/denetim.py` → `araclar/uret.py` → `sablon/sablon.html` → `.github/workflows/*.yml`.
